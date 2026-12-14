@@ -2241,7 +2241,958 @@
       ['current ratio', 1, ['working capital ratio']], ['acid test ratio', 1, ['acid test', 'quick ratio', 'quick asset ratio', 'liquid ratio']],
       ['stock turnover', 2, ['rate of stock turnover', 'stock turnover ratio', 'inventory turnover']],
       ['debtors collection period', 3, ['debtors period', 'period of credit given to debtors', 'debtor days', 'average collection period']],
-      ['creditors payment period', 3, ['creditors collection period', 'creditors period', 'period of credit received from creditors', 'creditor days']]] }
+      ['creditors payment period', 3, ['creditors collection period', 'creditors period', 'period of credit received from creditors', 'creditor days']]] },
+    { s: 'Biology', q: 'Name an organ in the human body.', a: [
+      ['heart', 1], ['lung', 1], ['brain', 1], ['liver', 1], ['kidney', 1], ['stomach', 1], ['skin', 1], ['small intestine', 2, ['small bowel']], ['large intestine', 2, ['large bowel', 'colon']], ['bladder', 2, ['urinary bladder']], ['pancreas', 2], ['eye', 2], ['tongue', 2], ['intestine', 2, ['bowel', 'gut']], ['spleen', 3], ['gall bladder', 3, ['gallbladder']], ['appendix', 3], ['uterus', 3, ['womb']], ['ovary', 3], ['oesophagus', 3, ['esophagus', 'gullet']], ['ear', 3], ['thyroid', 3, ['thyroid gland']], ['thymus', 4], ['prostate', 4, ['prostate gland']], ['testis', 4, ['testicle', 'testes']], ['adrenal gland', 4, ['adrenal']], ['pituitary gland', 4, ['pituitary']], ['larynx', 4, ['voice box']], ['trachea', 4, ['windpipe']], ['diaphragm', 4]] },
+    { s: 'Chemistry', q: 'Name an element that is a gas at room temperature.', a: [
+      ['oxygen', 1, ['O']], ['hydrogen', 1, ['H']], ['nitrogen', 1, ['N']], ['helium', 2, ['He']], ['chlorine', 2, ['Cl']], ['neon', 2, ['Ne']], ['argon', 3, ['Ar']], ['fluorine', 3, ['F']], ['krypton', 4, ['Kr']], ['xenon', 4, ['Xe']], ['radon', 4, ['Rn']]] },
+    { s: 'Physics', q: 'Name a physical quantity (something you can measure, like mass).', a: [
+      ['mass', 1], ['speed', 1], ['time', 1], ['temperature', 1], ['length', 1, ['distance']], ['weight', 1], ['force', 2], ['energy', 2], ['volume', 2], ['velocity', 2], ['acceleration', 2], ['power', 2], ['pressure', 2], ['current', 2, ['electric current']], ['voltage', 2, ['potential difference']], ['area', 2], ['density', 3], ['resistance', 3], ['momentum', 3], ['frequency', 3], ['wavelength', 3], ['charge', 3, ['electric charge']], ['work', 3], ['heat', 3], ['displacement', 3], ['amplitude', 4], ['capacitance', 4], ['impulse', 4], ['moment', 4, ['torque']], ['specific heat capacity', 4], ['latent heat', 4], ['half-life', 4, ['half life']], ['luminous intensity', 4], ['angular velocity', 4], ['magnetic flux density', 4], ['resistivity', 4], ['period', 4]] },
+    { s: 'Geography', q: 'Name a country in Africa.', a: [
+      ['Egypt', 1], ['South Africa', 1], ['Kenya', 1], ['Nigeria', 1], ['Morocco', 1], ['Ethiopia', 2], ['Ghana', 2], ['Uganda', 2], ['Tanzania', 2], ['Algeria', 2], ['Tunisia', 2], ['Libya', 2], ['Somalia', 2], ['Sudan', 2], ['Zimbabwe', 2], ['Congo', 2, ['Republic of the Congo', 'DR Congo', 'Democratic Republic of the Congo', 'DRC']], ['Madagascar', 2], ['Senegal', 2], ['Cameroon', 2], ['Zambia', 3], ['Mozambique', 3], ['Angola', 3], ['Namibia', 3], ['Botswana', 3], ['Rwanda', 3], ['Mali', 3], ['Niger', 3], ['Ivory Coast', 3, ['Côte d\'Ivoire', 'Cote dIvoire']], ['Sierra Leone', 3], ['Liberia', 3], ['Malawi', 3], ['Chad', 3], ['South Sudan', 3], ['Eritrea', 3], ['Gambia', 3], ['Mauritius', 3], ['Burkina Faso', 4], ['Benin', 4], ['Togo', 4], ['Guinea', 4], ['Guinea-Bissau', 4, ['Guinea Bissau']], ['Equatorial Guinea', 4], ['Gabon', 4], ['Central African Republic', 4, ['CAR']], ['Burundi', 4], ['Djibouti', 4], ['Lesotho', 4], ['Eswatini', 4, ['Swaziland']], ['Mauritania', 4], ['Cape Verde', 4, ['Cabo Verde']], ['Comoros', 4], ['Seychelles', 4], ['São Tomé and Príncipe', 4, ['Sao Tome and Principe', 'Sao Tome']]] },
+    { s: 'History', q: 'Name a country that fought in World War I.', a: [
+      ['Germany', 1], ['France', 1], ['Britain', 1, ['United Kingdom', 'UK', 'Great Britain', 'England']], ['Russia', 1], ['United States', 1, ['USA', 'US', 'America']], ['Italy', 2], ['Austria-Hungary', 2, ['Austria', 'Hungary']], ['Ottoman Empire', 2, ['Turkey']], ['Belgium', 2], ['Serbia', 2], ['Japan', 2], ['Canada', 3], ['Australia', 3], ['New Zealand', 3], ['Bulgaria', 3], ['Romania', 3], ['Portugal', 3], ['Greece', 3], ['India', 3], ['Montenegro', 4], ['Siam', 4, ['Thailand']], ['Brazil', 4], ['China', 4], ['South Africa', 4]] },
+    { s: 'English', q: 'Name a book by Roald Dahl.', a: [
+      ['Matilda', 1], ['The BFG', 1, ['BFG']], ['Charlie and the Chocolate Factory', 1], ['The Twits', 1], ['George\'s Marvellous Medicine', 1, ['Georges Marvelous Medicine']], ['Fantastic Mr Fox', 1, ['Fantastic Mr. Fox']], ['The Witches', 1], ['James and the Giant Peach', 2], ['Danny the Champion of the World', 2], ['Charlie and the Great Glass Elevator', 2], ['Esio Trot', 2], ['The Enormous Crocodile', 3], ['Boy', 3], ['Going Solo', 3], ['The Magic Finger', 3], ['Revolting Rhymes', 3], ['The Minpins', 4], ['The Giraffe and the Pelly and Me', 4], ['Dirty Beasts', 4], ['Tales of the Unexpected', 4], ['The Vicar of Nibbleswicke', 4], ['The Gremlins', 4], ['Rhyme Stew', 4], ['My Uncle Oswald', 4]] },
+    { s: 'Maths', q: 'Name a type of number.', a: [
+      ['even', 1], ['odd', 1], ['prime', 1], ['negative', 1], ['positive', 1], ['whole number', 2], ['square number', 2, ['square']], ['fraction', 2], ['decimal', 2], ['integer', 2], ['natural number', 3, ['natural']], ['rational number', 3, ['rational']], ['irrational number', 3, ['irrational']], ['composite number', 3, ['composite']], ['cube number', 3, ['cube']], ['real number', 3, ['real']], ['triangular number', 4, ['triangular']], ['complex number', 4, ['complex']], ['imaginary number', 4, ['imaginary']], ['perfect number', 4, ['perfect']], ['surd', 4]] },
+    { s: 'Home Economics', q: 'Name an electrical appliance found in a kitchen.', a: [
+      ['kettle', 1], ['toaster', 1], ['microwave', 1, ['microwave oven']], ['fridge', 1, ['refrigerator']], ['oven', 1, ['cooker']], ['freezer', 2], ['dishwasher', 2], ['blender', 2, ['liquidiser', 'liquidizer']], ['air fryer', 2], ['food processor', 2], ['electric whisk', 2, ['hand mixer', 'electric mixer']], ['hob', 3], ['grill', 3], ['coffee machine', 3, ['coffee maker']], ['slow cooker', 3, ['crock pot']], ['sandwich maker', 3, ['toastie maker']], ['deep fat fryer', 3, ['deep fryer']], ['stand mixer', 3, ['food mixer']], ['extractor fan', 3, ['cooker hood']], ['juicer', 4], ['bread maker', 4, ['breadmaker']], ['pressure cooker', 4], ['rice cooker', 4], ['soup maker', 4], ['electric can opener', 4], ['waffle maker', 4]] },
+    { s: 'PE', q: 'Name a muscle in the human body.', a: [
+      ['biceps', 1], ['triceps', 1], ['quadriceps', 1, ['quads']], ['hamstrings', 1, ['hamstring']], ['abdominals', 1, ['abs']], ['gastrocnemius', 2, ['calf']], ['gluteus maximus', 2, ['glutes']], ['pectorals', 2, ['pecs', 'pectoralis major']], ['deltoid', 2, ['delts']], ['trapezius', 2, ['traps']], ['heart', 2, ['cardiac muscle']], ['latissimus dorsi', 3, ['lats']], ['obliques', 3], ['soleus', 3], ['hip flexors', 3, ['iliopsoas']], ['diaphragm', 3], ['rectus abdominis', 3], ['sartorius', 4], ['tibialis anterior', 4], ['rhomboids', 4], ['erector spinae', 4], ['rotator cuff', 4], ['adductors', 4], ['brachialis', 4], ['masseter', 4]] },
+    { s: 'Art', q: 'Name a painting by Vincent van Gogh.', a: [
+      ['The Starry Night', 1, ['Starry Night']], ['Sunflowers', 1], ['Self-Portrait with Bandaged Ear', 2, ['self-portrait', 'self portrait']], ['Café Terrace at Night', 2, ['Cafe Terrace']], ['The Bedroom', 2, ['Bedroom in Arles']], ['Wheatfield with Crows', 2], ['The Potato Eaters', 3], ['Irises', 3], ['Almond Blossoms', 3, ['Almond Blossom']], ['The Night Café', 3], ['Starry Night Over the Rhône', 3, ['Starry Night Over the Rhone']], ['Portrait of Dr Gachet', 4, ['Dr Gachet']], ['The Yellow House', 4], ['The Church at Auvers', 4], ['The Sower', 4], ['Café Terrace on the Place du Forum', 4]] },
+    { s: 'French', q: 'Name a European country in French.', a: [
+      ['France', 1], ['Espagne', 1], ['Irlande', 1], ['Allemagne', 1], ['Italie', 1], ['Angleterre', 1], ['Belgique', 2], ['Suisse', 2], ['Portugal', 2], ['Écosse', 2], ['Pays de Galles', 2], ['Royaume-Uni', 2], ['Grèce', 2], ['Pays-Bas', 2, ['Hollande']], ['Autriche', 2], ['Pologne', 2], ['Suède', 3], ['Norvège', 3], ['Danemark', 3], ['Finlande', 3], ['Russie', 3], ['Ukraine', 3], ['Luxembourg', 3], ['Croatie', 3], ['Hongrie', 3], ['Roumanie', 3], ['Turquie', 3], ['République tchèque', 3, ['Tchéquie']], ['Islande', 3], ['Slovaquie', 4], ['Slovénie', 4], ['Bulgarie', 4], ['Serbie', 4], ['Albanie', 4], ['Lituanie', 4], ['Lettonie', 4], ['Estonie', 4], ['Monaco', 4], ['Andorre', 4], ['Liechtenstein', 4], ['Malte', 4], ['Chypre', 4], ['Moldavie', 4], ['Biélorussie', 4], ['Monténégro', 4], ['Macédoine du Nord', 4, ['Macédoine']], ['Bosnie-Herzégovine', 4, ['Bosnie']], ['Saint-Marin', 4], ['Vatican', 4]] },
+    { s: 'Irish', q: 'Name a fruit in Irish.', a: [
+      ['úll', 1], ['oráiste', 1], ['banana', 1], ['sú talún', 2, ['sútha talún']], ['piorra', 2], ['líomóid', 2], ['fíonchaor', 2, ['caora fíniúna']], ['anann', 2, ['ananas']], ['silín', 3], ['pléascóg', 3], ['sú craobh', 3], ['mealbhacán', 3], ['peitseog', 3], ['aibreog', 4], ['fíge', 4], ['plúma', 4], ['mangó', 4], ['cnó cócó', 4], ['spíonán', 4]] },
+    { s: 'Spanish', q: 'Name a European country in Spanish.', a: [
+      ['España', 1], ['Francia', 1], ['Irlanda', 1], ['Alemania', 1], ['Italia', 1], ['Inglaterra', 1], ['Portugal', 2], ['Bélgica', 2], ['Suiza', 2], ['Escocia', 2], ['Gales', 2, ['País de Gales']], ['Reino Unido', 2], ['Grecia', 2], ['Países Bajos', 2, ['Holanda']], ['Austria', 2], ['Polonia', 2], ['Suecia', 3], ['Noruega', 3], ['Dinamarca', 3], ['Finlandia', 3], ['Rusia', 3], ['Ucrania', 3], ['Luxemburgo', 3], ['Croacia', 3], ['Hungría', 3], ['Rumanía', 3, ['Rumania']], ['Turquía', 3], ['República Checa', 3, ['Chequia']], ['Islandia', 3], ['Eslovaquia', 4], ['Eslovenia', 4], ['Bulgaria', 4], ['Serbia', 4], ['Albania', 4], ['Lituania', 4], ['Letonia', 4], ['Estonia', 4], ['Mónaco', 4], ['Andorra', 4], ['Liechtenstein', 4], ['Malta', 4], ['Chipre', 4], ['Moldavia', 4], ['Bielorrusia', 4], ['Montenegro', 4], ['Macedonia del Norte', 4, ['Macedonia']], ['Bosnia y Herzegovina', 4, ['Bosnia']], ['San Marino', 4], ['Vaticano', 4]] },
+    { s: 'Biology', q: 'Name a part of the human face.', a: [
+      ['eye', 1], ['nose', 1], ['mouth', 1], ['ear', 1], ['lip', 1], ['cheek', 2], ['chin', 2], ['forehead', 2], ['eyebrow', 2], ['eyelash', 2], ['eyelid', 2], ['tongue', 2], ['tooth', 2, ['teeth']], ['nostril', 3], ['jaw', 3, ['jawline']], ['temple', 3], ['pupil', 3], ['iris', 3], ['earlobe', 3], ['cheekbone', 3], ['gum', 3], ['hairline', 3], ['bridge of the nose', 4, ['nose bridge']], ['philtrum', 4], ['cornea', 4]] },
+    { s: 'Biology', q: 'Name a part of the human arm or hand.', a: [
+      ['hand', 1], ['finger', 1], ['thumb', 1], ['elbow', 1], ['wrist', 1], ['shoulder', 1], ['forearm', 2], ['upper arm', 2], ['palm', 2], ['knuckle', 2], ['fingernail', 2, ['nail']], ['armpit', 2], ['bicep', 2, ['biceps']], ['index finger', 3, ['forefinger']], ['middle finger', 3], ['ring finger', 3], ['little finger', 3, ['pinky', 'pinkie']], ['fingertip', 3], ['tricep', 3, ['triceps']], ['fingerprint', 3], ['humerus', 4], ['radius', 4], ['ulna', 4], ['collarbone', 4, ['clavicle']]] },
+    { s: 'Biology', q: 'Name a part of the human leg or foot.', a: [
+      ['foot', 1], ['toe', 1], ['knee', 1], ['ankle', 1], ['thigh', 1], ['heel', 1], ['calf', 1], ['shin', 1], ['hip', 2], ['sole', 2], ['big toe', 2], ['kneecap', 2, ['patella']], ['toenail', 2], ['instep', 3], ['arch', 3], ['ball of the foot', 3], ['hamstring', 3], ['quadricep', 3, ['quadriceps', 'quad']], ['achilles tendon', 3, ['achilles']], ['little toe', 3], ['femur', 4], ['tibia', 4], ['fibula', 4], ['groin', 4]] },
+    { s: 'Biology', q: 'Name a body fluid.', a: [
+      ['blood', 1], ['sweat', 1, ['perspiration']], ['saliva', 1, ['spit']], ['urine', 1, ['wee']], ['tears', 1, ['tear']], ['mucus', 2, ['snot', 'phlegm']], ['bile', 2], ['vomit', 2], ['pus', 2], ['breast milk', 2, ['milk']], ['semen', 2, ['sperm']], ['lymph', 3], ['plasma', 3, ['blood plasma']], ['gastric juice', 3, ['stomach acid']], ['amniotic fluid', 3], ['cerebrospinal fluid', 3], ['synovial fluid', 3], ['earwax', 3], ['serum', 4], ['tissue fluid', 4, ['interstitial fluid']], ['pleural fluid', 4], ['sebum', 4]] },
+    { s: 'Biology', q: 'Name a tree that is native to Ireland.', a: [
+      ['oak', 1, ['sessile oak', 'pedunculate oak']], ['ash', 1], ['birch', 1, ['silver birch', 'downy birch']], ['hazel', 1], ['holly', 1], ['willow', 1], ['yew', 2], ['rowan', 2, ['mountain ash']], ['hawthorn', 2, ['whitethorn']], ['scots pine', 2, ['pine']], ['alder', 2], ['elm', 2, ['wych elm']], ['blackthorn', 2], ['aspen', 3], ['juniper', 3], ['strawberry tree', 3], ['wild cherry', 3, ['gean']], ['crab apple', 3], ['elder', 3], ['spindle', 4], ['whitebeam', 4], ['bird cherry', 4]] },
+    { s: 'Biology', q: 'Name a disease caused by a virus.', a: [
+      ['flu', 1, ['influenza']], ['common cold', 1, ['cold']], ['covid-19', 1, ['covid', 'coronavirus', 'covid 19']], ['chickenpox', 1], ['measles', 1], ['mumps', 2], ['rubella', 2, ['german measles']], ['HIV', 2, ['AIDS', 'HIV/AIDS']], ['hepatitis', 2], ['polio', 2, ['poliomyelitis']], ['rabies', 2], ['ebola', 2], ['smallpox', 2], ['cold sore', 3, ['herpes']], ['shingles', 3], ['HPV', 3, ['human papillomavirus', 'warts', 'verruca']], ['glandular fever', 3, ['mono', 'mononucleosis']], ['dengue', 3], ['yellow fever', 3], ['zika', 3], ['norovirus', 3], ['rotavirus', 3], ['RSV', 4], ['croup', 4], ['hand foot and mouth', 4], ['SARS', 4], ['west nile', 4], ['mpox', 4, ['monkeypox']]] },
+    { s: 'Biology', q: 'Name a disease caused by bacteria.', a: [
+      ['tuberculosis', 1, ['TB']], ['tetanus', 1, ['lockjaw']], ['salmonella', 1, ['food poisoning']], ['E. coli', 1, ['ecoli']], ['strep throat', 2, ['streptococcus']], ['cholera', 2], ['whooping cough', 2, ['pertussis']], ['diphtheria', 2], ['typhoid', 2], ['meningitis', 2], ['MRSA', 2], ['pneumonia', 2], ['syphilis', 2], ['gonorrhoea', 2], ['chlamydia', 2], ['plague', 2, ['bubonic plague', 'black death']], ['leprosy', 3], ['lyme disease', 3], ['anthrax', 3], ['botulism', 3], ['scarlet fever', 3], ['impetigo', 3], ['legionnaires disease', 3, ['legionella']], ['listeria', 3], ['campylobacter', 3], ['urinary tract infection', 3, ['UTI', 'cystitis']], ['tooth decay', 3, ['cavities', 'dental caries']], ['C. diff', 4, ['clostridium difficile']], ['trachoma', 4], ['brucellosis', 4], ['sepsis', 4]] },
+    { s: 'Biology', q: 'Name a type of cancer.', a: [
+      ['lung cancer', 1, ['lung']], ['breast cancer', 1, ['breast']], ['skin cancer', 1, ['skin']], ['bowel cancer', 1, ['bowel', 'colon cancer', 'colorectal cancer']], ['prostate cancer', 2, ['prostate']], ['leukaemia', 2, ['leukemia', 'blood cancer']], ['cervical cancer', 2, ['cervical']], ['ovarian cancer', 2, ['ovarian']], ['pancreatic cancer', 2, ['pancreatic']], ['brain cancer', 2, ['brain tumour', 'brain tumor']], ['liver cancer', 2, ['liver']], ['stomach cancer', 2, ['stomach']], ['bladder cancer', 2, ['bladder']], ['melanoma', 2], ['kidney cancer', 3, ['kidney']], ['throat cancer', 3, ['throat']], ['thyroid cancer', 3, ['thyroid']], ['testicular cancer', 3, ['testicular']], ['lymphoma', 3, ['hodgkin lymphoma']], ['oesophageal cancer', 3, ['oesophagus cancer']], ['bone cancer', 3, ['bone']], ['mouth cancer', 3, ['oral cancer']], ['womb cancer', 3, ['uterine cancer', 'endometrial cancer']], ['myeloma', 4], ['sarcoma', 4], ['mesothelioma', 4], ['neuroblastoma', 4]] },
+    { s: 'Biology', q: 'Name a farm animal.', a: [
+      ['cow', 1, ['cattle', 'bull', 'calf', 'heifer', 'bullock']], ['sheep', 1, ['lamb', 'ewe', 'ram']], ['pig', 1, ['sow', 'hog']], ['horse', 1, ['pony']], ['chicken', 1, ['hen', 'rooster', 'cockerel']], ['goat', 1], ['duck', 2], ['goose', 2], ['turkey', 2], ['donkey', 2], ['sheepdog', 3, ['farm dog']], ['farm cat', 3], ['llama', 3], ['alpaca', 3], ['rabbit', 3], ['bee', 3, ['honeybee']], ['mule', 4], ['ostrich', 4], ['buffalo', 4, ['water buffalo']], ['yak', 4], ['guinea fowl', 4], ['quail', 4]] },
+    { s: 'Biology', q: 'Name a primate.', a: [
+      ['monkey', 1], ['chimpanzee', 1, ['chimp']], ['gorilla', 1], ['orangutan', 1, ['orang-utan']], ['ape', 2], ['human', 2, ['homo sapiens']], ['baboon', 2], ['gibbon', 2], ['lemur', 2], ['bonobo', 3], ['macaque', 3, ['rhesus monkey']], ['marmoset', 3], ['mandrill', 3], ['capuchin', 3], ['howler monkey', 3], ['spider monkey', 3], ['squirrel monkey', 3], ['tarsier', 4], ['loris', 4], ['bushbaby', 4, ['galago']], ['tamarin', 4], ['colobus', 4], ['langur', 4], ['siamang', 4], ['proboscis monkey', 4], ['aye-aye', 4], ['sifaka', 4]] },
+    { s: 'Biology', q: 'Name a member of the cat family.', a: [
+      ['lion', 1], ['tiger', 1, ['bengal tiger', 'siberian tiger']], ['cat', 1, ['domestic cat', 'house cat', 'kitten']], ['leopard', 1], ['cheetah', 1], ['jaguar', 2], ['puma', 2, ['cougar', 'mountain lion']], ['lynx', 2], ['snow leopard', 2], ['panther', 2, ['black panther']], ['bobcat', 3], ['ocelot', 3], ['serval', 3], ['caracal', 3], ['wildcat', 3], ['clouded leopard', 3], ['margay', 4], ['jaguarundi', 4], ['sand cat', 4], ['pallas cat', 4, ['manul']], ['fishing cat', 4]] },
+    { s: 'Biology', q: 'Name a member of the dog family.', a: [
+      ['dog', 1], ['wolf', 1, ['grey wolf', 'timber wolf']], ['fox', 1, ['red fox']], ['coyote', 2], ['jackal', 2], ['dingo', 3], ['arctic fox', 3], ['fennec fox', 3], ['african wild dog', 3, ['painted dog', 'wild dog']], ['dhole', 4], ['maned wolf', 4], ['raccoon dog', 4, ['tanuki']], ['bush dog', 4], ['bat-eared fox', 4], ['ethiopian wolf', 4], ['red wolf', 4], ['grey fox', 4, ['gray fox']], ['swift fox', 4]] },
+    { s: 'Biology', q: 'Name an amphibian.', a: [
+      ['frog', 1, ['common frog']], ['toad', 1, ['common toad']], ['newt', 1, ['smooth newt']], ['salamander', 2, ['tiger salamander']], ['tree frog', 2], ['bullfrog', 2], ['cane toad', 2], ['axolotl', 3], ['natterjack toad', 3, ['natterjack']], ['poison dart frog', 3, ['dart frog', 'poison arrow frog']], ['fire salamander', 3], ['hellbender', 4], ['mudpuppy', 4], ['olm', 4], ['caecilian', 4], ['midwife toad', 4], ['spadefoot toad', 4], ['giant salamander', 4]] },
+    { s: 'Biology', q: 'Name a wild mammal found in Ireland.', a: [
+      ['fox', 1], ['badger', 1], ['rabbit', 1], ['hedgehog', 1], ['red squirrel', 1, ['squirrel']], ['mouse', 1, ['wood mouse', 'field mouse', 'house mouse']], ['rat', 1, ['brown rat']], ['hare', 1, ['irish hare', 'mountain hare']], ['deer', 1], ['red deer', 2], ['otter', 2], ['bat', 2, ['pipistrelle']], ['stoat', 2], ['pine marten', 2], ['seal', 2, ['grey seal', 'common seal']], ['shrew', 2, ['pygmy shrew']], ['grey squirrel', 2], ['dolphin', 2], ['whale', 2], ['vole', 3, ['bank vole']], ['mink', 3], ['fallow deer', 3], ['sika deer', 3, ['sika']], ['porpoise', 3, ['harbour porpoise']], ['feral goat', 3], ['wallaby', 4]] },
+    { s: 'Biology', q: 'Name a bird of prey.', a: [
+      ['eagle', 1, ['golden eagle', 'bald eagle', 'white-tailed eagle']], ['hawk', 1], ['falcon', 1], ['owl', 1, ['barn owl', 'tawny owl', 'snowy owl']], ['buzzard', 2], ['kestrel', 2], ['vulture', 2], ['osprey', 2], ['kite', 2, ['red kite']], ['sparrowhawk', 2], ['peregrine falcon', 2, ['peregrine']], ['harrier', 3, ['hen harrier']], ['merlin', 3], ['goshawk', 3], ['condor', 3], ['hobby', 4], ['secretary bird', 4], ['caracara', 4], ['lammergeier', 4, ['bearded vulture']], ['gyrfalcon', 4]] },
+    { s: 'Biology', q: 'Name a bird commonly seen in an Irish garden.', a: [
+      ['robin', 1], ['sparrow', 1, ['house sparrow']], ['blackbird', 1], ['wren', 1], ['magpie', 1], ['crow', 1, ['hooded crow']], ['pigeon', 1, ['woodpigeon']], ['starling', 2], ['blue tit', 2], ['great tit', 2], ['thrush', 2, ['song thrush']], ['chaffinch', 2], ['goldfinch', 2], ['jackdaw', 2], ['rook', 2], ['finch', 2], ['collared dove', 3], ['greenfinch', 3], ['dunnock', 3, ['hedge sparrow']], ['bullfinch', 3], ['coal tit', 3], ['long-tailed tit', 3], ['siskin', 3], ['swallow', 3], ['wagtail', 3, ['pied wagtail']], ['goldcrest', 3], ['house martin', 4], ['swift', 4], ['mistle thrush', 4], ['redwing', 4], ['fieldfare', 4], ['blackcap', 4], ['treecreeper', 4]] },
+    { s: 'Biology', q: 'Name a freshwater fish found in Irish rivers or lakes.', a: [
+      ['salmon', 1], ['trout', 1, ['brown trout', 'rainbow trout', 'sea trout']], ['pike', 1], ['perch', 2], ['eel', 2], ['roach', 2], ['bream', 2], ['stickleback', 2], ['minnow', 2], ['carp', 2], ['tench', 3], ['rudd', 3], ['char', 3, ['arctic char']], ['lamprey', 3], ['gudgeon', 3], ['dace', 3], ['pollan', 4], ['gillaroo', 4], ['dollaghan', 4], ['shad', 4], ['stone loach', 4, ['loach']], ['bullhead', 4]] },
+    { s: 'Biology', q: 'Name a type of shark.', a: [
+      ['great white', 1, ['white shark', 'great white shark']], ['hammerhead', 1, ['hammerhead shark']], ['tiger shark', 1, ['tiger']], ['whale shark', 1], ['bull shark', 2], ['basking shark', 2], ['nurse shark', 2], ['mako', 2, ['mako shark', 'shortfin mako']], ['blue shark', 2], ['thresher', 3, ['thresher shark']], ['lemon shark', 3], ['greenland shark', 3], ['goblin shark', 3], ['blacktip shark', 3, ['blacktip reef shark']], ['whitetip shark', 3, ['whitetip reef shark', 'oceanic whitetip']], ['porbeagle', 3], ['dogfish', 3, ['spurdog']], ['megalodon', 3], ['tope', 4], ['cookiecutter shark', 4], ['megamouth', 4], ['frilled shark', 4], ['leopard shark', 4], ['angel shark', 4], ['wobbegong', 4], ['zebra shark', 4], ['sand tiger shark', 4]] },
+    { s: 'Biology', q: 'Name a dinosaur.', a: [
+      ['tyrannosaurus rex', 1, ['t rex', 'tyrannosaurus', 'trex']], ['triceratops', 1], ['stegosaurus', 1], ['velociraptor', 1, ['raptor']], ['diplodocus', 2], ['brachiosaurus', 2], ['spinosaurus', 2], ['ankylosaurus', 2], ['allosaurus', 2], ['iguanodon', 2], ['apatosaurus', 3, ['brontosaurus']], ['parasaurolophus', 3], ['pachycephalosaurus', 3], ['compsognathus', 3], ['gallimimus', 3], ['dilophosaurus', 3], ['megalosaurus', 3], ['giganotosaurus', 3], ['carnotaurus', 3], ['archaeopteryx', 3], ['deinonychus', 3], ['protoceratops', 4], ['oviraptor', 4], ['utahraptor', 4], ['baryonyx', 4], ['therizinosaurus', 4], ['argentinosaurus', 4], ['maiasaura', 4], ['microraptor', 4], ['plateosaurus', 4], ['coelophysis', 4]] },
+    { s: 'Biology', q: 'Name a biome or major type of habitat on Earth.', a: [
+      ['rainforest', 1, ['tropical rainforest', 'jungle', 'rain forest']], ['desert', 1], ['tundra', 1], ['grassland', 1], ['ocean', 1, ['sea', 'marine']], ['savanna', 2, ['savannah']], ['taiga', 2, ['boreal forest']], ['temperate forest', 2, ['deciduous forest', 'woodland', 'forest']], ['coral reef', 2], ['wetland', 2, ['marsh', 'swamp', 'bog']], ['freshwater', 2, ['lake', 'river']], ['polar', 2, ['arctic', 'antarctic']], ['mountain', 2, ['alpine']], ['mangrove', 3], ['steppe', 3], ['prairie', 3], ['chaparral', 3, ['scrubland']], ['estuary', 3], ['coniferous forest', 3], ['heathland', 3, ['moorland']], ['cloud forest', 4], ['kelp forest', 4], ['pampas', 4], ['peatland', 4], ['salt marsh', 4]] },
+    { s: 'Biology', q: 'Name a fungus.', a: [
+      ['mushroom', 1, ['toadstool', 'button mushroom']], ['yeast', 1], ['mould', 1, ['mold', 'bread mould']], ['penicillium', 2], ['portobello', 2, ['portobello mushroom']], ['field mushroom', 2], ['puffball', 3], ['fly agaric', 3, ['amanita']], ['death cap', 3], ['shiitake', 3], ['oyster mushroom', 3], ['chanterelle', 3], ['truffle', 3], ['morel', 3], ['porcini', 3, ['cep', 'penny bun']], ['candida', 3], ['mildew', 3, ['powdery mildew']], ['honey fungus', 3], ['bracket fungus', 3], ['rust', 4], ['smut', 4], ['ergot', 4], ['cordyceps', 4], ['stinkhorn', 4], ['enoki', 4], ['saccharomyces', 4], ['aspergillus', 4], ['dry rot', 4]] },
+    { s: 'Biology', q: 'Name an insect.', a: [
+      ['ant', 1], ['bee', 1, ['honeybee', 'bumblebee']], ['wasp', 1], ['fly', 1, ['housefly']], ['butterfly', 1], ['moth', 1], ['beetle', 1], ['mosquito', 1], ['ladybird', 1, ['ladybug']], ['grasshopper', 2], ['dragonfly', 2], ['cricket', 2], ['cockroach', 2], ['flea', 2], ['louse', 2, ['lice', 'head lice']], ['aphid', 2, ['greenfly', 'blackfly']], ['midge', 2], ['earwig', 2], ['termite', 2], ['crane fly', 2, ['daddy long legs']], ['praying mantis', 3, ['mantis']], ['stick insect', 3], ['cicada', 3], ['firefly', 3], ['damselfly', 3], ['mayfly', 3], ['lacewing', 3], ['hoverfly', 3], ['bluebottle', 3], ['horsefly', 3, ['cleg']], ['hornet', 3], ['locust', 3], ['weevil', 3], ['bedbug', 3], ['silverfish', 3], ['stag beetle', 3], ['sawfly', 4], ['thrips', 4], ['water boatman', 4], ['pond skater', 4], ['froghopper', 4], ['katydid', 4]] },
+    { s: 'Biology', q: 'Name a marsupial.', a: [
+      ['kangaroo', 1, ['red kangaroo']], ['koala', 1, ['koala bear']], ['wallaby', 2], ['wombat', 2], ['tasmanian devil', 2], ['opossum', 2, ['possum']], ['bandicoot', 3], ['quokka', 3], ['sugar glider', 3], ['numbat', 3], ['bilby', 3], ['thylacine', 3, ['tasmanian tiger']], ['quoll', 4], ['tree kangaroo', 4], ['cuscus', 4], ['potoroo', 4], ['wallaroo', 4], ['bettong', 4], ['dunnart', 4], ['marsupial mole', 4]] },
+    { s: 'Biology', q: 'Name a type of deer.', a: [
+      ['red deer', 1], ['reindeer', 1, ['caribou']], ['fallow deer', 2], ['roe deer', 2], ['sika deer', 2, ['sika']], ['moose', 2, ['elk']], ['white-tailed deer', 3, ['whitetail']], ['muntjac', 3], ['irish elk', 3, ['giant deer']], ['chital', 3, ['axis deer', 'spotted deer']], ['wapiti', 4], ['water deer', 4], ['pudu', 4], ['sambar', 4], ['mule deer', 4], ['musk deer', 4], ['hog deer', 4], ['brocket', 4], ['marsh deer', 4]] },
+    { s: 'Biology', q: 'Name a conifer or evergreen tree.', a: [
+      ['pine', 1, ['scots pine']], ['spruce', 1, ['sitka spruce', 'norway spruce']], ['fir', 1, ['douglas fir']], ['christmas tree', 1], ['yew', 2], ['cedar', 2], ['cypress', 2, ['leylandii']], ['holly', 2], ['larch', 2], ['juniper', 3], ['redwood', 3, ['sequoia']], ['hemlock', 3], ['monkey puzzle', 3], ['laurel', 3], ['holm oak', 4], ['arbutus', 4, ['strawberry tree']], ['thuja', 4], ['lodgepole pine', 4], ['bristlecone pine', 4]] },
+    { s: 'Biology', q: 'Name a mollusc.', a: [
+      ['snail', 1], ['slug', 1], ['octopus', 1], ['squid', 1], ['mussel', 1], ['oyster', 1], ['clam', 2], ['cockle', 2], ['limpet', 2], ['whelk', 2], ['scallop', 2], ['cuttlefish', 2], ['periwinkle', 2, ['winkle']], ['nautilus', 3], ['razor clam', 3, ['razor shell']], ['abalone', 3], ['sea slug', 3], ['conch', 3], ['top shell', 3], ['cowrie', 3], ['dog whelk', 3], ['chiton', 4], ['giant squid', 4], ['nudibranch', 4], ['tusk shell', 4], ['sea hare', 4]] },
+    { s: 'Biology', q: 'Name a crustacean.', a: [
+      ['crab', 1, ['shore crab', 'edible crab']], ['lobster', 1], ['prawn', 1], ['shrimp', 1], ['barnacle', 2], ['woodlouse', 2, ['woodlice', 'slater']], ['crayfish', 2], ['krill', 2], ['langoustine', 2, ['dublin bay prawn', 'scampi']], ['hermit crab', 2], ['water flea', 3, ['daphnia']], ['copepod', 3], ['spider crab', 3], ['sandhopper', 3], ['freshwater shrimp', 3, ['gammarus']], ['pill bug', 3], ['fairy shrimp', 4], ['brine shrimp', 4, ['sea monkey']], ['isopod', 4], ['amphipod', 4], ['fish louse', 4]] },
+    { s: 'Biology', q: 'Name a bird that cannot fly.', a: [
+      ['ostrich', 1], ['penguin', 1], ['emu', 1], ['kiwi', 1], ['rhea', 2], ['cassowary', 2], ['dodo', 2], ['kakapo', 4], ['takahe', 4], ['moa', 4], ['elephant bird', 4], ['great auk', 4], ['steamer duck', 4], ['galapagos cormorant', 4, ['flightless cormorant']]] },
+    { s: 'Biology', q: 'Name a rodent.', a: [
+      ['mouse', 1], ['rat', 1], ['squirrel', 1, ['red squirrel', 'grey squirrel']], ['hamster', 1], ['guinea pig', 1], ['beaver', 2], ['porcupine', 2], ['gerbil', 2], ['chipmunk', 2], ['vole', 2], ['capybara', 2], ['chinchilla', 3], ['lemming', 3], ['dormouse', 3], ['groundhog', 3, ['woodchuck', 'marmot']], ['prairie dog', 3], ['gopher', 3], ['coypu', 3], ['muskrat', 3], ['agouti', 4], ['paca', 4], ['jerboa', 4], ['naked mole rat', 4], ['springhare', 4], ['degu', 4], ['cavy', 4], ['mara', 4]] },
+    { s: 'Biology', q: 'Name a snake.', a: [
+      ['cobra', 1, ['king cobra']], ['python', 1], ['anaconda', 1], ['rattlesnake', 1], ['boa constrictor', 1, ['boa']], ['viper', 2], ['adder', 2], ['mamba', 2, ['black mamba']], ['grass snake', 2], ['sea snake', 2], ['garter snake', 2], ['corn snake', 2], ['king snake', 3], ['coral snake', 3], ['copperhead', 3], ['cottonmouth', 3, ['water moccasin']], ['smooth snake', 3], ['taipan', 3], ['tree snake', 3], ['milk snake', 3], ['sidewinder', 3], ['boomslang', 4], ['bushmaster', 4], ['fer-de-lance', 4], ['krait', 4], ['gaboon viper', 4], ['hognose snake', 4], ['whip snake', 4], ['rat snake', 4]] },
+    { s: 'Biology', q: 'Name a part of a tree.', a: [
+      ['root', 1], ['trunk', 1], ['branch', 1], ['leaf', 1], ['bark', 1], ['twig', 2], ['bud', 2], ['crown', 2], ['canopy', 2], ['fruit', 2], ['seed', 2], ['flower', 2], ['stump', 2], ['sap', 2], ['tree ring', 3, ['ring', 'growth ring', 'annual ring']], ['heartwood', 3], ['sapwood', 3], ['cone', 3], ['acorn', 3], ['cambium', 3], ['knot', 3], ['blossom', 3], ['xylem', 4], ['phloem', 4], ['taproot', 4], ['root hair', 4], ['lenticel', 4], ['sucker', 4]] },
+    { s: 'Biology', q: 'Name a part of a bird\'s body.', a: [
+      ['beak', 1, ['bill']], ['wing', 1], ['feather', 1], ['tail', 1], ['claw', 1, ['talon']], ['eye', 1], ['leg', 1], ['foot', 1], ['head', 1], ['breast', 2], ['neck', 2], ['crest', 2], ['egg', 3], ['gizzard', 3], ['crop', 3], ['nostril', 3], ['toe', 2], ['back', 2], ['belly', 2], ['chest', 2], ['wishbone', 3], ['keel', 3], ['down', 3], ['syrinx', 4], ['cloaca', 4], ['preen gland', 4], ['primary feather', 4], ['wattle', 4], ['comb', 4]] },
+    { s: 'Biology', q: 'Name a part of a fish.', a: [
+      ['fin', 1], ['tail', 1], ['gill', 1], ['scale', 1], ['eye', 1], ['mouth', 1], ['dorsal fin', 2], ['pectoral fin', 2], ['pelvic fin', 2], ['anal fin', 2], ['tail fin', 2, ['caudal fin']], ['head', 2], ['skin', 2], ['body', 2], ['swim bladder', 3, ['air bladder']], ['lateral line', 3], ['gill cover', 3, ['operculum']], ['nostril', 3], ['backbone', 3, ['spine']], ['heart', 3], ['whiskers', 3, ['barbel']], ['teeth', 3, ['tooth']], ['adipose fin', 4], ['gill raker', 4], ['fin ray', 4], ['slime', 4, ['mucus']], ['roe', 4]] },
+    { s: 'Biology', q: 'Name a type of whale.', a: [
+      ['blue whale', 1], ['humpback whale', 1, ['humpback']], ['killer whale', 1, ['orca']], ['sperm whale', 1], ['minke whale', 2, ['minke']], ['fin whale', 2], ['beluga', 2, ['white whale']], ['narwhal', 2], ['pilot whale', 2], ['right whale', 2], ['sei whale', 3], ['bowhead whale', 3, ['bowhead']], ['grey whale', 3, ['gray whale']], ['bryde\'s whale', 3], ['beaked whale', 3], ['pygmy sperm whale', 4], ['false killer whale', 4], ['melon-headed whale', 4], ['cuvier\'s beaked whale', 4]] },
+    { s: 'Biology', q: 'Name a seabird or waterbird.', a: [
+      ['swan', 1, ['mute swan', 'whooper swan']], ['duck', 1, ['mallard']], ['goose', 1, ['brent goose']], ['seagull', 1, ['gull']], ['penguin', 1], ['heron', 2], ['cormorant', 2], ['puffin', 2], ['gannet', 2], ['pelican', 2], ['flamingo', 2], ['albatross', 2], ['kingfisher', 2], ['moorhen', 2], ['coot', 2], ['tern', 3], ['grebe', 3], ['guillemot', 3], ['razorbill', 3], ['curlew', 3], ['oystercatcher', 3], ['fulmar', 3], ['shag', 3], ['egret', 3], ['stork', 3], ['crane', 3], ['kittiwake', 3], ['sandpiper', 3], ['plover', 3], ['storm petrel', 4], ['shearwater', 4], ['skua', 4], ['diver', 4, ['loon']], ['dipper', 4], ['avocet', 4], ['bittern', 4], ['spoonbill', 4]] },
+    { s: 'Biology', q: 'Name a tree that grows fruit.', a: [
+      ['apple', 1, ['apple tree']], ['pear', 1], ['plum', 1], ['cherry', 1], ['orange', 1, ['orange tree']], ['lemon', 1], ['peach', 2], ['apricot', 2], ['fig', 2], ['lime', 2], ['olive', 2], ['mango', 2], ['coconut', 2, ['coconut palm']], ['date palm', 2, ['date']], ['pomegranate', 3], ['mulberry', 3], ['quince', 3], ['grapefruit', 3], ['damson', 3], ['nectarine', 3], ['avocado', 3], ['medlar', 3], ['mandarin', 3, ['clementine', 'tangerine', 'satsuma']], ['crab apple', 3], ['walnut', 3], ['almond', 3], ['chestnut', 3], ['persimmon', 4], ['papaya', 4], ['lychee', 4], ['guava', 4], ['cashew', 4], ['cacao', 4, ['cocoa']], ['jackfruit', 4], ['greengage', 4], ['kumquat', 4], ['bergamot', 4]] },
+    { s: 'Biology', q: 'Name a mammal native to Africa.', a: [
+      ['lion', 1], ['elephant', 1, ['african elephant']], ['giraffe', 1], ['zebra', 1], ['hippo', 1, ['hippopotamus']], ['rhino', 1, ['rhinoceros']], ['cheetah', 2], ['leopard', 2], ['gorilla', 2], ['buffalo', 2, ['cape buffalo']], ['hyena', 2], ['wildebeest', 2, ['gnu']], ['antelope', 2], ['gazelle', 2], ['meerkat', 2], ['warthog', 2], ['baboon', 2], ['chimpanzee', 2, ['chimp']], ['monkey', 2], ['impala', 3], ['springbok', 3], ['kudu', 3], ['eland', 3], ['aardvark', 3], ['lemur', 3], ['mongoose', 3], ['jackal', 3], ['okapi', 3], ['serval', 3], ['bush baby', 3], ['pangolin', 4], ['bongo', 4], ['oryx', 4], ['hyrax', 4], ['aardwolf', 4], ['bonobo', 4], ['fennec fox', 4], ['dik-dik', 4], ['wild dog', 4], ['mandrill', 4]] },
+    { s: 'Chemistry', q: 'Name an element whose name begins with A.', a: [
+      ['aluminium', 1, ['aluminum']], ['argon', 1], ['arsenic', 1], ['antimony', 3], ['astatine', 3], ['actinium', 4], ['americium', 3]] },
+    { s: 'Chemistry', q: 'Name an element whose name begins with B.', a: [
+      ['beryllium', 1], ['boron', 1], ['bromine', 1], ['barium', 2], ['bismuth', 3], ['berkelium', 4], ['bohrium', 4]] },
+    { s: 'Chemistry', q: 'Name an element whose name begins with C.', a: [
+      ['carbon', 1], ['chlorine', 1], ['calcium', 1], ['chromium', 2], ['cobalt', 2], ['copper', 1], ['cadmium', 2], ['caesium', 3, ['cesium']], ['cerium', 3], ['curium', 3], ['californium', 3], ['copernicium', 4]] },
+    { s: 'Chemistry', q: 'Name an element whose name begins with M.', a: [
+      ['magnesium', 1], ['manganese', 1], ['molybdenum', 3], ['mercury', 1], ['mendelevium', 4], ['meitnerium', 4], ['moscovium', 4]] },
+    { s: 'Chemistry', q: 'Name an element whose name begins with N.', a: [
+      ['nitrogen', 1], ['neon', 1], ['nickel', 1], ['niobium', 3], ['neodymium', 3], ['neptunium', 4], ['nobelium', 4], ['nihonium', 4]] },
+    { s: 'Chemistry', q: 'Name an element whose name begins with P.', a: [
+      ['phosphorus', 1], ['potassium', 1], ['palladium', 3], ['praseodymium', 4], ['promethium', 4], ['platinum', 1], ['polonium', 3], ['protactinium', 4], ['plutonium', 2]] },
+    { s: 'Chemistry', q: 'Name an element whose name begins with S.', a: [
+      ['sodium', 1], ['silicon', 1], ['sulfur', 1, ['sulphur']], ['scandium', 3], ['selenium', 3], ['strontium', 3], ['silver', 1], ['samarium', 4], ['seaborgium', 4]] },
+    { s: 'Chemistry', q: 'Name an element whose name begins with T.', a: [
+      ['titanium', 1], ['technetium', 3], ['tin', 1], ['tellurium', 3], ['terbium', 4], ['thulium', 4], ['tantalum', 3], ['tungsten', 1], ['thallium', 3], ['thorium', 3], ['tennessine', 4]] },
+    { s: 'Chemistry', q: 'Name an element whose name begins with a vowel.', a: [
+      ['oxygen', 1], ['aluminium', 1, ['aluminum']], ['argon', 2], ['iron', 1], ['arsenic', 2], ['indium', 4], ['antimony', 3], ['iodine', 2], ['europium', 3], ['erbium', 4], ['osmium', 3], ['iridium', 3], ['astatine', 3], ['actinium', 4], ['uranium', 1], ['americium', 3], ['einsteinium', 3], ['oganesson', 4]] },
+    { s: 'Chemistry', q: 'Name an element whose name ends in -ium.', a: [
+      ['helium', 1], ['lithium', 1], ['beryllium', 2], ['sodium', 1], ['magnesium', 1], ['aluminium', 1, ['aluminum']], ['potassium', 1], ['calcium', 1], ['scandium', 3], ['titanium', 2], ['vanadium', 3], ['chromium', 2], ['gallium', 3], ['germanium', 3], ['selenium', 3], ['rubidium', 3], ['strontium', 3], ['yttrium', 3], ['zirconium', 3], ['niobium', 3], ['technetium', 3], ['ruthenium', 4], ['rhodium', 3], ['palladium', 3], ['cadmium', 2], ['indium', 4], ['tellurium', 3], ['caesium', 3, ['cesium']], ['barium', 2], ['cerium', 3], ['praseodymium', 4], ['neodymium', 3], ['promethium', 4], ['samarium', 4], ['europium', 3], ['gadolinium', 4], ['terbium', 4], ['dysprosium', 4], ['holmium', 4], ['erbium', 4], ['thulium', 4], ['ytterbium', 4], ['lutetium', 4], ['hafnium', 4], ['rhenium', 4], ['osmium', 3], ['iridium', 3], ['thallium', 3], ['polonium', 3], ['francium', 3], ['radium', 2], ['actinium', 4], ['thorium', 3], ['protactinium', 4], ['uranium', 1], ['neptunium', 4], ['plutonium', 2], ['americium', 3], ['curium', 3], ['berkelium', 4], ['californium', 3], ['einsteinium', 3], ['fermium', 4], ['mendelevium', 4], ['nobelium', 4], ['lawrencium', 4], ['rutherfordium', 4], ['dubnium', 4], ['seaborgium', 4], ['bohrium', 4], ['hassium', 4], ['meitnerium', 4], ['darmstadtium', 4], ['roentgenium', 4], ['copernicium', 4], ['nihonium', 4], ['flerovium', 4], ['moscovium', 4], ['livermorium', 4]] },
+    { s: 'Chemistry', q: 'Name an element that is radioactive.', a: [
+      ['technetium', 3], ['promethium', 4], ['polonium', 2], ['astatine', 3], ['radon', 2], ['francium', 3], ['radium', 1], ['actinium', 4], ['thorium', 2], ['protactinium', 4], ['uranium', 1], ['neptunium', 3], ['plutonium', 1], ['americium', 3], ['curium', 3], ['berkelium', 4], ['californium', 3], ['einsteinium', 3], ['fermium', 4], ['mendelevium', 4], ['nobelium', 4], ['lawrencium', 4], ['rutherfordium', 4], ['dubnium', 4], ['seaborgium', 4], ['bohrium', 4], ['hassium', 4], ['meitnerium', 4], ['darmstadtium', 4], ['roentgenium', 4], ['copernicium', 4], ['nihonium', 4], ['flerovium', 4], ['moscovium', 4], ['livermorium', 4], ['tennessine', 4], ['oganesson', 4]] },
+    { s: 'Chemistry', q: 'Name a metal.', a: [
+      ['lithium', 1], ['beryllium', 2], ['sodium', 1], ['magnesium', 1], ['aluminium', 1, ['aluminum']], ['potassium', 1], ['calcium', 1], ['scandium', 3], ['titanium', 2], ['vanadium', 3], ['chromium', 2], ['manganese', 2], ['iron', 1], ['cobalt', 2], ['nickel', 2], ['copper', 1], ['zinc', 1], ['gallium', 3], ['germanium', 3], ['rubidium', 3], ['strontium', 3], ['yttrium', 3], ['zirconium', 3], ['niobium', 3], ['molybdenum', 3], ['technetium', 3], ['ruthenium', 4], ['rhodium', 3], ['palladium', 3], ['silver', 1], ['cadmium', 2], ['indium', 4], ['tin', 1], ['antimony', 3], ['caesium', 3, ['cesium']], ['barium', 2], ['lanthanum', 4], ['cerium', 3], ['praseodymium', 4], ['neodymium', 3], ['promethium', 4], ['samarium', 4], ['europium', 3], ['gadolinium', 4], ['terbium', 4], ['dysprosium', 4], ['holmium', 4], ['erbium', 4], ['thulium', 4], ['ytterbium', 4], ['lutetium', 4], ['hafnium', 4], ['tantalum', 3], ['tungsten', 2], ['rhenium', 4], ['osmium', 3], ['iridium', 3], ['platinum', 2], ['gold', 1], ['mercury', 1], ['thallium', 3], ['lead', 1], ['bismuth', 3], ['polonium', 3], ['astatine', 3], ['francium', 3], ['radium', 2], ['actinium', 4], ['thorium', 3], ['protactinium', 4], ['uranium', 1], ['neptunium', 4], ['plutonium', 2], ['americium', 3], ['curium', 3], ['berkelium', 4], ['californium', 3], ['einsteinium', 3], ['fermium', 4], ['mendelevium', 4], ['nobelium', 4], ['lawrencium', 4], ['rutherfordium', 4], ['dubnium', 4], ['seaborgium', 4], ['bohrium', 4], ['hassium', 4], ['meitnerium', 4], ['darmstadtium', 4], ['roentgenium', 4], ['copernicium', 4], ['nihonium', 4], ['flerovium', 4], ['moscovium', 4], ['livermorium', 4], ['tennessine', 4], ['oganesson', 4]] },
+    { s: 'Chemistry', q: 'Name a type of mixture.', a: [
+      ['solution', 1], ['alloy', 1], ['suspension', 2], ['colloid', 2], ['emulsion', 2], ['foam', 3], ['aerosol', 3], ['gel', 3], ['homogeneous mixture', 3, ['homogeneous']], ['heterogeneous mixture', 3, ['heterogeneous']], ['sol', 4], ['slurry', 4], ['amalgam', 4]] },
+    { s: 'Chemistry', q: 'Name a type of chemical reaction.', a: [
+      ['combustion', 1, ['burning']], ['neutralisation', 1, ['neutralization']], ['oxidation', 1], ['reduction', 2], ['decomposition', 2], ['displacement', 2, ['single displacement']], ['precipitation', 2], ['redox', 2], ['synthesis', 2, ['combination']], ['fermentation', 2], ['respiration', 2], ['photosynthesis', 2], ['corrosion', 2, ['rusting']], ['exothermic', 2], ['endothermic', 2], ['addition', 3], ['substitution', 3], ['polymerisation', 3, ['polymerization']], ['hydrolysis', 3], ['esterification', 3], ['cracking', 3], ['thermal decomposition', 3], ['electrolysis', 3], ['acid-base', 3, ['acid base']], ['reversible', 3], ['saponification', 4], ['condensation', 4], ['hydrogenation', 4], ['double displacement', 4], ['elimination', 4], ['halogenation', 4], ['dehydration', 4]] },
+    { s: 'Chemistry', q: 'Name a compound that is a gas at room temperature.', a: [
+      ['carbon dioxide', 1, ['CO2']], ['carbon monoxide', 1], ['methane', 1, ['CH4']], ['ammonia', 2, ['NH3']], ['sulfur dioxide', 2, ['sulphur dioxide', 'SO2']], ['propane', 2], ['butane', 2], ['nitrogen dioxide', 3, ['NO2']], ['nitric oxide', 3, ['nitrogen monoxide']], ['nitrous oxide', 3, ['laughing gas', 'N2O']], ['hydrogen chloride', 3, ['HCl']], ['hydrogen sulfide', 3, ['hydrogen sulphide', 'H2S']], ['ethane', 3], ['ethene', 3, ['ethylene']], ['ethyne', 3, ['acetylene']], ['phosphine', 4], ['hydrogen bromide', 4], ['silane', 4], ['chloromethane', 4, ['methyl chloride']], ['methanal', 4, ['formaldehyde']], ['chlorine dioxide', 4], ['phosgene', 4], ['hydrogen iodide', 4], ['arsine', 4]] },
+    { s: 'Chemistry', q: 'Name a type of fire extinguisher.', a: [
+      ['water', 1], ['foam', 1], ['carbon dioxide', 1, ['CO2']], ['dry powder', 2, ['powder', 'ABC powder', 'dry chemical']], ['fire blanket', 2], ['wet chemical', 3], ['sand', 3, ['sand bucket']], ['halon', 4], ['water mist', 4], ['clean agent', 4]] },
+    { s: 'Chemistry', q: 'Name a colour that universal indicator can turn.', a: [
+      ['red', 1], ['green', 1], ['blue', 1], ['purple', 1, ['violet']], ['orange', 2], ['yellow', 2], ['indigo', 3], ['dark blue', 3, ['navy']], ['dark green', 4], ['dark purple', 4]] },
+    { s: 'Chemistry', q: 'Name a number prefix used in chemical names (like di- in carbon dioxide).', a: [
+      ['mono', 1], ['di', 1], ['tri', 1], ['tetra', 2], ['penta', 2], ['hexa', 2], ['hepta', 3], ['octa', 3], ['nona', 3], ['deca', 3], ['undeca', 4], ['dodeca', 4]] },
+    { s: 'Chemistry', q: 'Name a fuel used in vehicles.', a: [
+      ['petrol', 1, ['gasoline', 'gas']], ['diesel', 1], ['electricity', 1, ['electric', 'battery']], ['hydrogen', 2], ['LPG', 2, ['liquefied petroleum gas', 'autogas']], ['biodiesel', 2], ['biofuel', 2], ['ethanol', 2, ['bioethanol', 'E85']], ['natural gas', 3, ['CNG', 'compressed natural gas']], ['kerosene', 3, ['jet fuel', 'aviation fuel']], ['propane', 3], ['methanol', 4], ['coal', 4], ['fuel oil', 4, ['heavy fuel oil']], ['avgas', 4], ['ammonia', 4]] },
+    { s: 'Chemistry', q: 'Name a type of variable in an experiment.', a: [
+      ['independent', 1, ['independent variable']], ['dependent', 1, ['dependent variable']], ['control', 1, ['controlled', 'controlled variable', 'control variable']], ['constant', 2], ['confounding', 3, ['extraneous', 'lurking']], ['categorical', 3, ['qualitative']], ['continuous', 3], ['discrete', 3], ['quantitative', 3, ['numerical']], ['nominal', 4], ['ordinal', 4], ['interval', 4], ['moderator', 4], ['mediator', 4]] },
+    { s: 'Chemistry', q: 'Name a poisonous gas.', a: [
+      ['carbon monoxide', 1], ['chlorine', 1], ['ammonia', 2], ['hydrogen sulfide', 2, ['hydrogen sulphide']], ['sulfur dioxide', 2, ['sulphur dioxide']], ['carbon dioxide', 2], ['nitrogen dioxide', 3], ['hydrogen cyanide', 3], ['hydrogen chloride', 3], ['mustard gas', 3], ['tear gas', 3], ['ozone', 3], ['radon', 3], ['fluorine', 3], ['sarin', 4, ['nerve gas']], ['phosgene', 4], ['phosphine', 4], ['arsine', 4], ['nitric oxide', 4, ['nitrogen monoxide']], ['hydrogen fluoride', 4], ['formaldehyde', 4, ['methanal']], ['chlorine dioxide', 4]] },
+    { s: 'Chemistry', q: 'Name a flammable gas.', a: [
+      ['hydrogen', 1], ['methane', 1], ['propane', 1], ['butane', 1], ['natural gas', 2], ['LPG', 2], ['ethyne', 2, ['acetylene']], ['carbon monoxide', 2], ['ethene', 3, ['ethylene']], ['ethane', 3], ['hydrogen sulfide', 3, ['hydrogen sulphide']], ['biogas', 3], ['ammonia', 4], ['town gas', 4, ['coal gas']], ['syngas', 4], ['phosphine', 4], ['silane', 4]] },
+    { s: 'Chemistry', q: 'Name an acid found in food, drink or the human body.', a: [
+      ['citric acid', 1, ['citric']], ['ethanoic acid', 1, ['acetic acid', 'ethanoic', 'acetic']], ['lactic acid', 2, ['lactic']], ['carbonic acid', 2, ['carbonic']], ['ascorbic acid', 2, ['ascorbic']], ['hydrochloric acid', 2, ['hydrochloric', 'gastric acid', 'stomach acid']], ['malic acid', 3, ['malic']], ['tartaric acid', 3, ['tartaric']], ['phosphoric acid', 3, ['phosphoric']], ['methanoic acid', 3, ['formic acid', 'methanoic', 'formic']], ['oxalic acid', 3, ['oxalic', 'ethanedioic acid']], ['benzoic acid', 3, ['benzoic']], ['amino acid', 3, ['amino acids']], ['fatty acid', 3, ['fatty acids']], ['sorbic acid', 4], ['tannic acid', 4, ['tannic']], ['folic acid', 4, ['folic']], ['uric acid', 4, ['uric']], ['nucleic acid', 4, ['nucleic acids']], ['butanoic acid', 4, ['butyric acid']], ['oleic acid', 4], ['linoleic acid', 4], ['glutamic acid', 4]] },
+    { s: 'Chemistry', q: 'Name a product of burning a fuel.', a: [
+      ['carbon dioxide', 1, ['CO2']], ['water', 1, ['steam', 'water vapour', 'water vapor']], ['heat', 1, ['energy']], ['carbon monoxide', 2], ['soot', 2, ['carbon']], ['light', 2], ['smoke', 2], ['ash', 2], ['sulfur dioxide', 3, ['sulphur dioxide']], ['nitrogen oxides', 3, ['nitrogen dioxide', 'NOx']], ['particulates', 3, ['particulate matter']], ['unburnt hydrocarbons', 4, ['unburned hydrocarbons']]] },
+    { s: 'Chemistry', q: 'Name a physical property of a substance.', a: [
+      ['melting point', 1], ['boiling point', 1], ['colour', 1, ['color']], ['density', 2], ['solubility', 2], ['hardness', 2], ['conductivity', 2, ['electrical conductivity', 'thermal conductivity']], ['state', 2, ['state of matter']], ['odour', 2, ['smell', 'odor']], ['mass', 2], ['lustre', 3, ['shininess', 'luster']], ['malleability', 3], ['ductility', 3], ['magnetism', 3], ['viscosity', 3], ['brittleness', 3], ['volume', 3], ['texture', 3], ['transparency', 3], ['freezing point', 3], ['opacity', 4], ['specific heat capacity', 4], ['vapour pressure', 4], ['crystal structure', 4]] },
+    { s: 'Chemistry', q: 'Name a property of metals.', a: [
+      ['shiny', 1, ['lustrous', 'shininess', 'lustre']], ['strong', 1, ['strength']], ['conducts electricity', 1, ['electrical conductor', 'good conductor of electricity', 'conductive']], ['conducts heat', 1, ['thermal conductor', 'good conductor of heat']], ['hard', 2], ['malleable', 2, ['malleability']], ['ductile', 2, ['ductility']], ['solid', 2, ['solid at room temperature']], ['high melting point', 2], ['dense', 2, ['high density', 'density']], ['sonorous', 3, ['rings when struck']], ['magnetic', 3], ['high boiling point', 3], ['forms positive ions', 3, ['loses electrons']], ['reacts with acids', 3], ['opaque', 4], ['tensile strength', 4], ['forms basic oxides', 4]] },
+    { s: 'Chemistry', q: 'Name a sign that a chemical reaction has taken place.', a: [
+      ['colour change', 1, ['color change']], ['bubbles', 1, ['gas produced', 'fizzing', 'effervescence', 'gas given off']], ['temperature change', 1, ['heat', 'gets hot', 'gets cold']], ['precipitate', 2, ['solid forms', 'cloudiness', 'cloudy']], ['light', 2, ['flame', 'glowing']], ['smell', 2, ['new smell', 'odour']], ['sound', 3, ['explosion', 'bang']], ['smoke', 3], ['solid disappears', 3, ['dissolving']], ['new substance formed', 4, ['new substance']]] },
+    { s: 'Chemistry', q: 'Name a gemstone.', a: [
+      ['diamond', 1], ['ruby', 1], ['emerald', 1], ['sapphire', 1], ['amethyst', 2], ['topaz', 2], ['opal', 2], ['garnet', 2], ['pearl', 2], ['jade', 2], ['turquoise', 2], ['aquamarine', 3], ['peridot', 3], ['quartz', 3], ['agate', 3], ['onyx', 3], ['amber', 3], ['citrine', 3], ['moonstone', 3], ['lapis lazuli', 3, ['lapis']], ['jasper', 3], ['tanzanite', 4], ['tourmaline', 4], ['zircon', 4], ['spinel', 4], ['alexandrite', 4], ['bloodstone', 4], ['jet', 4], ['coral', 4], ['obsidian', 4]] },
+    { s: 'Chemistry', q: 'Name a metal used in coins or jewellery.', a: [
+      ['gold', 1], ['silver', 1], ['copper', 1], ['platinum', 2], ['bronze', 2], ['brass', 2], ['steel', 2, ['stainless steel']], ['nickel', 2], ['zinc', 3], ['aluminium', 3, ['aluminum']], ['titanium', 3], ['tin', 3], ['palladium', 3], ['rhodium', 4], ['cupronickel', 4, ['copper-nickel']], ['white gold', 3], ['rose gold', 3], ['sterling silver', 3], ['pewter', 4], ['nickel silver', 4]] },
+    { s: 'Chemistry', q: 'Name a chemical you would find in a household cleaning cupboard.', a: [
+      ['bleach', 1], ['washing-up liquid', 1, ['washing up liquid', 'dish soap', 'detergent']], ['soap', 1], ['vinegar', 2], ['baking soda', 2, ['bicarbonate of soda', 'sodium bicarbonate']], ['ammonia', 2], ['disinfectant', 2], ['washing powder', 2, ['laundry detergent', 'washing liquid']], ['oven cleaner', 3], ['drain cleaner', 3, ['drain unblocker']], ['limescale remover', 3, ['descaler']], ['toilet cleaner', 3], ['window cleaner', 3, ['glass cleaner']], ['fabric softener', 3], ['caustic soda', 3, ['sodium hydroxide', 'lye']], ['white spirit', 4], ['methylated spirits', 4], ['citric acid', 4], ['borax', 4], ['hydrogen peroxide', 4]] },
+    { s: 'Chemistry', q: 'Name a compound by its everyday name.', a: [
+      ['salt', 1, ['table salt']], ['water', 1], ['sugar', 1], ['baking soda', 2, ['bicarbonate of soda']], ['chalk', 2], ['bleach', 2], ['vinegar', 2], ['limestone', 2], ['rust', 2], ['marble', 3], ['quicklime', 3], ['slaked lime', 3], ['washing soda', 3], ['caustic soda', 3, ['lye']], ['laughing gas', 3], ['dry ice', 3], ['lime water', 3, ['limewater']], ['plaster of Paris', 3], ['epsom salts', 4, ['epsom salt']], ['bluestone', 4], ['brine', 4], ['sand', 4, ['silica']], ['fool\'s gold', 4]] },
+    { s: 'Chemistry', q: 'Name a gas used in everyday life.', a: [
+      ['oxygen', 1], ['helium', 1], ['carbon dioxide', 1], ['natural gas', 2], ['hydrogen', 2], ['nitrogen', 2], ['propane', 2], ['butane', 2], ['methane', 2], ['chlorine', 2], ['neon', 3], ['argon', 3], ['ammonia', 3], ['LPG', 3], ['nitrous oxide', 3, ['laughing gas']], ['ethyne', 4, ['acetylene']], ['krypton', 4], ['xenon', 4], ['ozone', 4], ['ethene', 4]] },
+    { s: 'Chemistry', q: 'Name a colour seen in a flame test.', a: [
+      ['yellow', 1], ['orange', 1], ['red', 1], ['green', 1], ['blue', 2], ['lilac', 2, ['purple', 'violet', 'pink']], ['crimson', 3], ['brick red', 3], ['blue-green', 3, ['blue green', 'turquoise']], ['apple green', 3], ['golden yellow', 3, ['gold']], ['white', 4], ['carmine', 4], ['yellow-green', 4]] },
+    { s: 'Chemistry', q: 'Name a substance in the kitchen that is acidic.', a: [
+      ['vinegar', 1], ['lemon juice', 1, ['lemon']], ['orange juice', 2, ['orange']], ['tomato', 2, ['tomatoes', 'tomato ketchup', 'ketchup']], ['coffee', 2], ['tea', 3], ['cola', 2, ['coca-cola', 'fizzy drink', 'fizzy drinks', 'soft drink']], ['lime juice', 2, ['lime']], ['apple', 3, ['apple juice']], ['grapefruit', 3], ['yoghurt', 3, ['yogurt']], ['buttermilk', 3], ['wine', 3], ['pickles', 3, ['pickle', 'pickled onions']], ['sauerkraut', 4], ['sour milk', 4], ['grapes', 4, ['grape juice']], ['rhubarb', 4], ['pineapple', 4, ['pineapple juice']], ['strawberries', 4]] },
+    { s: 'Chemistry', q: 'Name a substance in the home that is alkaline.', a: [
+      ['soap', 1], ['bleach', 1], ['baking soda', 1, ['bicarbonate of soda', 'sodium bicarbonate']], ['toothpaste', 2], ['ammonia', 2], ['washing powder', 2, ['laundry detergent', 'washing liquid']], ['oven cleaner', 2], ['drain cleaner', 3], ['antacid', 2, ['indigestion tablet', 'milk of magnesia', 'gaviscon']], ['shampoo', 3], ['hand wash', 3, ['handwash', 'hand soap']], ['washing-up liquid', 3, ['washing up liquid', 'dish soap']], ['caustic soda', 3, ['sodium hydroxide', 'lye']], ['lime', 3, ['limewater', 'lime water']], ['egg white', 4], ['borax', 4], ['dishwasher tablet', 4], ['window cleaner', 4], ['wood ash', 4]] },
+    { s: 'Chemistry', q: 'Name a material used to make a kitchen pot, pan or cutlery.', a: [
+      ['stainless steel', 1, ['steel']], ['aluminium', 1, ['aluminum']], ['copper', 1], ['iron', 2, ['cast iron']], ['non-stick', 2, ['non stick', 'teflon', 'ptfe']], ['glass', 2], ['ceramic', 2, ['pottery', 'earthenware']], ['silver', 2], ['wood', 2], ['plastic', 2], ['silicone', 3], ['enamel', 3], ['titanium', 3], ['pyrex', 3], ['stoneware', 3], ['carbon steel', 4], ['clay', 3], ['bamboo', 3], ['nickel silver', 4], ['tin', 4]] },
+    { s: 'Chemistry', q: 'Name a colour of a chemical solid or solution seen in the laboratory.', a: [
+      ['blue', 1], ['white', 1], ['green', 1], ['black', 1], ['brown', 2], ['yellow', 2], ['orange', 2], ['red', 2], ['purple', 2, ['violet']], ['pink', 3], ['grey', 3, ['gray']], ['silver', 3], ['colourless', 3, ['colorless', 'clear']], ['cream', 4], ['lilac', 4], ['turquoise', 4]] },
+    { s: 'Chemistry', q: 'Name a type of water.', a: [
+      ['tap water', 1, ['tap']], ['rain water', 1, ['rainwater', 'rain']], ['sea water', 1, ['seawater', 'salt water', 'sea', 'saltwater']], ['bottled water', 2, ['bottled']], ['hard water', 2, ['hard']], ['soft water', 2, ['soft']], ['distilled water', 2, ['distilled']], ['fresh water', 2, ['freshwater', 'fresh']], ['spring water', 2, ['spring']], ['mineral water', 2, ['mineral']], ['drinking water', 2, ['drinking']], ['river water', 3, ['river']], ['deionised water', 3, ['deionized water', 'deionised', 'deionized']], ['groundwater', 3, ['ground water']], ['waste water', 3, ['wastewater', 'sewage']], ['sparkling water', 3, ['sparkling']], ['brackish water', 4, ['brackish']], ['heavy water', 4], ['grey water', 4, ['greywater', 'gray water']], ['lime water', 4, ['limewater']]] },
+    { s: 'Physics', q: 'Name a type of power station.', a: [
+      ['coal', 1, ['coal-fired', 'coal fired']], ['nuclear', 1], ['wind', 1, ['wind farm']], ['solar', 1, ['solar farm', 'solar power']], ['hydroelectric', 1, ['hydro', 'hydropower', 'hydro-electric']], ['gas', 2, ['natural gas', 'gas-fired']], ['oil', 2, ['oil-fired']], ['peat', 2, ['turf']], ['tidal', 2, ['tidal barrage']], ['wave', 2, ['wave power']], ['geothermal', 3], ['biomass', 3, ['wood', 'wood chip']], ['diesel', 3], ['pumped storage', 3, ['pumped hydro']], ['waste', 4, ['waste to energy', 'incinerator']], ['biogas', 4]] },
+    { s: 'Physics', q: 'Name a type of motion.', a: [
+      ['linear', 1, ['straight line', 'straight-line', 'rectilinear']], ['circular', 1], ['rotational', 1, ['rotation', 'spinning']], ['vibration', 2, ['vibrational', 'vibrating']], ['oscillation', 2, ['oscillating']], ['falling', 2, ['free fall']], ['projectile', 2, ['projectile motion']], ['random', 3], ['periodic', 3], ['orbital', 3, ['orbit']], ['uniform', 3, ['constant velocity', 'constant speed']], ['accelerated', 3, ['acceleration', 'uniform acceleration']], ['pendulum', 3, ['swinging']], ['simple harmonic', 4, ['SHM', 'simple harmonic motion']], ['Brownian', 4, ['brownian motion']], ['curvilinear', 4]] },
+    { s: 'Physics', q: 'Name a unit of pressure.', a: [
+      ['pascal', 1, ['Pa']], ['bar', 1], ['atmosphere', 2, ['atm']], ['psi', 2, ['pounds per square inch', 'pound per square inch']], ['millibar', 2, ['mbar', 'mb']], ['kilopascal', 2, ['kPa']], ['hectopascal', 3, ['hPa']], ['newton per square metre', 3, ['N/m2', 'N/m^2', 'newtons per square metre']], ['torr', 4], ['millimetre of mercury', 4, ['mmHg', 'mm of mercury']], ['megapascal', 4, ['MPa']]] },
+    { s: 'Physics', q: 'Name a unit of power.', a: [
+      ['watt', 1, ['W']], ['kilowatt', 1, ['kW']], ['megawatt', 2, ['MW']], ['horsepower', 2, ['hp', 'horse power']], ['gigawatt', 3, ['GW']], ['milliwatt', 3], ['joule per second', 3, ['J/s', 'joules per second']], ['terawatt', 4, ['TW']], ['BTU per hour', 4, ['BTU/h', 'btu/hr']]] },
+    { s: 'Physics', q: 'Name a type or size of battery.', a: [
+      ['AA', 1], ['AAA', 1], ['alkaline', 1], ['9 volt', 1, ['9V', 'PP3', '9-volt']], ['button cell', 2, ['coin cell', 'watch battery', 'coin battery']], ['rechargeable', 2], ['lithium-ion', 2, ['lithium ion', 'Li-ion', 'lithium']], ['C', 2, ['C cell']], ['D', 2, ['D cell']], ['car battery', 2, ['lead-acid', 'lead acid']], ['zinc-carbon', 3, ['zinc carbon', 'carbon-zinc', 'dry cell']], ['nickel-metal hydride', 3, ['NiMH', 'nickel metal hydride']], ['nickel-cadmium', 3, ['NiCd', 'nicad', 'nickel cadmium']], ['CR2032', 3, ['2032']], ['lithium polymer', 4, ['LiPo', 'Li-Po']], ['mercury cell', 4], ['silver oxide', 4], ['solid-state', 4, ['solid state']]] },
+    { s: 'Physics', q: 'Name a part of an aeroplane.', a: [
+      ['wing', 1], ['engine', 1], ['tail', 1], ['cockpit', 1, ['flight deck']], ['fuselage', 2, ['body']], ['window', 2], ['landing gear', 2, ['undercarriage', 'wheels']], ['door', 2], ['seat', 2], ['nose', 2], ['propeller', 3], ['cabin', 3], ['rudder', 3], ['flap', 3, ['flaps']], ['aileron', 3], ['elevator', 3], ['fin', 3, ['vertical stabiliser', 'vertical stabilizer']], ['jet engine', 3, ['turbine']], ['cargo hold', 3, ['hold']], ['slat', 4, ['slats']], ['spoiler', 4], ['black box', 4, ['flight recorder']], ['winglet', 4], ['tailplane', 4, ['horizontal stabiliser', 'horizontal stabilizer']], ['fuel tank', 4]] },
+    { s: 'Physics', q: 'Name a part of a bicycle.', a: [
+      ['wheel', 1], ['pedal', 1], ['chain', 1], ['handlebars', 1, ['handlebar']], ['saddle', 1, ['seat']], ['brake', 1], ['tyre', 1, ['tire']], ['frame', 2], ['spoke', 2], ['gear', 2, ['gears', 'derailleur']], ['bell', 2], ['light', 2, ['lamp']], ['mudguard', 2, ['fender']], ['reflector', 2], ['fork', 3], ['crank', 3, ['crankset']], ['sprocket', 3, ['chainring', 'cog']], ['hub', 3], ['rim', 3], ['inner tube', 3, ['tube']], ['valve', 3], ['kickstand', 3, ['stand']], ['brake lever', 3], ['stem', 4], ['bottom bracket', 4], ['bearings', 4, ['ball bearings', 'bearing']], ['seat post', 4, ['seatpost']], ['cassette', 4]] },
+    { s: 'Physics', q: 'Name a part of a car.', a: [
+      ['wheel', 1], ['engine', 1], ['door', 1], ['window', 1], ['steering wheel', 1], ['seat', 1], ['tyre', 1, ['tire']], ['brake', 1, ['brakes']], ['windscreen', 1, ['windshield']], ['boot', 2, ['trunk']], ['bonnet', 2, ['hood']], ['bumper', 2], ['headlight', 2, ['headlamp', 'lights']], ['gearstick', 2, ['gear stick', 'gear lever', 'gearbox', 'gear shift']], ['clutch', 2], ['accelerator', 2, ['gas pedal', 'throttle']], ['seatbelt', 2, ['seat belt']], ['airbag', 2, ['air bag']], ['wiper', 2, ['windscreen wiper', 'wipers']], ['mirror', 2, ['wing mirror', 'rear view mirror', 'rear-view mirror']], ['radiator', 3], ['battery', 3], ['exhaust', 3, ['exhaust pipe', 'silencer', 'muffler']], ['dashboard', 3], ['axle', 3], ['suspension', 3], ['spark plug', 3], ['fuel tank', 3, ['petrol tank']], ['handbrake', 3, ['parking brake']], ['speedometer', 3], ['alternator', 4], ['catalytic converter', 4], ['piston', 4], ['crankshaft', 4], ['carburettor', 4, ['carburetor']], ['differential', 4]] },
+    { s: 'Physics', q: 'Name a part of a smartphone.', a: [
+      ['screen', 1, ['display', 'touchscreen', 'touch screen']], ['battery', 1], ['camera', 1], ['speaker', 1], ['microphone', 1, ['mic']], ['button', 2, ['buttons', 'power button', 'home button', 'volume button']], ['charging port', 2, ['charger port', 'USB port', 'port', 'lightning port', 'USB-C']], ['SIM card', 2, ['SIM', 'sim tray']], ['case', 2, ['cover', 'casing', 'body']], ['headphone jack', 3, ['headphone socket', 'audio jack']], ['antenna', 3, ['aerial']], ['processor', 3, ['CPU', 'chip']], ['memory', 3, ['RAM', 'storage']], ['flash', 3, ['camera flash', 'torch']], ['fingerprint sensor', 3, ['fingerprint reader']], ['vibration motor', 4, ['vibrator', 'haptic motor']], ['accelerometer', 4], ['gyroscope', 4], ['GPS', 4, ['GPS receiver']], ['proximity sensor', 4], ['circuit board', 4, ['motherboard']]] },
+    { s: 'Physics', q: 'Name a type of engine or motor.', a: [
+      ['petrol', 1, ['petrol engine', 'gasoline']], ['diesel', 1, ['diesel engine']], ['electric', 1, ['electric motor']], ['steam', 2, ['steam engine']], ['jet', 2, ['jet engine']], ['hybrid', 2], ['rocket', 2, ['rocket engine']], ['turbine', 3, ['gas turbine', 'steam turbine']], ['internal combustion', 3, ['internal combustion engine']], ['two-stroke', 3, ['two stroke']], ['four-stroke', 3, ['four stroke']], ['rotary', 3, ['Wankel']], ['turbofan', 4], ['turboprop', 4], ['ramjet', 4], ['Stirling', 4, ['Stirling engine']], ['ion thruster', 4, ['ion engine']], ['external combustion', 4]] },
+    { s: 'Physics', q: 'Name a wireless technology.', a: [
+      ['Wi-Fi', 1, ['wifi', 'wi fi', 'WLAN']], ['Bluetooth', 1], ['radio', 1], ['mobile phone', 1, ['cellular', 'mobile network', 'mobile']], ['television', 2, ['TV', 'television broadcast']], ['GPS', 2, ['satellite navigation', 'satnav']], ['5G', 2], ['4G', 2], ['3G', 3], ['infrared', 3, ['IR', 'remote control']], ['NFC', 3, ['near field communication', 'near-field communication', 'contactless']], ['satellite', 3, ['satellite communication']], ['microwave', 3], ['radar', 3], ['walkie-talkie', 3, ['walkie talkie', 'two-way radio']], ['RFID', 4], ['Zigbee', 4], ['LTE', 4], ['AirDrop', 4], ['LoRa', 4]] },
+    { s: 'Physics', q: 'Name a use of satellites.', a: [
+      ['weather forecasting', 1, ['weather', 'weather forecast', 'meteorology']], ['communications', 1, ['communication', 'telecommunications', 'phone calls', 'telephone']], ['GPS', 1, ['navigation', 'satnav', 'satellite navigation', 'sat nav']], ['television', 1, ['TV', 'satellite TV', 'broadcasting', 'satellite television']], ['spying', 2, ['military', 'surveillance', 'espionage', 'reconnaissance']], ['internet', 2, ['broadband', 'satellite internet']], ['mapping', 2, ['maps', 'Google Earth', 'cartography']], ['astronomy', 2, ['space telescope', 'telescope', 'observing space']], ['radio', 3, ['satellite radio']], ['Earth observation', 3, ['remote sensing', 'earth monitoring']], ['monitoring climate', 3, ['climate monitoring', 'climate change', 'climate']], ['disaster monitoring', 3, ['natural disasters', 'monitoring disasters']], ['scientific research', 3, ['research', 'science']], ['search and rescue', 4, ['rescue']], ['tracking ships', 4, ['tracking', 'ship tracking']], ['agriculture', 4, ['crop monitoring']]] },
+    { s: 'Physics', q: 'Name a use of an electromagnet.', a: [
+      ['scrapyard crane', 1, ['crane', 'scrap yard crane', 'scrapyard', 'lifting scrap metal', 'junkyard crane']], ['electric motor', 1, ['motor']], ['doorbell', 1, ['door bell', 'bell', 'electric bell']], ['loudspeaker', 2, ['speaker', 'speakers', 'headphones']], ['generator', 2, ['dynamo']], ['MRI scanner', 2, ['MRI']], ['relay', 2], ['maglev train', 3, ['maglev', 'magnetic levitation', 'levitating train']], ['circuit breaker', 3, ['trip switch']], ['microphone', 3], ['transformer', 3], ['hard drive', 3, ['hard disk', 'disk drive']], ['lock', 3, ['electromagnetic lock', 'magnetic lock', 'door lock']], ['particle accelerator', 4, ['cyclotron', 'LHC']], ['magnetic separator', 4, ['recycling', 'sorting metals', 'metal sorting']], ['solenoid valve', 4, ['solenoid']], ['telegraph', 4], ['mass spectrometer', 4]] },
+    { s: 'Physics', q: 'Name a way to reduce friction.', a: [
+      ['oil', 1, ['oiling']], ['lubricant', 1, ['lubrication', 'lubricate', 'lubricating']], ['grease', 1, ['greasing']], ['polishing', 2, ['polish', 'smooth surface', 'smoothing']], ['wheels', 2, ['wheel']], ['ball bearings', 2, ['bearings', 'bearing']], ['wax', 2, ['waxing']], ['water', 2], ['rollers', 3, ['roller']], ['streamlining', 3, ['streamline', 'streamlined shape', 'aerodynamic', 'aerodynamic shape']], ['air cushion', 3, ['hovercraft', 'air bearing', 'air track']], ['talcum powder', 3, ['powder', 'talc', 'graphite']], ['ice', 3], ['Teflon', 3, ['PTFE', 'non-stick', 'non stick coating']], ['magnetic levitation', 4, ['maglev', 'magnetic bearing']], ['skis', 4, ['ski', 'skates', 'ice skates']], ['sanding', 4], ['soap', 4]] },
+    { s: 'Physics', q: 'Name a device that converts electrical energy into sound.', a: [
+      ['speaker', 1, ['loudspeaker', 'speakers']], ['headphones', 1, ['earphones', 'earbuds', 'headset', 'earpiece', 'headphone']], ['radio', 1], ['television', 1, ['TV']], ['doorbell', 2, ['door bell', 'electric bell', 'bell']], ['alarm', 2, ['fire alarm', 'smoke alarm', 'burglar alarm', 'siren', 'alarm clock', 'smoke detector']], ['mobile phone', 2, ['phone', 'smartphone', 'telephone']], ['buzzer', 2], ['computer', 3, ['laptop']], ['musical instrument', 3, ['electric guitar', 'keyboard', 'synthesizer', 'synthesiser']], ['hearing aid', 3], ['stereo', 3, ['hi-fi', 'hifi', 'music system', 'sound system']], ['car horn', 3, ['horn']], ['microwave beep', 3, ['microwave']], ['intercom', 4], ['megaphone', 4, ['PA system', 'public address system', 'tannoy']], ['sonar', 4], ['ultrasonic transducer', 4, ['piezoelectric', 'piezo', 'transducer']]] },
+    { s: 'Physics', q: 'Name a device that supplies electrical energy.', a: [
+      ['battery', 1, ['cell', 'batteries']], ['generator', 1, ['petrol generator', 'diesel generator']], ['solar panel', 1, ['solar cell', 'photovoltaic', 'PV panel', 'solar']], ['wind turbine', 1, ['turbine', 'wind generator']], ['socket', 2, ['plug socket', 'wall socket', 'mains', 'power outlet', 'outlet']], ['power station', 2, ['power plant']], ['dynamo', 2, ['bicycle dynamo', 'hub dynamo']], ['alternator', 3], ['power bank', 3, ['portable charger', 'battery pack']], ['hydroelectric dam', 3, ['hydro', 'hydroelectric', 'dam']], ['fuel cell', 3], ['wave machine', 4, ['wave energy converter', 'wave generator']], ['thermocouple', 4, ['thermoelectric']], ['Van de Graaff generator', 4, ['Van de Graaff']], ['transformer', 4], ['inverter', 4], ['UPS', 4, ['uninterruptible power supply']]] },
+    { s: 'Physics', q: 'Name a type of magnet.', a: [
+      ['bar magnet', 1, ['bar']], ['horseshoe', 1, ['horseshoe magnet', 'U-shaped magnet']], ['fridge magnet', 1, ['refrigerator magnet']], ['electromagnet', 1], ['permanent magnet', 2, ['permanent']], ['disc magnet', 2, ['disk magnet', 'round magnet', 'button magnet']], ['ring magnet', 2, ['donut magnet', 'doughnut magnet']], ['neodymium', 3, ['neodymium magnet', 'rare earth magnet', 'rare-earth magnet', 'neo magnet']], ['ceramic', 3, ['ferrite', 'ceramic magnet', 'ferrite magnet']], ['temporary magnet', 3, ['temporary']], ['alnico', 3, ['alnico magnet']], ['samarium cobalt', 4, ['samarium-cobalt', 'SmCo']], ['superconducting magnet', 4, ['superconducting', 'superconductor magnet']], ['flexible magnet', 4, ['magnetic strip', 'rubber magnet']], ['cylinder magnet', 4, ['rod magnet', 'cylindrical magnet']], ['Earth', 4, ['the Earth', 'earth magnet', 'natural magnet', 'lodestone', 'loadstone']]] },
+    { s: 'Physics', q: 'Name a device that measures time.', a: [
+      ['clock', 1, ['wall clock']], ['watch', 1, ['wristwatch', 'wrist watch']], ['stopwatch', 1, ['stop watch']], ['alarm clock', 2], ['timer', 2, ['kitchen timer', 'egg timer', 'countdown timer']], ['sundial', 2, ['sun dial']], ['hourglass', 2, ['sand timer', 'sandglass']], ['calendar', 2], ['phone', 3, ['mobile phone', 'smartphone']], ['digital clock', 3, ['digital watch']], ['pendulum clock', 3, ['grandfather clock', 'cuckoo clock', 'pendulum']], ['atomic clock', 3], ['water clock', 3, ['clepsydra']], ['candle clock', 4], ['quartz clock', 4, ['quartz watch', 'quartz']], ['ticker timer', 4, ['ticker tape timer', 'ticker-tape']], ['light gate', 4, ['light gates', 'photogate']], ['chronometer', 4], ['metronome', 4]] },
+    { s: 'Physics', q: 'Name a light on a car or other road vehicle.', a: [
+      ['headlight', 1, ['headlamp', 'headlights', 'head light', 'main beam', 'dipped beam', 'dipped headlights', 'high beam', 'low beam']], ['brake light', 1, ['brake lights', 'stop light', 'braking light']], ['indicator', 1, ['indicators', 'turn signal', 'blinker', 'flasher', 'signal light']], ['tail light', 2, ['rear light', 'taillight', 'tail lights', 'rear lights', 'back light']], ['hazard lights', 2, ['hazards', 'hazard light', 'hazard warning', 'hazard warning lights', 'emergency flashers']], ['fog light', 2, ['fog lights', 'fog lamp', 'foglight']], ['reversing light', 3, ['reverse light', 'backup light', 'reversing lights', 'reverse lights', 'reversing lamp']], ['interior light', 3, ['cabin light', 'dome light', 'courtesy light', 'inside light', 'interior lights']], ['sidelight', 3, ['side light', 'parking light', 'sidelights', 'side lights', 'sidelamp']], ['daytime running lights', 3, ['DRL', 'daytime running light', 'running lights']], ['number plate light', 4, ['licence plate light', 'license plate light', 'registration light', 'number plate lamp']], ['dashboard light', 4, ['warning light', 'dashboard lights', 'warning lights']], ['reflector', 4, ['reflectors']], ['third brake light', 4, ['high-level brake light', 'centre brake light']], ['roof light', 4, ['roof lights', 'beacon', 'blue light', 'flashing light']]] },
+    { s: 'Physics', q: 'Name a type of telescope.', a: [
+      ['reflecting', 1, ['reflector', 'reflecting telescope', 'reflector telescope']], ['refracting', 1, ['refractor', 'refracting telescope', 'refractor telescope']], ['radio', 1, ['radio telescope']], ['space', 1, ['space telescope', 'Hubble', 'James Webb', 'Webb', 'Hubble Space Telescope']], ['optical', 2, ['optical telescope']], ['infrared', 2, ['infrared telescope']], ['X-ray', 3, ['x ray telescope', 'x-ray telescope']], ['ultraviolet', 3, ['UV telescope', 'ultraviolet telescope']], ['gamma ray', 3, ['gamma-ray', 'gamma ray telescope', 'gamma-ray telescope']], ['Newtonian', 3, ['Newtonian telescope', 'Newton telescope']], ['Cassegrain', 4, ['Cassegrain telescope']], ['Galilean', 4, ['Galilean telescope', 'Galileo telescope']], ['Keplerian', 4, ['Keplerian telescope', 'Kepler telescope']], ['Schmidt-Cassegrain', 4, ['Schmidt Cassegrain', 'Schmidt']], ['catadioptric', 4, ['compound telescope']], ['neutrino', 4, ['neutrino telescope', 'neutrino detector']], ['microwave', 4, ['microwave telescope']]] },
+    { s: 'Physics', q: 'Name a household appliance that has an electric heating element.', a: [
+      ['kettle', 1, ['electric kettle']], ['toaster', 1], ['oven', 1, ['electric oven', 'cooker', 'electric cooker', 'stove']], ['hairdryer', 1, ['hair dryer', 'blow dryer', 'hair drier']], ['iron', 1, ['clothes iron', 'steam iron']], ['electric heater', 1, ['heater', 'fan heater', 'radiator', 'electric fire', 'bar heater', 'oil-filled radiator', 'storage heater', 'convector heater']], ['hob', 2, ['electric hob', 'cooker hob', 'ceramic hob']], ['grill', 2, ['electric grill']], ['immersion', 2, ['immersion heater', 'immersion boiler', 'water heater']], ['dishwasher', 2], ['tumble dryer', 2, ['dryer', 'clothes dryer', 'tumble drier', 'drier']], ['washing machine', 2], ['slow cooker', 3, ['crock pot', 'crockpot']], ['sandwich toaster', 3, ['toastie maker', 'sandwich maker', 'toasted sandwich maker']], ['electric blanket', 3, ['heated blanket', 'heated pad', 'heat pad']], ['hair straightener', 3, ['straighteners', 'hair straighteners', 'curling tongs', 'curling iron', 'hair curler', 'hair tongs']], ['deep fat fryer', 3, ['air fryer', 'fryer', 'deep fryer', 'chip pan']], ['rice cooker', 4], ['coffee machine', 4, ['coffee maker', 'espresso machine']], ['waffle maker', 4, ['waffle iron']], ['soldering iron', 4], ['hot plate', 4, ['hotplate']], ['towel rail', 4, ['heated towel rail']], ['hot water bottle', 4], ['microwave', 4, ['microwave oven']]] },
+    { s: 'Physics', q: 'Name a household appliance that contains an electric motor.', a: [
+      ['washing machine', 1], ['vacuum cleaner', 1, ['hoover', 'vacuum', 'Dyson']], ['fan', 1, ['electric fan', 'desk fan', 'ceiling fan', 'extractor fan']], ['hairdryer', 1, ['hair dryer', 'blow dryer']], ['fridge', 2, ['refrigerator', 'freezer', 'fridge freezer']], ['blender', 2, ['liquidiser', 'liquidizer', 'smoothie maker', 'nutribullet']], ['food mixer', 2, ['mixer', 'stand mixer', 'hand mixer', 'electric whisk', 'whisk', 'food processor', 'kitchen mixer']], ['dishwasher', 2], ['tumble dryer', 2, ['dryer', 'clothes dryer', 'tumble drier']], ['drill', 2, ['electric drill', 'power drill', 'screwdriver', 'electric screwdriver', 'power tool']], ['electric toothbrush', 3, ['toothbrush']], ['electric shaver', 3, ['shaver', 'razor', 'electric razor', 'hair clippers', 'clippers', 'trimmer']], ['lawnmower', 3, ['electric lawnmower', 'mower', 'lawn mower', 'strimmer', 'hedge trimmer']], ['CD player', 3, ['DVD player', 'record player', 'turntable', 'disc drive', 'hard drive', 'games console']], ['air conditioner', 3, ['AC', 'air conditioning', 'dehumidifier']], ['juicer', 3, ['juice machine']], ['can opener', 4, ['electric can opener', 'tin opener', 'electric tin opener']], ['garage door', 4, ['garage door opener', 'automatic gate']], ['sewing machine', 4], ['printer', 4], ['electric toy car', 4, ['remote control car', 'toy car', 'toy', 'drone']], ['coffee grinder', 4, ['coffee machine', 'grinder']], ['pump', 4, ['water pump', 'central heating pump', 'shower pump', 'heating pump']]] },
+    { s: 'Physics', q: 'Name a type of cable or connector used with electronic devices.', a: [
+      ['USB', 1, ['USB cable', 'USB-A', 'USB A']], ['HDMI', 1, ['HDMI cable']], ['charger', 1, ['charging cable', 'power cable', 'phone charger', 'power lead', 'mains lead', 'plug', 'power cord']], ['USB-C', 2, ['USB C', 'type-C', 'type C', 'USB type-C']], ['headphone jack', 2, ['jack', 'audio jack', '3.5mm', '3.5mm jack', 'aux cable', 'aux', 'aux lead']], ['ethernet', 2, ['ethernet cable', 'LAN cable', 'network cable', 'cat5', 'cat6', 'RJ45', 'broadband cable']], ['micro USB', 2, ['micro-USB', 'microUSB']], ['lightning', 2, ['lightning cable', 'lightning connector']], ['coaxial', 3, ['coax', 'coaxial cable', 'aerial cable', 'TV aerial cable']], ['VGA', 3, ['VGA cable']], ['DisplayPort', 3, ['display port']], ['SCART', 3, ['scart lead']], ['optical', 3, ['optical cable', 'fibre optic', 'fibre optic cable', 'toslink', 'fiber optic', 'optical fibre']], ['DVI', 4, ['DVI cable']], ['mini USB', 4, ['mini-USB', 'miniUSB']], ['phono', 4, ['RCA', 'RCA cable', 'phono cable', 'composite', 'composite cable']], ['Thunderbolt', 4], ['FireWire', 4, ['firewire']], ['serial', 4, ['serial cable', 'RS232', 'serial port']], ['PS/2', 4, ['PS2']], ['MIDI', 4], ['XLR', 4]] },
+    { s: 'Physics', q: 'Name a type of screen or display technology.', a: [
+      ['LCD', 1, ['liquid crystal display', 'liquid crystal']], ['LED', 1, ['LED screen', 'LED display']], ['plasma', 1, ['plasma screen', 'plasma display', 'plasma TV']], ['OLED', 2, ['AMOLED', 'organic LED', 'organic light emitting diode']], ['CRT', 2, ['cathode ray tube', 'tube TV']], ['touchscreen', 2, ['touch screen', 'touch display']], ['QLED', 3, ['quantum dot', 'quantum dot display']], ['e-ink', 3, ['e-paper', 'electronic paper', 'E Ink', 'eink', 'epaper']], ['projector', 3, ['projection', 'video projector', 'projector screen']], ['HD', 3, ['high definition', '1080p', 'full HD']], ['4K', 3, ['UHD', 'ultra HD', 'ultra high definition']], ['HDR', 4], ['mini LED', 4, ['mini-LED', 'miniLED']], ['microLED', 4, ['micro LED', 'micro-LED']], ['TFT', 4, ['thin film transistor', 'TFT LCD']], ['8K', 4], ['retina', 4, ['retina display']], ['IPS', 4, ['IPS panel', 'IPS LCD']], ['VR headset', 4, ['VR', 'virtual reality', 'virtual reality headset']], ['nixie tube', 4, ['nixie']], ['seven-segment', 4, ['7-segment', 'seven segment', 'seven segment display']]] },
+    { s: 'Physics', q: 'Name a part of a wind turbine.', a: [
+      ['blade', 1, ['blades', 'rotor blade', 'rotor blades']], ['tower', 1, ['pole', 'mast', 'column']], ['generator', 1], ['rotor', 2, ['propeller']], ['hub', 2, ['rotor hub']], ['nacelle', 2, ['housing', 'casing', 'cover']], ['gearbox', 2, ['gear box', 'gears']], ['shaft', 3, ['drive shaft', 'main shaft', 'low-speed shaft', 'high-speed shaft', 'low speed shaft', 'high speed shaft']], ['transformer', 3], ['brake', 3, ['braking system', 'brakes']], ['foundation', 3, ['base', 'concrete base', 'foundations']], ['anemometer', 3, ['wind speed sensor']], ['wind vane', 3, ['weather vane', 'wind direction sensor', 'vane']], ['yaw drive', 4, ['yaw motor', 'yaw system', 'yaw']], ['pitch system', 4, ['pitch', 'pitch drive', 'pitch control']], ['controller', 4, ['control system', 'computer', 'control unit']], ['cables', 4, ['cable', 'power cable', 'wiring']], ['bearings', 4, ['bearing']], ['slip ring', 4]] },
+    { s: 'Physics', q: 'Name a part of a rocket.', a: [
+      ['engine', 1, ['rocket engine', 'motor', 'rocket motor', 'thruster']], ['nose cone', 1, ['nosecone', 'nose', 'fairing', 'payload fairing']], ['fuel tank', 1, ['fuel', 'tank', 'propellant tank', 'fuel tanks']], ['fins', 1, ['fin', 'stabilisers', 'stabilizers', 'tail fins']], ['booster', 2, ['boosters', 'solid rocket booster', 'solid rocket boosters', 'SRB', 'side boosters', 'booster rocket']], ['capsule', 2, ['crew capsule', 'crew module', 'command module', 'spacecraft', 'crew compartment', 'cabin', 'cockpit', 'command capsule']], ['payload', 2, ['satellite', 'cargo']], ['stage', 2, ['first stage', 'second stage', 'upper stage', 'stages', 'third stage']], ['nozzle', 3, ['exhaust nozzle', 'engine bell', 'bell', 'thrust nozzle', 'rocket nozzle']], ['oxidiser', 3, ['oxidizer', 'oxygen tank', 'liquid oxygen tank', 'oxidiser tank', 'LOX tank', 'oxidizer tank']], ['combustion chamber', 3, ['thrust chamber', 'chamber']], ['escape tower', 3, ['launch escape system', 'escape system', 'escape rocket', 'abort system']], ['heat shield', 3, ['thermal protection', 'thermal shield', 'tiles', 'heat tiles']], ['guidance system', 4, ['guidance', 'navigation system', 'flight computer', 'computer', 'avionics', 'onboard computer', 'control system']], ['turbopump', 4, ['pump', 'fuel pump', 'turbo pump']], ['interstage', 4, ['inter-stage']], ['parachute', 4, ['parachutes']], ['landing legs', 4, ['legs', 'landing gear', 'landing leg']], ['grid fins', 4, ['grid fin']], ['service module', 4, ['lunar module', 'lander', 'service section']]] },
+    { s: 'Physics', q: 'Name a part of a guitar.', a: [
+      ['string', 1, ['strings']], ['neck', 1], ['body', 1], ['fret', 2, ['frets', 'fretboard', 'fingerboard']], ['bridge', 2], ['sound hole', 2, ['soundhole']], ['headstock', 2, ['head', 'machine head', 'machine heads']], ['tuning peg', 2, ['tuning pegs', 'peg', 'pegs', 'tuner', 'tuners', 'tuning machine', 'tuning keys', 'tuning key']], ['pickup', 3, ['pickups', 'pick up', 'pick-up']], ['nut', 3], ['strap button', 3, ['strap pin', 'strap', 'strap peg']], ['pickguard', 3, ['scratchplate', 'scratch plate', 'pick guard', 'pick-guard']], ['saddle', 3], ['knob', 3, ['knobs', 'volume knob', 'tone knob', 'volume control', 'tone control', 'control knob', 'controls']], ['output jack', 4, ['jack', 'jack socket', 'input jack', 'input socket', 'output socket']], ['truss rod', 4], ['tailpiece', 4, ['tail piece']], ['whammy bar', 4, ['tremolo arm', 'tremolo', 'vibrato arm', 'tremolo bar', 'vibrato bar']], ['selector switch', 4, ['switch', 'pickup selector', 'toggle switch', 'pickup switch']], ['binding', 4], ['capo', 4], ['plectrum', 4, ['pick', 'guitar pick']]] },
+    { s: 'Physics', q: 'Name a part of a torch.', a: [
+      ['battery', 1, ['batteries', 'cell', 'cells']], ['bulb', 1, ['light bulb', 'lamp', 'LED', 'light']], ['switch', 1, ['button', 'on/off switch', 'push button', 'power button', 'on off switch']], ['case', 2, ['casing', 'body', 'barrel', 'housing', 'shell', 'tube', 'handle', 'cover']], ['lens', 2, ['glass', 'front glass', 'cover glass', 'lens cover', 'window']], ['reflector', 2, ['mirror', 'reflective cone', 'cone', 'parabolic reflector', 'shiny cone']], ['spring', 3, ['contact spring']], ['contact', 3, ['contacts', 'metal contact', 'terminal', 'terminals', 'metal strip', 'connector', 'contact strip']], ['cap', 3, ['lid', 'end cap', 'battery cap', 'battery cover', 'battery compartment', 'back cap', 'tail cap']], ['wire', 3, ['wires', 'wiring', 'circuit']], ['lanyard', 4, ['strap', 'wrist strap', 'lanyard hole', 'clip', 'belt clip', 'hook', 'hanging loop', 'loop']], ['O-ring', 4, ['o ring', 'seal', 'gasket', 'rubber seal', 'waterproof seal']], ['circuit board', 4, ['PCB', 'driver', 'resistor']], ['filament', 4, ['bulb filament']], ['focus ring', 4, ['focusing ring', 'focus', 'zoom', 'adjustable head']], ['holder', 4, ['bulb holder', 'bulb socket', 'socket', 'lamp holder']], ['charging port', 4, ['USB port', 'USB', 'charger', 'port', 'charging socket']], ['rubber grip', 4, ['grip']]] },
+    { s: 'Physics', q: 'Name a type of aircraft or flying machine.', a: [
+      ['aeroplane', 1, ['airplane', 'plane', 'aircraft', 'jet', 'passenger plane', 'airliner', 'jumbo jet', 'passenger jet']], ['helicopter', 1, ['chopper', 'copter']], ['hot air balloon', 1, ['balloon', 'hot-air balloon', 'air balloon']], ['rocket', 2], ['glider', 2, ['sailplane']], ['drone', 2, ['UAV', 'unmanned aerial vehicle', 'quadcopter', 'multicopter']], ['hang glider', 2, ['hang-glider', 'hang gliding']], ['paraglider', 2, ['paragliding', 'paramotor', 'parachute']], ['airship', 3, ['blimp', 'zeppelin', 'dirigible']], ['seaplane', 3, ['floatplane', 'sea plane', 'flying boat', 'float plane']], ['microlight', 3, ['ultralight', 'micro-light', 'ultra-light', 'light aircraft', 'microlight aircraft']], ['biplane', 3, ['bi-plane', 'triplane']], ['space shuttle', 3, ['shuttle', 'spaceplane', 'spacecraft']], ['fighter jet', 3, ['fighter', 'military jet', 'warplane', 'fighter plane', 'bomber', 'jet fighter', 'stealth bomber']], ['gyrocopter', 4, ['autogyro', 'gyroplane']], ['jetpack', 4, ['jet pack', 'rocket pack']], ['kite', 4], ['wingsuit', 4, ['wing suit']], ['tiltrotor', 4, ['tilt-rotor', 'Osprey', 'V-22']], ['ornithopter', 4], ['hovercraft', 4], ['VTOL', 4, ['vertical takeoff', 'Harrier', 'Harrier jet', 'jump jet']], ['airbus', 4, ['Boeing', 'Concorde', 'Spitfire']]] },
+    { s: 'Physics', q: 'Name a vehicle that travels on water.', a: [
+      ['boat', 1, ['rowing boat', 'rowboat', 'motorboat', 'speedboat', 'fishing boat', 'dinghy']], ['ship', 1, ['cruise ship', 'ocean liner', 'liner', 'cargo ship', 'container ship', 'tanker', 'battleship', 'warship']], ['ferry', 1], ['yacht', 1, ['sailing boat', 'sailboat', 'sailing yacht']], ['canoe', 2], ['kayak', 2], ['submarine', 2, ['sub']], ['jet ski', 2, ['jetski', 'jet-ski', 'water scooter', 'personal watercraft']], ['raft', 2, ['life raft', 'liferaft', 'inflatable raft', 'rubber dinghy']], ['paddleboard', 3, ['paddle board', 'stand-up paddleboard', 'SUP', 'surfboard', 'paddle-board']], ['hovercraft', 3], ['barge', 3, ['narrowboat', 'canal boat', 'narrow boat']], ['lifeboat', 3, ['life boat', 'RNLI boat']], ['catamaran', 3, ['trimaran']], ['hydrofoil', 3], ['tugboat', 3, ['tug', 'tug boat']], ['gondola', 3], ['pedalo', 3, ['pedal boat', 'pedal-o', 'swan boat']], ['rowing scull', 4, ['scull', 'rowing shell', 'racing shell', 'eight']], ['trawler', 4, ['fishing trawler', 'fishing vessel']], ['icebreaker', 4, ['ice breaker']], ['currach', 4, ['curragh', 'coracle']], ['windsurfer', 4, ['windsurf board', 'windsurf', 'sailboard']], ['aircraft carrier', 4, ['carrier']], ['dhow', 4, ['junk', 'longship', 'Viking ship', 'galleon', 'schooner', 'clipper', 'frigate']], ['amphibious vehicle', 4, ['amphibious car', 'duck boat', 'amphicar']], ['bathyscaphe', 4, ['submersible', 'bathysphere']]] },
+    { s: 'Physics', q: 'Name a colour used in the resistor colour code.', a: [
+      ['black', 1], ['brown', 1], ['red', 1], ['orange', 1], ['yellow', 1], ['green', 1], ['blue', 1], ['violet', 2, ['purple']], ['grey', 2, ['gray']], ['white', 2], ['gold', 3], ['silver', 3]] },
+    { s: 'Physics', q: 'Name a particle found in an atom.', a: [
+      ['proton', 1], ['neutron', 1], ['electron', 1], ['nucleon', 3], ['up quark', 3, ['u quark']], ['down quark', 3, ['d quark']], ['quark', 2, ['quarks']], ['gluon', 4], ['photon', 4]] },
+    { s: 'Physics', q: 'Name a radio band or type of radio broadcast.', a: [
+      ['FM', 1, ['frequency modulation']], ['AM', 1, ['amplitude modulation']], ['long wave', 1, ['LW', 'longwave', 'LF']], ['medium wave', 2, ['MW', 'mediumwave', 'MF']], ['short wave', 2, ['SW', 'shortwave', 'HF']], ['DAB', 2, ['digital radio', 'DAB+', 'digital audio broadcasting']], ['UHF', 3], ['VHF', 3, ['very high frequency']], ['internet radio', 4], ['satellite radio', 4], ['CB radio', 4, ['citizens band']], ['ham radio', 4, ['amateur radio']]] },
+    { s: 'Physics', q: 'Name a gauge or warning light on a car dashboard.', a: [
+      ['speedometer', 1, ['speed', 'speed gauge']], ['fuel gauge', 1, ['fuel', 'petrol gauge', 'fuel level', 'fuel light', 'low fuel', 'fuel warning']], ['engine warning', 2, ['check engine', 'engine light', 'engine management', 'engine warning light']], ['battery warning', 2, ['battery light', 'battery']], ['oil warning', 2, ['oil light', 'oil pressure', 'oil']], ['rev counter', 2, ['tachometer', 'revs', 'rpm']], ['temperature gauge', 2, ['engine temperature', 'coolant temperature', 'temperature', 'coolant']], ['odometer', 3, ['mileometer', 'mileage', 'milometer', 'trip meter', 'trip']], ['seatbelt warning', 3, ['seat belt light', 'seatbelt light', 'seat belt warning']], ['handbrake warning', 3, ['handbrake light', 'brake warning', 'brake light', 'parking brake light']], ['airbag warning', 3, ['airbag light']], ['ABS', 3, ['ABS light', 'ABS warning']], ['indicator', 3, ['indicators', 'indicator light', 'indicator lights']], ['full beam', 3, ['main beam', 'headlight indicator']], ['tyre pressure', 4, ['TPMS', 'tire pressure', 'tyre pressure warning']], ['clock', 4], ['fog light', 4, ['fog lights', 'fog lamp']], ['door open', 4, ['door warning', 'door ajar']], ['glow plug', 4, ['glow plug light']]] },
+    { s: 'Physics', q: 'Name a way of heating a home.', a: [
+      ['central heating', 1], ['radiator', 1, ['radiators']], ['open fire', 1, ['fire', 'fireplace', 'coal fire', 'turf fire']], ['stove', 1, ['wood stove', 'wood burning stove', 'multi-fuel stove', 'solid fuel stove', 'wood burner']], ['electric heater', 2, ['heater', 'fan heater', 'electric fire', 'bar heater', 'convector heater']], ['gas fire', 2], ['boiler', 2, ['oil boiler', 'gas boiler', 'oil heating', 'gas heating']], ['underfloor heating', 2], ['storage heater', 3, ['night storage heater', 'night storage']], ['heat pump', 3, ['air source heat pump', 'ground source heat pump', 'geothermal']], ['solar heating', 4, ['solar panels', 'solar thermal']], ['district heating', 4], ['immersion', 4, ['immersion heater']], ['infrared heater', 4, ['patio heater']], ['Aga', 4, ['range', 'range cooker']]] },
+    { s: 'Physics', q: 'Name a scalar quantity.', a: [
+      ['mass', 1], ['speed', 1], ['distance', 1], ['time', 1], ['temperature', 1], ['length', 1], ['energy', 2], ['volume', 2], ['density', 2], ['area', 2], ['power', 2], ['work', 3], ['pressure', 3], ['charge', 3, ['electric charge']], ['potential difference', 3, ['voltage']], ['electric current', 3, ['current']], ['resistance', 3], ['frequency', 3], ['heat', 4], ['entropy', 4], ['specific heat capacity', 4], ['wavelength', 4], ['luminosity', 4, ['brightness']]] },
+    { s: 'Physics', q: 'Name a type of light bulb or lamp.', a: [
+      ['LED', 1, ['LED bulb', 'light emitting diode']], ['energy-saving bulb', 1, ['energy saving bulb', 'energy saver']], ['filament bulb', 1, ['incandescent', 'incandescent bulb', 'filament', 'old bulb']], ['fluorescent tube', 2, ['fluorescent', 'fluorescent bulb', 'strip light', 'tube light']], ['halogen', 2, ['halogen bulb', 'halogen lamp']], ['smart bulb', 2], ['compact fluorescent', 3, ['CFL']], ['neon light', 3, ['neon', 'neon lamp']], ['UV lamp', 3, ['black light', 'ultraviolet lamp']], ['heat lamp', 3, ['infrared lamp']], ['sodium lamp', 4, ['sodium vapour lamp', 'street light']], ['xenon lamp', 4, ['xenon']], ['mercury vapour lamp', 4, ['mercury lamp']], ['arc lamp', 4]] },
+    { s: 'Geography', q: 'Name a country in Asia.', a: [
+      ['China', 1], ['India', 1], ['Japan', 1], ['Russia', 1, ['Russian Federation']], ['Thailand', 1], ['Vietnam', 1], ['South Korea', 2, ['Korea']], ['North Korea', 2], ['Pakistan', 2], ['Indonesia', 2], ['Philippines', 2], ['Saudi Arabia', 2], ['Iran', 2], ['Iraq', 2], ['Israel', 2], ['Turkey', 2, ['Türkiye']], ['Afghanistan', 2], ['Nepal', 2], ['Bangladesh', 2], ['Malaysia', 2], ['Singapore', 2], ['Sri Lanka', 2], ['United Arab Emirates', 2, ['UAE', 'Dubai']], ['Mongolia', 2], ['Syria', 2], ['Cambodia', 3], ['Laos', 3], ['Myanmar', 3, ['Burma']], ['Jordan', 3], ['Lebanon', 3], ['Kuwait', 3], ['Qatar', 3], ['Yemen', 3], ['Oman', 3], ['Bhutan', 3], ['Taiwan', 3], ['Kazakhstan', 3], ['Uzbekistan', 3], ['Cyprus', 3], ['Brunei', 3], ['Maldives', 3], ['Georgia', 3], ['Armenia', 3], ['Azerbaijan', 3], ['Bahrain', 3], ['Palestine', 3], ['Kyrgyzstan', 4], ['Tajikistan', 4], ['Turkmenistan', 4], ['Timor-Leste', 4, ['East Timor']]] },
+    { s: 'Geography', q: 'Name a country in Europe.', a: [
+      ['France', 1], ['Germany', 1], ['Spain', 1], ['Italy', 1], ['United Kingdom', 1, ['UK', 'Britain', 'Great Britain']], ['England', 1], ['Ireland', 1], ['Portugal', 2], ['Netherlands', 2, ['Holland']], ['Belgium', 2], ['Switzerland', 2], ['Sweden', 2], ['Norway', 2], ['Denmark', 2], ['Poland', 2], ['Greece', 2], ['Austria', 2], ['Russia', 2], ['Finland', 2], ['Scotland', 2], ['Wales', 2], ['Northern Ireland', 2], ['Iceland', 2], ['Ukraine', 2], ['Turkey', 2], ['Czech Republic', 3, ['Czechia']], ['Hungary', 3], ['Romania', 3], ['Bulgaria', 3], ['Croatia', 3], ['Serbia', 3], ['Slovakia', 3], ['Slovenia', 3], ['Lithuania', 3], ['Latvia', 3], ['Estonia', 3], ['Belarus', 3], ['Luxembourg', 3], ['Malta', 3], ['Cyprus', 3], ['Albania', 3], ['Bosnia and Herzegovina', 3, ['Bosnia']], ['Moldova', 4], ['Montenegro', 4], ['North Macedonia', 4, ['Macedonia']], ['Kosovo', 4], ['Andorra', 4], ['Monaco', 4], ['Liechtenstein', 4], ['San Marino', 4], ['Vatican City', 4, ['Vatican']], ['Georgia', 4], ['Armenia', 4], ['Azerbaijan', 4]] },
+    { s: 'Geography', q: 'Name a state of the United States of America.', a: [
+      ['California', 1], ['Texas', 1], ['Florida', 1], ['New York', 1], ['Hawaii', 1], ['Alaska', 1], ['Nevada', 2], ['Arizona', 2], ['Colorado', 2], ['Georgia', 2], ['Ohio', 2], ['Illinois', 2], ['Michigan', 2], ['Washington', 2], ['Oregon', 2], ['Utah', 2], ['Louisiana', 2], ['Virginia', 2], ['Pennsylvania', 2], ['Massachusetts', 2], ['Alabama', 2], ['Tennessee', 2], ['Kentucky', 2], ['Montana', 2], ['Wyoming', 2], ['Oklahoma', 2], ['Kansas', 2], ['Nebraska', 2], ['New Jersey', 2], ['New Mexico', 2], ['Indiana', 2], ['Wisconsin', 2], ['Minnesota', 2], ['Iowa', 2], ['Missouri', 2], ['Arkansas', 2], ['Mississippi', 2], ['South Carolina', 2], ['North Carolina', 2], ['Idaho', 3], ['Maine', 3], ['Vermont', 3], ['New Hampshire', 3], ['Connecticut', 3], ['Rhode Island', 3], ['Delaware', 3], ['Maryland', 3], ['West Virginia', 3], ['North Dakota', 3], ['South Dakota', 3]] },
+    { s: 'Geography', q: 'Name a province or territory of Canada.', a: [
+      ['Ontario', 1], ['Quebec', 1], ['British Columbia', 1], ['Alberta', 1], ['Manitoba', 2], ['Saskatchewan', 2], ['Nova Scotia', 2], ['New Brunswick', 2], ['Newfoundland and Labrador', 2, ['Newfoundland']], ['Prince Edward Island', 2], ['Yukon', 3], ['Northwest Territories', 3], ['Nunavut', 3]] },
+    { s: 'Geography', q: 'Name the capital city of an African country.', a: [
+      ['Cairo', 1], ['Nairobi', 1], ['Pretoria', 1], ['Abuja', 1], ['Accra', 2], ['Addis Ababa', 2], ['Rabat', 2], ['Algiers', 2], ['Tunis', 2], ['Tripoli', 2], ['Khartoum', 2], ['Kampala', 2], ['Dakar', 2], ['Harare', 2], ['Lusaka', 2], ['Cape Town', 2], ['Kinshasa', 2], ['Luanda', 2], ['Maputo', 2], ['Windhoek', 2], ['Antananarivo', 2], ['Lagos', 2], ['Dar es Salaam', 2], ['Abidjan', 2], ['Bamako', 3], ['Niamey', 3], ['Ouagadougou', 3], ['Lome', 3, ['Lomé']], ['Conakry', 3], ['Freetown', 3], ['Monrovia', 3], ['Banjul', 3], ['Bissau', 3], ['Nouakchott', 3], ['Mogadishu', 3], ['Kigali', 3], ['Gitega', 3], ['Bujumbura', 3], ['Lilongwe', 3], ['Gaborone', 3], ['Maseru', 3], ['Mbabane', 3], ['Dodoma', 3], ['Juba', 3], ['Asmara', 3], ['Djibouti', 3], ['Libreville', 3], ['Brazzaville', 3], ['Yaounde', 3, ['Yaoundé']], ['Bangui', 3], ['Ndjamena', 3, ['N\'Djamena']], ['Malabo', 3], ['Port Louis', 3], ['Moroni', 3], ['Victoria', 3], ['Praia', 3], ['Yamoussoukro', 3], ['Bloemfontein', 3], ['Porto-Novo', 4], ['Cotonou', 4], ['Sao Tome', 4, ['São Tomé']]] },
+    { s: 'Geography', q: 'Name a river in Ireland.', a: [
+      ['Shannon', 1], ['Liffey', 1], ['Lee', 1], ['Boyne', 1], ['Barrow', 2], ['Nore', 2], ['Suir', 2], ['Blackwater', 2], ['Slaney', 2], ['Corrib', 2], ['Bann', 2], ['Foyle', 2], ['Lagan', 2], ['Erne', 2], ['Moy', 2], ['Dodder', 2], ['Tolka', 2], ['Bandon', 2], ['Laune', 2], ['Feale', 3], ['Maigue', 3], ['Brosna', 3], ['Inny', 3], ['Suck', 3], ['Fergus', 3], ['Mulkear', 3], ['Camac', 3], ['Avoca', 3], ['Avonmore', 3], ['Finn', 3], ['Mourne', 3], ['Roe', 3], ['Deel', 3], ['Flesk', 3], ['Dargle', 3], ['Vartry', 3], ['Owenmore', 3], ['Clare', 3], ['Fane', 3], ['Glyde', 3], ['Dee', 3], ['Nanny', 3], ['Ballisodare', 3], ['Garavogue', 3], ['Bush', 3], ['Maine', 3], ['Funshion', 4], ['Galey', 4], ['Awbeg', 4], ['Allow', 4], ['Araglin', 4], ['Clodiagh', 4], ['Colligan', 4], ['Duag', 4], ['Owenboy', 4], ['Ilen', 4]] },
+    { s: 'Geography', q: 'Name a mountain in Ireland.', a: [
+      ['Carrauntoohil', 1, ['Carrantuohill', 'Carrauntuohill']], ['Croagh Patrick', 1], ['Errigal', 1], ['Slieve Donard', 1], ['Lugnaquilla', 2], ['Mweelrea', 2], ['Nephin', 2], ['Brandon', 2, ['Mount Brandon']], ['Galtymore', 2], ['Benbulbin', 2, ['Ben Bulben']], ['Slieve League', 2], ['Mangerton', 2], ['Knocknarea', 2], ['Slievenamon', 2], ['Cuilcagh', 2], ['Djouce', 2], ['Sugarloaf', 2], ['Muckish', 2], ['Slemish', 2], ['Divis', 2], ['Cave Hill', 2], ['Knockmealdown', 3], ['Slieve Gullion', 3], ['Truskmore', 3], ['Mount Leinster', 3], ['Beenkeragh', 3], ['Caher', 3], ['Purple Mountain', 3], ['Binevenagh', 3], ['Keeper Hill', 3], ['Croghan Kinsella', 3], ['Musheramore', 3], ['Brandon Peak', 3], ['Slieve Bloom', 3], ['Slieve Binnian', 4], ['Slieve Commedagh', 4], ['Maumturk', 4], ['Tonelagee', 4], ['Mullaghcleevaun', 4], ['Lugduff', 4], ['Bencorr', 4], ['Arderin', 4]] },
+    { s: 'Geography', q: 'Name an island off the coast of Ireland.', a: [
+      ['Aran Islands', 1, ['Aran']], ['Inishmore', 1, ['Inis Mor']], ['Achill', 1], ['Valentia', 1], ['Skellig Michael', 1, ['Skellig']], ['Great Blasket', 1, ['Blasket']], ['Tory', 1], ['Rathlin', 1], ['Inishmaan', 2, ['Inis Meain']], ['Inisheer', 2, ['Inis Oirr']], ['Clare Island', 2], ['Inishbofin', 2], ['Cape Clear', 2], ['Sherkin', 2], ['Spike Island', 2], ['Bere Island', 2], ['Dursey', 2], ['Lambay', 2], ['Ireland\'s Eye', 2], ['Dalkey Island', 2], ['Garinish', 2], ['Fastnet', 2], ['Saltee Islands', 2, ['Saltees']], ['Arranmore', 2], ['Inishturk', 3], ['Inishtrahull', 3], ['Copeland Islands', 3], ['Tuskar Rock', 3], ['Scattery Island', 3], ['Mutton Island', 3], ['Coney Island', 3], ['Horse Island', 3], ['Illauntannig', 3], ['Skerries', 3], ['Inishkea', 3], ['Inishvickillane', 3], ['Little Skellig', 3], ['Inishglora', 3], ['Inishmurray', 3], ['Tearaght', 3], ['Inishnabro', 3], ['Beginish', 3], ['Inishtooskert', 3]] },
+    { s: 'Geography', q: 'Name a major river of the world.', a: [
+      ['Nile', 1], ['Amazon', 1], ['Thames', 1], ['Mississippi', 1], ['Yangtze', 2], ['Danube', 2], ['Rhine', 2], ['Seine', 2], ['Ganges', 2], ['Congo', 2], ['Volga', 2], ['Mekong', 2], ['Tigris', 2], ['Euphrates', 2], ['Murray', 2], ['Zambezi', 2], ['Niger', 2], ['Indus', 2], ['Yellow River', 2, ['Huang He']], ['Colorado', 2], ['Hudson', 2], ['Missouri', 2], ['Jordan', 2], ['Shannon', 2], ['Loire', 2], ['Rhone', 2, ['Rhône']], ['Tiber', 2], ['Ohio', 2], ['Orinoco', 3], ['Parana', 3, ['Paraná']], ['Elbe', 3], ['Po', 3], ['Ebro', 3], ['Tagus', 3], ['Douro', 3], ['Oder', 3], ['Vistula', 3], ['Dnieper', 3], ['Don', 3], ['Ob', 3], ['Lena', 3], ['Yenisei', 3], ['Amur', 3], ['Irrawaddy', 3], ['Brahmaputra', 3], ['Limpopo', 3], ['Orange', 3], ['St Lawrence', 3, ['Saint Lawrence']], ['Yukon', 3], ['Mackenzie', 3], ['Rio Grande', 3], ['Murrumbidgee', 3], ['Darling', 3], ['Sao Francisco', 3], ['Magdalena', 3], ['Mersey', 3], ['Severn', 3], ['Clyde', 3], ['Zhujiang', 4, ['Pearl River']], ['Salween', 4], ['Oxus', 4, ['Amu Darya']], ['Syr Darya', 4], ['Kolyma', 4], ['Jhelum', 4], ['Sutlej', 4], ['Yarra', 4], ['Waikato', 4], ['Fraser', 4], ['Columbia', 4], ['Snake', 4], ['Arkansas', 4], ['Platte', 4]] },
+    { s: 'Geography', q: 'Name a famous mountain.', a: [
+      ['Mount Everest', 1, ['Everest']], ['Kilimanjaro', 1], ['Mont Blanc', 1], ['Ben Nevis', 1], ['Snowdon', 1], ['Matterhorn', 1], ['Mount Fuji', 1, ['Fuji']], ['K2', 2], ['Denali', 2, ['Mount McKinley']], ['Aconcagua', 2], ['Elbrus', 2], ['Vesuvius', 2], ['Etna', 2, ['Mount Etna']], ['Olympus', 2, ['Mount Olympus']], ['Table Mountain', 2], ['Mount Kenya', 2], ['Carrauntoohil', 2], ['Croagh Patrick', 2], ['Annapurna', 2], ['Eiger', 2], ['Mount St Helens', 2], ['Mount Rushmore', 2], ['Mount Sinai', 2], ['Mount Ararat', 2, ['Ararat']], ['Uluru', 2, ['Ayers Rock']], ['Kangchenjunga', 3], ['Lhotse', 3], ['Makalu', 3], ['Cho Oyu', 3], ['Nanga Parbat', 3], ['Kosciuszko', 3, ['Mount Kosciuszko']], ['Mount Cook', 3, ['Aoraki']], ['Rainier', 3, ['Mount Rainier']], ['Mount Whitney', 3], ['Jungfrau', 3], ['Monte Rosa', 3], ['Zugspitze', 3], ['Scafell Pike', 3], ['Triglav', 3], ['Mauna Kea', 3], ['Mauna Loa', 3], ['Stromboli', 3], ['Krakatoa', 3], ['Popocatepetl', 3], ['Cotopaxi', 3], ['Kinabalu', 3], ['Mount Kinabalu', 3], ['Mount Logan', 3], ['Mount Elbert', 3], ['Mount Vinson', 3], ['Puncak Jaya', 3], ['Mount Erebus', 3], ['Mount Hood', 3], ['Mount Kailash', 3], ['Gran Paradiso', 4], ['Pico de Teide', 4, ['Teide']], ['Grossglockner', 4], ['Mount Toubkal', 4, ['Toubkal']], ['Mount Meru', 4]] },
+    { s: 'Geography', q: 'Name an island in the Mediterranean Sea.', a: [
+      ['Sicily', 1], ['Sardinia', 1], ['Corsica', 1], ['Crete', 1], ['Cyprus', 1], ['Malta', 1], ['Majorca', 1, ['Mallorca']], ['Ibiza', 2], ['Menorca', 2, ['Minorca']], ['Rhodes', 2], ['Corfu', 2], ['Santorini', 2], ['Mykonos', 2], ['Capri', 2], ['Elba', 2], ['Gozo', 2], ['Lesbos', 2], ['Kos', 2], ['Formentera', 2], ['Naxos', 3], ['Zakynthos', 3, ['Zante']], ['Cephalonia', 3, ['Kefalonia']], ['Ischia', 3], ['Lampedusa', 3], ['Euboea', 3], ['Paros', 3], ['Ios', 3], ['Skiathos', 3], ['Thassos', 3], ['Samos', 3], ['Chios', 3], ['Pantelleria', 3], ['Lipari', 3], ['Stromboli', 3], ['Djerba', 3], ['Comino', 3], ['Santa Maria', 3], ['Hvar', 3], ['Brac', 3], ['Krk', 3], ['Cres', 3], ['Korcula', 3, ['Korčula']], ['Vis', 3], ['Mljet', 3], ['Lastovo', 3], ['Ustica', 3], ['Giglio', 4], ['Ponza', 4], ['Capraia', 4], ['Gorgona', 4], ['Montecristo', 4], ['Pianosa', 4], ['Linosa', 4], ['Tabarka', 4], ['Lampedusa Island', 4]] },
+    { s: 'Geography', q: 'Name a volcano.', a: [
+      ['Vesuvius', 1], ['Etna', 1, ['Mount Etna']], ['Mount St Helens', 1, ['St Helens']], ['Krakatoa', 1], ['Mount Fuji', 1, ['Fuji']], ['Stromboli', 2], ['Kilauea', 2], ['Mauna Loa', 2], ['Pinatubo', 2, ['Mount Pinatubo']], ['Eyjafjallajokull', 2, ['Eyjafjallajökull']], ['Heklae', 2, ['Pelée']], ['Santorini', 2], ['Tambora', 2], ['Popocatepetl', 2], ['Mount Rainier', 2, ['Rainier']], ['Mount Hood', 2], ['Kilimanjaro', 2], ['Cotopaxi', 3], ['Nyiragongo', 3], ['Teide', 3, ['Pico de Teide']], ['Mount Erebus', 3, ['Erebus']], ['Mount Mayon', 3, ['Mayon']], ['Merapi', 3], ['Taal', 3], ['Katla', 3], ['Surtsey', 3], ['Mauna Kea', 3], ['Mount Shasta', 3, ['Shasta']], ['Paricutin', 3], ['Mount Agung', 3, ['Agung']], ['Mount Unzen', 3, ['Unzen']], ['Mount Bromo', 3, ['Bromo']], ['Sakurajima', 3], ['Mount Ruapehu', 3, ['Ruapehu']], ['Mount Cameroon', 3], ['Mount Nyamuragira', 3, ['Nyamuragira']], ['Mount Lassen', 3], ['Mount Baker', 3], ['Soufriere', 3, ['Soufrière']], ['Mount Aso', 3, ['Aso']], ['Mount Ontake', 3], ['Mount Ararat', 3], ['Ararat', 3], ['Kelud', 3], ['Colima', 3], ['Villarrica', 3], ['Eldfell', 3], ['Grimsvotn', 3], ['Laki', 3], ['Mount Vulcano', 3, ['Vulcano']], ['Mount Katmai', 3], ['Mount Spurr', 3], ['Mount Pele', 3]] },
+    { s: 'Geography', q: 'Name a type of natural hazard.', a: [
+      ['Earthquake', 1], ['Flood', 1, ['Flooding']], ['Volcanic Eruption', 1, ['Volcano']], ['Tsunami', 1], ['Hurricane', 1], ['Tornado', 1], ['Drought', 1], ['Landslide', 2, ['Mudslide']], ['Avalanche', 2], ['Wildfire', 2, ['Forest Fire']], ['Cyclone', 2], ['Typhoon', 2], ['Storm', 2], ['Blizzard', 2], ['Heatwave', 2], ['Famine', 2], ['Sinkhole', 3], ['Hailstorm', 3, ['Hail']], ['Lightning', 3], ['Tidal Surge', 3, ['Storm Surge']], ['Coastal Erosion', 3], ['Cold Snap', 3], ['Dust Storm', 3], ['Sandstorm', 3], ['Fog', 3], ['Ice Storm', 3], ['Rock Fall', 3], ['Pyroclastic Flow', 4], ['Lahar', 4], ['Liquefaction', 4], ['Subsidence', 4], ['Water Spout', 4, ['Waterspout']], ['Meteor Strike', 4, ['Asteroid Impact']], ['Lava Flow', 4]] },
+    { s: 'Geography', q: 'Name a waterfall.', a: [
+      ['Niagara Falls', 1, ['Niagara']], ['Victoria Falls', 1], ['Angel Falls', 1], ['Powerscourt Waterfall', 1, ['Powerscourt']], ['Iguazu Falls', 2, ['Iguazu', 'Iguacu']], ['Torc Waterfall', 2, ['Torc']], ['Gullfoss', 2], ['Horseshoe Falls', 2], ['Yosemite Falls', 2], ['Kaieteur Falls', 2, ['Kaieteur']], ['Glencar Waterfall', 2, ['Glencar']], ['Aasleagh Falls', 2, ['Aasleagh']], ['Dettifoss', 2], ['Skogafoss', 2, ['Skógafoss']], ['Seljalandsfoss', 3], ['Reichenbach Falls', 3], ['Rhine Falls', 3], ['Plitvice', 3], ['Krimml Falls', 3], ['Sutherland Falls', 3], ['Tugela Falls', 3], ['Bridal Veil Falls', 3], ['Multnomah Falls', 3], ['Havasu Falls', 3], ['Gavarnie', 3], ['Staubbach', 3], ['Trummelbach', 3], ['Murchison Falls', 3], ['Blue Nile Falls', 3], ['Jog Falls', 3], ['Dudhsagar', 3], ['Detian', 3], ['Huangguoshu', 3], ['Yellowstone Falls', 3], ['Shoshone Falls', 3], ['Kjosfossen', 3], ['Voringfossen', 3], ['Nohkalikai', 3], ['Bigar', 3], ['Mardalsfossen', 3], ['Wallaman Falls', 3], ['Cascata delle Marmore', 3], ['Assaranca Waterfall', 3, ['Assaranca']], ['Mahon Falls', 3], ['Glenariff Waterfall', 3, ['Glenariff']], ['Glenevin Waterfall', 3, ['Glenevin']]] },
+    { s: 'Geography', q: 'Name a lake or lough in Ireland.', a: [
+      ['Lough Neagh', 1], ['Lough Corrib', 1, ['Corrib']], ['Lough Derg', 1, ['Derg']], ['Lough Ree', 1, ['Ree']], ['Lough Erne', 1, ['Erne']], ['Lough Mask', 1, ['Mask']], ['Killarney Lakes', 1, ['Lough Leane', 'Leane']], ['Lough Conn', 2, ['Conn']], ['Lough Allen', 2, ['Allen']], ['Lough Gill', 2, ['Gill']], ['Lough Gartan', 2, ['Gartan']], ['Lough Currane', 2, ['Currane']], ['Lough Ennell', 2, ['Ennell']], ['Lough Owel', 2, ['Owel']], ['Lough Sheelin', 2, ['Sheelin']], ['Lough Muckno', 2, ['Muckno']], ['Lough Key', 2, ['Key']], ['Lough Arrow', 2, ['Arrow']], ['Lough Gur', 2, ['Gur']], ['Strangford Lough', 2, ['Strangford']], ['Carlingford Lough', 2, ['Carlingford']], ['Belfast Lough', 2], ['Lough Swilly', 2, ['Swilly']], ['Lough Foyle', 2, ['Foyle']], ['Lough Melvin', 3, ['Melvin']], ['Lough Cullin', 3, ['Cullin']], ['Lough Carra', 3, ['Carra']], ['Lough Derravaragh', 3, ['Derravaragh']], ['Lough Ramor', 3, ['Ramor']], ['Lough Inchiquin', 3, ['Inchiquin']], ['Lough Caragh', 3, ['Caragh']], ['Lough Lene', 3, ['Lene']], ['Lough Oughter', 3, ['Oughter']], ['Lough Eske', 3, ['Eske']], ['Lough Veagh', 3, ['Veagh']], ['Lough Dan', 3, ['Dan']], ['Lough Tay', 3, ['Tay']], ['Lough Bray', 3, ['Bray']], ['Poulaphouca Reservoir', 3, ['Blessington Lakes']], ['Upper Lake', 3, ['Glendalough']], ['Lough Ine', 3, ['Ine']], ['Lough Hyne', 3, ['Hyne']], ['Lough Beg', 3, ['Beg']], ['Lough Fea', 3], ['Lough Finn', 3], ['Lough Doon', 3], ['Lough Ouler', 3], ['Lough Belshade', 3], ['Muckross Lake', 3, ['Muckross']], ['Lough Funshinagh', 4], ['Lough Egish', 4], ['Lough Ross', 4], ['Lough Scur', 4], ['Lough Gowna', 4, ['Gowna']], ['Lough Kinale', 4], ['Lough Iron', 4], ['Lough Bane', 4]] },
+    { s: 'Geography', q: 'Name an airport in Ireland.', a: [
+      ['Dublin Airport', 1, ['Dublin']], ['Shannon Airport', 1, ['Shannon']], ['Cork Airport', 1, ['Cork']], ['Belfast International', 1, ['Aldergrove']], ['George Best Belfast City', 1, ['Belfast City', 'Belfast']], ['Ireland West Airport Knock', 2, ['Knock']], ['Kerry Airport', 2, ['Kerry', 'Farranfore']], ['Donegal Airport', 2, ['Donegal', 'Carrickfinn']], ['City of Derry Airport', 2, ['Derry']], ['Waterford Airport', 2, ['Waterford']], ['Sligo Airport', 2, ['Sligo']], ['Weston Airport', 3, ['Weston']], ['Inishmore Airport', 3, ['Inishmore']], ['Inisheer Airport', 3, ['Inisheer']], ['Inishmaan Airport', 3, ['Inishmaan']], ['Baldonnel Casement Aerodrome', 3, ['Casement']]] },
+    { s: 'Geography', q: 'Name a biome or type of natural vegetation region.', a: [
+      ['Desert', 1], ['Rainforest', 1, ['Tropical Rainforest']], ['Grassland', 1], ['Tundra', 1], ['Forest', 1], ['Savanna', 2, ['Savannah']], ['Taiga', 2, ['Boreal Forest']], ['Temperate Forest', 2, ['Deciduous Forest']], ['Steppe', 2], ['Prairie', 2], ['Mountain', 2, ['Alpine']], ['Mediterranean', 3, ['Chaparral']], ['Mangrove', 3], ['Pampas', 3], ['Veldt', 3, ['Veld']], ['Ice Cap', 3, ['Polar']], ['Coniferous Forest', 3], ['Wetland', 3, ['Marsh']], ['Scrubland', 3, ['Scrub']], ['Heathland', 4, ['Heath']], ['Bog', 4], ['Coral Reef', 4], ['Savanna Grassland', 4], ['Montane', 4], ['Cloud Forest', 4], ['Tropical Dry Forest', 4], ['Temperate Rainforest', 4], ['Moorland', 4, ['Moor']], ['Scrub Woodland', 4]] },
+    { s: 'Geography', q: 'Name a mineral or ore that is mined.', a: [
+      ['Coal', 1], ['Gold', 1], ['Iron', 1, ['Iron Ore']], ['Diamond', 1], ['Silver', 1], ['Copper', 1], ['Salt', 2], ['Zinc', 2], ['Lead', 2], ['Tin', 2], ['Bauxite', 2, ['Aluminium']], ['Limestone', 2], ['Uranium', 2], ['Sand', 2], ['Gravel', 2], ['Clay', 2], ['Gypsum', 2], ['Nickel', 3], ['Platinum', 3], ['Potash', 3], ['Lithium', 3], ['Cobalt', 3], ['Manganese', 3], ['Graphite', 3], ['Tungsten', 3], ['Chromite', 3, ['Chromium']], ['Titanium', 3], ['Phosphate', 3], ['Slate', 3], ['Granite', 3], ['Marble', 3], ['Peat', 3], ['Sulphur', 3, ['Sulfur']], ['Barytes', 3], ['Dolomite', 3], ['Asbestos', 3], ['Quartz', 3], ['Rare Earth Elements', 4, ['Rare Earths']], ['Cinnabar', 4], ['Galena', 4], ['Sphalerite', 4], ['Hematite', 4], ['Magnetite', 4], ['Malachite', 4], ['Pitchblende', 4], ['Mica', 4], ['Feldspar', 4], ['Fluorite', 4], ['Talc', 4], ['Kaolin', 4], ['Tantalum', 4], ['Coltan', 4], ['Vanadium', 4], ['Molybdenum', 4], ['Antimony', 4], ['Mercury', 4]] },
+    { s: 'Geography', q: 'Name a bay on the coast of Ireland.', a: [
+      ['Dublin Bay', 1], ['Galway Bay', 1], ['Bantry Bay', 1], ['Dingle Bay', 1], ['Donegal Bay', 1], ['Clew Bay', 2], ['Tralee Bay', 2], ['Kenmare Bay', 2], ['Sligo Bay', 2], ['Killala Bay', 2], ['Dundalk Bay', 2], ['Wexford Bay', 2], ['Roaringwater Bay', 2], ['Courtmacsherry Bay', 2], ['Dungarvan Bay', 2], ['Smerwick Harbour', 2, ['Smerwick Bay']], ['Brandon Bay', 2], ['Blacksod Bay', 2], ['Broadhaven Bay', 2], ['Ventry Bay', 2], ['Castlemaine Harbour', 2], ['Ballinskelligs Bay', 2], ['Tramore Bay', 2], ['Youghal Bay', 2], ['Cork Harbour', 2], ['Waterford Harbour', 2], ['Rosslare Bay', 2], ['Killiney Bay', 2], ['Dundrum Bay', 2], ['Carlingford Lough', 2], ['Belfast Lough', 2], ['Strangford Lough', 2], ['Lough Swilly', 2], ['Lough Foyle', 2], ['Clifden Bay', 3], ['Kilkieran Bay', 3], ['Bertraghboy Bay', 3], ['Ballyheigue Bay', 3], ['Ballycotton Bay', 3], ['Glandore Bay', 3], ['Dunmanus Bay', 3], ['Berehaven', 3], ['Valentia Harbour', 3], ['Trawbreaga Bay', 3], ['Sheephaven Bay', 3], ['Mulroy Bay', 3], ['Gweebarra Bay', 3], ['Ballycastle Bay', 3], ['Murlough Bay', 3], ['Red Bay', 3], ['Bannow Bay', 3], ['Ballyteige Bay', 3], ['Helvick Bay', 3], ['Ardmore Bay', 3], ['Whiting Bay', 3], ['Kinsale Harbour', 3], ['Oysterhaven', 3], ['Castletownshend', 3], ['Glengarriff Bay', 3]] },
+    { s: 'Geography', q: 'Name an official language of the European Union.', a: [
+      ['English', 1], ['French', 1], ['German', 1], ['Spanish', 1], ['Italian', 1], ['Irish', 1, ['Gaeilge']], ['Portuguese', 2], ['Dutch', 2], ['Polish', 2], ['Greek', 2], ['Swedish', 2], ['Danish', 2], ['Finnish', 2], ['Czech', 3], ['Hungarian', 3], ['Romanian', 3], ['Bulgarian', 3], ['Croatian', 3], ['Slovak', 3], ['Slovenian', 3, ['Slovene']], ['Lithuanian', 3], ['Latvian', 3], ['Estonian', 3], ['Maltese', 3]] },
+    { s: 'Geography', q: 'Name a part or feature of a volcano.', a: [
+      ['Crater', 1], ['Lava', 1], ['Vent', 1], ['Magma Chamber', 1, ['Magma']], ['Cone', 1], ['Ash', 1, ['Ash Cloud']], ['Caldera', 2], ['Fissure', 2], ['Main Vent', 2], ['Secondary Vent', 2], ['Secondary Cone', 2], ['Conduit', 2, ['Pipe']], ['Side Vent', 2], ['Pyroclastic Flow', 3], ['Lava Flow', 3], ['Sill', 3], ['Dyke', 3, ['Dike']], ['Gases', 3, ['Gas']], ['Magma Pipe', 3], ['Layers of Ash', 3], ['Vent Pipe', 3], ['Bomb', 4, ['Volcanic Bomb']], ['Lapilli', 4], ['Parasitic Cone', 4], ['Lahar', 4], ['Crater Lake', 4], ['Lava Dome', 4]] },
+    { s: 'Geography', q: 'Name a type of settlement.', a: [
+      ['Village', 1], ['Town', 1], ['City', 1], ['Hamlet', 1], ['Capital City', 2, ['Capital']], ['Megacity', 2], ['Metropolis', 2], ['Conurbation', 2], ['Suburb', 2], ['Farm', 2, ['Farmstead']], ['Market Town', 3], ['Port Town', 3], ['Nucleated Settlement', 3], ['Linear Settlement', 3], ['Dispersed Settlement', 3], ['Ghost Town', 3], ['New Town', 3], ['Satellite Town', 3], ['Dormitory Town', 3, ['Commuter Town']], ['Garrison Town', 3], ['Mining Town', 3], ['Resort Town', 3], ['Satellite City', 3], ['Isolated Dwelling', 4], ['Rural Settlement', 4], ['Urban Settlement', 4], ['Primate City', 4], ['World City', 4, ['Global City']], ['Slum', 4], ['Shanty Town', 4, ['Favela']], ['Gated Community', 4], ['Cluster Settlement', 4], ['Clustered Settlement', 4], ['Ring Settlement', 4], ['Cross Roads Settlement', 4]] },
+    { s: 'Geography', q: 'Name a city in the United Kingdom.', a: [
+      ['London', 1], ['Manchester', 1], ['Birmingham', 1], ['Liverpool', 1], ['Edinburgh', 1], ['Glasgow', 1], ['Cardiff', 1], ['Belfast', 1], ['Leeds', 2], ['Sheffield', 2], ['Bristol', 2], ['Newcastle', 2], ['Nottingham', 2], ['Oxford', 2], ['Cambridge', 2], ['York', 2], ['Bath', 2], ['Aberdeen', 2], ['Dundee', 2], ['Swansea', 2], ['Derry', 2, ['Londonderry']], ['Southampton', 2], ['Portsmouth', 2], ['Leicester', 2], ['Coventry', 2], ['Brighton', 2], ['Canterbury', 2], ['Norwich', 2], ['Plymouth', 2], ['Exeter', 2], ['Inverness', 2], ['Stirling', 3], ['Perth', 3], ['Newport', 3], ['Armagh', 3], ['Lisburn', 3], ['Newry', 3], ['Bangor', 3], ['Chester', 3], ['Durham', 3], ['Lancaster', 3], ['Lincoln', 3], ['Carlisle', 3], ['Wakefield', 3], ['Bradford', 3], ['Hull', 3, ['Kingston upon Hull']], ['Sunderland', 3], ['Wolverhampton', 3], ['Stoke-on-Trent', 3], ['Salford', 3], ['Derby', 3], ['Peterborough', 3], ['Gloucester', 3], ['Worcester', 3], ['Winchester', 3], ['Salisbury', 3], ['Wells', 3], ['Truro', 3], ['Chichester', 3], ['Hereford', 3], ['Lichfield', 3], ['Ripon', 3], ['Ely', 3], ['St Albans', 3], ['Chelmsford', 3], ['Colchester', 3], ['Preston', 3], ['Doncaster', 3], ['Milton Keynes', 3], ['Southend-on-Sea', 3], ['Westminster', 3], ['Wrexham', 3], ['St Davids', 3], ['St Asaph', 3]] },
+    { s: 'Geography', q: 'Name an element of the weather.', a: [
+      ['Rain', 1, ['Rainfall']], ['Temperature', 1], ['Wind', 1], ['Sunshine', 1, ['Sun']], ['Snow', 1], ['Cloud', 1], ['Humidity', 2], ['Pressure', 2, ['Air Pressure']], ['Fog', 2], ['Hail', 2], ['Frost', 2], ['Wind Speed', 2], ['Wind Direction', 2], ['Storm', 2], ['Visibility', 3], ['Mist', 3], ['Precipitation', 3], ['Sleet', 3], ['Dew', 3], ['Thunder', 3], ['Lightning', 3], ['Cloud Cover', 3], ['Drizzle', 3], ['Ice', 3], ['Dew Point', 4], ['Sun Hours', 4], ['Relative Humidity', 4], ['Atmospheric Pressure', 4], ['Barometric Pressure', 4], ['Wind Chill', 4]] },
+    { s: 'Geography', q: 'Name a famous lake in the world.', a: [
+      ['Lake Superior', 1], ['Lake Victoria', 1], ['Lake Geneva', 1], ['Loch Ness', 1], ['Lough Neagh', 1], ['Lake Michigan', 1], ['Dead Sea', 1], ['Lake Huron', 2], ['Lake Erie', 2], ['Lake Ontario', 2], ['Lake Windermere', 2], ['Lake Como', 2], ['Lake Garda', 2], ['Lake Baikal', 2], ['Lake Titicaca', 2], ['Lake Tanganyika', 2], ['Caspian Sea', 2], ['Lake Malawi', 2], ['Lake Constance', 2], ['Lake Balaton', 2], ['Lake Maggiore', 2], ['Great Salt Lake', 2], ['Lake Chad', 2], ['Lake Tahoe', 2], ['Lake Louise', 2], ['Lake Lucerne', 2], ['Lake Zurich', 2], ['Lake Ladoga', 3], ['Lake Onega', 3], ['Lake Ohrid', 3], ['Lake Lugano', 3], ['Lake Eyre', 3], ['Lake Taupo', 3], ['Lake Maracaibo', 3], ['Lake Turkana', 3], ['Lake Nasser', 3], ['Lake Albert', 3], ['Lake Kivu', 3], ['Lake Volta', 3], ['Lake Kariba', 3], ['Lake Nicaragua', 3], ['Lake Champlain', 3], ['Lake Placid', 3], ['Lake Okeechobee', 3], ['Lake Powell', 3], ['Lake Mead', 3], ['Lake Vanern', 3], ['Lake Vattern', 3], ['Lake Saimaa', 3], ['Lake Peipus', 3], ['Lake Lomond', 3], ['Loch Lomond', 3], ['Lake Annecy', 3], ['Lake Bled', 3], ['Lake Aral', 3], ['Aral Sea', 3], ['Lake Toba', 3], ['Lake Biwa', 3]] },
+    { s: 'Geography', q: 'Name a peninsula in the world.', a: [
+      ['Iberian Peninsula', 1, ['Iberia']], ['Italian Peninsula', 1, ['Italy']], ['Florida', 1], ['Scandinavian Peninsula', 1, ['Scandinavia']], ['Arabian Peninsula', 1, ['Arabia']], ['Balkan Peninsula', 2, ['Balkans']], ['Korean Peninsula', 2, ['Korea']], ['Indian Subcontinent', 2, ['India']], ['Kamchatka', 2], ['Yucatan', 2, ['Yucatan Peninsula']], ['Jutland', 2], ['Baja California', 2], ['Malay Peninsula', 2, ['Malaysia']], ['Crimea', 2], ['Sinai', 2, ['Sinai Peninsula']], ['Cornwall', 2], ['Brittany', 2], ['Dingle Peninsula', 2, ['Dingle']], ['Iveragh Peninsula', 2, ['Iveragh', 'Ring of Kerry']], ['Beara Peninsula', 2, ['Beara']], ['Inishowen', 2], ['Labrador', 3], ['Alaska Peninsula', 3], ['Cape York Peninsula', 3, ['Cape York']], ['Anatolia', 3, ['Asia Minor']], ['Normandy', 3, ['Cotentin']], ['Gower Peninsula', 3, ['Gower']], ['Wirral', 3], ['Antarctic Peninsula', 3], ['Kola Peninsula', 3, ['Kola']], ['Taymyr Peninsula', 3, ['Taymyr']], ['Peloponnese', 3], ['Indochina', 3, ['Indochinese Peninsula']], ['Howth', 3], ['Mizen Head Peninsula', 3, ['Mizen']], ['Hook Peninsula', 3, ['Hook']], ['Sheep\'s Head Peninsula', 3], ['Cooley Peninsula', 3, ['Cooley']], ['Ards Peninsula', 3, ['Ards']], ['Loop Head', 3, ['Loop Head Peninsula']], ['Dursey', 3], ['Kowloon Peninsula', 3, ['Kowloon']], ['Shandong Peninsula', 3, ['Shandong']], ['Liaodong Peninsula', 3], ['Gaspe Peninsula', 3, ['Gaspé']], ['Olympic Peninsula', 3], ['Delmarva Peninsula', 3, ['Delmarva']], ['Kenai Peninsula', 3, ['Kenai']], ['Cape Cod', 3], ['Upper Peninsula', 3, ['Michigan Upper Peninsula']], ['Kintyre', 3, ['Mull of Kintyre']], ['Gallipoli', 3], ['Halkidiki', 3, ['Chalkidiki']], ['Istria', 3], ['Pelješac', 3, ['Peljesac']], ['Sorrento Peninsula', 3], ['Salento', 3], ['Gargano', 3], ['Cape Peninsula', 3, ['Cape of Good Hope']], ['Horn of Africa', 3], ['Arabian', 3], ['Eyre Peninsula', 3], ['Yorke Peninsula', 3], ['Mornington Peninsula', 3], ['Coromandel Peninsula', 3, ['Coromandel']], ['Banks Peninsula', 3]] },
+    { s: 'Geography', q: 'Name a country that begins with the letter S.', a: [
+      ['Spain', 1], ['Sweden', 1], ['Switzerland', 1], ['Scotland', 1], ['South Africa', 1], ['Saudi Arabia', 1], ['Singapore', 2], ['Senegal', 2], ['Serbia', 2], ['Slovakia', 2], ['Slovenia', 2], ['Somalia', 2], ['South Korea', 2, ['Korea']], ['Sri Lanka', 2], ['Sudan', 2], ['Syria', 2], ['Samoa', 2], ['Seychelles', 2], ['South Sudan', 3], ['Sierra Leone', 3], ['San Marino', 3], ['Solomon Islands', 3], ['Suriname', 3], ['Saint Lucia', 3, ['St Lucia']], ['Sao Tome and Principe', 3, ['Sao Tome']], ['Saint Kitts and Nevis', 3, ['St Kitts and Nevis']], ['Saint Vincent and the Grenadines', 3, ['St Vincent and the Grenadines']]] },
+    { s: 'Geography', q: 'Name a country that begins with the letter C.', a: [
+      ['China', 1], ['Canada', 1], ['Cuba', 1], ['Chile', 1], ['Colombia', 1], ['Croatia', 1], ['Cyprus', 1], ['Czech Republic', 2, ['Czechia']], ['Costa Rica', 2], ['Cameroon', 2], ['Cambodia', 2], ['Chad', 2], ['Congo', 2], ['Central African Republic', 3], ['Cape Verde', 3, ['Cabo Verde']], ['Comoros', 3], ['Cote d\'Ivoire', 3, ['Ivory Coast']]] },
+    { s: 'Geography', q: 'Name a country that begins with the letter B.', a: [
+      ['Brazil', 1], ['Belgium', 1], ['Bulgaria', 1], ['Bangladesh', 1], ['Bolivia', 1], ['Belarus', 1], ['Bahamas', 2], ['Bahrain', 2], ['Barbados', 2], ['Belize', 2], ['Benin', 2], ['Bhutan', 2], ['Botswana', 2], ['Brunei', 2], ['Burkina Faso', 2], ['Burundi', 2], ['Bosnia and Herzegovina', 3, ['Bosnia']]] },
+    { s: 'Geography', q: 'Name a country that begins with the letter A.', a: [
+      ['Australia', 1], ['Austria', 1], ['Argentina', 1], ['Afghanistan', 1], ['Algeria', 1], ['Albania', 1], ['Angola', 2], ['Armenia', 2], ['Azerbaijan', 2], ['Andorra', 2], ['Antigua and Barbuda', 3]] },
+    { s: 'Geography', q: 'Name a country in the Middle East.', a: [
+      ['Israel', 1], ['Iran', 1], ['Iraq', 1], ['Saudi Arabia', 1], ['Egypt', 1], ['Turkey', 1, ['Türkiye']], ['United Arab Emirates', 2, ['UAE', 'Dubai']], ['Qatar', 2], ['Kuwait', 2], ['Syria', 2], ['Jordan', 2], ['Lebanon', 2], ['Yemen', 2], ['Oman', 2], ['Palestine', 2], ['Bahrain', 3], ['Cyprus', 3]] },
+    { s: 'Geography', q: 'Name a country where English is an official language.', a: [
+      ['United Kingdom', 1, ['UK', 'Britain', 'England']], ['Ireland', 1], ['United States of America', 1, ['USA', 'United States', 'America']], ['Canada', 1], ['Australia', 1], ['New Zealand', 1], ['India', 2], ['South Africa', 2], ['Nigeria', 2], ['Jamaica', 2], ['Kenya', 2], ['Ghana', 2], ['Pakistan', 2], ['Singapore', 2], ['Philippines', 2], ['Malta', 2], ['Uganda', 2], ['Zimbabwe', 2], ['Zambia', 3], ['Malawi', 3], ['Botswana', 3], ['Namibia', 3], ['Tanzania', 3], ['Rwanda', 3], ['Liberia', 3], ['Sierra Leone', 3], ['Gambia', 3], ['Cameroon', 3], ['Fiji', 3], ['Papua New Guinea', 3], ['Bahamas', 3], ['Barbados', 3], ['Belize', 3], ['Guyana', 3], ['Trinidad and Tobago', 3], ['Lesotho', 3], ['Eswatini', 3, ['Swaziland']], ['South Sudan', 3], ['Samoa', 3], ['Seychelles', 3], ['Mauritius', 3], ['Antigua and Barbuda', 4], ['Dominica', 4], ['Grenada', 4], ['Saint Lucia', 4, ['St Lucia']], ['Saint Kitts and Nevis', 4, ['St Kitts and Nevis']], ['Saint Vincent and the Grenadines', 4, ['St Vincent and the Grenadines']], ['Solomon Islands', 4], ['Vanuatu', 4], ['Kiribati', 4], ['Tuvalu', 4], ['Nauru', 4], ['Palau', 4], ['Marshall Islands', 4], ['Micronesia', 4], ['Tonga', 4]] },
+    { s: 'Geography', q: 'Name a country that the equator passes through.', a: [
+      ['Brazil', 1], ['Kenya', 1], ['Ecuador', 1], ['Indonesia', 1], ['Colombia', 2], ['Uganda', 2], ['Somalia', 2], ['Gabon', 2], ['Democratic Republic of the Congo', 2, ['DRC', 'DR Congo']], ['Republic of the Congo', 3, ['Congo']], ['Sao Tome and Principe', 3], ['Maldives', 3], ['Kiribati', 3]] },
+    { s: 'Geography', q: 'Name an Irish county with a coastline.', a: [
+      ['Cork', 1], ['Kerry', 1], ['Dublin', 1], ['Galway', 1], ['Donegal', 1], ['Mayo', 1], ['Clare', 1], ['Wexford', 1], ['Waterford', 1], ['Antrim', 1], ['Down', 1], ['Sligo', 2], ['Wicklow', 2], ['Louth', 2], ['Limerick', 2], ['Derry', 2, ['Londonderry']], ['Meath', 3], ['Leitrim', 3]] },
+    { s: 'Geography', q: 'Name a country with only red, white and blue on its flag.', a: [
+      ['United Kingdom', 1, ['UK', 'Britain']], ['United States of America', 1, ['USA', 'United States', 'America']], ['France', 1], ['Netherlands', 1, ['Holland']], ['Russia', 1], ['Australia', 1], ['New Zealand', 1], ['Norway', 2], ['Iceland', 2], ['Czech Republic', 2, ['Czechia']], ['Slovakia', 2], ['Cuba', 2], ['Thailand', 2], ['Chile', 2], ['Panama', 2], ['Luxembourg', 2], ['North Korea', 2], ['Costa Rica', 3], ['Laos', 3], ['Liberia', 3], ['Taiwan', 3], ['Samoa', 3], ['Nepal', 3], ['Croatia', 3], ['Slovenia', 3], ['Serbia', 3], ['Paraguay', 3], ['Dominican Republic', 3], ['Fiji', 3], ['Cambodia', 3]] },
+    { s: 'Geography', q: 'Name one of the 30 largest cities in the United States.', a: [
+      ['New York', 1], ['Los Angeles', 1], ['Chicago', 1], ['Houston', 1], ['Philadelphia', 2], ['Phoenix', 2], ['San Antonio', 2], ['San Diego', 2], ['Dallas', 2], ['San Francisco', 2], ['Seattle', 2], ['Boston', 2], ['Las Vegas', 2], ['Washington DC', 2, ['Washington']], ['Jacksonville', 3], ['Fort Worth', 3], ['San Jose', 3], ['Austin', 3], ['Charlotte', 3], ['Columbus', 3], ['Indianapolis', 3], ['Denver', 3], ['Oklahoma City', 3], ['Nashville', 3], ['El Paso', 3], ['Portland', 3], ['Detroit', 3], ['Louisville', 3], ['Memphis', 3], ['Baltimore', 3]] },
+    { s: 'History', q: 'Name an ancient civilisation.', a: [
+      ['Egyptians', 1, ['Ancient Egypt', 'Egyptian', 'Egypt']], ['Romans', 1, ['Roman', 'Rome', 'Ancient Rome', 'Roman Empire']], ['Greeks', 1, ['Greek', 'Greece', 'Ancient Greece']], ['Aztecs', 2, ['Aztec']], ['Maya', 2, ['Mayans', 'Mayan']], ['Incas', 2, ['Inca']], ['Persians', 3, ['Persia', 'Persian Empire']], ['Sumerians', 3, ['Sumer']], ['Babylonians', 3, ['Babylon']], ['Assyrians', 3, ['Assyria']], ['Phoenicians', 3], ['Mesopotamians', 3, ['Mesopotamia']], ['Minoans', 4, ['Minoan']], ['Carthaginians', 4, ['Carthage']], ['Hittites', 4], ['Etruscans', 4], ['Indus Valley', 4, ['Harappan', 'Indus Valley Civilisation']], ['Olmecs', 4]] },
+    { s: 'History', q: 'Name a city-state of ancient Greece.', a: [
+      ['Athens', 1], ['Sparta', 1], ['Corinth', 2], ['Thebes', 2], ['Argos', 3], ['Syracuse', 3], ['Mycenae', 3], ['Megara', 4], ['Miletus', 4], ['Ephesus', 4], ['Eretria', 4], ['Aegina', 4], ['Rhodes', 4], ['Samos', 4], ['Byzantium', 4]] },
+    { s: 'History', q: 'Name a town or city in Ireland founded or developed by the Vikings.', a: [
+      ['Dublin', 1], ['Waterford', 1], ['Limerick', 2], ['Wexford', 2], ['Cork', 2], ['Wicklow', 3], ['Arklow', 4], ['Youghal', 4], ['Strangford', 4], ['Annagassan', 4, ['Linn Duachaill']]] },
+    { s: 'History', q: 'Name a country that fought in the Korean War.', a: [
+      ['North Korea', 1, ['DPRK']], ['South Korea', 1, ['Republic of Korea', 'ROK']], ['United States', 1, ['USA', 'US', 'America']], ['China', 1], ['United Kingdom', 2, ['UK', 'Britain', 'Great Britain']], ['Canada', 2], ['Australia', 2], ['Turkey', 3], ['France', 3], ['Soviet Union', 3, ['USSR', 'Russia']], ['Philippines', 3], ['Thailand', 3], ['Greece', 3], ['New Zealand', 3], ['Ethiopia', 4], ['Belgium', 4], ['Netherlands', 4], ['Colombia', 4], ['South Africa', 4], ['Luxembourg', 4]] },
+    { s: 'History', q: 'Name a country that fought in the Vietnam War.', a: [
+      ['North Vietnam', 1], ['South Vietnam', 1], ['United States', 1, ['USA', 'US', 'America']], ['Australia', 2], ['South Korea', 2], ['China', 3], ['Soviet Union', 3, ['USSR', 'Russia']], ['New Zealand', 3], ['Thailand', 3], ['Philippines', 3], ['Cambodia', 4], ['Laos', 4], ['North Korea', 4]] },
+    { s: 'History', q: 'Name a crisis, conflict or major event of the Cold War.', a: [
+      ['Cuban Missile Crisis', 1, ['Cuban Crisis']], ['Berlin Wall', 1, ['Building of the Berlin Wall']], ['Vietnam War', 1, ['Vietnam']], ['Korean War', 1, ['Korea']], ['Berlin Blockade', 2, ['Berlin Airlift', 'Berlin Crisis']], ['Bay of Pigs', 2, ['Bay of Pigs Invasion']], ['Space Race', 2], ['Arms Race', 2, ['Nuclear Arms Race']], ['Hungarian Uprising', 3, ['Hungarian Revolution', 'Hungary 1956']], ['Prague Spring', 3], ['Suez Crisis', 3, ['Suez']], ['Soviet invasion of Afghanistan', 3, ['Afghanistan', 'Soviet-Afghan War']], ['U-2 Incident', 4, ['U2 Incident', 'U-2 Crisis']], ['Greek Civil War', 4], ['Solidarity', 4, ['Polish Solidarity']], ['Cuban Revolution', 4]] },
+    { s: 'History', q: 'Name a part of a medieval castle.', a: [
+      ['Keep', 1, ['Donjon']], ['Moat', 1], ['Drawbridge', 1], ['Tower', 1], ['Dungeon', 1], ['Battlements', 2, ['Crenellations']], ['Portcullis', 2], ['Turret', 2], ['Gatehouse', 2], ['Arrow slit', 2, ['Arrow loop', 'Loophole']], ['Curtain wall', 3, ['Wall', 'Castle wall']], ['Bailey', 3, ['Courtyard', 'Ward']], ['Great hall', 3, ['Hall']], ['Murder hole', 3], ['Chapel', 3], ['Ramparts', 3, ['Rampart']], ['Barbican', 4], ['Oubliette', 4], ['Garderobe', 4], ['Machicolation', 4], ['Parapet', 4]] },
+    { s: 'History', q: 'Name a piece of armour worn by a medieval knight.', a: [
+      ['Helmet', 1, ['Helm']], ['Shield', 1], ['Chainmail', 1, ['Chain mail', 'Mail']], ['Breastplate', 1, ['Chest plate', 'Cuirass']], ['Gauntlets', 2], ['Plate armour', 2, ['Plate', 'Full plate']], ['Visor', 3], ['Greaves', 3, ['Shin guards']], ['Pauldron', 3, ['Shoulder guard']], ['Vambrace', 4], ['Gorget', 4], ['Cuisses', 4], ['Coif', 4], ['Sabatons', 4, ['Solleret']], ['Surcoat', 4], ['Tabard', 4]] },
+    { s: 'History', q: 'Name a weapon used in medieval warfare.', a: [
+      ['Sword', 1], ['Bow', 1, ['Bow and arrow', 'Arrows', 'Arrow']], ['Crossbow', 1], ['Spear', 1], ['Axe', 1, ['Battle axe', 'Battleaxe']], ['Longbow', 2, ['Long bow']], ['Dagger', 2], ['Mace', 2], ['Lance', 2], ['Catapult', 2], ['Trebuchet', 2], ['Battering ram', 2, ['Ram']], ['Halberd', 3], ['Pike', 3], ['Flail', 3, ['Morning star']], ['War hammer', 3, ['Warhammer']], ['Ballista', 3], ['Cannon', 3], ['Siege tower', 3], ['Sling', 4], ['Mangonel', 4], ['Javelin', 4], ['Greek fire', 4]] },
+    { s: 'History', q: 'Name a famous Roman building or structure.', a: [
+      ['Colosseum', 1, ['Coliseum']], ['Aqueduct', 1], ['Roman baths', 1, ['Baths', 'Thermae']], ['Roman road', 1, ['Road']], ['Forum', 2, ['Roman Forum']], ['Pantheon', 2], ['Hadrian\'s Wall', 2], ['Villa', 2], ['Temple', 2], ['Triumphal arch', 2, ['Arch', 'Arch of Constantine', 'Arch of Titus']], ['Theatre', 2, ['Theater']], ['Fort', 2, ['Castrum', 'Roman fort']], ['Amphitheatre', 3], ['Circus Maximus', 3, ['Circus']], ['Basilica', 3], ['Bridge', 3, ['Roman bridge']], ['Antonine Wall', 3], ['Sewer', 4, ['Cloaca Maxima']], ['Trajan\'s Column', 4], ['Insula', 4]] },
+    { s: 'History', q: 'Name a weapon or military vehicle used in World War I.', a: [
+      ['Machine gun', 1, ['Maxim gun']], ['Tank', 1], ['Rifle', 1], ['Poison gas', 1, ['Gas', 'Mustard gas', 'Chlorine gas']], ['Aeroplane', 1, ['Airplane', 'Plane', 'Aircraft', 'Biplane']], ['Submarine', 1, ['U-boat', 'U boat']], ['Grenade', 2, ['Hand grenade']], ['Artillery', 2, ['Cannon']], ['Bayonet', 2], ['Zeppelin', 2, ['Airship']], ['Battleship', 2, ['Dreadnought']], ['Pistol', 2, ['Revolver', 'Handgun']], ['Flamethrower', 3], ['Mortar', 3], ['Howitzer', 3], ['Barbed wire', 3], ['Landmine', 3, ['Mine']], ['Torpedo', 3], ['Destroyer', 4], ['Big Bertha', 4, ['Paris Gun']]] },
+    { s: 'History', q: 'Name a people who invaded or settled in Britain before 1100.', a: [
+      ['Romans', 1], ['Vikings', 1], ['Normans', 1], ['Anglo-Saxons', 1, ['Anglo Saxons']], ['Celts', 2, ['Britons']], ['Angles', 2], ['Saxons', 2], ['Danes', 2], ['Jutes', 3], ['Beaker people', 4, ['Beaker folk']]] },
+    { s: 'History', q: 'Name a god or goddess of ancient Egypt.', a: [
+      ['Ra', 1, ['Re', 'Amun-Ra', 'Amun Ra']], ['Anubis', 1], ['Osiris', 1], ['Isis', 1], ['Horus', 2], ['Seth', 2, ['Set']], ['Thoth', 2], ['Bastet', 2, ['Bast']], ['Hathor', 3], ['Ptah', 3], ['Amun', 3, ['Amon', 'Amen']], ['Sekhmet', 3], ['Sobek', 3], ['Aten', 3], ['Maat', 3], ['Nut', 4], ['Geb', 4], ['Nephthys', 4], ['Khnum', 4], ['Tefnut', 4], ['Khonsu', 4], ['Atum', 4], ['Taweret', 4]] },
+    { s: 'History', q: 'Name a god or goddess of ancient Greece.', a: [
+      ['Zeus', 1], ['Poseidon', 1], ['Athena', 1], ['Apollo', 1], ['Hades', 1], ['Hera', 2], ['Artemis', 2], ['Ares', 2], ['Aphrodite', 2], ['Hermes', 2], ['Hephaestus', 3], ['Demeter', 3], ['Dionysus', 3], ['Persephone', 3], ['Pan', 3], ['Nike', 3], ['Gaia', 3], ['Hestia', 4], ['Hecate', 4], ['Helios', 4], ['Uranus', 4], ['Cronus', 4, ['Kronos']], ['Nemesis', 4], ['Hypnos', 4], ['Selene', 4]] },
+    { s: 'History', q: 'Name a god or goddess of ancient Rome.', a: [
+      ['Jupiter', 1], ['Mars', 1], ['Venus', 1], ['Neptune', 1], ['Mercury', 1], ['Juno', 2], ['Minerva', 2], ['Diana', 2], ['Apollo', 2], ['Vulcan', 2], ['Bacchus', 2], ['Pluto', 2], ['Saturn', 2], ['Cupid', 2], ['Ceres', 3], ['Vesta', 3], ['Janus', 3], ['Luna', 3], ['Aurora', 4], ['Fortuna', 4], ['Bellona', 4], ['Faunus', 4], ['Flora', 4], ['Victoria', 4], ['Somnus', 4]] },
+    { s: 'History', q: 'Name a type of person in medieval society.', a: [
+      ['King', 1], ['Knight', 1], ['Peasant', 1], ['Lord', 1], ['Serf', 2], ['Baron', 2], ['Bishop', 2], ['Monk', 2], ['Priest', 2], ['Noble', 2, ['Nobleman']], ['Vassal', 3], ['Squire', 3], ['Page', 3], ['Nun', 3], ['Villein', 3], ['Earl', 3], ['Duke', 3], ['Blacksmith', 3], ['Miller', 3], ['Yeoman', 3], ['Abbot', 3], ['Archer', 3], ['Steward', 4], ['Bailiff', 4], ['Reeve', 4], ['Freeman', 4]] },
+    { s: 'History', q: 'Name a city-state of Renaissance Italy.', a: [
+      ['Florence', 1], ['Venice', 1], ['Milan', 1], ['Genoa', 2], ['Naples', 2], ['Rome', 2, ['Papal States', 'Papal State']], ['Pisa', 2], ['Siena', 3], ['Bologna', 3], ['Mantua', 3], ['Ferrara', 3], ['Urbino', 3], ['Padua', 3], ['Verona', 3], ['Parma', 3], ['Lucca', 4], ['Modena', 4], ['Turin', 4, ['Savoy', 'Piedmont']], ['Perugia', 4], ['Ravenna', 4], ['Amalfi', 4]] },
+    { s: 'History', q: 'Name a member of the Commonwealth of Nations.', a: [
+      ['United Kingdom', 1, ['UK', 'Britain', 'Great Britain']], ['Canada', 1], ['Australia', 1], ['India', 1], ['New Zealand', 2], ['South Africa', 2], ['Nigeria', 2], ['Jamaica', 2], ['Kenya', 2], ['Pakistan', 2], ['Ghana', 3], ['Malta', 3], ['Cyprus', 3], ['Singapore', 3], ['Malaysia', 3], ['Bangladesh', 3], ['Sri Lanka', 3], ['Uganda', 3], ['Tanzania', 3], ['Zambia', 3], ['Fiji', 3], ['Barbados', 3], ['Bahamas', 3, ['The Bahamas']], ['Trinidad and Tobago', 3, ['Trinidad']], ['Botswana', 4], ['Malawi', 4], ['Mozambique', 4], ['Rwanda', 4], ['Cameroon', 4], ['Gabon', 4], ['Togo', 4], ['Namibia', 4], ['Lesotho', 4], ['Eswatini', 4, ['Swaziland']], ['Sierra Leone', 4], ['Gambia', 4, ['The Gambia']], ['Seychelles', 4], ['Mauritius', 4], ['Maldives', 4], ['Brunei', 4], ['Samoa', 4], ['Tonga', 4], ['Tuvalu', 4], ['Nauru', 4], ['Kiribati', 4], ['Vanuatu', 4], ['Solomon Islands', 4], ['Papua New Guinea', 4, ['PNG']], ['Belize', 4], ['Guyana', 4], ['Grenada', 4], ['Dominica', 4], ['Antigua and Barbuda', 4, ['Antigua']], ['Saint Lucia', 4, ['St Lucia']], ['Saint Kitts and Nevis', 4, ['St Kitts and Nevis', 'St Kitts', 'Saint Kitts']], ['Saint Vincent and the Grenadines', 4, ['St Vincent', 'Saint Vincent', 'St Vincent and the Grenadines']]] },
+    { s: 'History', q: 'Name an epidemic or pandemic from history.', a: [
+      ['Black Death', 1, ['Plague', 'The Plague', 'Bubonic plague', 'Black Plague']], ['Spanish flu', 1, ['Spanish influenza', '1918 flu', '1918 influenza']], ['COVID-19', 1, ['Covid', 'Coronavirus', 'Covid 19']], ['Smallpox', 2], ['Cholera', 2], ['HIV/AIDS', 2, ['AIDS', 'HIV']], ['Tuberculosis', 2, ['TB', 'Consumption']], ['Typhus', 3], ['Swine flu', 3, ['H1N1']], ['SARS', 3], ['Ebola', 3], ['Polio', 3, ['Poliomyelitis']], ['Measles', 3], ['Great Plague', 3, ['Great Plague of London', 'Plague of London']], ['Malaria', 3], ['Yellow fever', 3], ['Asian flu', 4], ['Hong Kong flu', 4], ['Justinian Plague', 4, ['Plague of Justinian']], ['Antonine Plague', 4], ['Leprosy', 4], ['Zika', 4]] },
+    { s: 'History', q: 'Name a United States president who died in office.', a: [
+      ['Abraham Lincoln', 1, ['Lincoln']], ['John F. Kennedy', 1, ['JFK', 'Kennedy', 'John Kennedy']], ['Franklin D. Roosevelt', 1, ['FDR', 'Franklin Roosevelt', 'Roosevelt']], ['William McKinley', 2, ['McKinley']], ['James Garfield', 2, ['Garfield']], ['Warren Harding', 3, ['Harding', 'Warren G. Harding']], ['William Henry Harrison', 4, ['Harrison', 'William Harrison']], ['Zachary Taylor', 4, ['Taylor']]] },
+    { s: 'History', q: 'Name a country that fought in the Pacific War of World War II.', a: [
+      ['Japan', 1], ['United States', 1, ['USA', 'US', 'America']], ['China', 2], ['United Kingdom', 2, ['UK', 'Britain', 'Great Britain']], ['Australia', 2], ['New Zealand', 3], ['Netherlands', 3, ['Dutch', 'Dutch East Indies']], ['Philippines', 3], ['Canada', 3], ['India', 3], ['Thailand', 3], ['Soviet Union', 3, ['USSR', 'Russia']], ['Mongolia', 4], ['Burma', 4], ['Malaya', 4, ['Malaysia']], ['Mexico', 4]] },
+    { s: 'History', q: 'Name a country in Africa that was once a British colony.', a: [
+      ['Nigeria', 1], ['Kenya', 1], ['South Africa', 1], ['Egypt', 2], ['Ghana', 2, ['Gold Coast']], ['Uganda', 2], ['Zimbabwe', 2, ['Rhodesia', 'Southern Rhodesia']], ['Sudan', 3], ['Tanzania', 3, ['Tanganyika', 'Zanzibar']], ['Zambia', 3, ['Northern Rhodesia']], ['Malawi', 3, ['Nyasaland']], ['Botswana', 3], ['Sierra Leone', 3], ['Gambia', 3, ['The Gambia']], ['Lesotho', 4], ['Eswatini', 4, ['Swaziland']], ['Somalia', 4, ['British Somaliland']], ['Mauritius', 4], ['Seychelles', 4], ['Namibia', 4], ['Cameroon', 4]] },
+    { s: 'History', q: 'Name a country that was once a Spanish colony.', a: [
+      ['Mexico', 1], ['Cuba', 1], ['Philippines', 1], ['Peru', 2], ['Argentina', 2], ['Chile', 2], ['Colombia', 2], ['Venezuela', 2], ['Bolivia', 3], ['Ecuador', 3], ['Paraguay', 3], ['Uruguay', 3], ['Panama', 3], ['Costa Rica', 3], ['Guatemala', 3], ['Honduras', 3], ['Nicaragua', 3], ['El Salvador', 3], ['Dominican Republic', 3], ['Puerto Rico', 3], ['Guam', 4], ['Equatorial Guinea', 4]] },
+    { s: 'History', q: 'Name a country that large numbers of Irish people emigrated to in the 19th or 20th century.', a: [
+      ['United States', 1, ['USA', 'US', 'America', 'United States of America']], ['England', 1, ['Britain', 'UK', 'Great Britain', 'United Kingdom']], ['Australia', 1], ['Canada', 1], ['New Zealand', 2], ['Argentina', 3], ['South Africa', 3], ['Scotland', 3], ['Wales', 4], ['Newfoundland', 4], ['Brazil', 4], ['Chile', 4], ['Mexico', 4]] },
+    { s: 'History', q: 'Name a ruler or leader known as "the Great".', a: [
+      ['Alexander the Great', 1, ['Alexander']], ['Alfred the Great', 1, ['Alfred']], ['Peter the Great', 1, ['Peter']], ['Catherine the Great', 1, ['Catherine']], ['Frederick the Great', 2, ['Frederick']], ['Cyrus the Great', 3, ['Cyrus']], ['Constantine the Great', 3, ['Constantine']], ['Herod the Great', 3, ['Herod']], ['Pompey the Great', 3, ['Pompey']], ['Akbar the Great', 3, ['Akbar']], ['Canute the Great', 3, ['Canute', 'Cnut', 'Cnut the Great']], ['Ivan the Great', 4, ['Ivan']], ['Darius the Great', 4, ['Darius']], ['Casimir the Great', 4, ['Casimir']]] },
+    { s: 'History', q: 'Name a royal house or dynasty that ruled England or Britain.', a: [
+      ['Tudor', 1, ['House of Tudor', 'Tudors']], ['Stuart', 1, ['Stewart', 'House of Stuart', 'Stuarts']], ['Windsor', 1, ['House of Windsor']], ['Plantagenet', 2, ['House of Plantagenet', 'Plantagenets']], ['Hanover', 2, ['House of Hanover', 'Hannover']], ['Lancaster', 2, ['House of Lancaster', 'Lancastrians']], ['York', 2, ['House of York', 'Yorkists']], ['Norman', 2, ['House of Normandy', 'Normandy', 'Normans']], ['Wessex', 3, ['House of Wessex']], ['Saxe-Coburg and Gotha', 3, ['Saxe-Coburg', 'Saxe Coburg Gotha']], ['Angevin', 3, ['Anjou']], ['Blois', 4, ['House of Blois']], ['Godwin', 4], ['Orange', 4, ['Orange-Nassau']]] },
+    { s: 'History', q: 'Name a leader or figure of the US Civil Rights Movement.', a: [
+      ['Martin Luther King', 1, ['MLK', 'Martin Luther King Jr', 'King', 'Dr King']], ['Rosa Parks', 1, ['Parks']], ['Malcolm X', 1, ['Malcolm']], ['Jesse Jackson', 3], ['Medgar Evers', 3, ['Evers']], ['John Lewis', 3], ['Ruby Bridges', 3], ['Coretta Scott King', 3, ['Coretta King']], ['Angela Davis', 3], ['Ralph Abernathy', 4, ['Abernathy']], ['Stokely Carmichael', 4, ['Carmichael']], ['Thurgood Marshall', 4], ['Ella Baker', 4], ['Bayard Rustin', 4, ['Rustin']], ['Fannie Lou Hamer', 4, ['Hamer']], ['James Meredith', 4], ['Huey Newton', 4], ['Claudette Colvin', 4]] },
+    { s: 'History', q: 'Name a battle of World War I on the Western Front.', a: [
+      ['Somme', 1, ['Battle of the Somme']], ['Verdun', 1, ['Battle of Verdun']], ['Ypres', 1, ['Battle of Ypres']], ['Passchendaele', 2, ['Third Battle of Ypres']], ['Marne', 2, ['Battle of the Marne']], ['Mons', 2, ['Battle of Mons']], ['Arras', 3], ['Cambrai', 3], ['Loos', 3], ['Vimy Ridge', 3, ['Vimy']], ['Messines', 3], ['Amiens', 3], ['Aisne', 3], ['Neuve Chapelle', 4], ['Belleau Wood', 4], ['Meuse-Argonne', 4, ['Argonne']], ['Saint-Mihiel', 4, ['St Mihiel']], ['Hundred Days Offensive', 4, ['Hundred Days']]] },
+    { s: 'English', q: 'Name a Hogwarts professor in the Harry Potter books.', a: [
+      ['Snape', 1, ['Severus Snape', 'Professor Snape']], ['Dumbledore', 1, ['Albus Dumbledore']], ['McGonagall', 1, ['Minerva McGonagall']], ['Hagrid', 1, ['Rubeus Hagrid']], ['Lupin', 2, ['Remus Lupin']], ['Lockhart', 2, ['Gilderoy Lockhart']], ['Umbridge', 2, ['Dolores Umbridge']], ['Flitwick', 2, ['Filius Flitwick']], ['Sprout', 2, ['Pomona Sprout']], ['Slughorn', 2, ['Horace Slughorn']], ['Quirrell', 2, ['Quirinus Quirrell']], ['Trelawney', 2, ['Sybill Trelawney']], ['Moody', 2, ['Mad-Eye Moody', 'Alastor Moody']], ['Binns', 3, ['Professor Binns']], ['Madam Hooch', 3, ['Hooch']], ['Firenze', 3], ['Grubbly-Plank', 4, ['Professor Grubbly-Plank']], ['Sinistra', 4], ['Vector', 4, ['Professor Vector']], ['Burbage', 4, ['Charity Burbage']], ['Kettleburn', 4]] },
+    { s: 'English', q: 'Name a student at Hogwarts in the Harry Potter books.', a: [
+      ['Harry Potter', 1, ['Harry']], ['Ron Weasley', 1, ['Ron']], ['Hermione Granger', 1, ['Hermione']], ['Draco Malfoy', 1, ['Draco']], ['Neville Longbottom', 2, ['Neville']], ['Luna Lovegood', 2, ['Luna']], ['Ginny Weasley', 2, ['Ginny']], ['Fred Weasley', 2, ['Fred']], ['George Weasley', 2, ['George']], ['Cedric Diggory', 2, ['Cedric']], ['Cho Chang', 2, ['Cho']], ['Seamus Finnigan', 3, ['Seamus']], ['Dean Thomas', 3], ['Lavender Brown', 3, ['Lavender']], ['Parvati Patil', 3, ['Parvati']], ['Crabbe', 3, ['Vincent Crabbe']], ['Goyle', 3, ['Gregory Goyle']], ['Colin Creevey', 3], ['Percy Weasley', 3, ['Percy']], ['Oliver Wood', 3], ['Pansy Parkinson', 4, ['Pansy']], ['Blaise Zabini', 4], ['Padma Patil', 4], ['Hannah Abbott', 4], ['Susan Bones', 4], ['Ernie Macmillan', 4], ['Terry Boot', 4], ['Katie Bell', 4], ['Angelina Johnson', 4], ['Lee Jordan', 4]] },
+    { s: 'English', q: 'Name a magical creature in the Harry Potter books.', a: [
+      ['dragon', 1], ['house-elf', 1, ['house elf', 'elf']], ['phoenix', 1], ['centaur', 1], ['giant', 1], ['troll', 1], ['unicorn', 1], ['werewolf', 1], ['goblin', 1], ['dementor', 1], ['hippogriff', 2], ['basilisk', 2], ['thestral', 2], ['boggart', 2], ['merpeople', 2, ['merperson', 'mermaid']], ['ghost', 2], ['owl', 2], ['three-headed dog', 2, ['Fluffy']], ['acromantula', 3, ['giant spider']], ['niffler', 3], ['bowtruckle', 3], ['pixie', 3, ['Cornish pixie']], ['gnome', 3, ['garden gnome']], ['poltergeist', 3, ['Peeves']], ['blast-ended skrewt', 4, ['skrewt']], ['kneazle', 4], ['grindylow', 4], ['hinkypunk', 4], ['salamander', 4], ['occamy', 4], ['demiguise', 4], ['erumpent', 4]] },
+    { s: 'English', q: 'Name a book by Dr. Seuss.', a: [
+      ['The Cat in the Hat', 1, ['Cat in the Hat']], ['Green Eggs and Ham', 1], ['The Lorax', 1, ['Lorax']], ['How the Grinch Stole Christmas', 1, ['The Grinch', 'Grinch']], ['Horton Hears a Who', 1], ['One Fish Two Fish Red Fish Blue Fish', 2, ['One Fish Two Fish']], ['Oh, the Places You\'ll Go', 2, ['Oh the Places Youll Go']], ['Fox in Socks', 2], ['Hop on Pop', 2], ['Horton Hatches the Egg', 2], ['The Cat in the Hat Comes Back', 2], ['The Sneetches', 3], ['Yertle the Turtle', 3], ['And to Think That I Saw It on Mulberry Street', 3, ['Mulberry Street']], ['The Foot Book', 3], ['Mr. Brown Can Moo! Can You?', 3, ['Mr Brown Can Moo']], ['There\'s a Wocket in My Pocket', 3, ['Wocket in My Pocket']], ['Dr. Seuss\'s ABC', 3, ['Dr Seuss ABC']], ['The Butter Battle Book', 4], ['Bartholomew and the Oobleck', 4], ['If I Ran the Zoo', 4], ['The 500 Hats of Bartholomew Cubbins', 4, ['500 Hats of Bartholomew Cubbins']], ['Hunches in Bunches', 4], ['McElligot\'s Pool', 4]] },
+    { s: 'English', q: 'Name a children\'s book by Julia Donaldson.', a: [
+      ['The Gruffalo', 1, ['Gruffalo']], ['Room on the Broom', 1], ['The Gruffalo\'s Child', 1, ['Gruffalos Child']], ['Stick Man', 1], ['Zog', 2], ['The Snail and the Whale', 2], ['Superworm', 2], ['A Squash and a Squeeze', 2], ['The Highway Rat', 2], ['Monkey Puzzle', 2], ['Tiddler', 2], ['What the Ladybird Heard', 2], ['Tabby McTat', 3], ['The Smartest Giant in Town', 3], ['Charlie Cook\'s Favourite Book', 3, ['Charlie Cooks Favourite Book']], ['The Detective Dog', 3], ['Cave Baby', 3], ['The Scarecrows\' Wedding', 3, ['The Scarecrows Wedding']], ['Sharing a Shell', 3], ['The Singing Mermaid', 4], ['Tyrannosaurus Drip', 4], ['The Troll', 4], ['Spiderman', 4], ['The Paper Dolls', 4], ['The Rhyming Rabbit', 4], ['The Giants and the Joneses', 4]] },
+    { s: 'English', q: 'Name a children\'s book by David Walliams.', a: [
+      ['Gangsta Granny', 1], ['Billionaire Boy', 1], ['Mr Stink', 1], ['The Boy in the Dress', 1], ['Demon Dentist', 1], ['Awful Auntie', 1], ['Ratburger', 2], ['Grandpa\'s Great Escape', 2, ['Grandpas Great Escape']], ['The Midnight Gang', 2], ['Bad Dad', 2], ['The Ice Monster', 2], ['Fing', 2], ['Slime', 2], ['The World\'s Worst Children', 2, ['Worlds Worst Children']], ['The Beast of Buckingham Palace', 3], ['Code Name Bananas', 3], ['Megamonster', 3], ['Gangsta Granny Strikes Again', 3], ['Spaceboy', 3], ['Robodad', 3], ['Time Travelling Granny', 3], ['The Blunders', 3], ['The Bolds', 4], ['The Slightly Annoying Elephant', 4], ['The First Hippo on the Moon', 4], ['The Bear Who Went Boo', 4], ['The Platypus Police Squad', 4], ['Prince Albert\'s Great Adventure', 4]] },
+    { s: 'English', q: 'Name a character in The Hunger Games books.', a: [
+      ['Katniss Everdeen', 1, ['Katniss']], ['Peeta Mellark', 1, ['Peeta']], ['Gale Hawthorne', 1, ['Gale']], ['President Snow', 1, ['Snow', 'Coriolanus Snow']], ['Primrose Everdeen', 2, ['Prim', 'Primrose']], ['Haymitch Abernathy', 2, ['Haymitch']], ['Effie Trinket', 2, ['Effie']], ['Rue', 2], ['Cinna', 2], ['Finnick Odair', 2, ['Finnick']], ['Cato', 2], ['Clove', 2], ['Foxface', 3], ['Glimmer', 3], ['Marvel', 3], ['Thresh', 3], ['Johanna Mason', 3, ['Johanna']], ['President Coin', 3, ['Alma Coin', 'Coin']], ['Caesar Flickerman', 3, ['Caesar']], ['Beetee', 3], ['Mags', 3], ['Annie Cresta', 3], ['Plutarch Heavensbee', 4, ['Plutarch']], ['Seneca Crane', 4], ['Lucy Gray Baird', 4, ['Lucy Gray']], ['Wiress', 4], ['Cashmere', 4], ['Gloss', 4], ['Madge Undersee', 4, ['Madge']], ['Buttercup', 4], ['Claudius Templesmith', 4]] },
+    { s: 'English', q: 'Name a character in the Twilight books.', a: [
+      ['Bella Swan', 1, ['Bella']], ['Edward Cullen', 1, ['Edward']], ['Jacob Black', 1, ['Jacob']], ['Alice Cullen', 2, ['Alice']], ['Carlisle Cullen', 2, ['Carlisle']], ['Esme Cullen', 2, ['Esme']], ['Rosalie Hale', 2, ['Rosalie']], ['Emmett Cullen', 2, ['Emmett']], ['Jasper Hale', 2, ['Jasper']], ['Renesmee', 2], ['Charlie Swan', 2, ['Charlie']], ['Aro', 3], ['Victoria', 3], ['James', 3], ['Laurent', 3], ['Billy Black', 3, ['Billy']], ['Renee', 3], ['Jessica Stanley', 3, ['Jessica']], ['Mike Newton', 3, ['Mike']], ['Angela Weber', 3, ['Angela']], ['Sam Uley', 3, ['Sam']], ['Jane', 3], ['Seth Clearwater', 3, ['Seth']], ['Leah Clearwater', 3, ['Leah']], ['Caius', 4], ['Marcus', 4], ['Alec', 4], ['Embry Call', 4, ['Embry']], ['Quil Ateara', 4, ['Quil']], ['Eric Yorkie', 4], ['Tyler Crowley', 4], ['Demetri', 4], ['Felix', 4]] },
+    { s: 'English', q: 'Name a character in Alice\'s Adventures in Wonderland.', a: [
+      ['Alice', 1], ['White Rabbit', 1], ['Mad Hatter', 1, ['Hatter']], ['Cheshire Cat', 1], ['Queen of Hearts', 1], ['Caterpillar', 2], ['March Hare', 2], ['Dormouse', 2], ['Duchess', 2], ['King of Hearts', 2], ['Knave of Hearts', 2], ['Dodo', 2], ['Tweedledum', 3], ['Tweedledee', 3], ['Humpty Dumpty', 3], ['Jabberwocky', 3, ['Jabberwock']], ['Red Queen', 3], ['White Queen', 3], ['Mock Turtle', 3], ['Gryphon', 3], ['Dinah', 3], ['Bill the Lizard', 4], ['White Knight', 4], ['Walrus', 4], ['Carpenter', 4], ['Bandersnatch', 4], ['Mouse', 4]] },
+    { s: 'English', q: 'Name a character in Peter Pan.', a: [
+      ['Peter Pan', 1, ['Peter']], ['Wendy', 1, ['Wendy Darling']], ['Captain Hook', 1, ['Hook']], ['Tinker Bell', 1, ['Tinkerbell']], ['Smee', 2, ['Mr Smee']], ['John', 2, ['John Darling']], ['Michael', 2, ['Michael Darling']], ['Tiger Lily', 2], ['Nana', 2], ['the crocodile', 2, ['crocodile', 'Tick-Tock']], ['Mr Darling', 2, ['George Darling']], ['Mrs Darling', 2, ['Mary Darling']], ['Tootles', 3], ['Nibs', 3], ['Slightly', 3], ['Curly', 3], ['the Twins', 3, ['Twins']], ['Starkey', 3], ['Cecco', 3], ['Noodler', 3]] },
+    { s: 'English', q: 'Name a character in The Jungle Book.', a: [
+      ['Mowgli', 1], ['Baloo', 1], ['Bagheera', 1], ['Shere Khan', 1], ['Kaa', 1], ['King Louie', 1, ['Louie']], ['Akela', 2], ['Colonel Hathi', 2, ['Hathi']], ['Raksha', 2], ['Rikki-Tikki-Tavi', 2, ['Rikki Tikki Tavi']], ['Tabaqui', 3], ['Grey Brother', 3], ['Shanti', 3], ['Messua', 3], ['Chil', 3], ['Mang', 4], ['Nag', 4], ['Nagaina', 4], ['Toomai', 4], ['Kotick', 4]] },
+    { s: 'English', q: 'Name a character in Winnie-the-Pooh.', a: [
+      ['Winnie-the-Pooh', 1, ['Winnie the Pooh', 'Pooh', 'Pooh Bear']], ['Piglet', 1], ['Eeyore', 1], ['Tigger', 1], ['Christopher Robin', 1], ['Rabbit', 2], ['Owl', 2], ['Kanga', 2], ['Roo', 2], ['Gopher', 3], ['Heffalump', 3], ['Woozle', 3], ['Lumpy', 3], ['Darby', 4], ['Small', 4], ['Wol', 4], ['Alexander Beetle', 4], ['Tigger\'s Mother', 4]] },
+    { s: 'English', q: 'Name a character in The Wizard of Oz.', a: [
+      ['Dorothy', 1, ['Dorothy Gale']], ['Toto', 1], ['Scarecrow', 1], ['Tin Man', 1, ['Tin Woodman']], ['Cowardly Lion', 1, ['Lion']], ['Wizard of Oz', 1, ['Wizard', 'Oz']], ['Wicked Witch of the West', 1], ['Glinda', 2, ['Good Witch', 'Good Witch of the North']], ['Wicked Witch of the East', 2], ['Munchkins', 2, ['Munchkin']], ['Flying Monkeys', 2, ['Winged Monkeys']], ['Aunt Em', 2], ['Uncle Henry', 2], ['Professor Marvel', 3], ['Hunk', 3], ['Hickory', 3], ['Zeke', 3], ['Miss Gulch', 3], ['Ozma', 4], ['Tik-Tok', 4], ['Jack Pumpkinhead', 4], ['Billina', 4], ['Nome King', 4]] },
+    { s: 'English', q: 'Name a character in The Hobbit.', a: [
+      ['Bilbo Baggins', 1, ['Bilbo']], ['Gandalf', 1], ['Smaug', 1], ['Gollum', 1], ['Thorin Oakenshield', 1, ['Thorin']], ['Balin', 2], ['Dwalin', 2], ['Fili', 2], ['Kili', 2], ['Bombur', 2], ['Bofur', 2], ['Bifur', 2], ['Dori', 2], ['Nori', 2], ['Ori', 2], ['Oin', 2], ['Gloin', 2], ['Beorn', 2], ['Elrond', 2], ['Bard', 3, ['Bard the Bowman']], ['Thranduil', 3], ['Great Goblin', 3], ['Azog', 3], ['Radagast', 3], ['Tom', 3, ['Bert', 'Bill']], ['William', 4], ['Master of Lake-town', 4], ['Necromancer', 4], ['Bolg', 4], ['Roac', 4], ['Carc', 4]] },
+    { s: 'English', q: 'Name a character in Matilda by Roald Dahl.', a: [
+      ['Matilda', 1, ['Matilda Wormwood']], ['Miss Trunchbull', 1, ['Trunchbull', 'Agatha Trunchbull']], ['Miss Honey', 1, ['Jennifer Honey']], ['Bruce Bogtrotter', 1, ['Bruce']], ['Mr Wormwood', 2, ['Harry Wormwood']], ['Mrs Wormwood', 2, ['Zinnia Wormwood']], ['Michael Wormwood', 2, ['Michael']], ['Lavender', 2], ['Amanda Thripp', 2, ['Amanda']], ['Mrs Phelps', 2], ['Hortensia', 3], ['Nigel', 3], ['Eric Ironside', 3, ['Eric']], ['Rudolpho', 3], ['Sergei', 3], ['Miss Plimsoll', 3], ['Magnus', 4], ['Brian', 4], ['Wally', 4], ['Mr Phelps', 4], ['Mr Hiddle', 4], ['Mr Trunchbull', 4, ['Magnus Trunchbull']]] },
+    { s: 'English', q: 'Name a character in Oliver Twist by Charles Dickens.', a: [
+      ['Oliver Twist', 1, ['Oliver']], ['Fagin', 1], ['Artful Dodger', 1, ['Jack Dawkins', 'Dodger']], ['Bill Sikes', 1, ['Sikes']], ['Nancy', 1], ['Mr Bumble', 2, ['Bumble']], ['Mr Brownlow', 2, ['Brownlow']], ['Charley Bates', 2], ['Noah Claypole', 2], ['Bull\'s-eye', 2, ['Bullseye']], ['Rose Maylie', 3, ['Rose']], ['Monks', 3], ['Mrs Corney', 3], ['Mr Sowerberry', 3], ['Mrs Mann', 3], ['Mr Grimwig', 3], ['Mrs Bedwin', 3], ['Mr Fang', 3], ['Toby Crackit', 4], ['Harry Maylie', 4], ['Mrs Maylie', 4], ['Bet', 4], ['Charlotte', 4], ['Agnes Fleming', 4], ['Noah', 4]] },
+    { s: 'English', q: 'Name a character in Little Women.', a: [
+      ['Jo March', 1, ['Jo', 'Josephine']], ['Meg March', 1, ['Meg', 'Margaret']], ['Beth March', 1, ['Beth', 'Elizabeth']], ['Amy March', 1, ['Amy']], ['Laurie', 1, ['Theodore Laurence', 'Teddy']], ['Marmee', 2, ['Mrs March']], ['Aunt March', 2], ['Professor Bhaer', 2, ['Friedrich Bhaer', 'Bhaer']], ['John Brooke', 2, ['Mr Brooke', 'Brooke']], ['Mr Laurence', 2, ['Laurence']], ['Hannah', 3], ['Mr March', 3], ['Daisy', 4], ['Demi', 4], ['Fred Vaughn', 4], ['Mrs Kirke', 4], ['Dashwood', 4], ['Sallie Gardiner', 4]] },
+    { s: 'English', q: 'Name a character in the Sherlock Holmes stories.', a: [
+      ['Sherlock Holmes', 1, ['Sherlock', 'Holmes']], ['Dr Watson', 1, ['Watson', 'John Watson']], ['Moriarty', 1, ['Professor Moriarty']], ['Mrs Hudson', 2], ['Mycroft Holmes', 2, ['Mycroft']], ['Irene Adler', 2], ['Inspector Lestrade', 2, ['Lestrade']], ['Colonel Moran', 3, ['Sebastian Moran', 'Moran']], ['Mary Morstan', 3], ['Inspector Gregson', 3, ['Gregson']], ['Toby', 3], ['Wiggins', 3], ['Inspector Hopkins', 4], ['Jabez Wilson', 4], ['Sir Henry Baskerville', 4], ['Stapleton', 4], ['Jefferson Hope', 4], ['Dr Mortimer', 4]] },
+    { s: 'English', q: 'Name a character created by Beatrix Potter.', a: [
+      ['Peter Rabbit', 1, ['Peter']], ['Jemima Puddle-Duck', 1, ['Jemima Puddle Duck', 'Jemima']], ['Benjamin Bunny', 1, ['Benjamin']], ['Squirrel Nutkin', 1, ['Nutkin']], ['Mr McGregor', 1, ['McGregor']], ['Mrs Tiggy-Winkle', 2, ['Mrs Tiggy Winkle', 'Tiggy-Winkle']], ['Tom Kitten', 2], ['Jeremy Fisher', 2, ['Mr Jeremy Fisher']], ['Flopsy', 2], ['Mopsy', 2], ['Cotton-tail', 2, ['Cottontail']], ['Mr Tod', 3], ['Tommy Brock', 3], ['Samuel Whiskers', 3], ['Mrs Tittlemouse', 3], ['Pigling Bland', 3], ['Tabitha Twitchit', 3], ['Timmy Tiptoes', 3], ['Hunca Munca', 3], ['Tom Thumb', 3], ['Johnny Town-Mouse', 4], ['Ginger', 4], ['Pickles', 4], ['Ribby', 4], ['Mr Jackson', 4], ['Miss Moppet', 4]] },
+    { s: 'English', q: 'Name a book by John Green.', a: [
+      ['The Fault in Our Stars', 1], ['Looking for Alaska', 1], ['Paper Towns', 1], ['An Abundance of Katherines', 2], ['Turtles All the Way Down', 2], ['Will Grayson, Will Grayson', 2, ['Will Grayson Will Grayson']], ['Let It Snow', 3], ['The Anthropocene Reviewed', 3]] },
+    { s: 'English', q: 'Name a genre of fiction.', a: [
+      ['fantasy', 1], ['science fiction', 1, ['sci-fi', 'scifi']], ['horror', 1], ['romance', 1], ['mystery', 1], ['thriller', 1], ['crime', 1, ['detective']], ['adventure', 1], ['historical fiction', 1], ['comedy', 2], ['western', 2], ['dystopian', 2], ['fairy tale', 2], ['fable', 2], ['young adult', 2, ['YA']], ['gothic', 2], ['tragedy', 2], ['satire', 3], ['myth', 3], ['legend', 3], ['folk tale', 3, ['folktale']], ['realistic fiction', 3], ['magical realism', 3], ['noir', 3], ['dark fantasy', 3], ['bildungsroman', 4], ['epistolary', 4], ['picaresque', 4], ['steampunk', 4], ['cyberpunk', 4], ['utopian', 4], ['allegory', 4], ['tall tale', 4], ['farce', 4]] },
+    { s: 'English', q: 'Name a type of composition you can be asked to write in Leaving Cert English Paper 1.', a: [
+      ['short story', 1, ['story', 'narrative']], ['speech', 1, ['talk']], ['article', 1, ['newspaper article', 'magazine article']], ['letter', 1], ['essay', 1], ['diary entry', 1, ['diary']], ['personal essay', 2], ['discursive essay', 2, ['discursive']], ['persuasive essay', 2, ['persuasive']], ['descriptive essay', 2, ['descriptive']], ['review', 2], ['blog', 2, ['blog post']], ['report', 2], ['email', 2], ['interview', 3], ['feature article', 3, ['feature']], ['dialogue', 3], ['opinion piece', 3, ['op-ed']], ['formal letter', 3], ['informal letter', 3], ['news report', 3], ['pitch', 4], ['proposal', 4], ['monologue', 4], ['podcast script', 4, ['podcast']], ['brochure', 4], ['leaflet', 4], ['reflective essay', 4]] },
+    { s: 'English', q: 'Name a verb tense in English.', a: [
+      ['present', 1, ['present tense', 'simple present']], ['past', 1, ['past tense', 'simple past']], ['future', 1, ['future tense', 'simple future']], ['present continuous', 2, ['present progressive']], ['past continuous', 2, ['past progressive']], ['future continuous', 2, ['future progressive']], ['present perfect', 3], ['past perfect', 3, ['pluperfect']], ['future perfect', 3], ['present perfect continuous', 4, ['present perfect progressive']], ['past perfect continuous', 4, ['past perfect progressive']], ['future perfect continuous', 4, ['future perfect progressive']]] },
+    { s: 'English', q: 'Name a title character in a Shakespeare play.', a: [
+      ['Hamlet', 1], ['Macbeth', 1], ['Romeo', 1], ['Juliet', 1], ['Othello', 1], ['King Lear', 1, ['Lear']], ['Julius Caesar', 1, ['Caesar']], ['Cleopatra', 2], ['Antony', 2, ['Mark Antony']], ['Richard III', 2, ['Richard the Third']], ['Henry V', 2, ['Henry the Fifth']], ['Richard II', 2], ['Henry IV', 2], ['Henry VIII', 2], ['Henry VI', 3], ['King John', 3], ['Coriolanus', 3], ['Titus Andronicus', 3, ['Titus']], ['Timon of Athens', 3, ['Timon']], ['Pericles', 3], ['Cymbeline', 4], ['Troilus', 4], ['Cressida', 4]] },
+    { s: 'English', q: 'Name a Disney film based on a book, story or fairy tale.', a: [
+      ['Cinderella', 1], ['Snow White and the Seven Dwarfs', 1, ['Snow White']], ['Sleeping Beauty', 1], ['Beauty and the Beast', 1], ['The Little Mermaid', 1, ['Little Mermaid']], ['The Jungle Book', 1, ['Jungle Book']], ['Alice in Wonderland', 1], ['Peter Pan', 1], ['Aladdin', 1], ['Pinocchio', 1], ['101 Dalmatians', 2, ['One Hundred and One Dalmatians']], ['Frozen', 2], ['Tangled', 2], ['Mary Poppins', 2], ['Winnie the Pooh', 2], ['Bambi', 2], ['Tarzan', 2], ['The Hunchback of Notre Dame', 2, ['Hunchback of Notre Dame']], ['Mulan', 2], ['Dumbo', 2], ['Maleficent', 2], ['Cruella', 2], ['Hercules', 2], ['The Sword in the Stone', 3, ['Sword in the Stone']], ['The Princess and the Frog', 3], ['Bedknobs and Broomsticks', 3], ['Treasure Planet', 3], ['The Black Cauldron', 3], ['Treasure Island', 3], ['Robin Hood', 3], ['Pocahontas', 3], ['The Wind in the Willows', 4, ['Mr Toad', 'Ichabod and Mr Toad']], ['The Rescuers', 4], ['The Great Mouse Detective', 4], ['Oliver and Company', 4], ['Lady and the Tramp', 4], ['The Aristocats', 4], ['Christopher Robin', 4], ['A Wrinkle in Time', 4]] },
+    { s: 'English', q: 'Name a character in The Chronicles of Narnia.', a: [
+      ['Aslan', 1], ['Lucy Pevensie', 1, ['Lucy']], ['Edmund Pevensie', 1, ['Edmund']], ['Peter Pevensie', 1, ['Peter']], ['Susan Pevensie', 1, ['Susan']], ['White Witch', 1, ['Jadis', 'the Witch']], ['Mr Tumnus', 1, ['Tumnus']], ['Prince Caspian', 2, ['Caspian']], ['Reepicheep', 2], ['Eustace Scrubb', 2, ['Eustace']], ['Mr Beaver', 2], ['Mrs Beaver', 2], ['Digory Kirke', 2, ['Digory']], ['Polly Plummer', 2, ['Polly']], ['Jill Pole', 2, ['Jill']], ['Father Christmas', 2], ['Puddleglum', 3], ['Shasta', 3], ['Aravis', 3], ['Bree', 3], ['Hwin', 3], ['Trumpkin', 3], ['Maugrim', 3], ['Uncle Andrew', 3], ['Miraz', 3], ['Rilian', 3], ['Tirian', 4], ['Shift', 4], ['Puzzle', 4], ['Tash', 4], ['Emeth', 4], ['Fledge', 4], ['Nikabrik', 4], ['Trufflehunter', 4]] },
+    { s: 'English', q: 'Name a book in the Diary of a Wimpy Kid series.', a: [
+      ['Diary of a Wimpy Kid', 1], ['Rodrick Rules', 1], ['The Last Straw', 2], ['Dog Days', 2], ['The Ugly Truth', 2], ['Cabin Fever', 2], ['The Third Wheel', 2], ['Hard Luck', 2], ['The Long Haul', 2], ['Old School', 3], ['Double Down', 3], ['The Getaway', 3], ['The Meltdown', 3], ['Wrecking Ball', 3], ['The Deep End', 3], ['Big Shot', 4], ['Diper Overlode', 4], ['No Brainer', 4], ['Diary of an Awesome Friendly Kid', 4]] },
+    { s: 'English', q: 'Name a series of children\'s books by Enid Blyton.', a: [
+      ['Famous Five', 1, ['The Famous Five']], ['Secret Seven', 1, ['The Secret Seven']], ['Noddy', 1], ['Malory Towers', 1], ['The Magic Faraway Tree', 2, ['Faraway Tree', 'The Enchanted Wood']], ['St Clare\'s', 2, ['St Clares']], ['The Naughtiest Girl', 2, ['Naughtiest Girl']], ['Five Find-Outers', 3, ['The Five Find-Outers', 'Five Find Outers']], ['The Wishing-Chair', 3, ['Wishing Chair']], ['The Adventure series', 3, ['Adventure series']], ['Amelia Jane', 3], ['Mr Pink-Whistle', 3], ['The Barney Mysteries', 4, ['Barney Mysteries']], ['The Mr Meddle books', 4, ['Mr Meddle']], ['Brer Rabbit', 4], ['The Folk of the Faraway Tree', 4], ['The Island of Adventure', 4], ['The Twins at St Clare\'s', 4]] },
+    { s: 'English', q: 'Name a children\'s book by Michael Morpurgo.', a: [
+      ['War Horse', 1], ['Private Peaceful', 1], ['Kensuke\'s Kingdom', 1, ['Kensukes Kingdom']], ['Born to Run', 2], ['The Butterfly Lion', 2], ['Why the Whales Came', 2], ['Running Wild', 2], ['Shadow', 2], ['Friend or Foe', 3], ['Little Foxes', 3], ['The Wreck of the Zanzibar', 3], ['Farm Boy', 3], ['Listen to the Moon', 3], ['An Elephant in the Garden', 3], ['Alone on a Wide Wide Sea', 3], ['Toro! Toro!', 4, ['Toro Toro']], ['Cool!', 4], ['Dear Olly', 4], ['Out of the Ashes', 4], ['The Amazing Story of Adolphus Tips', 4], ['Billy the Kid', 4], ['The Mozart Question', 4]] },
+    { s: 'English', q: 'Name a children\'s book by Jacqueline Wilson.', a: [
+      ['The Story of Tracy Beaker', 1, ['Tracy Beaker']], ['Double Act', 1], ['The Illustrated Mum', 1], ['Hetty Feather', 1], ['Girls in Love', 2], ['Vicky Angel', 2], ['The Suitcase Kid', 2], ['Lola Rose', 2], ['Bad Girls', 2], ['Candyfloss', 2], ['Midnight', 3], ['Cookie', 3], ['Clean Break', 3], ['Sleepovers', 3], ['The Worry Website', 3], ['Dustbin Baby', 3], ['Katy', 3], ['Sapphire Battersea', 3], ['Little Darlings', 4], ['The Cat Mummy', 4], ['Secrets', 4], ['Buried Alive!', 4, ['Buried Alive']], ['Love Lessons', 4], ['Diamond', 4], ['Opal Plumstead', 4]] },
+    { s: 'English', q: 'Name a character in Charlie and the Chocolate Factory.', a: [
+      ['Charlie Bucket', 1, ['Charlie']], ['Willy Wonka', 1, ['Wonka']], ['Augustus Gloop', 1, ['Augustus']], ['Veruca Salt', 1, ['Veruca']], ['Violet Beauregarde', 1, ['Violet']], ['Mike Teavee', 1, ['Mike TV', 'Mike']], ['Grandpa Joe', 1], ['Oompa Loompas', 1, ['Oompa Loompa']], ['Mr Bucket', 2], ['Mrs Bucket', 2], ['Grandma Josephine', 2], ['Grandpa George', 2], ['Grandma Georgina', 2], ['Mr Salt', 2], ['Mrs Gloop', 2], ['Mr Beauregarde', 3], ['Mrs Teavee', 3], ['Slugworth', 3], ['Fickelgruber', 3], ['Prodnose', 4], ['Mr Gloop', 4], ['Mrs Beauregarde', 4], ['Mr Teavee', 4]] },
+    { s: 'English', q: 'Name a character in Pinocchio.', a: [
+      ['Pinocchio', 1], ['Geppetto', 1], ['Jiminy Cricket', 1, ['Jiminy']], ['Blue Fairy', 1], ['Monstro', 2], ['Stromboli', 2], ['Figaro', 2], ['Cleo', 2], ['Honest John', 2], ['Gideon', 3], ['Lampwick', 3], ['the Coachman', 3, ['Coachman']], ['Talking Cricket', 3], ['Fire-Eater', 3], ['the Fox and the Cat', 3, ['Fox', 'Cat']], ['Candlewick', 4], ['Mangiafuoco', 4], ['Mastro Cherry', 4], ['Medoro', 4]] },
+    { s: 'English', q: 'Name a character in Beauty and the Beast.', a: [
+      ['Belle', 1], ['Beast', 1, ['the Beast']], ['Gaston', 1], ['Lumiere', 1], ['Cogsworth', 1], ['Mrs Potts', 1], ['Chip', 1], ['LeFou', 2], ['Maurice', 2], ['Philippe', 2], ['Wardrobe', 2, ['Madame de la Grande Bouche']], ['Babette', 2], ['Featherduster', 2], ['Plumette', 3], ['Cadenza', 3], ['Fifi', 3], ['Sultan', 3], ['Footstool', 3], ['Monsieur D\'Arque', 3, ['D\'Arque', 'Darque']], ['Enchantress', 3], ['Forte', 4], ['Angelique', 4], ['Madame Bavarde', 4]] },
+    { s: 'English', q: 'Name a character in Cinderella.', a: [
+      ['Cinderella', 1], ['Fairy Godmother', 1], ['Prince Charming', 1, ['Prince']], ['Lady Tremaine', 1, ['Stepmother', 'Evil Stepmother', 'wicked stepmother']], ['Anastasia', 1], ['Drizella', 1], ['Gus', 2], ['Jaq', 2], ['Lucifer', 2], ['Bruno', 2], ['the King', 2, ['King']], ['Grand Duke', 2], ['Major', 2], ['Perla', 3], ['Suzy', 3], ['Mert', 3], ['Bert', 3], ['Octavia', 4], ['Prince Henry', 4], ['Ella', 4]] },
+    { s: 'English', q: 'Name a character in The Little Mermaid.', a: [
+      ['Ariel', 1], ['Ursula', 1], ['Sebastian', 1], ['Flounder', 1], ['Prince Eric', 1, ['Eric']], ['King Triton', 1, ['Triton']], ['Scuttle', 1], ['Flotsam', 2], ['Jetsam', 2], ['Max', 2], ['Grimsby', 2], ['Vanessa', 2], ['Carlotta', 3], ['Chef Louis', 3, ['Louis']], ['Aquata', 3], ['Andrina', 3], ['Arista', 3], ['Attina', 3], ['Adella', 3], ['Alana', 3], ['Melody', 4], ['Morgana', 4], ['Sea Witch', 4], ['Queen Athena', 4, ['Athena']]] },
+    { s: 'Maths', q: 'Name a number from one to twenty, in words.', a: [
+      ['one', 1, ['1']], ['two', 1, ['2']], ['three', 1, ['3']], ['five', 1, ['5']], ['ten', 1, ['10']], ['four', 2, ['4']], ['six', 2, ['6']], ['seven', 2, ['7']], ['eight', 2, ['8']], ['nine', 2, ['9']], ['twelve', 2, ['12']], ['twenty', 3, ['20']], ['eleven', 3, ['11']], ['fifteen', 3, ['15']], ['thirteen', 3, ['13']], ['fourteen', 3, ['14']], ['sixteen', 3, ['16']], ['seventeen', 4, ['17']], ['eighteen', 4, ['18']], ['nineteen', 4, ['19']]] },
+    { s: 'Maths', q: 'Name an even number from 2 to 40, in words.', a: [
+      ['two', 1, ['2']], ['four', 1, ['4']], ['six', 1, ['6']], ['eight', 1, ['8']], ['ten', 1, ['10']], ['twelve', 2, ['12']], ['fourteen', 2, ['14']], ['sixteen', 2, ['16']], ['eighteen', 2, ['18']], ['twenty', 2, ['20']], ['twenty-two', 2, ['22', 'twenty two']], ['twenty-four', 3, ['24', 'twenty four']], ['twenty-six', 3, ['26', 'twenty six']], ['twenty-eight', 3, ['28', 'twenty eight']], ['thirty', 3, ['30']], ['thirty-two', 3, ['32', 'thirty two']], ['thirty-four', 3, ['34', 'thirty four']], ['thirty-six', 4, ['36', 'thirty six']], ['thirty-eight', 4, ['38', 'thirty eight']], ['forty', 4, ['40']]] },
+    { s: 'Maths', q: 'Name an odd number from 1 to 39, in words.', a: [
+      ['one', 1, ['1']], ['three', 1, ['3']], ['five', 1, ['5']], ['seven', 1, ['7']], ['nine', 1, ['9']], ['eleven', 2, ['11']], ['thirteen', 2, ['13']], ['fifteen', 2, ['15']], ['seventeen', 2, ['17']], ['nineteen', 2, ['19']], ['twenty-one', 2, ['21', 'twenty one']], ['twenty-three', 3, ['23', 'twenty three']], ['twenty-five', 3, ['25', 'twenty five']], ['twenty-seven', 3, ['27', 'twenty seven']], ['twenty-nine', 3, ['29', 'twenty nine']], ['thirty-one', 3, ['31', 'thirty one']], ['thirty-three', 3, ['33', 'thirty three']], ['thirty-five', 4, ['35', 'thirty five']], ['thirty-seven', 4, ['37', 'thirty seven']], ['thirty-nine', 4, ['39', 'thirty nine']]] },
+    { s: 'Maths', q: 'Name a multiple of 3 up to 60, in words.', a: [
+      ['three', 1, ['3']], ['six', 1, ['6']], ['nine', 1, ['9']], ['twelve', 1, ['12']], ['fifteen', 1, ['15']], ['eighteen', 2, ['18']], ['twenty-one', 2, ['21', 'twenty one']], ['twenty-four', 2, ['24', 'twenty four']], ['twenty-seven', 2, ['27', 'twenty seven']], ['thirty', 2, ['30']], ['thirty-three', 2, ['33', 'thirty three']], ['thirty-six', 3, ['36', 'thirty six']], ['thirty-nine', 3, ['39', 'thirty nine']], ['forty-two', 3, ['42', 'forty two']], ['forty-five', 3, ['45', 'forty five']], ['forty-eight', 3, ['48', 'forty eight']], ['fifty-one', 3, ['51', 'fifty one']], ['fifty-four', 4, ['54', 'fifty four']], ['fifty-seven', 4, ['57', 'fifty seven']], ['sixty', 4, ['60']]] },
+    { s: 'Maths', q: 'Name a multiple of 4 up to 80, in words.', a: [
+      ['four', 1, ['4']], ['eight', 1, ['8']], ['twelve', 1, ['12']], ['sixteen', 1, ['16']], ['twenty', 1, ['20']], ['twenty-four', 2, ['24', 'twenty four']], ['twenty-eight', 2, ['28', 'twenty eight']], ['thirty-two', 2, ['32', 'thirty two']], ['thirty-six', 2, ['36', 'thirty six']], ['forty', 2, ['40']], ['forty-four', 2, ['44', 'forty four']], ['forty-eight', 3, ['48', 'forty eight']], ['fifty-two', 3, ['52', 'fifty two']], ['fifty-six', 3, ['56', 'fifty six']], ['sixty', 3, ['60']], ['sixty-four', 3, ['64', 'sixty four']], ['sixty-eight', 3, ['68', 'sixty eight']], ['seventy-two', 4, ['72', 'seventy two']], ['seventy-six', 4, ['76', 'seventy six']], ['eighty', 4, ['80']]] },
+    { s: 'Maths', q: 'Name a multiple of 5 up to 100, in words.', a: [
+      ['five', 1, ['5']], ['ten', 1, ['10']], ['fifteen', 1, ['15']], ['twenty', 1, ['20']], ['twenty-five', 1, ['25', 'twenty five']], ['thirty', 2, ['30']], ['thirty-five', 2, ['35', 'thirty five']], ['forty', 2, ['40']], ['forty-five', 2, ['45', 'forty five']], ['fifty', 2, ['50']], ['fifty-five', 2, ['55', 'fifty five']], ['sixty', 3, ['60']], ['sixty-five', 3, ['65', 'sixty five']], ['seventy', 3, ['70']], ['seventy-five', 3, ['75', 'seventy five']], ['eighty', 3, ['80']], ['eighty-five', 3, ['85', 'eighty five']], ['ninety', 4, ['90']], ['ninety-five', 4, ['95', 'ninety five']], ['one hundred', 4, ['100']]] },
+    { s: 'Maths', q: 'Name a multiple of 9 up to 108, in words.', a: [
+      ['nine', 1, ['9']], ['eighteen', 1, ['18']], ['twenty-seven', 1, ['27', 'twenty seven']], ['thirty-six', 1, ['36', 'thirty six']], ['forty-five', 2, ['45', 'forty five']], ['fifty-four', 2, ['54', 'fifty four']], ['sixty-three', 2, ['63', 'sixty three']], ['seventy-two', 3, ['72', 'seventy two']], ['eighty-one', 3, ['81', 'eighty one']], ['ninety', 3, ['90']], ['ninety-nine', 3, ['99', 'ninety nine']], ['one hundred and eight', 4, ['108', 'one hundred eight']]] },
+    { s: 'Maths', q: 'Name a multiple of 11 up to 132, in words.', a: [
+      ['eleven', 1, ['11']], ['twenty-two', 1, ['22', 'twenty two']], ['thirty-three', 1, ['33', 'thirty three']], ['forty-four', 1, ['44', 'forty four']], ['fifty-five', 2, ['55', 'fifty five']], ['sixty-six', 2, ['66', 'sixty six']], ['seventy-seven', 2, ['77', 'seventy seven']], ['eighty-eight', 3, ['88', 'eighty eight']], ['ninety-nine', 3, ['99', 'ninety nine']], ['one hundred and ten', 3, ['110', 'one hundred ten']], ['one hundred and twenty-one', 3, ['121', 'one hundred and twenty one', 'one hundred twenty-one', 'one hundred twenty one']], ['one hundred and thirty-two', 4, ['132', 'one hundred and thirty two', 'one hundred thirty-two', 'one hundred thirty two']]] },
+    { s: 'Maths', q: 'Name a multiple of 12 up to 144, in words.', a: [
+      ['twelve', 1, ['12']], ['twenty-four', 1, ['24', 'twenty four']], ['thirty-six', 1, ['36', 'thirty six']], ['forty-eight', 1, ['48', 'forty eight']], ['sixty', 2, ['60']], ['seventy-two', 2, ['72', 'seventy two']], ['eighty-four', 2, ['84', 'eighty four']], ['ninety-six', 3, ['96', 'ninety six']], ['one hundred and eight', 3, ['108', 'one hundred eight']], ['one hundred and twenty', 3, ['120', 'one hundred twenty']], ['one hundred and thirty-two', 3, ['132', 'one hundred and thirty two', 'one hundred thirty-two', 'one hundred thirty two']], ['one hundred and forty-four', 4, ['144', 'one hundred and forty four', 'one hundred forty-four', 'one hundred forty four']]] },
+    { s: 'Maths', q: 'Name a multiple of 15 up to 300, in words.', a: [
+      ['fifteen', 1, ['15']], ['thirty', 1, ['30']], ['forty-five', 1, ['45', 'forty five']], ['sixty', 1, ['60']], ['seventy-five', 1, ['75', 'seventy five']], ['ninety', 2, ['90']], ['one hundred and five', 2, ['105', 'one hundred five']], ['one hundred and twenty', 2, ['120', 'one hundred twenty']], ['one hundred and thirty-five', 2, ['135', 'one hundred and thirty five', 'one hundred thirty-five', 'one hundred thirty five']], ['one hundred and fifty', 2, ['150', 'one hundred fifty']], ['one hundred and sixty-five', 2, ['165', 'one hundred and sixty five', 'one hundred sixty-five', 'one hundred sixty five']], ['one hundred and eighty', 3, ['180', 'one hundred eighty']], ['one hundred and ninety-five', 3, ['195', 'one hundred and ninety five', 'one hundred ninety-five', 'one hundred ninety five']], ['two hundred and ten', 3, ['210', 'two hundred ten']], ['two hundred and twenty-five', 3, ['225', 'two hundred and twenty five', 'two hundred twenty-five', 'two hundred twenty five']], ['two hundred and forty', 3, ['240', 'two hundred forty']], ['two hundred and fifty-five', 3, ['255', 'two hundred and fifty five', 'two hundred fifty-five', 'two hundred fifty five']], ['two hundred and seventy', 4, ['270', 'two hundred seventy']], ['two hundred and eighty-five', 4, ['285', 'two hundred and eighty five', 'two hundred eighty-five', 'two hundred eighty five']], ['three hundred', 4, ['300']]] },
+    { s: 'Maths', q: 'Name a multiple of 25 up to 500, in words.', a: [
+      ['twenty-five', 1, ['25', 'twenty five']], ['fifty', 1, ['50']], ['seventy-five', 1, ['75', 'seventy five']], ['one hundred', 1, ['100']], ['one hundred and twenty-five', 1, ['125', 'one hundred and twenty five', 'one hundred twenty-five', 'one hundred twenty five']], ['one hundred and fifty', 2, ['150', 'one hundred fifty']], ['one hundred and seventy-five', 2, ['175', 'one hundred and seventy five', 'one hundred seventy-five', 'one hundred seventy five']], ['two hundred', 2, ['200']], ['two hundred and twenty-five', 2, ['225', 'two hundred and twenty five', 'two hundred twenty-five', 'two hundred twenty five']], ['two hundred and fifty', 2, ['250', 'two hundred fifty']], ['two hundred and seventy-five', 2, ['275', 'two hundred and seventy five', 'two hundred seventy-five', 'two hundred seventy five']], ['three hundred', 3, ['300']], ['three hundred and twenty-five', 3, ['325', 'three hundred and twenty five', 'three hundred twenty-five', 'three hundred twenty five']], ['three hundred and fifty', 3, ['350', 'three hundred fifty']], ['three hundred and seventy-five', 3, ['375', 'three hundred and seventy five', 'three hundred seventy-five', 'three hundred seventy five']], ['four hundred', 3, ['400']], ['four hundred and twenty-five', 3, ['425', 'four hundred and twenty five', 'four hundred twenty-five', 'four hundred twenty five']], ['four hundred and fifty', 4, ['450', 'four hundred fifty']], ['four hundred and seventy-five', 4, ['475', 'four hundred and seventy five', 'four hundred seventy-five', 'four hundred seventy five']], ['five hundred', 4, ['500']]] },
+    { s: 'Maths', q: 'Name a factor of 120, in words.', a: [
+      ['one', 1, ['1']], ['two', 1, ['2']], ['three', 1, ['3']], ['four', 1, ['4']], ['five', 2, ['5']], ['six', 2, ['6']], ['eight', 2, ['8']], ['ten', 2, ['10']], ['twelve', 2, ['12']], ['fifteen', 3, ['15']], ['twenty', 3, ['20']], ['twenty-four', 3, ['24', 'twenty four']], ['thirty', 3, ['30']], ['forty', 3, ['40']], ['sixty', 4, ['60']], ['one hundred and twenty', 4, ['120', 'one hundred twenty']]] },
+    { s: 'Maths', q: 'Name a number of sides that a polygon can have, from 3 to 20, in words.', a: [
+      ['three', 1, ['3']], ['four', 1, ['4']], ['five', 1, ['5']], ['six', 1, ['6']], ['seven', 1, ['7']], ['eight', 2, ['8']], ['nine', 2, ['9']], ['ten', 2, ['10']], ['eleven', 2, ['11']], ['twelve', 2, ['12']], ['thirteen', 3, ['13']], ['fourteen', 3, ['14']], ['fifteen', 3, ['15']], ['sixteen', 3, ['16']], ['seventeen', 3, ['17']], ['eighteen', 3, ['18']], ['nineteen', 4, ['19']], ['twenty', 4, ['20']]] },
+    { s: 'Maths', q: 'Name an angle size in degrees that is a multiple of 10 up to 180, in words.', a: [
+      ['ten', 1, ['10']], ['twenty', 1, ['20']], ['thirty', 1, ['30']], ['forty', 1, ['40']], ['fifty', 1, ['50']], ['sixty', 2, ['60']], ['seventy', 2, ['70']], ['eighty', 2, ['80']], ['ninety', 2, ['90']], ['one hundred', 2, ['100']], ['one hundred and ten', 3, ['110', 'one hundred ten']], ['one hundred and twenty', 3, ['120', 'one hundred twenty']], ['one hundred and thirty', 3, ['130', 'one hundred thirty']], ['one hundred and forty', 3, ['140', 'one hundred forty']], ['one hundred and fifty', 3, ['150', 'one hundred fifty']], ['one hundred and sixty', 3, ['160', 'one hundred sixty']], ['one hundred and seventy', 4, ['170', 'one hundred seventy']], ['one hundred and eighty', 4, ['180', 'one hundred eighty']]] },
+    { s: 'Maths', q: 'Name a place value in a number, such as units or tens.', a: [
+      ['units', 1, ['ones', 'unit']], ['tens', 1], ['hundreds', 1], ['thousands', 1], ['tenths', 2], ['hundredths', 2], ['millions', 2], ['ten thousands', 3], ['hundred thousands', 3], ['thousandths', 3], ['billions', 3], ['ten millions', 4], ['hundred millions', 4], ['ten thousandths', 4]] },
+    { s: 'Maths', q: 'Name a unit fraction in words, such as a half or a quarter.', a: [
+      ['half', 1, ['a half', 'one half']], ['quarter', 1, ['a quarter', 'one quarter', 'fourth']], ['third', 1, ['a third', 'one third']], ['fifth', 2], ['sixth', 2], ['eighth', 2], ['tenth', 2], ['seventh', 3], ['ninth', 3], ['twelfth', 3], ['hundredth', 3], ['sixteenth', 3], ['eleventh', 4], ['fifteenth', 4], ['twentieth', 4], ['thousandth', 4]] },
+    { s: 'Maths', q: 'Name a mathematical symbol, in words.', a: [
+      ['plus', 1, ['add', 'addition', 'plus sign']], ['minus', 1, ['subtract', 'subtraction', 'minus sign', 'take away']], ['times', 1, ['multiply', 'multiplication', 'multiplied by']], ['divide', 1, ['division', 'divided by', 'obelus']], ['equals', 1, ['equal', 'equals sign', 'equal sign']], ['percent', 2, ['percentage', 'per cent']], ['pi', 2], ['square root', 2, ['root', 'radical']], ['less than', 2], ['greater than', 2, ['more than']], ['brackets', 2, ['bracket', 'parentheses']], ['decimal point', 2, ['decimal', 'dot']], ['degrees', 2, ['degree', 'degree sign']], ['infinity', 3], ['not equal to', 3, ['not equal', 'does not equal']], ['plus or minus', 3, ['plus minus']], ['less than or equal to', 3], ['greater than or equal to', 3], ['factorial', 4, ['exclamation mark']], ['sigma', 4, ['summation', 'sum']], ['integral', 4, ['integral sign']], ['approximately equal to', 4, ['approximately equal', 'approximately']]] },
+    { s: 'Maths', q: 'Name a button on a basic calculator.', a: [
+      ['zero', 1, ['0', 'nought']], ['one', 1, ['1']], ['two', 1, ['2']], ['three', 1, ['3']], ['four', 1, ['4']], ['five', 1, ['5']], ['six', 1, ['6']], ['seven', 1, ['7']], ['eight', 1, ['8']], ['nine', 1, ['9']], ['plus', 1, ['add']], ['minus', 1, ['subtract']], ['times', 1, ['multiply']], ['divide', 1, ['division']], ['equals', 1, ['equal']], ['decimal point', 2, ['point', 'dot']], ['percent', 2, ['percentage']], ['square root', 2, ['root']], ['clear', 2, ['c', 'all clear', 'ac']], ['on', 2, ['power', 'on off']], ['delete', 3, ['del', 'backspace']], ['memory plus', 3, ['m plus']], ['memory minus', 3, ['m minus']], ['memory recall', 4, ['mr', 'memory']], ['plus or minus', 4, ['change sign', 'negative']]] },
+    { s: 'Maths', q: 'Name an imperial unit of measurement.', a: [
+      ['inch', 1], ['foot', 1, ['feet', 'ft']], ['yard', 1], ['mile', 1], ['ounce', 2, ['oz']], ['pound', 2, ['lb']], ['stone', 2], ['pint', 2], ['gallon', 2], ['acre', 3], ['ton', 3], ['quart', 3], ['fluid ounce', 3], ['hundredweight', 4, ['cwt']], ['furlong', 4], ['chain', 4], ['rod', 4, ['perch', 'pole']], ['league', 4], ['gill', 4]] },
+    { s: 'Maths', q: 'Name a possible total when two ordinary dice are rolled, in words.', a: [
+      ['seven', 1, ['7']], ['six', 1, ['6']], ['eight', 1, ['8']], ['five', 2, ['5']], ['nine', 2, ['9']], ['four', 2, ['4']], ['ten', 2, ['10']], ['three', 3, ['3']], ['eleven', 3, ['11']], ['two', 4, ['2']], ['twelve', 4, ['12']]] },
+    { s: 'Maths', q: 'Name a card value in a standard pack of playing cards.', a: [
+      ['ace', 1], ['king', 1], ['queen', 1], ['jack', 1, ['knave']], ['two', 2, ['deuce', '2']], ['three', 2, ['3']], ['four', 2, ['4']], ['five', 2, ['5']], ['six', 2, ['6']], ['seven', 2, ['7']], ['eight', 3, ['8']], ['nine', 3, ['9']], ['ten', 3, ['10']]] },
+    { s: 'Maths', q: 'Name a number on the face of an ordinary clock, in words.', a: [
+      ['twelve', 1, ['12']], ['six', 1, ['6']], ['three', 1, ['3']], ['nine', 1, ['9']], ['one', 2, ['1']], ['two', 2, ['2']], ['four', 2, ['4']], ['five', 2, ['5']], ['seven', 3, ['7']], ['eight', 3, ['8']], ['ten', 3, ['10']], ['eleven', 3, ['11']]] },
+    { s: 'Maths', q: 'Name a percentage from 5 to 100 that is a multiple of 5, in words.', a: [
+      ['fifty percent', 1, ['fifty', '50', '50%', 'fifty per cent']], ['ten percent', 1, ['ten', '10', 'ten per cent']], ['twenty five percent', 1, ['twenty five', '25', 'twenty-five percent', 'twenty-five per cent']], ['one hundred percent', 1, ['one hundred', '100', 'hundred percent', 'a hundred percent']], ['five percent', 2, ['five', '5', 'five per cent']], ['twenty percent', 2, ['twenty', '20', 'twenty per cent']], ['seventy five percent', 2, ['seventy five', '75', 'seventy-five percent', 'seventy-five per cent']], ['thirty percent', 3, ['thirty', '30']], ['forty percent', 3, ['forty', '40']], ['sixty percent', 3, ['sixty', '60']], ['eighty percent', 3, ['eighty', '80']], ['ninety percent', 3, ['ninety', '90']], ['fifteen percent', 4, ['fifteen', '15']], ['thirty five percent', 4, ['thirty five', '35', 'thirty-five percent']], ['forty five percent', 4, ['forty five', '45', 'forty-five percent']], ['fifty five percent', 4, ['fifty five', '55', 'fifty-five percent']], ['sixty five percent', 4, ['sixty five', '65', 'sixty-five percent']], ['eighty five percent', 4, ['eighty five', '85', 'eighty-five percent']], ['ninety five percent', 4, ['ninety five', '95', 'ninety-five percent']]] },
+    { s: 'Maths', q: 'Name something you can measure about a shape.', a: [
+      ['length', 1], ['width', 1, ['breadth']], ['height', 1], ['area', 1], ['perimeter', 1], ['angle', 2], ['volume', 2], ['diameter', 2], ['radius', 2], ['circumference', 2], ['depth', 2], ['diagonal', 3], ['thickness', 3], ['surface area', 3], ['slant height', 4], ['arc length', 4]] },
+    { s: 'Maths', q: 'Name a word for a multiple, such as double or triple.', a: [
+      ['double', 1, ['twice', 'twofold']], ['triple', 1, ['treble', 'threefold', 'thrice']], ['quadruple', 2, ['fourfold']], ['single', 2], ['quintuple', 3, ['fivefold']], ['sextuple', 3, ['sixfold']], ['septuple', 4], ['octuple', 4], ['nonuple', 4], ['decuple', 4, ['tenfold']]] },
+    { s: 'Maths', q: 'Name a word for how often something happens at regular intervals, such as daily.', a: [
+      ['daily', 1, ['every day']], ['weekly', 1, ['every week']], ['monthly', 1, ['every month']], ['yearly', 1, ['annually', 'annual', 'every year']], ['hourly', 2, ['every hour']], ['fortnightly', 2, ['every two weeks']], ['quarterly', 3], ['nightly', 3], ['biweekly', 3], ['bimonthly', 3], ['biannually', 4, ['twice a year', 'semiannually', 'half yearly']], ['biennially', 4], ['triennially', 4]] },
+    { s: 'Maths', q: 'Name a word or phrase that describes how likely an event is.', a: [
+      ['likely', 1], ['unlikely', 1], ['certain', 1], ['impossible', 1], ['possible', 2], ['probable', 2], ['even chance', 2, ['fifty fifty', 'equally likely', '50 50', 'evens']], ['very likely', 3], ['very unlikely', 3], ['improbable', 3], ['highly likely', 4], ['highly unlikely', 4], ['almost certain', 4], ['almost impossible', 4]] },
+    { s: 'Maths', q: 'Name an instrument used for measuring.', a: [
+      ['ruler', 1, ['rule', 'meter stick', 'metre stick']], ['tape measure', 1, ['measuring tape']], ['clock', 1, ['watch']], ['scales', 1, ['weighing scales', 'scale', 'weighing scale']], ['thermometer', 1], ['protractor', 2], ['measuring jug', 2, ['measuring cylinder', 'measuring cup']], ['stopwatch', 2], ['speedometer', 2], ['trundle wheel', 3, ['measuring wheel']], ['calipers', 3, ['callipers', 'vernier calipers']], ['barometer', 3], ['ammeter', 3], ['voltmeter', 3], ['odometer', 3], ['micrometer', 4], ['hygrometer', 4], ['anemometer', 4], ['spirit level', 4], ['rain gauge', 4]] },
+    { s: 'Maths', q: 'Name a word or phrase that tells you to add in a word problem.', a: [
+      ['add', 1, ['adding', 'addition']], ['plus', 1], ['sum', 1], ['total', 1], ['altogether', 2, ['all together']], ['more than', 2], ['increase', 2, ['increased by']], ['combine', 3, ['combined']], ['in all', 3], ['and', 3], ['gain', 3], ['together', 3], ['in total', 4], ['added to', 4], ['grows', 4, ['grew']], ['extra', 4]] },
+    { s: 'Maths', q: 'Name a word or phrase that tells you to subtract in a word problem.', a: [
+      ['subtract', 1, ['subtraction']], ['minus', 1], ['take away', 1], ['less than', 2], ['difference', 2], ['decrease', 2, ['decreased by']], ['fewer', 2], ['left', 2, ['left over', 'remaining', 'remain']], ['reduce', 3, ['reduced by']], ['deduct', 3, ['deduction']], ['loss', 3, ['lose', 'lost']], ['remove', 3], ['how many more', 4], ['spent', 4], ['fewer than', 4], ['take off', 4]] },
+    { s: 'Maths', q: 'Name a word or phrase that tells you to multiply or divide in a word problem.', a: [
+      ['times', 1], ['multiply', 1, ['multiplication', 'multiplied by']], ['divide', 1, ['division', 'divided by']], ['share', 1, ['shared equally', 'share equally']], ['product', 2], ['double', 2], ['half', 2], ['each', 2], ['per', 2], ['split', 3], ['quotient', 3], ['triple', 3], ['groups of', 3], ['equal groups', 3], ['of', 4], ['twice', 4], ['every', 4], ['ratio', 4], ['factor', 4], ['into', 4]] },
+    { s: 'Maths', q: 'Name a phrase used when telling the time.', a: [
+      ['o clock', 1, ['oclock', 'o\'clock']], ['half past', 1], ['quarter past', 1], ['quarter to', 1], ['past', 2], ['to', 2], ['noon', 2, ['midday']], ['midnight', 2], ['a m', 2, ['am']], ['p m', 2, ['pm']], ['five past', 3], ['ten past', 3], ['twenty past', 3], ['twenty five past', 3], ['five to', 3], ['ten to', 3], ['twenty to', 3], ['twenty five to', 3], ['in the morning', 3], ['in the afternoon', 3], ['in the evening', 4], ['at night', 4], ['half an hour', 4], ['on the dot', 4]] },
+    { s: 'Maths', q: 'Name a shape you might see on a road sign or a national flag.', a: [
+      ['circle', 1], ['triangle', 1], ['rectangle', 1], ['square', 1], ['star', 1], ['cross', 2], ['diamond', 2, ['rhombus']], ['octagon', 2], ['stripe', 2, ['stripes']], ['crescent', 3], ['arrow', 3], ['semicircle', 3, ['half circle']], ['oval', 3, ['ellipse']], ['pentagon', 4], ['hexagon', 4], ['heart', 4], ['trapezium', 4], ['saltire', 4]] },
+    { s: 'Maths', q: 'Name a word that describes where something is, such as above or below.', a: [
+      ['above', 1], ['below', 1], ['left', 1], ['right', 1], ['next to', 2, ['beside']], ['behind', 2], ['in front of', 2, ['in front']], ['under', 2], ['over', 2], ['between', 2], ['inside', 3], ['outside', 3], ['on top of', 3, ['on top']], ['opposite', 3], ['near', 3], ['far', 3], ['beneath', 4], ['adjacent', 4], ['parallel', 4], ['beyond', 4], ['alongside', 4], ['diagonal', 4]] },
+    { s: 'Maths', q: 'Name a word for a set number of things, such as a pair or a dozen.', a: [
+      ['pair', 1, ['couple', 'duo']], ['dozen', 1, ['a dozen']], ['half dozen', 2, ['half a dozen']], ['trio', 2, ['triple', 'threesome']], ['quartet', 3], ['score', 3], ['gross', 3], ['brace', 3], ['bakers dozen', 3, ['baker\'s dozen']], ['quintet', 4], ['sextet', 4], ['ream', 4], ['century', 4], ['decade', 4], ['great gross', 4], ['twins', 4]] },
+    { s: 'Home Economics', q: 'Name a berry.', a: [
+      ['strawberry', 1], ['raspberry', 1], ['blueberry', 1], ['blackberry', 1], ['cranberry', 2], ['gooseberry', 2], ['blackcurrant', 2], ['redcurrant', 2], ['elderberry', 2], ['grape', 2], ['loganberry', 3], ['mulberry', 3], ['bilberry', 3], ['tayberry', 3], ['boysenberry', 3], ['whitecurrant', 3], ['goji berry', 3, ['goji']], ['cloudberry', 4], ['lingonberry', 4], ['huckleberry', 4], ['juniper berry', 4, ['juniper']], ['acai berry', 4, ['acai']]] },
+    { s: 'Home Economics', q: 'Name a root vegetable.', a: [
+      ['potato', 1], ['carrot', 1], ['parsnip', 1], ['turnip', 1], ['onion', 1], ['beetroot', 2, ['beet']], ['swede', 2], ['radish', 2], ['sweet potato', 2], ['celeriac', 3], ['yam', 3], ['cassava', 3], ['horseradish', 3], ['kohlrabi', 3], ['garlic', 3], ['salsify', 4], ['daikon', 4, ['mooli']], ['jerusalem artichoke', 4], ['ginger', 4], ['turmeric', 4], ['taro', 4]] },
+    { s: 'Home Economics', q: 'Name a type of pasta.', a: [
+      ['spaghetti', 1], ['lasagne', 1, ['lasagna']], ['macaroni', 1], ['penne', 1], ['tagliatelle', 1], ['fusilli', 2], ['linguine', 2], ['ravioli', 2], ['farfalle', 2], ['tortellini', 2], ['cannelloni', 2], ['fettuccine', 2], ['rigatoni', 2], ['conchiglie', 3, ['shells']], ['pappardelle', 3], ['vermicelli', 3], ['orzo', 3], ['gnocchi', 3], ['cavatappi', 3], ['gemelli', 3], ['bucatini', 3], ['capellini', 3, ['angel hair']], ['orecchiette', 4], ['ditalini', 4], ['manicotti', 4], ['tortelloni', 4], ['ziti', 4], ['paccheri', 4], ['trofie', 4]] },
+    { s: 'Home Economics', q: 'Name a way of cooking an egg.', a: [
+      ['boiled', 1, ['boil', 'hard boiled', 'soft boiled']], ['fried', 1, ['fry']], ['scrambled', 1, ['scramble']], ['poached', 1, ['poach']], ['omelette', 1, ['omelet']], ['baked', 2, ['bake']], ['coddled', 3, ['coddle']], ['steamed', 3, ['steam']], ['frittata', 3], ['quiche', 3], ['scotch egg', 3], ['shirred', 4], ['devilled', 4, ['deviled']], ['pickled', 4], ['souffle', 4], ['egg in a basket', 4]] },
+    { s: 'Home Economics', q: 'Name a kitchen utensil.', a: [
+      ['knife', 1], ['spoon', 1, ['wooden spoon']], ['fork', 1], ['whisk', 1], ['spatula', 1], ['grater', 1], ['peeler', 1, ['potato peeler']], ['tongs', 1], ['ladle', 1], ['masher', 2, ['potato masher']], ['sieve', 2], ['colander', 2], ['rolling pin', 2], ['tin opener', 2, ['can opener']], ['measuring jug', 2], ['scales', 2], ['chopping board', 2], ['bottle opener', 2], ['corkscrew', 2], ['garlic press', 3], ['pastry brush', 3], ['slotted spoon', 3], ['fish slice', 3], ['pizza cutter', 3], ['skewer', 3], ['funnel', 3], ['zester', 3], ['palette knife', 3], ['measuring spoon', 3], ['timer', 3], ['mandoline', 4], ['piping bag', 4], ['melon baller', 4], ['apple corer', 4], ['pestle and mortar', 4, ['mortar and pestle']], ['egg slicer', 4], ['nutcracker', 4]] },
+    { s: 'Home Economics', q: 'Name an item of cutlery or crockery.', a: [
+      ['knife', 1], ['fork', 1], ['spoon', 1], ['plate', 1], ['bowl', 1], ['cup', 1], ['mug', 1], ['teaspoon', 2], ['tablespoon', 2], ['saucer', 2], ['teapot', 2], ['jug', 2], ['side plate', 2], ['dessert spoon', 2], ['soup spoon', 2], ['butter knife', 2], ['steak knife', 2], ['serving dish', 3], ['gravy boat', 3], ['sugar bowl', 3], ['egg cup', 3], ['soup bowl', 3], ['fish knife', 3], ['cake fork', 3], ['tureen', 3], ['ramekin', 3], ['milk jug', 4], ['butter dish', 4], ['cruet', 4], ['salad servers', 4], ['coffee pot', 4], ['toast rack', 4]] },
+    { s: 'Home Economics', q: 'Name a spice.', a: [
+      ['pepper', 1, ['black pepper']], ['cinnamon', 1], ['chilli', 1, ['chili', 'chilli powder']], ['ginger', 1], ['paprika', 1], ['nutmeg', 1], ['cloves', 1, ['clove']], ['cumin', 2], ['turmeric', 2], ['curry powder', 2], ['mixed spice', 2], ['cayenne', 2, ['cayenne pepper']], ['mustard', 2, ['mustard seed']], ['cardamom', 2], ['coriander seed', 2], ['saffron', 3], ['allspice', 3], ['star anise', 3, ['aniseed', 'anise']], ['vanilla', 3], ['fennel seed', 3], ['garam masala', 3], ['mace', 3], ['caraway', 3], ['fenugreek', 3], ['sumac', 4], ['juniper', 4], ['asafoetida', 4], ['cassia', 4], ['nigella', 4], ['za\'atar', 4]] },
+    { s: 'Home Economics', q: 'Name a type of nut.', a: [
+      ['peanut', 1], ['almond', 1], ['walnut', 1], ['hazelnut', 1], ['cashew', 1], ['brazil nut', 2, ['brazil']], ['pistachio', 2], ['pecan', 2], ['chestnut', 2], ['coconut', 2], ['macadamia', 2], ['pine nut', 2], ['cob nut', 3], ['acorn', 3], ['beech nut', 3], ['kola nut', 3], ['tiger nut', 3], ['betel nut', 3], ['hickory', 4], ['candlenut', 4]] },
+    { s: 'Home Economics', q: 'Name a stone fruit (a fruit with a stone in the middle).', a: [
+      ['peach', 1], ['plum', 1], ['cherry', 1], ['apricot', 1], ['nectarine', 1], ['damson', 2], ['greengage', 2], ['olive', 2], ['mango', 2], ['date', 2], ['prune', 2], ['lychee', 3], ['sloe', 3], ['avocado', 3], ['coconut', 3], ['almond', 4], ['mirabelle', 4], ['bullace', 4], ['jujube', 4]] },
+    { s: 'Home Economics', q: 'Name a type of bread.', a: [
+      ['soda bread', 1, ['soda']], ['brown bread', 1, ['brown']], ['white bread', 1, ['sliced pan', 'white']], ['wholemeal bread', 1, ['wholemeal']], ['toast', 1], ['baguette', 1], ['ciabatta', 2], ['naan', 2, ['naan bread']], ['pitta', 2, ['pita']], ['bagel', 2], ['sourdough', 2], ['rye bread', 2, ['rye']], ['focaccia', 2], ['brioche', 2], ['tortilla', 2, ['wrap']], ['bap', 2], ['batch loaf', 2, ['batch']], ['roll', 2], ['chapati', 3], ['roti', 3], ['flatbread', 3], ['crumpet', 3], ['muffin', 3, ['english muffin']], ['farl', 3, ['soda farl']], ['bloomer', 3], ['cob', 3], ['seeded bread', 3, ['granary']], ['potato bread', 3], ['pumpernickel', 4], ['challah', 4], ['lavash', 4], ['injera', 4], ['bannock', 4], ['malt loaf', 4], ['stottie', 4]] },
+    { s: 'Home Economics', q: 'Name a way of cooking or serving potatoes.', a: [
+      ['chips', 1, ['fries', 'french fries']], ['mashed', 1, ['mash', 'mashed potato']], ['roast', 1, ['roasted', 'roast potato']], ['boiled', 1, ['boil']], ['baked', 1, ['jacket potato', 'baked potato']], ['crisps', 1], ['wedges', 2], ['hash brown', 2, ['hash browns']], ['croquette', 2, ['croquettes']], ['colcannon', 2], ['champ', 2], ['boxty', 2], ['potato salad', 2], ['steamed', 2], ['fried', 2], ['gratin', 3, ['dauphinoise']], ['rosti', 3], ['gnocchi', 3], ['potato bread', 3], ['duchess potatoes', 3, ['duchess']], ['sauteed', 3], ['curry chips', 3], ['stew', 3], ['soup', 3], ['waffle', 4], ['hasselback', 4], ['latke', 4], ['stamp', 4], ['pomme anna', 4]] },
+    { s: 'Home Economics', q: 'Name a salad leaf.', a: [
+      ['lettuce', 1], ['spinach', 1], ['rocket', 1], ['cabbage', 1], ['iceberg', 1, ['iceberg lettuce']], ['cos', 2, ['romaine', 'cos lettuce']], ['watercress', 2], ['little gem', 2, ['baby gem']], ['lollo rosso', 2], ['kale', 2], ['butterhead', 2], ['mixed leaves', 2, ['mixed salad']], ['radicchio', 3], ['endive', 3], ['chicory', 3], ['oakleaf', 3], ['chard', 3, ['swiss chard']], ['lamb\'s lettuce', 3, ['corn salad', 'mache']], ['pak choi', 3], ['mizuna', 4], ['frisee', 4], ['cress', 4], ['sorrel', 4], ['tatsoi', 4], ['dandelion', 4]] },
+    { s: 'Home Economics', q: 'Name a type of coffee.', a: [
+      ['latte', 1], ['cappuccino', 1], ['espresso', 1], ['americano', 1], ['mocha', 1], ['instant', 1, ['instant coffee']], ['flat white', 2], ['macchiato', 2], ['filter', 2, ['filter coffee']], ['decaf', 2, ['decaffeinated']], ['irish coffee', 2], ['iced coffee', 2], ['black coffee', 2], ['white coffee', 2], ['cortado', 3], ['ristretto', 3], ['affogato', 3], ['frappe', 3, ['frappuccino']], ['cold brew', 3], ['turkish coffee', 3], ['lungo', 3], ['long black', 3], ['cafetiere', 3], ['doppio', 4], ['red eye', 4], ['piccolo', 4], ['breve', 4], ['vienna', 4], ['con panna', 4]] },
+    { s: 'Home Economics', q: 'Name a type of tea.', a: [
+      ['black tea', 1, ['black']], ['green tea', 1, ['green']], ['herbal tea', 1, ['herbal']], ['breakfast tea', 1, ['irish breakfast', 'english breakfast', 'breakfast']], ['earl grey', 1], ['peppermint', 1, ['mint tea', 'peppermint tea']], ['chamomile', 2, ['camomile']], ['white tea', 2, ['white']], ['fruit tea', 2], ['chai', 2], ['iced tea', 2], ['decaf tea', 2], ['redbush', 2, ['rooibos']], ['jasmine', 2, ['jasmine tea']], ['oolong', 3], ['darjeeling', 3], ['assam', 3], ['ceylon', 3], ['matcha', 3], ['lady grey', 3], ['bubble tea', 3], ['ginger tea', 3, ['lemon and ginger']], ['lemon tea', 3], ['lapsang souchong', 4, ['lapsang']], ['pu-erh', 4, ['puerh']], ['yerba mate', 4], ['kombucha', 4], ['sencha', 4], ['tisane', 4]] },
+    { s: 'Home Economics', q: 'Name a cut of beef.', a: [
+      ['sirloin', 1], ['fillet', 1, ['fillet steak']], ['rump', 1, ['rump steak']], ['ribeye', 1, ['rib eye']], ['mince', 1, ['minced beef']], ['steak', 1], ['brisket', 2], ['topside', 2], ['silverside', 2], ['t-bone', 2, ['t bone']], ['shin', 2], ['flank', 2], ['chuck', 2], ['stewing beef', 2, ['stewing steak']], ['diced beef', 2], ['forerib', 3, ['rib', 'ribs', 'prime rib']], ['skirt', 3], ['oxtail', 3], ['neck', 3], ['cheek', 3], ['thick flank', 3], ['porterhouse', 3], ['tomahawk', 3], ['short rib', 3], ['onglet', 4], ['bavette', 4], ['hanger', 4], ['tenderloin', 4], ['clod', 4], ['flat iron', 4], ['tongue', 4]] },
+    { s: 'Home Economics', q: 'Name a type of meat.', a: [
+      ['beef', 1], ['lamb', 1], ['pork', 1], ['chicken', 1], ['turkey', 1], ['bacon', 1], ['ham', 1], ['duck', 2], ['sausage', 2], ['veal', 2], ['mutton', 2], ['venison', 2], ['goose', 2], ['rabbit', 2], ['mince', 2], ['salami', 2], ['steak', 2], ['pheasant', 3], ['quail', 3], ['goat', 3], ['hare', 3], ['partridge', 3], ['pigeon', 3], ['guinea fowl', 3], ['chorizo', 3], ['kangaroo', 3], ['ostrich', 3], ['horse', 3], ['wild boar', 4], ['grouse', 4], ['snipe', 4], ['woodcock', 4], ['bison', 4], ['crocodile', 4], ['camel', 4]] },
+    { s: 'Home Economics', q: 'Name a type of pizza.', a: [
+      ['margherita', 1], ['pepperoni', 1], ['hawaiian', 1], ['meat feast', 1], ['vegetarian', 1, ['veggie']], ['cheese', 1, ['cheese pizza']], ['bbq chicken', 2, ['barbecue chicken']], ['four cheese', 2, ['quattro formaggi', '4 cheese']], ['calzone', 2], ['deep pan', 2], ['stuffed crust', 2], ['thin crust', 2], ['mushroom', 2], ['ham and mushroom', 2], ['marinara', 3], ['quattro stagioni', 3, ['four seasons']], ['capricciosa', 3], ['diavola', 3], ['napoletana', 3, ['neapolitan']], ['fiorentina', 3], ['sicilian', 3], ['chicago deep dish', 3, ['deep dish']], ['spicy', 3], ['prosciutto', 4], ['funghi', 4], ['romana', 4], ['siciliana', 4], ['bianca', 4], ['new york', 4], ['pinsa', 4]] },
+    { s: 'Home Economics', q: 'Name a type of fabric.', a: [
+      ['cotton', 1], ['wool', 1], ['silk', 1], ['linen', 1], ['denim', 1], ['polyester', 1], ['nylon', 1], ['leather', 1], ['velvet', 2], ['satin', 2], ['acrylic', 2], ['lace', 2], ['fleece', 2], ['corduroy', 2], ['tweed', 2], ['flannel', 2], ['jersey', 2], ['lycra', 2, ['elastane', 'spandex']], ['cashmere', 2], ['viscose', 2, ['rayon']], ['canvas', 2], ['chiffon', 3], ['taffeta', 3], ['muslin', 3], ['calico', 3], ['gabardine', 3], ['damask', 3], ['tulle', 3], ['hemp', 3], ['mohair', 3], ['angora', 3], ['poplin', 3], ['organza', 3], ['suede', 3], ['gingham', 3], ['felt', 3], ['towelling', 3, ['terry']], ['crepe', 4], ['brocade', 4], ['chenille', 4], ['seersucker', 4], ['twill', 4], ['jute', 4], ['georgette', 4], ['voile', 4], ['cheesecloth', 4], ['hessian', 4]] },
+    { s: 'Home Economics', q: 'Name a piece of furniture.', a: [
+      ['bed', 1], ['table', 1], ['chair', 1], ['sofa', 1, ['couch', 'settee']], ['wardrobe', 1], ['desk', 1], ['armchair', 2], ['bookcase', 2, ['bookshelf']], ['shelf', 2], ['chest of drawers', 2, ['drawers']], ['stool', 2], ['bench', 2], ['dresser', 2], ['locker', 2], ['cot', 2], ['bunk bed', 2], ['coffee table', 2], ['bedside table', 2], ['dining table', 2], ['tv stand', 2], ['sideboard', 3], ['cabinet', 3], ['ottoman', 3], ['footstool', 3], ['futon', 3], ['cupboard', 3], ['dressing table', 3], ['rocking chair', 3], ['bean bag', 3], ['high chair', 3], ['display cabinet', 3], ['recliner', 3], ['chaise longue', 4], ['whatnot', 4], ['credenza', 4], ['tallboy', 4], ['hat stand', 4], ['davenport', 4], ['pouffe', 4], ['headboard', 4], ['chesterfield', 4]] },
+    { s: 'Home Economics', q: 'Name a room in a house.', a: [
+      ['kitchen', 1], ['bedroom', 1], ['bathroom', 1], ['living room', 1, ['sitting room', 'lounge']], ['hall', 1, ['hallway']], ['dining room', 1], ['toilet', 1], ['utility room', 2], ['attic', 2, ['loft']], ['garage', 2], ['conservatory', 2], ['study', 2, ['office', 'home office']], ['landing', 2], ['playroom', 2], ['porch', 2], ['en suite', 2, ['ensuite']], ['spare room', 2, ['guest room']], ['shower room', 2], ['pantry', 3], ['cellar', 3, ['basement']], ['nursery', 3], ['box room', 3], ['boot room', 3], ['sunroom', 3], ['games room', 3], ['family room', 3], ['parlour', 3], ['larder', 3], ['scullery', 3], ['cloakroom', 3, ['downstairs toilet']], ['den', 4], ['snug', 4], ['vestibule', 4], ['mud room', 4], ['library', 4], ['gym', 4], ['laundry room', 4], ['wine cellar', 4]] },
+    { s: 'Home Economics', q: 'Name a hand tool used for DIY.', a: [
+      ['hammer', 1], ['screwdriver', 1], ['saw', 1], ['drill', 1], ['spanner', 1, ['wrench']], ['pliers', 1], ['tape measure', 1], ['chisel', 2], ['spirit level', 2, ['level']], ['hacksaw', 2], ['mallet', 2], ['plane', 2], ['sandpaper', 2], ['paintbrush', 2], ['stanley knife', 2, ['utility knife']], ['clamp', 2], ['file', 2], ['axe', 2], ['crowbar', 2], ['allen key', 2], ['paint roller', 2], ['scissors', 2], ['nails', 2], ['set square', 3], ['rasp', 3], ['pincers', 3], ['vice', 3], ['wire cutters', 3], ['trowel', 3], ['staple gun', 3], ['bradawl', 3], ['stud finder', 3], ['jigsaw', 3], ['hand saw', 3], ['putty knife', 3], ['socket set', 3], ['glue gun', 3], ['awl', 4], ['coping saw', 4], ['plumb line', 4], ['tenon saw', 4], ['spokeshave', 4], ['adze', 4], ['scriber', 4]] },
+    { s: 'Home Economics', q: 'Name a type of floor covering.', a: [
+      ['carpet', 1], ['tiles', 1, ['tile']], ['laminate', 1], ['wooden floor', 1, ['wood', 'hardwood', 'floorboards']], ['rug', 1], ['vinyl', 1], ['lino', 2, ['linoleum']], ['stone', 2, ['stone flags', 'flagstones']], ['concrete', 2], ['marble', 2], ['mat', 2], ['parquet', 2], ['ceramic tiles', 2], ['cork', 2], ['bamboo', 2], ['slate', 2], ['rubber', 3], ['terrazzo', 3], ['seagrass', 3], ['sisal', 3], ['coir', 3], ['jute', 3], ['porcelain', 3], ['engineered wood', 3], ['screed', 3], ['astroturf', 3], ['rush matting', 3], ['tatami', 4], ['granite', 4], ['mosaic', 4], ['resin', 4], ['epoxy', 4], ['mosaic tiles', 4], ['herringbone', 4]] },
+    { s: 'Home Economics', q: 'Name a type of sugar.', a: [
+      ['caster', 1, ['caster sugar', 'castor sugar']], ['granulated', 1, ['granulated sugar']], ['icing', 1, ['icing sugar', 'confectioners sugar']], ['brown', 1, ['brown sugar', 'light brown', 'dark brown']], ['white', 1, ['white sugar']], ['demerara', 2], ['muscovado', 2], ['cube', 2, ['sugar cube', 'cube sugar', 'sugar lump']], ['golden', 2, ['golden caster', 'golden granulated']], ['raw', 2, ['raw sugar', 'cane sugar']], ['preserving', 2, ['jam sugar', 'preserving sugar']], ['sweetener', 2], ['coconut sugar', 3], ['palm sugar', 3], ['beet sugar', 3], ['maple sugar', 3], ['barbados', 3], ['turbinado', 3], ['vanilla sugar', 3], ['rock sugar', 3, ['candy sugar']], ['jaggery', 4], ['panela', 4], ['treacle', 4], ['pearl sugar', 4], ['sanding sugar', 4], ['date sugar', 4]] },
+    { s: 'Home Economics', q: 'Name a type of flour.', a: [
+      ['plain', 1, ['plain flour', 'white flour']], ['self-raising', 1, ['self raising', 'self-raising flour']], ['wholemeal', 1, ['wholemeal flour', 'brown flour']], ['strong', 1, ['strong flour', 'bread flour', 'strong white']], ['cornflour', 1, ['corn flour']], ['rye', 2, ['rye flour']], ['spelt', 2, ['spelt flour']], ['gluten free', 2, ['gluten-free flour', 'gluten free flour']], ['oat', 2, ['oat flour']], ['rice', 2, ['rice flour']], ['coconut', 2, ['coconut flour']], ['almond', 2, ['almond flour', 'ground almonds']], ['soda bread', 2, ['soda bread flour']], ['stoneground', 2], ['buckwheat', 3], ['semolina', 3], ['potato', 3, ['potato flour']], ['chickpea', 3, ['gram flour', 'besan']], ['maize', 3, ['maize flour', 'corn']], ['cake', 3, ['cake flour']], ['00', 3, ['double zero', 'pasta flour']], ['granary', 3], ['tapioca', 3], ['teff', 4], ['amaranth', 4], ['quinoa', 4], ['sorghum', 4], ['arrowroot', 4], ['millet', 4], ['chestnut', 4]] },
+    { s: 'Home Economics', q: 'Name a type of rice.', a: [
+      ['basmati', 1], ['long grain', 1], ['brown', 1, ['brown rice']], ['white', 1, ['white rice']], ['jasmine', 1], ['egg fried', 2, ['fried rice', 'egg fried rice']], ['pilau', 2], ['arborio', 2, ['risotto rice']], ['wild', 2, ['wild rice']], ['short grain', 2], ['pudding', 2, ['pudding rice']], ['sushi', 2, ['sushi rice']], ['easy cook', 2, ['easy-cook']], ['boil in the bag', 2, ['boil-in-bag']], ['wholegrain', 2], ['sticky', 3, ['glutinous', 'sticky rice']], ['paella', 3, ['bomba']], ['carnaroli', 3], ['parboiled', 3, ['converted']], ['red', 3, ['red rice']], ['black', 3, ['black rice']], ['medium grain', 3], ['microwave', 3], ['rice noodles', 3], ['camargue', 4], ['vialone nano', 4], ['forbidden', 4], ['wehani', 4], ['calrose', 4], ['sona masuri', 4]] },
+    { s: 'Home Economics', q: 'Name a household bill.', a: [
+      ['electricity', 1], ['gas', 1], ['water', 1], ['rent', 1], ['mortgage', 1], ['phone', 1, ['mobile', 'mobile phone', 'landline']], ['broadband', 1, ['internet', 'wifi']], ['oil', 2, ['heating oil', 'home heating oil']], ['tv licence', 2, ['television licence', 'tv license']], ['insurance', 2, ['home insurance', 'house insurance']], ['bin', 2, ['waste', 'bin charges', 'refuse']], ['streaming', 2, ['netflix']], ['cable', 2, ['sky', 'tv']], ['heating', 2], ['car', 2, ['car insurance']], ['health insurance', 2], ['property tax', 3], ['childcare', 3], ['groceries', 3, ['food']], ['management fee', 3, ['service charge']], ['coal', 3], ['turf', 3], ['alarm', 3, ['security']], ['loan', 3, ['credit card']], ['subscription', 3], ['gas bottle', 3], ['life assurance', 4], ['ground rent', 4], ['septic tank', 4], ['sewerage', 4], ['group water scheme', 4], ['pellets', 4]] },
+    { s: 'Home Economics', q: 'Name a condiment or table sauce.', a: [
+      ['ketchup', 1, ['tomato ketchup', 'tomato sauce']], ['mayonnaise', 1, ['mayo']], ['mustard', 1], ['salt', 1], ['pepper', 1], ['brown sauce', 1, ['hp', 'hp sauce']], ['vinegar', 1], ['relish', 2], ['chutney', 2], ['pickle', 2], ['soy sauce', 2, ['soya sauce']], ['sweet chilli', 2, ['sweet chilli sauce']], ['salad cream', 2], ['bbq sauce', 2, ['barbecue sauce']], ['tartare sauce', 2, ['tartar sauce']], ['mint sauce', 2], ['gravy', 2], ['curry sauce', 2], ['cranberry sauce', 2], ['apple sauce', 2], ['horseradish', 3, ['horseradish sauce']], ['worcestershire sauce', 3, ['worcester sauce']], ['tabasco', 3, ['hot sauce']], ['piccalilli', 3], ['sriracha', 3], ['pesto', 3], ['hummus', 3], ['salsa', 3], ['sweet and sour', 3], ['garlic mayo', 3], ['ranch', 3], ['mango chutney', 4], ['harissa', 4], ['tzatziki', 4], ['wasabi', 4], ['hoisin', 4], ['fish sauce', 4], ['oyster sauce', 4]] },
+    { s: 'Home Economics', q: 'Name a type of meal or mealtime.', a: [
+      ['breakfast', 1], ['lunch', 1], ['dinner', 1], ['tea', 1], ['supper', 1], ['snack', 1], ['brunch', 1], ['afternoon tea', 2], ['high tea', 2], ['packed lunch', 2, ['lunchbox']], ['takeaway', 2], ['buffet', 2], ['picnic', 2], ['barbecue', 2, ['bbq']], ['fry-up', 2, ['fry up', 'full irish']], ['sunday roast', 2, ['roast dinner']], ['midnight snack', 2], ['elevenses', 3], ['banquet', 3], ['christmas dinner', 3], ['school lunch', 3], ['tasting menu', 3], ['set menu', 3], ['a la carte', 3], ['light bite', 3], ['dinner party', 3], ['canapes', 3, ['canape']], ['fast food', 3], ['ready meal', 3], ['tiffin', 4], ['brekkie', 4], ['linner', 4], ['smorgasbord', 4], ['tapas', 4], ['elevenses tea', 4]] },
+    { s: 'Home Economics', q: 'Name a dairy product.', a: [
+      ['milk', 1], ['cheese', 1], ['butter', 1], ['yogurt', 1, ['yoghurt']], ['cream', 1], ['ice cream', 1], ['buttermilk', 2], ['custard', 2], ['cottage cheese', 2], ['sour cream', 2], ['fromage frais', 2], ['condensed milk', 2], ['evaporated milk', 2], ['whipped cream', 2], ['milkshake', 2], ['cream cheese', 2], ['spread', 2], ['hot chocolate', 2], ['mozzarella', 2], ['cheddar', 2], ['creme fraiche', 3], ['mascarpone', 3], ['kefir', 3], ['ghee', 3], ['skyr', 3], ['quark', 3], ['whey', 3], ['milk powder', 3, ['powdered milk']], ['curd', 3], ['ricotta', 3], ['paneer', 3], ['feta', 3], ['double cream', 3], ['clotted cream', 3], ['casein', 4], ['lassi', 4], ['labneh', 4], ['junket', 4], ['koumiss', 4], ['curds and whey', 4]] },
+    { s: 'Home Economics', q: 'Name a type of mushroom.', a: [
+      ['button', 1, ['button mushroom']], ['portobello', 1, ['portabello']], ['field', 1, ['field mushroom']], ['chestnut', 1, ['chestnut mushroom']], ['white', 1, ['white mushroom']], ['shiitake', 2], ['oyster', 2, ['oyster mushroom']], ['flat', 2, ['flat mushroom']], ['cup', 2, ['closed cup', 'cup mushroom']], ['enoki', 2], ['porcini', 2, ['cep', 'ceps']], ['chanterelle', 2], ['truffle', 2], ['wild', 2, ['wild mushroom']], ['morel', 2], ['cremini', 2, ['crimini', 'baby bella']], ['maitake', 3], ['king oyster', 3, ['eryngii']], ['puffball', 3], ['girolle', 3], ['shimeji', 3], ['wood ear', 3], ['horse mushroom', 3], ['pied de mouton', 3], ['blewit', 3], ['hen of the woods', 3], ['lion\'s mane', 4], ['reishi', 4], ['chicken of the woods', 4], ['magic mushroom', 4], ['fly agaric', 4], ['death cap', 4], ['honey fungus', 4]] },
+    { s: 'Home Economics', q: 'Name an item of cookware.', a: [
+      ['saucepan', 1, ['pot', 'pan', 'sauce pan']], ['frying pan', 1, ['fry pan', 'skillet']], ['casserole dish', 1, ['casserole']], ['roasting tin', 1, ['roasting tray', 'roasting pan']], ['baking tray', 1, ['baking sheet']], ['kettle', 1], ['wok', 1], ['stockpot', 2, ['stock pot']], ['steamer', 2], ['griddle', 2, ['griddle pan']], ['pressure cooker', 2], ['slow cooker', 2, ['crock pot']], ['milk pan', 2], ['cake tin', 2], ['loaf tin', 2], ['muffin tin', 2], ['pie dish', 2], ['oven dish', 2], ['colander', 2], ['mixing bowl', 2], ['lid', 2], ['grill pan', 2], ['air fryer', 2], ['tagine', 3], ['dutch oven', 3], ['saute pan', 3], ['paella pan', 3], ['ramekin', 3], ['flan dish', 3], ['bain marie', 3], ['double boiler', 3], ['pizza stone', 3], ['wire rack', 3], ['sandwich toaster', 3], ['fish kettle', 3], ['sieve', 3], ['souffle dish', 3], ['cast iron pan', 3], ['bamboo steamer', 4], ['chip pan', 4], ['crepe pan', 4], ['tamale steamer', 4], ['cocotte', 4], ['balti dish', 4], ['preserving pan', 4], ['bundt tin', 4], ['fondue set', 4]] },
+    { s: 'Home Economics', q: 'Name a type of cake.', a: [
+      ['sponge', 1, ['victoria sponge', 'sponge cake']], ['fruit cake', 1, ['fruitcake']], ['chocolate cake', 1], ['carrot cake', 1], ['cheesecake', 1], ['birthday cake', 1], ['cupcake', 1, ['fairy cake', 'butterfly cake']], ['christmas cake', 1], ['madeira', 2, ['madeira cake']], ['swiss roll', 2], ['brownie', 2], ['black forest', 2, ['black forest gateau']], ['lemon drizzle', 2], ['gingerbread', 2], ['coffee cake', 2], ['wedding cake', 2], ['banana bread', 2, ['banana cake']], ['red velvet', 2], ['rock cake', 2], ['muffin', 2], ['apple cake', 2], ['cream cake', 2], ['marble cake', 2], ['angel cake', 2, ['angel food cake']], ['pound cake', 2], ['battenberg', 3], ['dundee', 3, ['dundee cake']], ['simnel', 3, ['simnel cake']], ['bundt', 3, ['bundt cake']], ['genoise', 3], ['eccles cake', 3], ['lamington', 3], ['tiramisu', 3], ['bakewell', 3, ['bakewell tart']], ['barmbrack', 3, ['brack']], ['yule log', 3, ['christmas log']], ['battenburg', 3], ['upside down', 3, ['pineapple upside down cake']], ['chiffon', 3], ['gateau', 3], ['opera cake', 3], ['sachertorte', 4, ['sacher torte']], ['dobos', 4], ['stollen', 4], ['panettone', 4], ['pavlova', 4], ['kugelhopf', 4], ['madeleine', 4], ['battenberg cake', 4]] },
+    { s: 'Home Economics', q: 'Name an item that belongs in a first aid kit.', a: [
+      ['plaster', 1, ['plasters', 'band aid', 'elastoplast']], ['bandage', 1], ['antiseptic', 1, ['antiseptic cream', 'antiseptic wipes']], ['scissors', 1], ['painkillers', 1, ['paracetamol', 'tablets', 'ibuprofen']], ['gloves', 1, ['latex gloves', 'disposable gloves']], ['tweezers', 2], ['safety pin', 2, ['safety pins']], ['gauze', 2], ['thermometer', 2], ['dressing', 2, ['wound dressing', 'sterile dressing']], ['sling', 2, ['triangular bandage']], ['cotton wool', 2], ['ice pack', 2, ['cold pack']], ['tape', 2, ['medical tape', 'surgical tape']], ['burn gel', 2, ['burn cream']], ['first aid manual', 2, ['first aid book', 'leaflet']], ['eye wash', 3, ['eyewash']], ['cpr mask', 3, ['face shield', 'resuscitation mask']], ['foil blanket', 3, ['space blanket', 'emergency blanket']], ['saline', 3, ['saline solution']], ['eye pad', 3], ['antihistamine', 3], ['hand sanitiser', 3, ['hand sanitizer']], ['wipes', 3], ['splint', 3], ['crepe bandage', 3], ['adhesive tape', 3], ['torch', 3], ['tourniquet', 4], ['defibrillator', 4, ['aed']], ['inhaler', 4], ['epipen', 4, ['adrenaline pen']], ['butterfly stitch', 4, ['butterfly closure', 'steri-strip']], ['whistle', 4]] },
+    { s: 'Home Economics', q: 'Name a piece of sewing equipment.', a: [
+      ['needle', 1], ['thread', 1, ['cotton', 'reel of thread']], ['scissors', 1], ['pins', 1, ['pin']], ['sewing machine', 1], ['tape measure', 1], ['thimble', 1], ['pin cushion', 2, ['pincushion']], ['safety pin', 2], ['buttons', 2, ['button']], ['zip', 2, ['zipper']], ['iron', 2], ['ironing board', 2], ['bobbin', 2], ['seam ripper', 2, ['unpicker', 'quick unpick']], ['tailor\'s chalk', 2, ['chalk', 'tailors chalk']], ['fabric', 2], ['elastic', 2], ['ruler', 2], ['sewing box', 2, ['sewing kit']], ['pinking shears', 2], ['knitting needles', 2], ['wool', 2], ['crochet hook', 2], ['pattern', 3, ['sewing pattern']], ['tracing wheel', 3], ['dressmaker\'s shears', 3, ['shears']], ['embroidery hoop', 3, ['hoop']], ['bodkin', 3], ['needle threader', 3], ['french curve', 3], ['hem gauge', 3], ['dummy', 3, ['mannequin', 'dress form']], ['interfacing', 3], ['press stud', 3], ['rotary cutter', 3], ['cutting mat', 3], ['bias binding', 3], ['fabric marker', 3], ['overlocker', 3, ['serger']], ['awl', 4], ['stiletto', 4], ['pressing ham', 4], ['tailor\'s clapper', 4], ['loop turner', 4], ['thread snips', 4], ['walking foot', 4]] },
+    { s: 'Home Economics', q: 'Name a traditional Irish dish or food.', a: [
+      ['irish stew', 1, ['stew']], ['colcannon', 1], ['soda bread', 1], ['boxty', 1], ['champ', 1], ['bacon and cabbage', 1], ['black pudding', 1], ['barmbrack', 1, ['brack']], ['coddle', 1, ['dublin coddle']], ['white pudding', 2], ['potato bread', 2, ['potato farl']], ['soda farl', 2, ['farl']], ['irish breakfast', 2, ['full irish', 'fry']], ['beef and guinness stew', 2, ['guinness stew']], ['apple cake', 2], ['colcannon soup', 2], ['seafood chowder', 2, ['chowder']], ['fish and chips', 2], ['smoked salmon', 2], ['porridge', 2], ['rashers', 2, ['bacon']], ['sausages', 2], ['crubeens', 3], ['drisheen', 3], ['dulse', 3], ['carrageen moss', 3, ['carrageen']], ['spice bag', 3], ['ballymaloe brown bread', 3], ['bread and butter pudding', 3], ['corned beef', 3], ['skirts and kidneys', 3], ['pigs trotters', 3], ['irish coffee', 3], ['gur cake', 3, ['chester cake']], ['blaa', 3], ['goody', 3], ['kerry pie', 4], ['limerick ham', 4], ['yellowman', 4], ['dillisk', 4], ['pratie oaten', 4], ['stirabout', 4], ['bacon and egg pie', 4], ['coddled egg', 4]] },
+    { s: 'Home Economics', q: 'Name a pasta sauce.', a: [
+      ['bolognese', 1, ['ragu', 'bolognaise']], ['carbonara', 1], ['tomato', 1, ['tomato sauce', 'napolitana', 'neapolitan']], ['cheese', 1, ['cheese sauce']], ['pesto', 1], ['arrabbiata', 2, ['arrabiata']], ['alfredo', 2], ['marinara', 2], ['puttanesca', 2], ['amatriciana', 2], ['creamy mushroom', 2, ['mushroom']], ['white sauce', 2, ['bechamel']], ['cream sauce', 2, ['cream']], ['garlic and oil', 2, ['aglio e olio']], ['chilli', 2], ['pomodoro', 2], ['lasagne sauce', 2], ['vongole', 3], ['primavera', 3], ['cacio e pepe', 3], ['pepper', 3], ['seafood', 3, ['marinara sauce']], ['ragout', 3], ['norma', 3, ['alla norma']], ['vodka sauce', 3, ['alla vodka']], ['salsa verde', 3], ['gorgonzola', 3], ['pizzaiola', 3], ['basil', 3], ['carrettiera', 3], ['genovese', 4], ['gricia', 4], ['aglio olio', 4], ['bottarga', 4], ['nero di seppia', 4], ['sugo', 4], ['cream and ham', 4]] },
+    { s: 'PE', q: 'Name a team in the United Rugby Championship.', a: [
+      ['Leinster', 1], ['Munster', 1], ['Ulster', 1], ['Connacht', 1], ['Glasgow Warriors', 2, ['Glasgow']], ['Edinburgh', 2], ['Cardiff', 2, ['Cardiff Rugby']], ['Ospreys', 2], ['Scarlets', 2], ['Bulls', 3], ['Lions', 3], ['Sharks', 3], ['Stormers', 3], ['Dragons', 3, ['Dragons RFC']], ['Benetton', 3, ['Benetton Treviso', 'Treviso']], ['Zebre', 4, ['Zebre Parma', 'Parma']]] },
+    { s: 'PE', q: 'Name a country that has hosted the men\'s FIFA World Cup.', a: [
+      ['England', 1], ['Brazil', 1], ['Germany', 1, ['West Germany']], ['France', 1], ['Italy', 1], ['Spain', 2], ['Mexico', 2], ['USA', 2, ['United States', 'US', 'America', 'United States of America']], ['Argentina', 2], ['Japan', 2], ['South Korea', 2, ['Korea']], ['Qatar', 2], ['Russia', 2], ['South Africa', 2], ['Canada', 3], ['Uruguay', 3], ['Switzerland', 3], ['Sweden', 3], ['Chile', 4]] },
+    { s: 'PE', q: 'Name a water sport.', a: [
+      ['swimming', 1], ['diving', 1], ['surfing', 1], ['sailing', 1], ['rowing', 1], ['kayaking', 1, ['kayak']], ['canoeing', 2, ['canoe']], ['water polo', 2], ['windsurfing', 2], ['water skiing', 2], ['paddleboarding', 2, ['paddle boarding', 'stand up paddleboarding', 'SUP']], ['kitesurfing', 3, ['kite surfing']], ['wakeboarding', 3], ['jet skiing', 3], ['bodyboarding', 3], ['scuba diving', 3, ['scuba']], ['snorkelling', 3, ['snorkeling']], ['rafting', 3, ['white water rafting']], ['artistic swimming', 3, ['synchronised swimming', 'synchronized swimming']], ['coasteering', 4], ['cliff diving', 4], ['dragon boat racing', 4, ['dragon boat']]] },
+    { s: 'PE', q: 'Name a bodyweight exercise (one that needs no equipment).', a: [
+      ['push-up', 1, ['press-up', 'push up', 'press up', 'pushup']], ['sit-up', 1, ['sit up', 'situp']], ['squat', 1], ['lunge', 1], ['plank', 1], ['burpee', 2], ['star jump', 2, ['jumping jack']], ['pull-up', 2, ['pull up', 'chin-up', 'chin up']], ['crunch', 2], ['tricep dip', 3, ['dip', 'bench dip']], ['mountain climber', 3], ['wall sit', 3], ['calf raise', 3], ['leg raise', 3], ['glute bridge', 3, ['bridge']], ['bicycle crunch', 3], ['high knees', 3], ['squat jump', 3], ['superman', 4], ['step-up', 4, ['step up']], ['bear crawl', 4], ['side plank', 4], ['handstand', 4]] },
+    { s: 'PE', q: 'Name a piece of protective equipment worn in sport.', a: [
+      ['helmet', 1], ['gumshield', 1, ['mouthguard', 'mouth guard', 'gum shield']], ['shin guards', 1, ['shin pads', 'shin guard', 'shinguards']], ['gloves', 2], ['goggles', 2], ['knee pads', 2], ['elbow pads', 2], ['shoulder pads', 2], ['pads', 2, ['leg guards', 'batting pads', 'leg pads']], ['headguard', 3, ['head guard', 'headgear']], ['face mask', 3, ['faceguard', 'face guard']], ['groin guard', 3, ['box', 'protective cup', 'abdominal guard']], ['chest guard', 3, ['chest protector']], ['visor', 3], ['wrist guards', 3, ['wrist guard']], ['ankle brace', 4, ['ankle support']], ['back protector', 4, ['spine protector']]] },
+    { s: 'PE', q: 'Name a sport played on a court.', a: [
+      ['tennis', 1], ['basketball', 1], ['badminton', 1], ['volleyball', 1], ['squash', 2], ['handball', 2, ['gaelic handball']], ['netball', 2], ['padel', 3], ['pickleball', 3], ['racquetball', 3], ['futsal', 3], ['beach volleyball', 3], ['dodgeball', 3], ['korfball', 4], ['fives', 4], ['real tennis', 4], ['floorball', 4]] },
+    { s: 'PE', q: 'Name a team sport played on a grass pitch.', a: [
+      ['soccer', 1, ['football', 'association football']], ['Gaelic football', 1, ['gaelic', 'gaa football']], ['hurling', 1], ['rugby', 1, ['rugby union']], ['hockey', 2, ['field hockey']], ['camogie', 2], ['cricket', 2], ['ladies Gaelic football', 2, ['ladies football']], ['baseball', 2], ['American football', 2], ['rounders', 2], ['lacrosse', 3], ['shinty', 3], ['softball', 3], ['rugby league', 3], ['Australian rules football', 3, ['aussie rules', 'australian football', 'AFL']], ['polo', 4], ['ultimate frisbee', 4, ['ultimate']], ['Canadian football', 4], ['international rules', 4]] },
+    { s: 'PE', q: 'Name a sport in which players try to score goals.', a: [
+      ['soccer', 1, ['football', 'association football']], ['hurling', 1], ['Gaelic football', 1], ['hockey', 1, ['field hockey']], ['camogie', 2], ['ice hockey', 2], ['handball', 2, ['team handball']], ['water polo', 2], ['ladies Gaelic football', 2, ['ladies football']], ['lacrosse', 3], ['futsal', 3], ['shinty', 3], ['polo', 3], ['floorball', 4], ['bandy', 4], ['underwater hockey', 4], ['roller hockey', 4], ['Australian rules football', 4, ['aussie rules', 'AFL']]] },
+    { s: 'PE', q: 'Name a sport in which the ball is kicked.', a: [
+      ['soccer', 1, ['football', 'association football']], ['Gaelic football', 1], ['rugby', 1, ['rugby union']], ['American football', 2], ['rugby league', 2], ['Australian rules football', 2, ['aussie rules', 'australian football', 'AFL']], ['ladies Gaelic football', 2, ['ladies football']], ['futsal', 3], ['Canadian football', 3], ['international rules', 3], ['five-a-side', 3, ['five a side', '5-a-side', '5 a side']], ['rugby sevens', 3, ['sevens']], ['kickball', 4], ['sepak takraw', 4], ['footvolley', 4], ['beach soccer', 4]] },
+    { s: 'PE', q: 'Name a joint in the human body.', a: [
+      ['knee', 1], ['elbow', 1], ['shoulder', 1], ['hip', 1], ['ankle', 1], ['wrist', 1], ['knuckle', 2], ['neck', 2], ['fingers', 3, ['finger', 'finger joint']], ['toes', 3, ['toe', 'toe joint']], ['spine', 3, ['back']], ['jaw', 3, ['temporomandibular joint', 'TMJ']], ['sacroiliac joint', 4, ['SI joint']], ['pubic symphysis', 4], ['rib joints', 4, ['costal joint']], ['radioulnar joint', 4]] },
+    { s: 'PE', q: 'Name a type of aerobic (cardio) exercise.', a: [
+      ['running', 1], ['jogging', 1], ['swimming', 1], ['cycling', 1, ['biking']], ['walking', 1, ['brisk walking']], ['skipping', 2, ['rope skipping', 'jump rope']], ['rowing', 2], ['aerobics', 2], ['dancing', 2], ['hiking', 2], ['spinning', 2, ['spin', 'spin class']], ['sprinting', 2], ['elliptical', 3, ['cross trainer', 'cross-trainer']], ['stair climbing', 3, ['stepper', 'stair climber', 'step machine']], ['HIIT', 3, ['high intensity interval training']], ['boxing', 3, ['boxercise']], ['zumba', 3], ['circuit training', 3], ['cross country', 3], ['kickboxing', 3], ['step aerobics', 3], ['rollerblading', 3, ['roller skating', 'inline skating']], ['aqua aerobics', 4], ['power walking', 4]] },
+    { s: 'PE', q: 'Name a martial art or combat sport.', a: [
+      ['karate', 1], ['judo', 1], ['taekwondo', 1, ['tae kwon do']], ['boxing', 1], ['kickboxing', 2], ['kung fu', 2], ['wrestling', 2], ['MMA', 2, ['mixed martial arts']], ['jiu-jitsu', 3, ['jujitsu', 'ju-jitsu', 'brazilian jiu-jitsu', 'BJJ']], ['muay thai', 3, ['thai boxing']], ['aikido', 3], ['krav maga', 3], ['sumo', 3, ['sumo wrestling']], ['fencing', 3], ['capoeira', 4], ['kendo', 4], ['tai chi', 4], ['wing chun', 4], ['hapkido', 4], ['sambo', 4], ['ninjutsu', 4]] },
+    { s: 'PE', q: 'Name a country that played at the 2022 FIFA World Cup in Qatar.', a: [
+      ['Brazil', 1], ['England', 1], ['France', 1], ['Argentina', 1], ['Germany', 1], ['Spain', 1], ['Portugal', 1], ['Netherlands', 2, ['Holland']], ['Belgium', 2], ['Croatia', 2], ['USA', 2, ['United States', 'US', 'America', 'United States of America']], ['Mexico', 2], ['Japan', 2], ['Qatar', 2], ['Australia', 2], ['Canada', 2], ['Wales', 2], ['Morocco', 2], ['Poland', 2], ['Senegal', 3], ['Tunisia', 3], ['Cameroon', 3], ['Ghana', 3], ['Iran', 3], ['Serbia', 3], ['Denmark', 3], ['Switzerland', 3], ['South Korea', 3, ['Korea']], ['Uruguay', 3], ['Ecuador', 4], ['Costa Rica', 4], ['Saudi Arabia', 4, ['Saudi']]] },
+    { s: 'PE', q: 'Name a country that played at the 2023 Rugby World Cup.', a: [
+      ['Ireland', 1], ['New Zealand', 1, ['NZ']], ['South Africa', 1, ['SA', 'Springboks']], ['England', 1], ['France', 1], ['Scotland', 2], ['Wales', 2], ['Australia', 2], ['Argentina', 2], ['Italy', 2], ['Fiji', 3], ['Japan', 3], ['Samoa', 3], ['Tonga', 3], ['Georgia', 4], ['Uruguay', 4], ['Portugal', 4], ['Romania', 4], ['Chile', 4], ['Namibia', 4]] },
+    { s: 'PE', q: 'Name a country that played at the 2024 European Championship (Euro 2024).', a: [
+      ['England', 1], ['France', 1], ['Germany', 1], ['Spain', 1], ['Italy', 1], ['Portugal', 1], ['Netherlands', 2, ['Holland']], ['Belgium', 2], ['Scotland', 2], ['Croatia', 2], ['Denmark', 2], ['Switzerland', 2], ['Turkey', 2, ['Turkiye']], ['Austria', 3], ['Poland', 3], ['Ukraine', 3], ['Serbia', 3], ['Hungary', 3], ['Czech Republic', 3, ['Czechia']], ['Romania', 4], ['Slovakia', 4], ['Slovenia', 4], ['Georgia', 4], ['Albania', 4]] },
+    { s: 'PE', q: 'Name a piece of equipment used in athletics.', a: [
+      ['javelin', 1], ['discus', 1], ['shot put', 1, ['shot', 'shotput']], ['baton', 1, ['relay baton']], ['hurdles', 1, ['hurdle']], ['hammer', 2], ['starting blocks', 2, ['blocks', 'starting block']], ['pole vault pole', 2, ['vaulting pole']], ['high jump bar', 2, ['crossbar']], ['landing mat', 2, ['crash mat', 'high jump mat']], ['stopwatch', 2, ['stop watch', 'timer']], ['spikes', 2, ['running spikes']], ['starting pistol', 3, ['starting gun']], ['finish tape', 3, ['finishing tape']], ['measuring tape', 3], ['sandpit', 3, ['sand pit', 'long jump pit']], ['number bib', 3, ['bib', 'race number']], ['take-off board', 4, ['take off board']], ['throwing cage', 4], ['high jump stands', 4, ['uprights']], ['photo finish camera', 4, ['finish camera']]] },
+    { s: 'PE', q: 'Name a surface that a sport can be played on.', a: [
+      ['grass', 1], ['astro turf', 2, ['astroturf', 'artificial turf', 'artificial grass', 'astro', 'synthetic grass', '3G']], ['clay', 2, ['red clay', 'clay court']], ['hard court', 2], ['sand', 2, ['beach']], ['ice', 2], ['snow', 2], ['water', 2], ['wood', 3, ['wooden floor', 'sprung floor', 'hardwood', 'timber', 'parquet']], ['tarmac', 3, ['asphalt']], ['concrete', 3], ['rubber', 3, ['synthetic track', 'tartan', 'running track', 'all-weather']], ['carpet', 3], ['dirt', 3, ['red dirt', 'dirt track']], ['cinders', 4, ['cinder']], ['shale', 4]] },
+    { s: 'PE', q: 'Name a piece of equipment found in a gym.', a: [
+      ['treadmill', 1], ['dumbbell', 1, ['dumb bell', 'weights']], ['barbell', 1, ['bar bell']], ['exercise bike', 1, ['stationary bike', 'spin bike', 'bike', 'static bike']], ['rowing machine', 2, ['rower', 'erg', 'ergometer']], ['cross trainer', 2, ['elliptical', 'elliptical trainer', 'cross-trainer']], ['kettlebell', 2], ['bench', 2, ['weights bench', 'weight bench']], ['mat', 2, ['yoga mat', 'exercise mat']], ['medicine ball', 2], ['skipping rope', 2, ['jump rope']], ['swiss ball', 3, ['exercise ball', 'gym ball', 'stability ball', 'fitness ball']], ['resistance bands', 3, ['resistance band', 'elastic band', 'exercise band']], ['pull-up bar', 3, ['chin-up bar', 'pull up bar']], ['squat rack', 3, ['power rack', 'rack', 'squat cage']], ['leg press', 3], ['lat pulldown', 3], ['cable machine', 3, ['cables', 'cable crossover']], ['smith machine', 3], ['stepper', 3, ['stair climber', 'step machine']], ['foam roller', 3], ['weight plates', 3, ['plates', 'weight plate']], ['punch bag', 3, ['punching bag', 'boxing bag', 'heavy bag']], ['battle ropes', 4, ['battle rope']], ['plyo box', 4, ['jump box', 'plyometric box']], ['TRX', 4, ['suspension trainer']], ['ab wheel', 4], ['dip station', 4]] },
+    { s: 'PE', q: 'Name a piece of swimming equipment.', a: [
+      ['goggles', 1], ['swim cap', 1, ['swimming cap', 'swim hat']], ['swimsuit', 1, ['swimming costume', 'costume', 'trunks', 'swimming trunks', 'togs', 'bathers', 'speedos']], ['armbands', 1, ['arm bands', 'water wings', 'floaties']], ['kickboard', 1, ['float', 'kick board', 'kick float']], ['towel', 2], ['flippers', 2, ['fins', 'swim fins']], ['pull buoy', 2, ['pull-buoy']], ['noodle', 2, ['pool noodle', 'foam noodle']], ['nose clip', 3, ['nose plug']], ['ear plugs', 3, ['earplugs', 'ear plug']], ['snorkel', 3], ['rubber ring', 3, ['swim ring', 'inflatable ring']], ['life jacket', 3, ['lifejacket', 'buoyancy aid']], ['hand paddles', 3, ['paddles', 'swim paddles']], ['starting blocks', 3, ['starting block', 'diving blocks']], ['wetsuit', 3], ['diving brick', 4, ['dive brick']], ['tow float', 4]] },
+    { s: 'PE', q: 'Name an event at a primary school sports day.', a: [
+      ['egg and spoon race', 1, ['egg and spoon', 'egg & spoon', 'egg-and-spoon']], ['sack race', 1, ['sack']], ['three-legged race', 1, ['3 legged race', 'three legged race']], ['relay', 1, ['relay race']], ['tug of war', 1], ['sprint', 1, ['100m', '100 metres', '100 meters', '100m sprint']], ['long jump', 2], ['high jump', 2], ['obstacle course', 2, ['obstacle race', 'assault course']], ['wheelbarrow race', 2, ['wheelbarrow']], ['skipping race', 2], ['hurdles', 3, ['hurdle race']], ['bean bag race', 3, ['beanbag race']], ['cross country', 3], ['ball throw', 3, ['beanbag throw']], ['hop step and jump', 3, ['triple jump']], ['welly throw', 4, ['welly wanging', 'wellie throw']], ['balloon race', 4], ['shuttle run', 4], ['water relay', 4]] },
+    { s: 'PE', q: 'Name a skill in basketball.', a: [
+      ['dribble', 1, ['dribbling']], ['pass', 1, ['passing']], ['shoot', 1, ['shooting', 'shot']], ['layup', 2, ['lay-up', 'lay up']], ['rebound', 2, ['rebounding']], ['dunk', 2, ['slam dunk']], ['free throw', 2, ['foul shot', 'free throws']], ['three-pointer', 2, ['3-pointer', 'three pointer', '3 pointer', 'three point shot']], ['block', 3, ['blocking']], ['steal', 3], ['assist', 3], ['pivot', 3, ['pivoting']], ['chest pass', 3], ['bounce pass', 3], ['jump shot', 3, ['jumper']], ['fast break', 3], ['overhead pass', 4], ['screen', 4, ['pick', 'pick and roll']], ['crossover', 4], ['box out', 4], ['alley-oop', 4, ['alley oop']], ['hook shot', 4], ['tip-in', 4]] },
+    { s: 'PE', q: 'Name a skill in soccer.', a: [
+      ['pass', 1, ['passing']], ['shoot', 1, ['shot', 'shooting']], ['dribble', 1, ['dribbling']], ['tackle', 1, ['tackling']], ['header', 1, ['heading', 'head the ball']], ['control', 2, ['first touch', 'trap', 'trapping', 'receiving']], ['cross', 2, ['crossing']], ['volley', 2], ['chip', 2, ['lob']], ['kick', 2, ['kicking']], ['free kick', 2], ['save', 2], ['penalty', 2, ['penalty kick', 'spot kick']], ['throw-in', 3, ['throw in']], ['slide tackle', 3, ['sliding tackle']], ['turn', 3, ['turning', 'cruyff turn']], ['one-two', 3, ['one two', 'wall pass', 'give and go']], ['interception', 3, ['intercept']], ['clearance', 3, ['clear']], ['marking', 3], ['step over', 4, ['stepover']], ['nutmeg', 4], ['backheel', 4, ['back heel']], ['bicycle kick', 4, ['overhead kick', 'scissor kick']], ['shielding', 4, ['hold up', 'shield the ball']], ['dummy', 4]] },
+    { s: 'PE', q: 'Name a skill in Gaelic football.', a: [
+      ['hand pass', 1, ['handpass', 'fist pass', 'hand-pass']], ['kick pass', 1, ['kick', 'kicking', 'foot pass', 'long kick']], ['solo', 1, ['solo run', 'soloing', 'solo and go']], ['catch', 1, ['catching', 'fielding', 'high catch']], ['tackle', 1, ['tackling']], ['block', 2, ['blocking']], ['bounce', 2, ['bouncing']], ['shoot', 2, ['shot', 'shooting']], ['free kick', 2, ['free']], ['point', 2], ['mark', 3, ['catching a mark']], ['toe tap', 3, ['toe-tap', 'toe tapping']], ['pick up', 3, ['pickup', 'ground pickup']], ['hop', 3, ['hopping the ball']], ['sidestep', 3, ['side step', 'swerve']], ['dummy', 3, ['dummy solo', 'feint']], ['penalty', 3], ['kick-out', 3, ['kickout', 'kick out']], ['drop kick', 4, ['dropkick']], ['sideline kick', 4], ['give and go', 4, ['one-two']]] },
+    { s: 'PE', q: 'Name an item of sports clothing or kit.', a: [
+      ['runners', 1, ['trainers', 'sneakers', 'running shoes']], ['shorts', 1], ['jersey', 1, ['shirt', 'top', 't-shirt', 'tee shirt']], ['socks', 1], ['tracksuit', 1, ['track suit', 'tracksuit bottoms', 'tracksuit top', 'trackies']], ['boots', 1, ['football boots', 'studs', 'soccer boots', 'rugby boots']], ['hoodie', 2], ['leggings', 2], ['shin guards', 2, ['shin pads']], ['gloves', 2], ['hat', 2, ['cap', 'beanie']], ['bib', 2, ['training bib', 'bibs']], ['sports bra', 2], ['skirt', 2, ['skort', 'tennis skirt', 'camogie skirt']], ['vest', 2, ['singlet', 'tank top']], ['headband', 3, ['hair band', 'sweatband']], ['wristband', 3, ['wrist band']], ['gumshield', 3, ['mouthguard']], ['spikes', 3, ['running spikes']], ['compression tights', 3, ['tights', 'compression leggings', 'base layer']], ['rain jacket', 3, ['jacket', 'raincoat', 'windbreaker']], ['swimsuit', 3, ['togs', 'swimming costume']]] },
+    { s: 'PE', q: 'Name a type of ball used in sport.', a: [
+      ['football', 1, ['soccer ball']], ['rugby ball', 1], ['tennis ball', 1], ['basketball', 1], ['golf ball', 1], ['cricket ball', 1], ['sliotar', 1, ['camogie ball']], ['volleyball', 1], ['Gaelic football', 2, ['gaelic ball']], ['handball', 2], ['baseball', 2], ['hockey ball', 2], ['squash ball', 2], ['table tennis ball', 2, ['ping pong ball']], ['snooker ball', 2, ['pool ball', 'billiard ball']], ['softball', 3], ['netball', 3], ['medicine ball', 3], ['bowling ball', 3], ['swiss ball', 3, ['exercise ball', 'gym ball']], ['rounders ball', 3], ['beach ball', 4], ['lacrosse ball', 4], ['polo ball', 4], ['croquet ball', 4], ['water polo ball', 4], ['futsal ball', 4]] },
+    { s: 'PE', q: 'Name a type of exercise class offered at a gym.', a: [
+      ['yoga', 1], ['pilates', 1], ['zumba', 1], ['spin', 1, ['spinning', 'spin class', 'indoor cycling']], ['aerobics', 2], ['circuits', 2, ['circuit training', 'circuit class']], ['boxercise', 2], ['bootcamp', 2, ['boot camp']], ['body pump', 3, ['bodypump', 'pump']], ['HIIT', 3, ['high intensity interval training']], ['CrossFit', 3, ['cross fit']], ['step aerobics', 3, ['step class', 'step']], ['aqua aerobics', 3, ['aquafit', 'aqua fit']], ['kettlebells', 3, ['kettlebell class']], ['stretch class', 3, ['stretching', 'mobility']], ['kickboxing', 3], ['barre', 4], ['TRX', 4], ['tai chi', 4], ['body combat', 4, ['bodycombat']], ['tabata', 4], ['body toning', 4, ['toning', 'muscle conditioning']]] },
+    { s: 'PE', q: 'Name a skill in hurling.', a: [
+      ['strike', 1, ['striking', 'pull', 'hit', 'puck']], ['catch', 1, ['catching', 'fielding', 'high catch']], ['solo', 1, ['solo run', 'soloing']], ['block', 1, ['blocking', 'block down']], ['handpass', 2, ['hand pass']], ['hook', 2, ['hooking']], ['tackle', 2, ['tackling']], ['jab lift', 2, ['lift', 'jab-lift']], ['ground strike', 2], ['free', 2, ['free taking', 'free puck']], ['puck-out', 2, ['puck out', 'puckout']], ['overhead strike', 3, ['overhead', 'overhead pull']], ['sideline cut', 3, ['sideline puck']], ['pickup', 3, ['pick up', 'toe lift']], ['balance', 3, ['hop the ball', 'hopping the ball', 'hopping']], ['shoulder charge', 3, ['shouldering']], ['flick', 3, ['flick to hand']], ['penalty', 3, ['penalty puck']], ['dummy', 4, ['feint', 'sidestep']], ['rolling lift', 4]] },
+    { s: 'PE', q: 'Name a sport that has the word "ball" in its name.', a: [
+      ['football', 1, ['soccer']], ['basketball', 1], ['volleyball', 1], ['handball', 1], ['baseball', 1], ['netball', 1], ['Gaelic football', 2], ['softball', 2], ['dodgeball', 2], ['American football', 2], ['paintball', 2], ['beach volleyball', 2], ['racquetball', 3], ['kickball', 3], ['pickleball', 3], ['korfball', 3], ['goalball', 3], ['wheelchair basketball', 3], ['fistball', 4], ['stoolball', 4], ['tchoukball', 4], ['bossaball', 4], ['ball hockey', 4]] },
+    { s: 'PE', q: 'Name a sport in which a helmet is worn.', a: [
+      ['cycling', 1, ['biking']], ['American football', 1], ['ice hockey', 1], ['hurling', 1], ['cricket', 1], ['skiing', 1], ['baseball', 2], ['horse riding', 2, ['equestrian', 'show jumping']], ['camogie', 2], ['snowboarding', 2], ['skateboarding', 2], ['motor racing', 2, ['motorsport', 'formula 1', 'motorbike racing']], ['BMX', 2], ['climbing', 2, ['rock climbing']], ['lacrosse', 3], ['bobsleigh', 3, ['bobsled']], ['kayaking', 3], ['canoeing', 3], ['softball', 3], ['rugby', 3], ['boxing', 3], ['mountain biking', 3], ['skeleton', 4], ['luge', 4], ['polo', 4], ['white water rafting', 4, ['rafting']]] },
+    { s: 'PE', q: 'Name a type of footwear worn for sport.', a: [
+      ['runners', 1, ['trainers', 'running shoes', 'sneakers']], ['football boots', 1, ['soccer boots', 'boots', 'studs', 'cleats']], ['rugby boots', 1], ['spikes', 2, ['running spikes', 'athletics spikes']], ['golf shoes', 2], ['astro boots', 2, ['astros', 'turf shoes', 'astro turfs']], ['skates', 2, ['ice skates', 'roller skates']], ['ski boots', 2], ['sandals', 2, ['flip flops']], ['hiking boots', 2, ['walking boots', 'walking shoes']], ['swimming flippers', 2, ['flippers', 'fins']], ['cycling shoes', 3], ['climbing shoes', 3], ['ballet shoes', 3, ['ballet slippers', 'pointe shoes']], ['tap shoes', 3], ['boxing boots', 3], ['bowling shoes', 3], ['wrestling shoes', 3], ['basketball shoes', 3, ['high tops']], ['indoor trainers', 3, ['gym shoes', 'indoor shoes', 'gutties']], ['tennis shoes', 3], ['snowshoes', 4], ['water shoes', 4, ['aqua shoes']], ['gaelic football boots', 4]] },
+    { s: 'PE', q: 'Name a club in the Premier League in 2025-26.', a: [
+      ['Arsenal', 1], ['Chelsea', 1], ['Liverpool', 1], ['Manchester United', 1, ['Man United', 'Man Utd', 'Man U']], ['Manchester City', 1, ['Man City']], ['Tottenham', 1, ['Spurs', 'Tottenham Hotspur']], ['Newcastle', 2, ['Newcastle United']], ['Aston Villa', 2, ['Villa']], ['West Ham', 2, ['West Ham United']], ['Everton', 2], ['Leeds', 2, ['Leeds United']], ['Brighton', 2, ['Brighton and Hove Albion']], ['Wolves', 3, ['Wolverhampton Wanderers', 'Wolverhampton']], ['Fulham', 3], ['Crystal Palace', 3, ['Palace']], ['Nottingham Forest', 3, ['Forest']], ['Brentford', 3], ['Bournemouth', 3], ['Burnley', 4], ['Sunderland', 4]] },
+    { s: 'PE', q: 'Name a team in Formula 1 in 2025.', a: [
+      ['Ferrari', 1], ['Mercedes', 1], ['Red Bull', 1, ['Red Bull Racing']], ['McLaren', 1], ['Aston Martin', 2], ['Alpine', 2], ['Williams', 2], ['Haas', 3], ['Racing Bulls', 4, ['RB', 'VCARB']], ['Kick Sauber', 4, ['Sauber']]] },
+    { s: 'PE', q: 'Name a Formula 1 driver who raced in 2025.', a: [
+      ['Lewis Hamilton', 1, ['Hamilton']], ['Max Verstappen', 1, ['Verstappen']], ['Charles Leclerc', 1, ['Leclerc']], ['Lando Norris', 1, ['Norris']], ['Oscar Piastri', 2, ['Piastri']], ['George Russell', 2, ['Russell']], ['Fernando Alonso', 2, ['Alonso']], ['Carlos Sainz', 2, ['Sainz']], ['Lance Stroll', 3, ['Stroll']], ['Pierre Gasly', 3, ['Gasly']], ['Alex Albon', 3, ['Albon', 'Alexander Albon']], ['Esteban Ocon', 3, ['Ocon']], ['Nico Hulkenberg', 3, ['Hulkenberg']], ['Yuki Tsunoda', 3, ['Tsunoda']], ['Oliver Bearman', 4, ['Bearman']], ['Liam Lawson', 4, ['Lawson']], ['Isack Hadjar', 4, ['Hadjar']], ['Kimi Antonelli', 4, ['Antonelli', 'Andrea Kimi Antonelli']], ['Gabriel Bortoleto', 4, ['Bortoleto']], ['Franco Colapinto', 4, ['Colapinto']], ['Jack Doohan', 4, ['Doohan']]] },
+    { s: 'PE', q: 'Name a country that played at the 2023 FIFA Women\'s World Cup.', a: [
+      ['USA', 1, ['United States', 'US', 'America', 'United States of America']], ['England', 1], ['Ireland', 1], ['Spain', 1], ['Germany', 1], ['France', 1], ['Brazil', 1], ['Australia', 2], ['Canada', 2], ['Japan', 2], ['Sweden', 2], ['Netherlands', 2, ['Holland']], ['Norway', 2], ['Denmark', 2], ['Italy', 2], ['New Zealand', 2], ['Nigeria', 3], ['China', 3], ['South Korea', 3, ['Korea']], ['Argentina', 3], ['Colombia', 3], ['Jamaica', 3], ['Switzerland', 3], ['Portugal', 3], ['South Africa', 3], ['Morocco', 3], ['Zambia', 4], ['Haiti', 4], ['Vietnam', 4], ['Philippines', 4], ['Costa Rica', 4], ['Panama', 4]] },
+    { s: 'PE', q: 'Name a country that played at the 2025 Women\'s European Championship (Women\'s Euro 2025).', a: [
+      ['England', 1], ['Germany', 1], ['France', 1], ['Spain', 1], ['Sweden', 1], ['Italy', 1], ['Netherlands', 2, ['Holland']], ['Norway', 2], ['Denmark', 2], ['Wales', 2], ['Switzerland', 2], ['Belgium', 2], ['Poland', 3], ['Portugal', 3], ['Iceland', 3], ['Finland', 4]] },
+    { s: 'PE', q: 'Name a Grand Slam tennis tournament, or a city that hosts one.', a: [
+      ['Wimbledon', 1], ['US Open', 1, ['U.S. Open']], ['French Open', 1, ['Roland Garros']], ['Australian Open', 1], ['London', 2], ['Paris', 2], ['New York', 2], ['Melbourne', 2], ['Flushing Meadows', 4, ['Flushing']], ['Melbourne Park', 4]] },
+    { s: 'Art', q: 'Name a painting by Pablo Picasso.', a: [
+      ['Guernica', 1], ['The Weeping Woman', 1, ['Weeping Woman']], ['Les Demoiselles d\'Avignon', 2, ['Demoiselles d\'Avignon', 'Les Demoiselles']], ['The Old Guitarist', 2, ['Old Guitarist']], ['Three Musicians', 2, ['The Three Musicians']], ['Girl before a Mirror', 3, ['Girl Before a Mirror']], ['The Dream', 3], ['The Tragedy', 3], ['The Blue Room', 3], ['Family of Saltimbanques', 3, ['The Family of Saltimbanques']], ['Three Women at the Spring', 4], ['Portrait of Dora Maar', 4, ['Dora Maar']], ['The Kitchen', 4], ['La Vie', 4], ['Massacre in Korea', 4], ['The Dove', 3, ['Dove of Peace', 'La Colombe']]] },
+    { s: 'Art', q: 'Name a painting by Salvador Dalí.', a: [
+      ['The Persistence of Memory', 1, ['Persistence of Memory', 'melting clocks', 'soft watches']], ['Swans Reflecting Elephants', 2], ['The Elephants', 2], ['Metamorphosis of Narcissus', 2], ['The Burning Giraffe', 3, ['Burning Giraffe']], ['Christ of Saint John of the Cross', 3, ['Christ of St John of the Cross']], ['The Sacrament of the Last Supper', 3, ['Sacrament of the Last Supper']], ['Soft Construction with Boiled Beans', 3, ['Premonition of Civil War']], ['The Temptation of Saint Anthony', 4, ['Temptation of St Anthony']], ['Galatea of the Spheres', 4], ['Dream Caused by the Flight of a Bee', 4], ['The Great Masturbator', 4, ['Great Masturbator']], ['Swans and Elephants', 3]] },
+    { s: 'Art', q: 'Name a painting by Frida Kahlo.', a: [
+      ['The Two Fridas', 1, ['Two Fridas']], ['Self-Portrait with Thorn Necklace and Hummingbird', 2, ['Thorn Necklace and Hummingbird', 'Self Portrait with Thorn Necklace']], ['The Broken Column', 2, ['Broken Column']], ['Self-Portrait with Monkeys', 2, ['Self Portrait with Monkeys']], ['Henry Ford Hospital', 3, ['The Flying Bed']], ['Diego and I', 3], ['The Wounded Deer', 3, ['Wounded Deer']], ['Roots', 3], ['What the Water Gave Me', 3], ['My Dress Hangs There', 4], ['Self-Portrait with Cropped Hair', 3, ['Self Portrait with Cropped Hair']], ['Frida and Diego Rivera', 3], ['Without Hope', 4], ['The Little Deer', 4], ['Me and My Parrots', 4], ['Self-Portrait', 1, ['Self Portrait']]] },
+    { s: 'Art', q: 'Name a work by Andy Warhol.', a: [
+      ['Campbell\'s Soup Cans', 1, ['Campbell\'s Soup', 'Campbells Soup Cans', 'Soup Cans', 'Soup Can']], ['Marilyn Diptych', 1, ['Marilyn Monroe', 'Marilyn', 'Gold Marilyn Monroe']], ['Brillo Boxes', 2, ['Brillo Box']], ['Flowers', 2], ['Banana', 2, ['The Velvet Underground and Nico', 'Velvet Underground Banana']], ['Green Coca-Cola Bottles', 2, ['Coca-Cola', 'Coca Cola Bottles', 'Coke Bottles']], ['Elvis', 2, ['Eight Elvises', 'Triple Elvis', 'Double Elvis']], ['Mao', 3, ['Chairman Mao']], ['Electric Chair', 3, ['Electric Chairs']], ['Orange Car Crash', 4, ['Orange Disaster', 'Car Crash']], ['Jackie', 3, ['Jackie Kennedy', 'Jacqueline Kennedy']], ['Liz', 3, ['Elizabeth Taylor', 'Liz Taylor']], ['Dollar Sign', 4, ['Dollar Signs']], ['Self-Portrait', 3, ['Self Portrait']], ['Mona Lisa', 4], ['Last Supper', 4, ['The Last Supper']], ['Shot Marilyns', 4], ['Cow Wallpaper', 4, ['Cow']], ['Skull', 4, ['Skulls']]] },
+    { s: 'Art', q: 'Name a work by the street artist Banksy.', a: [
+      ['Girl with Balloon', 1, ['Girl with a Balloon', 'Balloon Girl', 'Love is in the Bin', 'There is Always Hope']], ['Flower Thrower', 1, ['Rage the Flower Thrower', 'Love is in the Air', 'Rage Flower Thrower']], ['Kissing Coppers', 2, ['Kissing Policemen', 'Two Policemen Kissing']], ['Devolved Parliament', 2], ['Dismaland', 2], ['Exit Through the Gift Shop', 2], ['Pulp Fiction', 3, ['Pulp Fiction Gunmen']], ['Mild Mild West', 3], ['Show Me the Monet', 3], ['Laugh Now', 3, ['Monkey Sign', 'Laugh Now Monkey']], ['Napalm', 3, ['Can\'t Beat That Feeling', 'Napalm Girl']], ['Walled Off Hotel', 3], ['The Mobile Lovers', 3, ['Mobile Lovers']], ['Slave Labour', 4, ['Slave Labor']], ['Season\'s Greetings', 4, ['Seasons Greetings']], ['Sweep It Under the Carpet', 4, ['Sweeping It Under the Carpet']], ['Game Changer', 4], ['Girl with Pierced Eardrum', 4], ['Stop and Search', 4], ['Rat', 2, ['Rats', 'Banksy Rat']]] },
+    { s: 'Art', q: 'Name a painting by Rembrandt.', a: [
+      ['The Night Watch', 1, ['Night Watch']], ['Self-Portrait', 1, ['Self Portrait', 'Self-Portrait at the Age of 63']], ['The Anatomy Lesson of Dr Nicolaes Tulp', 2, ['Anatomy Lesson of Dr Tulp', 'The Anatomy Lesson', 'Anatomy Lesson']], ['The Return of the Prodigal Son', 2, ['Return of the Prodigal Son', 'Prodigal Son']], ['The Jewish Bride', 3, ['Jewish Bride']], ['The Storm on the Sea of Galilee', 3, ['Storm on the Sea of Galilee']], ['The Syndics of the Drapers\' Guild', 3, ['The Syndics', 'Syndics of the Cloth Guild']], ['Belshazzar\'s Feast', 3], ['The Blinding of Samson', 3, ['Blinding of Samson']], ['The Polish Rider', 4, ['Polish Rider']], ['Bathsheba at Her Bath', 4, ['Bathsheba']], ['The Slaughtered Ox', 4, ['Slaughtered Ox']], ['Danae', 4], ['The Three Crosses', 4, ['Three Crosses']], ['Aristotle with a Bust of Homer', 4], ['Saskia as Flora', 4, ['Flora']]] },
+    { s: 'Art', q: 'Name a famous museum or art gallery.', a: [
+      ['Louvre', 1, ['The Louvre', 'Musée du Louvre']], ['British Museum', 1], ['National Gallery', 1, ['National Gallery London', 'National Gallery of Ireland']], ['Tate Modern', 1, ['Tate', 'Tate Britain']], ['Metropolitan Museum of Art', 2, ['The Met', 'Met', 'Metropolitan Museum']], ['Museum of Modern Art', 2, ['MoMA', 'Moma']], ['Guggenheim', 2, ['Guggenheim Museum', 'Guggenheim Bilbao']], ['Prado', 2, ['Museo del Prado', 'Prado Museum']], ['Uffizi', 2, ['Uffizi Gallery', 'Galleria degli Uffizi']], ['Rijksmuseum', 2], ['Hermitage', 2, ['The Hermitage', 'State Hermitage Museum']], ['Vatican Museums', 3, ['Vatican Museum']], ['Musée d\'Orsay', 3, ['Orsay', 'Musee d\'Orsay']], ['Van Gogh Museum', 3], ['Victoria and Albert Museum', 3, ['V&A', 'V and A']], ['Pompidou Centre', 3, ['Centre Pompidou', 'Pompidou']], ['Smithsonian', 3, ['Smithsonian Institution']], ['Natural History Museum', 3], ['Getty Museum', 3, ['Getty', 'J Paul Getty Museum']], ['Hugh Lane Gallery', 3, ['Hugh Lane']], ['Irish Museum of Modern Art', 3, ['IMMA']], ['Chester Beatty Library', 4, ['Chester Beatty']], ['Reina Sofia', 4, ['Museo Reina Sofia']], ['Pergamon Museum', 4, ['Pergamon']], ['Acropolis Museum', 4], ['Mauritshuis', 4], ['Egyptian Museum', 4, ['Cairo Museum']], ['Vasa Museum', 4], ['Whitney Museum', 4, ['Whitney']], ['Saatchi Gallery', 4, ['Saatchi']]] },
+    { s: 'Art', q: 'Name one of the New Seven Wonders of the World.', a: [
+      ['Great Wall of China', 1, ['Great Wall']], ['Taj Mahal', 1], ['Colosseum', 1, ['Coliseum', 'Roman Colosseum']], ['Christ the Redeemer', 1], ['Machu Picchu', 2], ['Petra', 2], ['Chichen Itza', 3, ['Chichén Itzá', 'Chichen Itza Pyramid']], ['Great Pyramid of Giza', 3, ['Pyramids of Giza', 'Great Pyramid', 'Giza']]] },
+    { s: 'Art', q: 'Name a material used for drawing.', a: [
+      ['pencil', 1, ['graphite pencil', 'graphite']], ['pen', 1, ['biro', 'ballpoint pen', 'ballpoint']], ['charcoal', 1], ['felt tip', 1, ['felt-tip', 'felt tip pen', 'marker', 'markers']], ['crayon', 1, ['crayons', 'wax crayon']], ['coloured pencil', 2, ['colour pencil', 'colored pencil', 'colouring pencil']], ['chalk', 2], ['pastel', 2, ['soft pastel', 'pastels']], ['oil pastel', 2], ['ink', 2, ['pen and ink', 'indian ink', 'india ink']], ['fineliner', 3, ['fine liner']], ['conté', 3, ['conte', 'conté crayon']], ['watercolour pencil', 3], ['sepia', 4], ['silverpoint', 4, ['metalpoint']], ['sanguine', 4, ['red chalk']], ['stylus', 4], ['brush pen', 4]] },
+    { s: 'Art', q: 'Name a type of paintbrush.', a: [
+      ['round', 1, ['round brush']], ['flat', 1, ['flat brush']], ['fan', 1, ['fan brush']], ['filbert', 2], ['angled', 2, ['angle brush', 'angular', 'angled brush']], ['bright', 3], ['rigger', 3, ['liner', 'script liner']], ['mop', 3, ['wash brush']], ['detail', 3, ['detail brush']], ['hog hair', 4, ['bristle']], ['sable', 4], ['house paintbrush', 3, ['household brush', 'decorating brush']], ['sponge brush', 4], ['stippler', 4]] },
+    { s: 'Art', q: 'Name an art movement.', a: [
+      ['Impressionism', 1], ['Cubism', 1], ['Surrealism', 1], ['Pop Art', 1], ['Renaissance', 2], ['Baroque', 2], ['Realism', 2], ['Romanticism', 2], ['Expressionism', 2], ['Abstract Expressionism', 3], ['Fauvism', 3], ['Dada', 3, ['Dadaism']], ['Art Nouveau', 3], ['Art Deco', 3], ['Futurism', 3], ['Minimalism', 3], ['Pointillism', 3], ['Post-Impressionism', 3], ['Gothic', 3], ['Bauhaus', 3], ['Rococo', 3], ['Neoclassicism', 3, ['Neo-classicism']], ['Mannerism', 4], ['Symbolism', 4], ['Constructivism', 4], ['De Stijl', 4], ['Op Art', 4], ['Pre-Raphaelite', 4, ['Pre-Raphaelites']], ['Conceptual Art', 4], ['Photorealism', 4], ['Suprematism', 4], ['Romanesque', 4], ['Byzantine', 4]] },
+    { s: 'Art', q: 'Name a genre of painting.', a: [
+      ['portrait', 1], ['landscape', 1], ['still life', 1, ['still-life']], ['seascape', 2, ['marine']], ['self-portrait', 2, ['self portrait']], ['abstract', 2], ['cityscape', 3], ['religious', 3], ['nude', 3], ['history painting', 3, ['historical', 'history']], ['genre painting', 3, ['genre scene']], ['mythological', 3, ['mythology']], ['figure painting', 4, ['figurative']], ['animal painting', 3, ['animals', 'wildlife']], ['floral', 3, ['flower painting', 'flowers']], ['battle scene', 4, ['battle']], ['allegory', 4, ['allegorical']], ['vanitas', 4], ['interior', 4]] },
+    { s: 'Art', q: 'Name a type of line used in drawing.', a: [
+      ['straight', 1, ['straight line']], ['curved', 1, ['curved line', 'curve']], ['wavy', 1, ['wavy line', 'wave']], ['zigzag', 1, ['zig-zag', 'zig zag']], ['diagonal', 2, ['diagonal line']], ['horizontal', 2, ['horizontal line']], ['vertical', 2, ['vertical line']], ['dotted', 2, ['dotted line', 'dots']], ['dashed', 2, ['dashed line', 'dash']], ['thick', 2, ['thick line']], ['thin', 2, ['thin line']], ['spiral', 3], ['jagged', 3], ['broken', 3, ['broken line']], ['contour', 3, ['contour line', 'outline']], ['hatching', 3, ['hatch', 'hatched']], ['cross-hatching', 3, ['crosshatching', 'cross hatching']], ['parallel', 3, ['parallel lines']], ['implied', 4, ['implied line']], ['gesture', 4, ['gesture line']], ['calligraphic', 4]] },
+    { s: 'Art', q: 'Name a genre of photography.', a: [
+      ['portrait', 1, ['portraiture']], ['landscape', 1], ['wildlife', 1, ['nature', 'animal']], ['sports', 2, ['sport', 'action']], ['fashion', 2], ['street', 2, ['street photography']], ['macro', 2, ['close-up', 'closeup']], ['still life', 2, ['still-life']], ['black and white', 2, ['black & white', 'monochrome']], ['wedding', 2], ['aerial', 3, ['drone']], ['documentary', 3], ['photojournalism', 3, ['news', 'press']], ['architectural', 3, ['architecture']], ['night', 3, ['night photography', 'long exposure']], ['food', 3], ['astrophotography', 3, ['astro', 'astronomy']], ['panoramic', 3, ['panorama']], ['travel', 3], ['selfie', 3], ['underwater', 4], ['product', 4, ['commercial']], ['abstract', 4], ['time-lapse', 4, ['timelapse', 'time lapse']]] },
+    { s: 'Art', q: 'Name a material used by sculptors.', a: [
+      ['clay', 1], ['wood', 1, ['timber']], ['stone', 1], ['marble', 1], ['bronze', 1], ['plaster', 2, ['plaster of Paris']], ['metal', 2], ['steel', 2], ['wax', 2], ['glass', 2], ['granite', 2], ['wire', 2], ['paper', 3, ['papier-mâché', 'papier mache']], ['plastic', 3], ['concrete', 3], ['limestone', 3], ['iron', 3], ['copper', 3], ['terracotta', 3], ['alabaster', 3], ['fibreglass', 3, ['fiberglass']], ['resin', 3], ['ice', 3], ['found objects', 3, ['recycled materials', 'junk']], ['cardboard', 3], ['soapstone', 4], ['plasticine', 3], ['aluminium', 4, ['aluminum']], ['ivory', 4], ['sandstone', 4], ['gold', 4], ['silver', 4], ['stainless steel', 4], ['perspex', 4, ['acrylic', 'plexiglass']], ['foam', 4], ['sand', 4]] },
+    { s: 'Art', q: 'Name a tool or piece of equipment found in an art room.', a: [
+      ['paintbrush', 1, ['brush', 'paint brush', 'brushes']], ['pencil', 1], ['scissors', 1], ['ruler', 1], ['easel', 1], ['eraser', 1, ['rubber']], ['glue', 1, ['glue stick', 'pva']], ['palette', 2, ['paint palette']], ['sharpener', 2, ['pencil sharpener']], ['sketchbook', 2, ['sketch pad', 'sketchpad']], ['apron', 2, ['smock']], ['sponge', 2], ['canvas', 2], ['water pot', 2, ['water container', 'jar']], ['craft knife', 3, ['stanley knife', 'scalpel', 'utility knife']], ['cutting mat', 3], ['palette knife', 3], ['compass', 3], ['set square', 3, ['t-square']], ['drawing board', 3, ['board']], ['kiln', 3], ['potter\'s wheel', 3, ['pottery wheel']], ['masking tape', 3, ['tape']], ['light box', 3, ['lightbox']], ['printing press', 4], ['roller', 4, ['brayer']], ['spray fixative', 4, ['fixative']], ['mahl stick', 4], ['carving tools', 4], ['lino cutter', 4]] },
+    { s: 'Art', q: 'Name a famous monument or artefact of ancient Egypt.', a: [
+      ['Great Pyramid', 1, ['Pyramids', 'pyramid', 'Great Pyramid of Giza', 'Pyramids of Giza']], ['Sphinx', 1, ['Great Sphinx', 'Great Sphinx of Giza']], ['Tutankhamun\'s mask', 1, ['death mask', 'golden mask', 'mask of Tutankhamun', 'Tutankhamun']], ['mummy', 2, ['mummies']], ['sarcophagus', 2], ['hieroglyphs', 2, ['hieroglyphics']], ['Rosetta Stone', 2], ['Valley of the Kings', 3], ['Abu Simbel', 3], ['Karnak', 3, ['Karnak Temple']], ['Luxor Temple', 3, ['Luxor']], ['bust of Nefertiti', 3, ['Nefertiti']], ['Book of the Dead', 3], ['obelisk', 3, ['Cleopatra\'s Needle', 'obelisks']], ['canopic jars', 3, ['canopic jar']], ['papyrus', 3], ['Step Pyramid', 4, ['Pyramid of Djoser', 'Saqqara', 'Step Pyramid of Djoser']], ['Temple of Hatshepsut', 4, ['Deir el-Bahari']], ['Bent Pyramid', 4], ['Colossi of Memnon', 4], ['Temple of Philae', 4, ['Philae']], ['scarab', 3, ['scarab beetle']], ['ankh', 4]] },
+    { s: 'Art', q: 'Name a part of a paintbrush.', a: [
+      ['handle', 1], ['bristles', 1, ['bristle', 'hairs', 'hair']], ['ferrule', 2, ['metal band']], ['tip', 2, ['point']], ['belly', 3], ['heel', 3], ['crimp', 3], ['toe', 4], ['butt', 4, ['end cap']], ['head', 3, ['brush head']], ['shaft', 4]] },
+    { s: 'Art', q: 'Name a part of a picture\'s composition.', a: [
+      ['foreground', 1], ['background', 1], ['middle ground', 2, ['middleground', 'mid ground', 'midground']], ['horizon', 2, ['horizon line']], ['focal point', 2, ['focus', 'centre of interest', 'center of interest']], ['subject', 2], ['frame', 2, ['border']], ['vanishing point', 3], ['centre', 3, ['center']], ['rule of thirds', 3, ['thirds']], ['negative space', 3], ['positive space', 4], ['sky', 3, ['skyline']], ['viewpoint', 4, ['point of view']], ['eye level', 4], ['balance', 3], ['edge', 4, ['edges']]] },
+    { s: 'Art', q: 'Name a famous landmark in Rome.', a: [
+      ['Colosseum', 1, ['Coliseum', 'Roman Colosseum']], ['Vatican', 1, ['Vatican City']], ['Trevi Fountain', 1], ['Pantheon', 2], ['St Peter\'s Basilica', 2, ['Saint Peter\'s Basilica', 'St Peters', 'St Peter\'s Square']], ['Sistine Chapel', 2], ['Roman Forum', 2, ['Forum']], ['Spanish Steps', 2], ['Castel Sant\'Angelo', 3, ['Castel Sant Angelo']], ['Trajan\'s Column', 3], ['Palatine Hill', 3, ['Palatine']], ['Circus Maximus', 3], ['Piazza Navona', 3], ['Arch of Constantine', 3], ['Baths of Caracalla', 3], ['Capitoline Hill', 3, ['Capitoline Museums', 'Capitoline']], ['Appian Way', 3], ['Villa Borghese', 4, ['Borghese Gallery']], ['Catacombs', 4], ['Altar of the Fatherland', 4, ['Vittoriano']], ['Santa Maria Maggiore', 4], ['Tiber', 3, ['River Tiber']]] },
+    { s: 'Art', q: 'Name a famous landmark in Paris.', a: [
+      ['Eiffel Tower', 1], ['Louvre', 1, ['The Louvre', 'Louvre Museum']], ['Notre-Dame', 1, ['Notre Dame', 'Notre-Dame Cathedral']], ['Arc de Triomphe', 1], ['Sacré-Cœur', 2, ['Sacre Coeur', 'Sacré-Coeur', 'Sacre-Coeur']], ['Champs-Élysées', 2, ['Champs Elysees', 'Champs-Elysees']], ['Moulin Rouge', 2], ['Montmartre', 2], ['Versailles', 2, ['Palace of Versailles']], ['Seine', 2, ['River Seine']], ['Musée d\'Orsay', 3, ['Orsay', 'Musee d\'Orsay']], ['Pompidou Centre', 3, ['Centre Pompidou', 'Pompidou']], ['Panthéon', 3, ['Pantheon']], ['Sainte-Chapelle', 3, ['Sainte Chapelle']], ['Place de la Concorde', 3, ['Concorde']], ['Les Invalides', 3, ['Invalides']], ['Luxembourg Gardens', 3, ['Jardin du Luxembourg']], ['Opéra Garnier', 3, ['Opera Garnier', 'Palais Garnier']], ['Pont Neuf', 3], ['Latin Quarter', 3], ['Père Lachaise', 4, ['Pere Lachaise']], ['Catacombs', 4], ['Tuileries Garden', 4, ['Tuileries']], ['La Défense', 4, ['La Defense']], ['Place Vendôme', 4, ['Place Vendome']]] },
+    { s: 'Art', q: 'Name a famous landmark in London.', a: [
+      ['Big Ben', 1, ['Elizabeth Tower']], ['Tower Bridge', 1], ['London Eye', 1], ['Buckingham Palace', 1], ['Tower of London', 2], ['Houses of Parliament', 2, ['Palace of Westminster', 'Parliament']], ['Westminster Abbey', 2], ['St Paul\'s Cathedral', 2, ['Saint Paul\'s Cathedral', 'St Pauls']], ['British Museum', 2], ['Trafalgar Square', 2], ['Piccadilly Circus', 2], ['Thames', 2, ['River Thames']], ['Hyde Park', 3], ['The Shard', 3, ['Shard']], ['Tate Modern', 3], ['Natural History Museum', 3], ['Kensington Palace', 3], ['Covent Garden', 3], ['Nelson\'s Column', 3], ['Marble Arch', 3], ['Millennium Bridge', 3], ['Globe Theatre', 3, ['Shakespeare\'s Globe', 'The Globe']], ['Camden Market', 3, ['Camden']], ['The Gherkin', 4, ['Gherkin', '30 St Mary Axe']], ['Cutty Sark', 4], ['Albert Hall', 4, ['Royal Albert Hall']], ['Tower Hill', 4], ['Wembley Stadium', 3, ['Wembley']], ['Kew Gardens', 4], ['Greenwich Observatory', 4, ['Royal Observatory']]] },
+    { s: 'Art', q: 'Name a material used to construct buildings.', a: [
+      ['brick', 1, ['bricks']], ['wood', 1, ['timber']], ['stone', 1], ['concrete', 1], ['glass', 1], ['steel', 2], ['cement', 2], ['slate', 2], ['marble', 2], ['granite', 2], ['iron', 2], ['plaster', 2], ['tiles', 2, ['tile']], ['thatch', 3], ['limestone', 3], ['mortar', 3], ['plasterboard', 3, ['drywall', 'gyproc']], ['clay', 3], ['sandstone', 3], ['bamboo', 3], ['adobe', 3, ['mud brick']], ['straw', 3], ['aluminium', 3, ['aluminum']], ['copper', 3], ['lead', 3], ['plastic', 3], ['sand', 3], ['gravel', 3], ['reinforced concrete', 4], ['terracotta', 4], ['cob', 4], ['bitumen', 4, ['tar', 'asphalt']], ['insulation', 3], ['rebar', 4]] },
+    { s: 'Art', q: 'Name an architectural style.', a: [
+      ['Gothic', 1], ['Georgian', 1], ['Victorian', 1], ['Tudor', 1], ['Modern', 2, ['Modernist', 'Modernism']], ['Romanesque', 2], ['Baroque', 2], ['Renaissance', 2], ['Classical', 2, ['Greek', 'Roman']], ['Norman', 2], ['Art Deco', 3], ['Art Nouveau', 3], ['Neoclassical', 3, ['Neoclassicism', 'Neo-classical']], ['Brutalist', 3, ['Brutalism']], ['Edwardian', 3], ['Byzantine', 3], ['Palladian', 3], ['Regency', 3], ['Bauhaus', 3], ['Rococo', 3], ['Postmodern', 3, ['Postmodernism', 'Post-modern']], ['Elizabethan', 3], ['Colonial', 3], ['Contemporary', 3], ['Minimalist', 3, ['Minimalism']], ['Moorish', 4], ['Deconstructivism', 4, ['Deconstructivist']], ['International Style', 4], ['Queen Anne', 4], ['High-tech', 4, ['High Tech']], ['Mediterranean', 4], ['Tudor Revival', 4], ['Industrial', 4]] },
+    { s: 'Art', q: 'Name a type of pattern or print on fabric.', a: [
+      ['stripes', 1, ['stripe', 'striped']], ['spots', 1, ['spotted', 'spot']], ['polka dots', 1, ['polka dot', 'polka-dot', 'dots']], ['checks', 1, ['check', 'checked', 'checkered', 'chequered']], ['floral', 1, ['flowers', 'flower print']], ['plaid', 2], ['tartan', 2], ['gingham', 2], ['paisley', 2], ['camouflage', 2, ['camo']], ['animal print', 2, ['leopard print', 'zebra print', 'leopard', 'zebra']], ['herringbone', 3], ['houndstooth', 3, ['dogtooth']], ['chevron', 3], ['argyle', 3], ['damask', 3], ['tie-dye', 3, ['tie dye']], ['geometric', 3], ['zigzag', 3, ['zig-zag']], ['pinstripe', 3, ['pinstripes']], ['toile', 4], ['batik', 4], ['ikat', 4], ['harlequin', 4], ['tessellation', 4, ['tessellated']], ['fair isle', 4], ['gradient', 4, ['ombre', 'ombré']]] },
+    { s: 'Art', q: 'Name a painting technique.', a: [
+      ['blending', 1, ['blend']], ['wash', 1, ['washes', 'watercolour wash']], ['dry brush', 2, ['drybrush', 'dry-brush']], ['layering', 2, ['layers']], ['stippling', 2, ['stipple', 'dabbing']], ['sponging', 2, ['sponge']], ['splatter', 2, ['splattering', 'spatter', 'flicking']], ['wet on wet', 2, ['wet-on-wet', 'wet in wet']], ['glazing', 3, ['glaze']], ['impasto', 3], ['scumbling', 3], ['stencilling', 3, ['stenciling', 'stencil']], ['pointillism', 3], ['hatching', 3, ['cross-hatching']], ['underpainting', 3], ['sgraffito', 4], ['alla prima', 4], ['tonking', 4], ['wet on dry', 3, ['wet-on-dry']], ['dripping', 3, ['drip painting', 'drip', 'pouring']], ['masking', 3, ['masking fluid', 'resist']], ['chiaroscuro', 4], ['grisaille', 4], ['fresco', 3], ['finger painting', 3], ['spraying', 3, ['spray', 'airbrush']], ['sfumato', 4], ['blotting', 4], ['palette knife', 4], ['scraping', 4]] },
+    { s: 'Art', q: 'Name a form of visual art.', a: [
+      ['painting', 1], ['drawing', 1], ['sculpture', 1], ['photography', 1, ['photograph']], ['printmaking', 2, ['print', 'printing']], ['collage', 2], ['pottery', 2, ['ceramics']], ['architecture', 2], ['graffiti', 2, ['street art']], ['mural', 2], ['animation', 2], ['mosaic', 3], ['textiles', 3, ['textile']], ['illustration', 3], ['installation', 3], ['digital art', 3], ['film', 3, ['video', 'cinema']], ['comics', 3, ['comic', 'cartoon']], ['calligraphy', 3], ['performance art', 3, ['performance']], ['stained glass', 3], ['jewellery', 3, ['jewelry']], ['tapestry', 3], ['fashion', 3], ['assemblage', 4], ['engraving', 4], ['land art', 4], ['mixed media', 3], ['woodcarving', 4], ['batik', 4]] },
+    { s: 'Art', q: 'Name a piece of software used for drawing, design or photo editing.', a: [
+      ['Photoshop', 1, ['Adobe Photoshop']], ['Paint', 1, ['MS Paint', 'Microsoft Paint']], ['Canva', 1], ['Illustrator', 2, ['Adobe Illustrator']], ['Procreate', 2], ['InDesign', 3, ['Adobe InDesign']], ['GIMP', 3], ['Lightroom', 3, ['Adobe Lightroom']], ['Figma', 3], ['Blender', 3], ['AutoCAD', 3, ['Autodesk AutoCAD']], ['SketchUp', 3], ['Corel Draw', 3, ['CorelDRAW', 'Coreldraw']], ['Affinity Designer', 3, ['Affinity Photo', 'Affinity']], ['Krita', 4], ['Inkscape', 4], ['Sketch', 4], ['Maya', 4, ['Autodesk Maya']], ['Premiere Pro', 3, ['Adobe Premiere', 'Premiere']], ['After Effects', 4], ['Final Cut Pro', 4, ['Final Cut']], ['Tinkercad', 3], ['Clip Studio Paint', 4, ['Clip Studio']], ['Paint 3D', 4], ['Pixlr', 4], ['Fusion 360', 4], ['Cinema 4D', 4], ['ZBrush', 4], ['Sketchbook', 4, ['Autodesk Sketchbook']]] },
+    { s: 'Art', q: 'Name a feature of the human face (for a portrait drawing).', a: [
+      ['eye', 1, ['eyes']], ['nose', 1], ['mouth', 1], ['ear', 1, ['ears']], ['eyebrow', 2, ['eyebrows', 'brow']], ['lips', 2, ['lip']], ['forehead', 2], ['cheek', 2, ['cheeks', 'cheekbone', 'cheekbones']], ['chin', 2], ['jaw', 2, ['jawline']], ['eyelash', 3, ['eyelashes', 'lashes']], ['nostril', 3, ['nostrils']], ['hair', 2, ['hairline']], ['pupil', 3], ['iris', 3], ['teeth', 3, ['tooth']], ['eyelid', 3, ['eyelids']], ['temple', 3], ['neck', 3], ['dimple', 4, ['dimples']], ['freckles', 4, ['freckle']], ['wrinkles', 4, ['wrinkle', 'lines']], ['bridge of the nose', 4, ['nose bridge']], ['philtrum', 4], ['tongue', 3]] },
+    { s: 'Art', q: 'Name a type of ceramic ware or clay body.', a: [
+      ['earthenware', 1, ['pottery']], ['porcelain', 1], ['stoneware', 2], ['terracotta', 2, ['terra cotta']], ['bone china', 3, ['china']], ['raku', 4], ['slipware', 4], ['faience', 4, ['faïence']], ['majolica', 4, ['maiolica']], ['red clay', 3], ['white clay', 3], ['air-dry clay', 3, ['air dry clay', 'self-hardening clay']], ['polymer clay', 3, ['fimo']], ['paper clay', 4], ['celadon', 4], ['delftware', 4, ['delft', 'delft ware']], ['jasperware', 4, ['wedgwood']]] },
+    { s: 'Art', q: 'Name a type of camera shot (in photography or film).', a: [
+      ['close-up', 1, ['close up', 'closeup']], ['long shot', 1, ['wide shot', 'wide', 'full shot']], ['medium shot', 1, ['mid shot']], ['extreme close-up', 2, ['extreme close up']], ['establishing shot', 2], ['aerial shot', 2, ['aerial', 'bird\'s-eye view', 'birds eye view', 'bird\'s eye', 'drone shot']], ['over the shoulder', 3, ['over-the-shoulder', 'over the shoulder shot']], ['low angle', 3, ['low-angle', 'low angle shot', 'worm\'s eye view']], ['high angle', 3, ['high-angle', 'high angle shot']], ['point of view', 3, ['pov', 'POV shot']], ['two shot', 3, ['two-shot']], ['panning', 3, ['pan', 'pan shot']], ['tracking shot', 3, ['tracking', 'dolly shot']], ['zoom', 3, ['zoom shot', 'zooming']], ['tilt', 3, ['tilt shot']], ['Dutch angle', 4, ['Dutch tilt', 'canted angle']], ['extreme long shot', 4, ['extreme wide shot']], ['cowboy shot', 4, ['american shot']], ['crane shot', 4], ['handheld', 4, ['hand-held']], ['reaction shot', 4], ['cutaway', 4], ['eye level', 3, ['eye-level', 'eye level shot']], ['three-quarter shot', 4, ['medium long shot']]] },
+    { s: 'Art', q: 'Name a type of sculpture or three-dimensional artwork.', a: [
+      ['statue', 1], ['bust', 1], ['relief', 2, ['bas-relief', 'bas relief', 'high relief']], ['freestanding', 3, ['free-standing', 'in the round']], ['mobile', 2], ['installation', 2], ['monument', 2], ['figurine', 2], ['carving', 2], ['mask', 3], ['totem pole', 3, ['totem']], ['kinetic sculpture', 3, ['kinetic']], ['assemblage', 3], ['abstract sculpture', 3], ['fountain', 3], ['memorial', 3], ['maquette', 4], ['found object', 3, ['ready-made', 'readymade']], ['land art', 4, ['earthwork']], ['stabile', 4], ['ice sculpture', 3], ['sand sculpture', 3, ['sandcastle']], ['topiary', 4], ['gargoyle', 4], ['colossus', 4], ['equestrian statue', 4]] },
+    { s: 'Art', q: 'Name a type of paper or card used in art.', a: [
+      ['cartridge paper', 1, ['cartridge', 'drawing paper']], ['sugar paper', 1], ['card', 1, ['cardboard']], ['tracing paper', 2], ['watercolour paper', 2, ['watercolor paper']], ['newspaper', 2, ['newsprint']], ['tissue paper', 2], ['crepe paper', 2], ['coloured paper', 2, ['colored paper', 'construction paper']], ['graph paper', 2, ['squared paper']], ['wrapping paper', 3], ['sandpaper', 3], ['kitchen paper', 3, ['kitchen roll']], ['greaseproof paper', 3], ['parchment', 4, ['vellum']], ['rice paper', 3], ['blotting paper', 4], ['mount board', 3, ['mountboard', 'mat board']], ['foam board', 3, ['foamboard', 'foam core']], ['pastel paper', 4], ['cartoon paper', 4], ['handmade paper', 3], ['tape', 4], ['printing paper', 3, ['A4 paper', 'copy paper']], ['lining paper', 4], ['brown paper', 3], ['papyrus', 4], ['acetate', 4]] },
+    { s: 'French', q: 'Name a wild animal in French that you might see on safari.', a: [
+      ['lion', 1], ['éléphant', 1], ['girafe', 1], ['singe', 1], ['zèbre', 1], ['tigre', 1], ['hippopotame', 2], ['rhinocéros', 2], ['crocodile', 2], ['léopard', 2], ['gorille', 2], ['guépard', 3], ['hyène', 3], ['lionne', 3], ['chameau', 3], ['antilope', 3], ['buffle', 4], ['gnou', 4]] },
+    { s: 'French', q: 'Name a sea creature in French.', a: [
+      ['requin', 1], ['baleine', 1], ['dauphin', 1], ['poisson', 1], ['crabe', 2], ['pieuvre', 2], ['méduse', 2], ['tortue', 2], ['phoque', 2], ['étoile de mer', 2], ['homard', 3], ['crevette', 3], ['hippocampe', 3], ['raie', 3], ['otarie', 3], ['calmar', 3], ['huître', 3], ['morse', 4], ['anguille', 4]] },
+    { s: 'French', q: 'Name a bird in French.', a: [
+      ['oiseau', 1], ['canard', 1], ['poule', 1], ['pigeon', 1], ['perroquet', 2], ['aigle', 2], ['hibou', 2], ['cygne', 2], ['oie', 2], ['moineau', 2], ['corbeau', 2], ['pingouin', 2], ['coq', 2], ['autruche', 3], ['mouette', 3], ['pie', 3], ['chouette', 3], ['dinde', 3], ['rossignol', 4], ['flamant rose', 4], ['faucon', 4], ['hirondelle', 4]] },
+    { s: 'French', q: 'Name a minibeast in French (insect, spider, snail or worm).', a: [
+      ['araignée', 1], ['mouche', 1], ['abeille', 1], ['fourmi', 1], ['papillon', 1], ['escargot', 2], ['moustique', 2], ['coccinelle', 2], ['guêpe', 2], ['ver', 2], ['chenille', 3], ['sauterelle', 3], ['libellule', 3], ['scarabée', 4], ['limace', 4], ['cafard', 4], ['grillon', 4]] },
+    { s: 'French', q: 'Name a continent in French.', a: [
+      ['Europe', 1], ['Asie', 1], ['Afrique', 1], ['Amérique du Nord', 1], ['Amérique du Sud', 1], ['Océanie', 2], ['Antarctique', 2], ['Amérique', 2]] },
+    { s: 'French', q: 'Name a country in North or South America, in French.', a: [
+      ['États-Unis', 1, ['USA']], ['Canada', 1], ['Mexique', 1], ['Brésil', 1], ['Argentine', 2], ['Cuba', 2], ['Colombie', 2], ['Pérou', 2], ['Chili', 2], ['Jamaïque', 3], ['Venezuela', 3], ['Équateur', 3], ['Bolivie', 3], ['Uruguay', 3], ['Paraguay', 3], ['Panama', 3], ['Costa Rica', 3], ['Haïti', 4], ['Guatemala', 4], ['Honduras', 4]] },
+    { s: 'French', q: 'Name a river in France.', a: [
+      ['Seine', 1], ['Loire', 1], ['Rhône', 2], ['Garonne', 2], ['Rhin', 2], ['Marne', 3], ['Dordogne', 3], ['Saône', 3], ['Somme', 3], ['Meuse', 3], ['Moselle', 3], ['Charente', 4], ['Lot', 4], ['Tarn', 4], ['Oise', 4], ['Durance', 4]] },
+    { s: 'French', q: 'Name a job in French.', a: [
+      ['professeur', 1], ['médecin', 1], ['infirmière', 1, ['infirmier']], ['policier', 1, ['policière']], ['boulanger', 2, ['boulangère']], ['avocat', 2, ['avocate']], ['dentiste', 2], ['facteur', 2], ['pompier', 2], ['cuisinier', 2, ['cuisinière']], ['coiffeur', 2, ['coiffeuse']], ['mécanicien', 2], ['vétérinaire', 2], ['serveur', 2, ['serveuse']], ['ingénieur', 3], ['fermier', 3, ['fermière']], ['journaliste', 3], ['électricien', 3], ['plombier', 3], ['boucher', 3, ['bouchère']], ['architecte', 3], ['pilote', 3], ['acteur', 3, ['actrice']], ['maçon', 4], ['juge', 4]] },
+    { s: 'French', q: 'Name a hobby or free-time activity in French.', a: [
+      ['lire', 1], ['nager', 1], ['jouer au football', 1, ['jouer au foot']], ['regarder la télé', 1, ['regarder la télévision']], ['écouter de la musique', 1], ['faire du sport', 2], ['danser', 2], ['chanter', 2], ['cuisiner', 2], ['dessiner', 2], ['faire du vélo', 2], ['jouer aux jeux vidéo', 2], ['faire de la natation', 3], ['faire du shopping', 3], ['aller au cinéma', 2], ['jouer de la guitare', 3], ['aller à la pêche', 3], ['faire de la photo', 4], ['faire du judo', 4]] },
+    { s: 'French', q: 'Name a place or building in a town in French (not a shop).', a: [
+      ['mairie', 1], ['école', 1], ['gare', 1], ['hôpital', 1], ['église', 1], ['poste', 1, ['bureau de poste']], ['cinéma', 1], ['piscine', 1], ['musée', 2], ['bibliothèque', 2], ['parc', 2], ['théâtre', 2], ['stade', 2], ['banque', 2], ['commissariat', 3], ['château', 3], ['office de tourisme', 3], ['cathédrale', 3], ['aéroport', 3], ['place', 3], ['pont', 3], ['caserne de pompiers', 4], ['palais de justice', 4]] },
+    { s: 'French', q: 'Name a musical instrument in French.', a: [
+      ['guitare', 1], ['piano', 1], ['violon', 1], ['batterie', 1], ['flûte', 1], ['trompette', 2], ['saxophone', 2], ['clarinette', 2], ['violoncelle', 2], ['harpe', 3], ['accordéon', 3], ['tambour', 2], ['trombone', 3], ['harmonica', 3], ['xylophone', 3], ['orgue', 3], ['hautbois', 4], ['basson', 4], ['cor', 4], ['contrebasse', 4]] },
+    { s: 'French', q: 'Name a type of French cheese.', a: [
+      ['camembert', 1], ['brie', 1], ['roquefort', 1], ['emmental', 2], ['comté', 2], ['chèvre', 2], ['raclette', 3], ['munster', 3], ['reblochon', 3], ['mimolette', 4], ['cantal', 4], ['morbier', 4], ['bleu d\'Auvergne', 4], ['saint-nectaire', 4]] },
+    { s: 'French', q: 'Name a pastry or bakery item in French.', a: [
+      ['croissant', 1], ['baguette', 1], ['pain au chocolat', 1], ['pain', 1], ['gâteau', 1], ['tarte', 2], ['brioche', 2], ['éclair', 2], ['macaron', 2], ['crêpe', 2], ['beignet', 3], ['tarte aux pommes', 2], ['mille-feuille', 3], ['palmier', 3], ['pain aux raisins', 3], ['chausson aux pommes', 3], ['religieuse', 4], ['paris-brest', 4], ['financier', 4]] },
+    { s: 'French', q: 'Name a household appliance or gadget in French.', a: [
+      ['réfrigérateur', 1, ['frigo']], ['télévision', 1, ['télé']], ['ordinateur', 1], ['four', 1], ['machine à laver', 1], ['lave-vaisselle', 2], ['micro-ondes', 2], ['aspirateur', 2], ['grille-pain', 2], ['sèche-linge', 2], ['bouilloire', 2], ['congélateur', 2], ['fer à repasser', 2], ['sèche-cheveux', 3], ['cuisinière', 3], ['radio', 2], ['mixeur', 3], ['cafetière', 3], ['robot de cuisine', 4], ['hotte', 4]] },
+    { s: 'French', q: 'Name a type of TV programme in French.', a: [
+      ['dessin animé', 1], ['film', 1], ['série', 1], ['documentaire', 1], ['météo', 1], ['actualités', 2, ['les informations', 'les infos', 'infos']], ['émission de sport', 2], ['jeu télévisé', 2], ['émission de musique', 3], ['feuilleton', 3], ['émission de téléréalité', 3, ['téléréalité']], ['publicité', 2], ['émission de cuisine', 3], ['comédie', 2], ['talk-show', 4]] },
+    { s: 'French', q: 'Name a festival or holiday celebrated in France, in French.', a: [
+      ['Noël', 1], ['Pâques', 1], ['Nouvel An', 1, ['jour de l\'an']], ['la fête nationale', 2, ['quatorze juillet', '14 juillet']], ['la Toussaint', 2, ['Toussaint']], ['Mardi gras', 2], ['la fête des mères', 2], ['la fête des pères', 2], ['l\'Assomption', 3, ['Assomption']], ['la Saint-Valentin', 2, ['Saint-Valentin']], ['l\'Ascension', 3, ['Ascension']], ['la Pentecôte', 3, ['Pentecôte']], ['Poisson d\'avril', 3], ['la Chandeleur', 3, ['Chandeleur']], ['la fête du travail', 3], ['l\'Épiphanie', 4, ['Épiphanie']], ['le 11 novembre', 4, ['armistice']], ['la fête de la musique', 3], ['Halloween', 2], ['Saint-Sylvestre', 4]] },
+    { s: 'French', q: 'Name a famous landmark or tourist attraction in France, in French.', a: [
+      ['Tour Eiffel', 1], ['Louvre', 1], ['Notre-Dame', 1], ['Arc de Triomphe', 1], ['Versailles', 2, ['château de Versailles']], ['Sacré-Cœur', 2], ['Mont-Saint-Michel', 2], ['Moulin Rouge', 2], ['Disneyland Paris', 2, ['Disneyland']], ['Champs-Élysées', 2], ['Centre Pompidou', 3, ['Pompidou']], ['Panthéon', 3], ['Musée d\'Orsay', 3, ['Orsay']], ['Carcassonne', 3], ['Pont du Gard', 4], ['Chenonceau', 4], ['Futuroscope', 4], ['Palais des Papes', 4], ['Pont d\'Avignon', 4], ['Les Invalides', 3, ['Invalides']]] },
+    { s: 'French', q: 'Name a country where French is an official language, in French.', a: [
+      ['France', 1], ['Belgique', 1], ['Suisse', 1], ['Canada', 1], ['Luxembourg', 2], ['Sénégal', 2], ['Maroc', 2, ['Maroc']], ['Algérie', 2], ['Tunisie', 2], ['Côte d\'Ivoire', 2], ['Madagascar', 3], ['Cameroun', 3], ['Mali', 3], ['Haïti', 3], ['Monaco', 3], ['Congo', 3], ['Gabon', 4], ['Togo', 4], ['Bénin', 4], ['Niger', 4], ['Burkina Faso', 4], ['Tchad', 4], ['Djibouti', 4], ['Seychelles', 4], ['Guinée', 4], ['Burundi', 4], ['Rwanda', 4], ['Comores', 4], ['Vanuatu', 4]] },
+    { s: 'French', q: 'Name a reflexive verb of daily routine in French (infinitive).', a: [
+      ['se lever', 1], ['se laver', 1], ['se coucher', 1], ['s\'habiller', 1], ['se réveiller', 1], ['se brosser les dents', 2], ['se doucher', 2], ['se peigner', 2], ['se préparer', 2], ['se dépêcher', 3], ['se détendre', 3], ['s\'endormir', 3], ['se maquiller', 3], ['se raser', 3], ['se promener', 3], ['s\'amuser', 2], ['s\'ennuyer', 3], ['se reposer', 3], ['se baigner', 3], ['se brosser les cheveux', 4], ['se déshabiller', 4], ['s\'asseoir', 4]] },
+    { s: 'French', q: 'Name a nationality in French (masculine form).', a: [
+      ['français', 1], ['irlandais', 1], ['anglais', 1], ['espagnol', 1], ['allemand', 1], ['italien', 1], ['écossais', 2], ['gallois', 2], ['américain', 2], ['portugais', 2], ['belge', 2], ['suisse', 2], ['canadien', 2], ['australien', 2], ['chinois', 2], ['japonais', 2], ['polonais', 3], ['russe', 3], ['mexicain', 3], ['brésilien', 3], ['indien', 3], ['grec', 3], ['hollandais', 3, ['néerlandais']], ['suédois', 3], ['africain', 3], ['marocain', 4], ['turc', 4], ['argentin', 4], ['norvégien', 4], ['danois', 4]] },
+    { s: 'French', q: 'Name a language in French.', a: [
+      ['français', 1], ['anglais', 1], ['espagnol', 1], ['allemand', 1], ['irlandais', 1], ['italien', 2], ['chinois', 2], ['japonais', 2], ['portugais', 2], ['arabe', 2], ['russe', 2], ['latin', 2], ['gallois', 3], ['grec', 3], ['polonais', 3], ['néerlandais', 3, ['hollandais']], ['suédois', 3], ['hindi', 4], ['turc', 4], ['coréen', 4], ['breton', 4], ['hébreu', 4]] },
+    { s: 'French', q: 'Name a type of holiday accommodation in French.', a: [
+      ['hôtel', 1], ['camping', 1], ['maison de vacances', 2], ['auberge de jeunesse', 2], ['gîte', 2], ['chambre d\'hôte', 2], ['villa', 2], ['appartement', 2], ['chalet', 3], ['caravane', 3], ['tente', 3], ['mobil-home', 3], ['résidence', 3], ['bateau', 4], ['château', 4]] },
+    { s: 'French', q: 'Name a unit of time in French.', a: [
+      ['seconde', 1], ['minute', 1], ['heure', 1], ['jour', 1], ['semaine', 1], ['mois', 1], ['an', 2, ['année']], ['siècle', 2], ['décennie', 3], ['millénaire', 3], ['quinzaine', 3], ['trimestre', 3], ['week-end', 2], ['matin', 2], ['soir', 2], ['saison', 3], ['quart d\'heure', 3], ['demi-heure', 3], ['semestre', 4]] },
+    { s: 'French', q: 'Name a shape in French.', a: [
+      ['cercle', 1], ['carré', 1], ['triangle', 1], ['rectangle', 1], ['étoile', 1], ['cœur', 1, ['coeur']], ['ovale', 2], ['losange', 2], ['pentagone', 3], ['hexagone', 3], ['octogone', 3], ['croissant', 3], ['spirale', 3], ['cube', 2], ['sphère', 2], ['cylindre', 3], ['cône', 3], ['pyramide', 3], ['trapèze', 4], ['parallélogramme', 4]] },
+    { s: 'French', q: 'Name a place in a school in French.', a: [
+      ['salle de classe', 1, ['classe']], ['cour', 1, ['cour de récréation']], ['cantine', 1], ['bibliothèque', 1], ['gymnase', 2], ['laboratoire', 2], ['salle des professeurs', 2, ['salle des profs']], ['couloir', 2], ['terrain de sport', 2], ['salle d\'informatique', 3], ['bureau du directeur', 3], ['vestiaire', 3], ['salle de musique', 3], ['salle d\'art', 3], ['réfectoire', 3], ['amphithéâtre', 4], ['infirmerie', 3], ['hall', 3], ['toilettes', 3], ['piscine', 3], ['salle de sport', 3], ['atelier', 4], ['bureau', 3], ['internat', 4]] },
+    { s: 'French', q: 'Name a type of music in French.', a: [
+      ['pop', 1], ['rock', 1], ['rap', 1], ['musique classique', 1, ['classique']], ['jazz', 2], ['hip-hop', 2], ['reggae', 2], ['country', 2], ['techno', 2], ['blues', 3], ['métal', 3, ['metal']], ['folk', 3], ['opéra', 3], ['soul', 3], ['musique traditionnelle', 3], ['punk', 3], ['électro', 3], ['dance', 3], ['r\'n\'b', 4], ['salsa', 4], ['disco', 4]] },
+    { s: 'French', q: 'Name a type of home in French.', a: [
+      ['maison', 1], ['appartement', 1], ['villa', 2], ['château', 2], ['ferme', 2], ['chalet', 2], ['studio', 3], ['bungalow', 3], ['immeuble', 3], ['cabane', 3], ['pavillon', 3], ['HLM', 4], ['péniche', 4], ['cottage', 4], ['manoir', 4], ['mobil-home', 4], ['caravane', 3], ['maison jumelée', 4], ['maison mitoyenne', 4]] },
+    { s: 'French', q: 'Name a piece of tableware or cutlery in French.', a: [
+      ['assiette', 1], ['verre', 1], ['fourchette', 1], ['couteau', 1], ['cuillère', 1], ['tasse', 1], ['bol', 2], ['bouteille', 2], ['serviette', 2], ['nappe', 2], ['casserole', 3], ['poêle', 3], ['carafe', 2], ['soucoupe', 3], ['plat', 3], ['théière', 3], ['saladier', 4], ['louche', 4], ['petite cuillère', 3], ['couvert', 3]] },
+    { s: 'French', q: 'Name a flower in French.', a: [
+      ['rose', 1], ['tulipe', 1], ['marguerite', 2], ['tournesol', 2], ['lys', 2], ['orchidée', 2], ['violette', 2], ['pâquerette', 3], ['coquelicot', 3], ['jonquille', 3], ['muguet', 3], ['lavande', 2], ['pivoine', 3], ['œillet', 4], ['jacinthe', 4], ['pissenlit', 3], ['bleuet', 4], ['myosotis', 4], ['iris', 3], ['lilas', 3], ['perce-neige', 4]] },
+    { s: 'French', q: 'Name a type of film in French.', a: [
+      ['comédie', 1], ['film d\'horreur', 1], ['film d\'action', 1], ['dessin animé', 1], ['film d\'aventure', 2], ['film policier', 2], ['film de science-fiction', 2], ['film romantique', 2], ['documentaire', 2], ['western', 2], ['drame', 3], ['film historique', 3], ['film de guerre', 3], ['film fantastique', 3], ['film musical', 3], ['thriller', 2], ['comédie musicale', 3], ['film d\'animation', 3], ['film d\'espionnage', 4], ['film noir', 4], ['film de super-héros', 3]] },
+    { s: 'French', q: 'Name an item of technology in French.', a: [
+      ['ordinateur', 1], ['téléphone', 1], ['télévision', 1], ['portable', 1, ['téléphone portable']], ['tablette', 1], ['clavier', 2], ['souris', 2], ['écran', 2], ['imprimante', 2], ['appareil photo', 2], ['casque', 2], ['écouteurs', 2], ['console de jeux', 2, ['console']], ['chargeur', 3], ['clé USB', 3], ['enceinte', 3], ['caméra', 3], ['ordinateur portable', 2], ['lecteur MP3', 4], ['montre connectée', 3], ['drone', 3], ['manette', 3], ['disque dur', 4], ['webcam', 4]] },
+    { s: 'Irish', q: 'Name a mammal that lives wild in Ireland, in Irish.', a: [
+      ['sionnach', 1, ['madra rua']], ['broc', 1], ['giorria', 1], ['coinín', 1], ['fia', 1], ['luch', 1], ['francach', 2], ['gráinneog', 2], ['iora rua', 2], ['ialtóg', 2], ['easóg', 2], ['rón', 2], ['dobharchú', 3], ['iora glas', 3], ['minc', 3], ['cat fiáin', 3], ['gabhar fiáin', 3], ['cat crainn', 4]] },
+    { s: 'Irish', q: 'Name a bird in Irish.', a: [
+      ['cearc', 1], ['lacha', 1], ['gé', 1], ['ulchabhán', 1], ['spideog', 1], ['colm', 2], ['fiach dubh', 2], ['préachán', 2], ['seabhac', 2], ['iolar', 2], ['eala', 2], ['cuach', 2], ['smólach', 2], ['turcaí', 2], ['dreoilín', 3], ['gealbhan', 3], ['lon dubh', 3], ['faoileán', 3], ['cág', 3], ['coileach', 3], ['peacóg', 3], ['fáinleog', 3]] },
+    { s: 'Irish', q: 'Name a member of the family in Irish.', a: [
+      ['máthair', 1, ['mamaí']], ['athair', 1, ['daidí']], ['deartháir', 1], ['deirfiúr', 1], ['mac', 1], ['iníon', 1], ['seanmháthair', 2, ['mamó']], ['seanathair', 2, ['daideo']], ['uncail', 2], ['aintín', 2], ['col ceathrair', 3], ['nia', 3], ['neacht', 3], ['leasmháthair', 3], ['leasathair', 3], ['fear céile', 3], ['bean chéile', 3], ['tuismitheoir', 3], ['garmhac', 4], ['gariníon', 4], ['leasdeartháir', 4], ['leasdeirfiúr', 4]] },
+    { s: 'Irish', q: 'Name a unit of time or a part of the day in Irish.', a: [
+      ['soicind', 1], ['nóiméad', 1], ['uair', 1], ['lá', 1], ['seachtain', 1], ['mí', 1], ['bliain', 1], ['maidin', 2], ['tráthnóna', 2], ['oíche', 2], ['coicís', 2], ['meán lae', 3], ['meán oíche', 3], ['ráithe', 3]] },
+    { s: 'Irish', q: 'Name a piece of furniture in Irish.', a: [
+      ['cathaoir', 1], ['bord', 1], ['leaba', 1], ['tolg', 1], ['vardrús', 2], ['cófra', 2], ['seilf', 2], ['deasc', 2], ['stól', 2], ['cathaoir uilleach', 3], ['drisiúr', 3], ['leabhragán', 3], ['tarraiceán', 3], ['cabinéad', 3], ['cliabhán', 4]] },
+    { s: 'Irish', q: 'Name a job in Irish.', a: [
+      ['múinteoir', 1], ['dochtúir', 1], ['banaltra', 1, ['altra']], ['garda', 1], ['siopadóir', 1], ['feirmeoir', 1], ['fiaclóir', 2], ['cócaire', 2], ['bainisteoir', 2], ['fear dóiteáin', 2], ['píolóta', 2], ['ceoltóir', 2], ['innealtóir', 2], ['dlíodóir', 2], ['cuntasóir', 2], ['báicéir', 2], ['leictreoir', 2], ['pluiméir', 2], ['siúinéir', 2], ['gruagaire', 2], ['tréidlia', 2], ['tiománaí', 2], ['ailtire', 3], ['búistéir', 3], ['bleachtaire', 3], ['iriseoir', 3], ['file', 3], ['ealaíontóir', 3], ['mairnéalach', 3], ['saighdiúir', 3], ['rúnaí', 3]] },
+    { s: 'Irish', q: 'Name a shop or building you would find in a town, in Irish.', a: [
+      ['siopa', 1], ['scoil', 1], ['banc', 1], ['ospidéal', 1], ['séipéal', 1, ['eaglais']], ['leabharlann', 1], ['bialann', 1], ['oifig an phoist', 2], ['stáisiún traenach', 2], ['pictiúrlann', 2], ['ollmhargadh', 2], ['linn snámha', 2], ['páirc', 2], ['caifé', 2], ['garáiste', 2], ['teach tábhairne', 3], ['amharclann', 3], ['cógaslann', 3], ['bácús', 3], ['halla baile', 3], ['stáisiún bus', 3], ['ionad siopadóireachta', 3], ['ionad spóirt', 3], ['monarcha', 3], ['iarsmalann', 4], ['stáisiún dóiteáin', 4], ['dánlann', 4]] },
+    { s: 'Irish', q: 'Name a European country in Irish.', a: [
+      ['Éire', 1], ['Sasana', 1], ['Albain', 1], ['an Fhrainc', 1, ['Fhrainc', 'Frainc']], ['an Spáinn', 1, ['Spáinn']], ['an Ghearmáin', 1, ['Ghearmáin', 'Gearmáin']], ['an Iodáil', 1, ['Iodáil']], ['an Ghréig', 2, ['Ghréig', 'Gréig']], ['an Phortaingéil', 2, ['Phortaingéil', 'Portaingéil']], ['an Ísiltír', 2, ['Ísiltír']], ['an Bheilg', 2, ['Bheilg', 'Beilg']], ['an Eilvéis', 2, ['Eilvéis']], ['an Ostair', 2, ['Ostair']], ['an Danmhairg', 2, ['Danmhairg']], ['an tSualainn', 2, ['Sualainn']], ['an Iorua', 2, ['Iorua']], ['an Fhionlainn', 2, ['Fhionlainn', 'Fionlainn']], ['an Pholainn', 2, ['Pholainn', 'Polainn']], ['an Rúis', 2, ['Rúis']], ['an Bhreatain Bheag', 2, ['Breatain Bheag']], ['an Ungáir', 3, ['Ungáir']], ['an tSeic', 3, ['Seic']], ['an Chróit', 3, ['Chróit', 'Cróit']], ['an Rómáin', 3, ['Rómáin']], ['an Bhulgáir', 3, ['Bhulgáir', 'Bulgáir']], ['an Úcráin', 3, ['Úcráin']], ['an Íoslainn', 3, ['Íoslainn']], ['an Tuirc', 3, ['Tuirc']], ['an tSeirbia', 4, ['Seirbia']], ['an tSlóvaic', 4, ['Slóvaic']], ['an tSlóivéin', 4, ['Slóivéin']], ['an Eastóin', 4, ['Eastóin']], ['an Laitvia', 4, ['Laitvia']], ['an Liotuáin', 4, ['Liotuáin']], ['an Bhealarúis', 4, ['Bhealarúis', 'Bealarúis']], ['Lucsamburg', 4], ['Málta', 4]] },
+    { s: 'Irish', q: 'Name a musical instrument in Irish.', a: [
+      ['fidil', 1], ['feadóg stáin', 1, ['feadóg']], ['bodhrán', 1], ['pianó', 1], ['giotár', 1], ['druma', 1], ['consairtín', 2], ['bosca ceoil', 2], ['cláirseach', 2], ['trumpa', 2], ['fliúit', 2], ['veidhlín', 2], ['píb uilleann', 2], ['sacsafón', 3], ['cláirnéad', 3], ['bagphíob', 3], ['bainseó', 3], ['maindilin', 3], ['corn', 3], ['orgán', 3], ['trombón', 4], ['xileafón', 4], ['dordveidhil', 4]] },
+    { s: 'Irish', q: 'Name a sea creature in Irish.', a: [
+      ['iasc', 1], ['míol mór', 1], ['siorc', 1], ['deilf', 1], ['rón', 1], ['portán', 1], ['gliomach', 2], ['ochtapas', 2], ['bradán', 2], ['smugairle róin', 3], ['diúilicín', 3], ['oisre', 3], ['eascann', 3], ['trosc', 3], ['ronnach', 3], ['scadán', 3], ['capall mara', 3]] },
+    { s: 'Irish', q: 'Name a minibeast (small creature such as an insect) in Irish.', a: [
+      ['cuileog', 1], ['ciaróg', 1], ['seilide', 1], ['péist', 1], ['damhán alla', 1], ['beach', 1], ['féileacán', 1], ['bóín Dé', 2], ['cluasóg', 2], ['seangán', 2], ['míoltóg', 2], ['foiche', 3], ['leamhan', 3], ['míol', 3], ['dreancaid', 3]] },
+    { s: 'Irish', q: 'Name a type of tree in Irish.', a: [
+      ['dair', 1], ['beith', 2], ['giúis', 2], ['fuinseog', 2], ['cuileann', 2], ['feá', 3], ['iúr', 3], ['sailleach', 3, ['saileach']], ['teile', 3], ['caorthann', 3], ['draighean', 3], ['sceach gheal', 3], ['pailm', 3], ['leamhán', 4], ['poibleog', 4], ['fearnóg', 4], ['learóg', 4]] },
+    { s: 'Irish', q: 'Name a flower in Irish.', a: [
+      ['rós', 1], ['nóinín', 1], ['lile', 2], ['tiúilip', 2], ['poipín', 2], ['bláth na gréine', 2], ['lus an chromchinn', 2], ['cloigín gorm', 3], ['sneachtáin', 3], ['caisearbhán', 3], ['sabhaircín', 3], ['sailchuach', 3], ['deora Dé', 3]] },
+    { s: 'Irish', q: 'Name something you would carry in your schoolbag or pencil case, in Irish.', a: [
+      ['leabhar', 1], ['peann', 1], ['peann luaidhe', 1], ['rialóir', 1], ['scriosán', 1], ['cóipleabhar', 1], ['bioróir', 2], ['téacsleabhar', 2], ['bosca lóin', 2], ['buidéal uisce', 2], ['calcalóir', 2], ['crián', 2], ['compás', 3], ['siosúr', 3], ['gliú', 3], ['stáplóir', 3], ['peann dúigh', 3], ['peann luaidhe daite', 3]] },
+    { s: 'Irish', q: 'Name a metal in Irish.', a: [
+      ['ór', 1], ['airgead', 1], ['copar', 2], ['iarann', 2], ['stáin', 2], ['luaidhe', 2], ['alúmanam', 2], ['cruach', 2], ['práis', 3], ['umha', 3], ['sinc', 3], ['nicil', 3], ['mearcair', 3], ['tungstain', 4], ['platanam', 4], ['litiam', 4], ['sóidiam', 4], ['maignéisiam', 4], ['cailciam', 4], ['cróm', 4], ['cóbalt', 4]] },
+    { s: 'Irish', q: 'Name an appliance you would find in a kitchen, in Irish.', a: [
+      ['cuisneoir', 1], ['citeal', 1], ['oigheann', 1], ['micreathonn', 1], ['tóstálaí', 2], ['miasniteoir', 2], ['meaisín níocháin', 2], ['triomadóir', 2], ['sorn', 2], ['meascthóir', 3], ['sioc-chiste', 3], ['clog aláraim', 4]] },
+    { s: 'Irish', q: 'Name an item of tableware or kitchenware in Irish.', a: [
+      ['scian', 1], ['forc', 1], ['spúnóg', 1], ['pláta', 1], ['babhla', 1], ['cupán', 1], ['gloine', 1], ['muga', 2], ['sásar', 2], ['taephota', 2], ['friochtán', 2], ['próca', 3], ['tráidire', 3], ['sáspan', 3], ['crúiscín', 3], ['tuáille', 3]] },
+    { s: 'Irish', q: 'Name a language in Irish.', a: [
+      ['Gaeilge', 1], ['Béarla', 1], ['Fraincis', 1], ['Spáinnis', 1], ['Gearmáinis', 1], ['Iodáilis', 2], ['Laidin', 2], ['Rúisis', 2], ['Seapáinis', 2], ['Sínis', 2], ['Gréigis', 3], ['Araibis', 3], ['Portaingéilis', 3], ['Polainnis', 3], ['Ollainnis', 3], ['Breatnais', 3], ['Tuircis', 3], ['Sualainnis', 4], ['Danmhairgis', 4], ['Fionlainnis', 4], ['Hiondúis', 4], ['Heabhrais', 4], ['Ungáiris', 4], ['Rómáinis', 4]] },
+    { s: 'Irish', q: 'Name a pet in Irish.', a: [
+      ['madra', 1], ['cat', 1], ['coinín', 1], ['hamstar', 1], ['iasc órga', 1], ['pónaí', 2], ['coileán', 2], ['piscín', 2], ['nathair', 3], ['laghairt', 3], ['toirtís', 3], ['canáraí', 3], ['pearóid', 3]] },
+    { s: 'Irish', q: 'Name a three-dimensional shape in Irish.', a: [
+      ['ciúb', 1], ['sféar', 1], ['cón', 1], ['sorcóir', 2], ['pirimid', 2], ['priosma', 3], ['ciúbóid', 4], ['leathsféar', 4], ['teitrihéadrán', 4]] },
+    { s: 'Irish', q: 'Name a festival or special day in Irish.', a: [
+      ['Nollaig', 1], ['Cáisc', 1], ['Oíche Shamhna', 1], ['Lá Fhéile Pádraig', 1], ['Lá Fhéile Vailintín', 1], ['Lá Breithe', 1], ['Lá Nollag', 2], ['Oíche Nollag', 2], ['Lá na Máithreacha', 2], ['Lá an Athar', 2], ['Lá Bealtaine', 3], ['Oíche Chinn Bliana', 3], ['Lá Fhéile Bríde', 3], ['Aoine an Chéasta', 3], ['Lá Stiofáin', 3]] },
+    { s: 'Irish', q: 'Name a natural feature of the landscape in Irish.', a: [
+      ['sliabh', 1], ['cnoc', 1], ['abhainn', 1], ['loch', 1], ['farraige', 1], ['trá', 1], ['oileán', 1], ['gleann', 2], ['aigéan', 2], ['sruthán', 2], ['bá', 2], ['portach', 2], ['foraois', 2], ['cuan', 3], ['rinn', 3], ['fásach', 3], ['machaire', 3], ['dumhach', 3], ['pluais', 3], ['bruach', 3]] },
+    { s: 'Irish', q: 'Name a meal or mealtime in Irish.', a: [
+      ['bricfeasta', 1], ['lón', 1], ['dinnéar', 1], ['béile', 1], ['suipéar', 2], ['tae', 2], ['milseog', 2], ['sneaic', 3], ['cúrsa', 4]] },
+    { s: 'Irish', q: 'Name a type of meat in Irish.', a: [
+      ['sicín', 1], ['mairteoil', 1], ['muiceoil', 1], ['bagún', 1], ['liamhás', 1], ['ispíní', 1], ['uaineoil', 2], ['turcaí', 2], ['laofheoil', 3], ['fianfheoil', 4]] },
+    { s: 'Irish', q: 'Name a dairy product in Irish.', a: [
+      ['bainne', 1], ['im', 1], ['cáis', 1], ['uachtar', 2], ['iógart', 2], ['uachtar reoite', 3], ['bainne géar', 3], ['cáis chotáiste', 4], ['bláthach', 4]] },
+    { s: 'Irish', q: 'Name a country in Asia in Irish.', a: [
+      ['an tSín', 1, ['Sín']], ['an tSeapáin', 1, ['Seapáin']], ['an India', 1, ['India']], ['an Téalainn', 2, ['Téalainn']], ['an Phacastáin', 2, ['Phacastáin', 'Pacastáin']], ['an Vítneam', 2, ['Vítneam']], ['an Chóiré Theas', 2, ['Chóiré Theas']], ['an Indinéis', 2, ['Indinéis']], ['an Iaráin', 3, ['Iaráin']], ['an Iaráic', 3, ['Iaráic']], ['an tSiria', 3, ['Siria']], ['an Afganastáin', 3, ['Afganastáin']], ['an Mhalaeisia', 3, ['Mhalaeisia', 'Malaeisia']], ['Iosrael', 3], ['an Chóiré Thuaidh', 3, ['Chóiré Thuaidh']], ['an Tuirc', 3, ['Tuirc']], ['an Chasacstáin', 4, ['Chasacstáin']], ['Neipeal', 4], ['an Bhanglaidéis', 4, ['Bhanglaidéis', 'Banglaidéis']]] },
+    { s: 'Irish', q: 'Name a country in North or South America in Irish.', a: [
+      ['Stáit Aontaithe Mheiriceá', 1, ['Meiriceá']], ['Ceanada', 1], ['Meicsiceo', 1], ['an Bhrasaíl', 1, ['Bhrasaíl', 'Brasaíl']], ['an Airgintín', 2, ['Airgintín']], ['Cúba', 2], ['an tSile', 3, ['Sile']], ['an Cholóim', 3, ['Cholóim', 'Colóim']], ['Peiriú', 3], ['Veiniséala', 3], ['Iamáice', 3], ['an Úraigeoi', 4, ['Úraigeoi']], ['Eacuadór', 4], ['an Bholaiv', 4, ['Bholaiv', 'Bolaiv']], ['Pánama', 4], ['Cósta Ríce', 4]] },
+    { s: 'Irish', q: 'Name a baby animal in Irish.', a: [
+      ['coileán', 1], ['piscín', 1], ['uan', 1], ['searrach', 2], ['lao', 2, ['gamhain']], ['banbh', 2], ['sicín', 2], ['meannán', 3], ['gearrcach', 4], ['bromach', 4]] },
+    { s: 'Irish', q: 'Name a unit of length, weight or volume in Irish.', a: [
+      ['meadar', 1], ['ciliméadar', 1], ['ceintiméadar', 1], ['míle', 1], ['gram', 1], ['ciliagram', 1], ['lítear', 1], ['milliméadar', 2], ['tonna', 2], ['millilítear', 2], ['troigh', 3], ['orlach', 3], ['slat', 3], ['unsa', 3], ['punt', 3], ['galún', 3], ['pionta', 3]] },
+    { s: 'Irish', q: 'Name an electronic device in Irish.', a: [
+      ['ríomhaire', 1], ['teilifíseán', 1], ['fón póca', 1, ['fón']], ['raidió', 2], ['ceamara', 2], ['tabhlaid', 2], ['ríomhaire glúine', 2], ['cluasáin', 2], ['printéir', 3], ['scáileán', 3], ['méarchlár', 3], ['consól cluichí', 3], ['taifeadán', 4]] },
+    { s: 'Irish', q: 'Name a part of a plant or tree in Irish.', a: [
+      ['bláth', 1], ['duilleog', 1], ['craobh', 1], ['fréamh', 1], ['gas', 1], ['síol', 2], ['géag', 2], ['coirt', 2], ['bachlóg', 2], ['toradh', 2], ['peiteal', 3], ['stoc', 4]] },
+    { s: 'Irish', q: 'Name an organ of the body in Irish.', a: [
+      ['croí', 1], ['inchinn', 1], ['scamhóg', 1], ['ae', 1], ['goile', 2], ['putóg', 2], ['craiceann', 2], ['duán', 2]] },
+    { s: 'Irish', q: 'Name something you would find in a bathroom, in Irish.', a: [
+      ['folcadán', 1], ['doirteal', 1], ['scáthán', 1], ['tuáille', 1], ['gallúnach', 1], ['scuab fiacla', 2], ['seampú', 2], ['cithfholcadh', 2], ['leithreas', 2], ['taos fiacla', 3], ['scuab ghruaige', 3]] },
+    { s: 'Irish', q: 'Name a fraction in Irish.', a: [
+      ['leath', 1], ['ceathrú', 1], ['trian', 1], ['cúigiú', 2], ['séú', 2], ['seachtú', 2], ['ochtú', 2], ['naoú', 2], ['deichiú', 2], ['tríú', 3], ['fichiú', 4]] },
+    { s: 'Spanish', q: 'Name a pet in Spanish.', a: [
+      ['perro', 1, ['perros']], ['gato', 1, ['gatos']], ['pez', 1, ['peces']], ['conejo', 1, ['conejos']], ['pájaro', 2, ['pájaros']], ['hámster', 2], ['tortuga', 2, ['tortugas']], ['caballo', 2, ['caballos']], ['cobaya', 2, ['conejillo de Indias', 'cobayas']], ['canario', 3, ['canarios']], ['periquito', 3, ['periquitos']], ['loro', 3, ['loros']], ['ratón', 3, ['ratónes']], ['serpiente', 3, ['serpientes']], ['rata', 3, ['ratas']], ['lagarto', 3, ['lagartos']], ['pez de colores', 3, ['pez dorado']], ['hurón', 4, ['hurónes']], ['iguana', 4, ['iguanas']], ['rana', 4, ['ranas']], ['tarántula', 4, ['tarántulas']], ['araña', 4, ['arañas']], ['pollito', 4, ['pollitos']], ['pato', 4, ['patos']]] },
+    { s: 'Spanish', q: 'Name a wild animal in Spanish.', a: [
+      ['león', 1, ['leónes']], ['elefante', 1, ['elefantes']], ['tigre', 1, ['tigres']], ['jirafa', 1, ['jirafas']], ['mono', 1, ['monos']], ['cebra', 2, ['cebras']], ['oso', 2, ['osos']], ['lobo', 2, ['lobos']], ['zorro', 2, ['zorros']], ['canguro', 2, ['canguros']], ['gorila', 2, ['gorilas']], ['hipopótamo', 2, ['hipopótamos']], ['rinoceronte', 2, ['rinocerontes']], ['cocodrilo', 2, ['cocodrilos']], ['serpiente', 2, ['serpientes']], ['ciervo', 3, ['ciervos']], ['jabalí', 3, ['jabalís']], ['camello', 3, ['camellos']], ['leopardo', 3, ['leopardos']], ['panda', 3, ['pandas']], ['koala', 3, ['koalas']], ['pantera', 3, ['panteras']], ['hiena', 3, ['hienas']], ['lince', 3, ['linces']], ['ardilla', 3, ['ardillas']], ['tejón', 4, ['tejónes']], ['nutria', 4, ['nutrias']], ['búfalo', 4, ['búfalos']], ['puma', 4, ['pumas']], ['guepardo', 4, ['guepardos']], ['chimpancé', 4, ['chimpancés']], ['orangután', 4, ['orangutánes']], ['lémur', 4, ['lémures']], ['mapache', 4, ['mapaches']]] },
+    { s: 'Spanish', q: 'Name a bird in Spanish.', a: [
+      ['pájaro', 1, ['pájaros']], ['pato', 1, ['patos']], ['gallina', 1, ['gallinas']], ['águila', 2, ['águilas']], ['loro', 2, ['loros']], ['pingüino', 2, ['pingüinos']], ['búho', 2, ['búhos']], ['paloma', 2, ['palomas']], ['cisne', 2, ['cisnes']], ['gallo', 2, ['gallos']], ['cuervo', 3, ['cuervos']], ['gorrión', 3, ['gorriónes']], ['golondrina', 3, ['golondrinas']], ['pavo', 3, ['pavos']], ['flamenco', 3, ['flamencos']], ['avestruz', 3, ['avestruces']], ['halcón', 3, ['halcónes']], ['gaviota', 3, ['gaviotas']], ['ganso', 3, ['gansos']], ['cigüeña', 3, ['cigüeñas']], ['canario', 3, ['canarios']], ['petirro', 4, ['petirros']], ['mirlo', 4, ['mirlos']], ['colibrí', 4, ['colibrís']], ['pavo real', 4], ['lechuza', 4, ['lechuzas']], ['buitre', 4, ['buitres']], ['tucán', 4, ['tucánes']], ['cuco', 4, ['cucos']], ['urraca', 4, ['urracas']]] },
+    { s: 'Spanish', q: 'Name a sea creature in Spanish.', a: [
+      ['pez', 1, ['peces']], ['tiburón', 1, ['tiburónes']], ['ballena', 1, ['ballenas']], ['delfín', 1, ['delfínes']], ['pulpo', 2, ['pulpos']], ['medusa', 2, ['medusas']], ['cangrejo', 2, ['cangrejos']], ['tortuga', 2, ['tortugas']], ['foca', 2, ['focas']], ['estrella de mar', 2], ['calamar', 3, ['calamares']], ['langosta', 3, ['langostas']], ['caballito de mar', 3], ['morsa', 3, ['morsas']], ['gamba', 3, ['gambas']], ['atún', 3, ['atúnes']], ['salmón', 3, ['salmónes']], ['anguila', 3, ['anguilas']], ['raya', 3, ['rayas']], ['almeja', 4, ['almejas']], ['mejillón', 4, ['mejillónes']], ['ostra', 4, ['ostras']], ['pingüino', 4, ['pingüinos']], ['orca', 4, ['orcas']], ['erizo de mar', 4], ['sardina', 4, ['sardinas']], ['bacalao', 4, ['bacalaos']], ['camarón', 4, ['camarónes']]] },
+    { s: 'Spanish', q: 'Name an insect or minibeast in Spanish.', a: [
+      ['mosca', 1, ['moscas']], ['mariposa', 1, ['mariposas']], ['abeja', 1, ['abejas']], ['araña', 1, ['arañas']], ['hormiga', 1, ['hormigas']], ['mosquito', 2, ['mosquitos']], ['avispa', 2, ['avispas']], ['mariquita', 2, ['mariquitas']], ['escarabajo', 2, ['escarabajos']], ['saltamontes', 2], ['libélula', 2, ['libélulas']], ['gusano', 2, ['gusanos']], ['caracol', 2, ['caracoles']], ['cucaracha', 3, ['cucarachas']], ['polilla', 3, ['polillas']], ['grillo', 3, ['grillos']], ['luciérnaga', 3, ['luciérnagas']], ['ciempiés', 3], ['escorpión', 3, ['escorpiónes']], ['babosa', 3, ['babosas']], ['oruga', 3, ['orugas']], ['pulga', 3, ['pulgas']], ['piojo', 3, ['piojos']], ['termita', 4, ['termitas']], ['cigarra', 4, ['cigarras']], ['lombriz', 4, ['lombrices']], ['tijereta', 4, ['tijeretas']], ['abejorro', 4, ['abejorros']], ['garrapata', 4, ['garrapatas']]] },
+    { s: 'Spanish', q: 'Name something you carry in your school bag, in Spanish.', a: [
+      ['libro', 1, ['libros']], ['bolígrafo', 1, ['bolígrafos']], ['lápiz', 1, ['lápices']], ['cuaderno', 1, ['cuadernos']], ['regla', 1, ['reglas']], ['goma', 2, ['gomas']], ['sacapuntas', 2], ['estuche', 2, ['estuches']], ['calculadora', 2, ['calculadoras']], ['tijeras', 2], ['pegamento', 2, ['pegamentos']], ['carpeta', 2, ['carpetas']], ['mochila', 2, ['mochilas']], ['diccionario', 3, ['diccionarios']], ['agenda', 3, ['agendas']], ['rotulador', 3, ['rotuladores']], ['compás', 3], ['transportador', 3, ['transportadores']], ['tableta', 3, ['tabletas']], ['almuerzo', 4, ['almuerzos']], ['merienda', 4, ['meriendas']], ['botella de agua', 4], ['llaves', 4], ['móvil', 4, ['móviles']], ['papel', 4, ['papeles']], ['pluma', 4, ['plumas']], ['cartulina', 4, ['cartulinas']]] },
+    { s: 'Spanish', q: 'Name a place in a town or city in Spanish.', a: [
+      ['cine', 1, ['cines']], ['banco', 1, ['bancos']], ['iglesia', 1, ['iglesias']], ['parque', 1, ['parques']], ['hospital', 1, ['hospitales']], ['biblioteca', 1, ['bibliotecas']], ['museo', 1, ['museos']], ['teatro', 2, ['teatros']], ['ayuntamiento', 2, ['ayuntamientos']], ['piscina', 2, ['piscinas']], ['estación', 2, ['estaciónes']], ['supermercado', 2, ['supermercados']], ['plaza', 2, ['plazas']], ['mercado', 2, ['mercados']], ['colegio', 2, ['colegios']], ['comisaría', 3, ['comisarías']], ['correos', 3], ['farmacia', 3, ['farmacias']], ['estadio', 3, ['estadios']], ['aeropuerto', 3, ['aeropuertos']], ['bar', 3, ['bares']], ['restaurante', 3, ['restaurantes']], ['hotel', 3, ['hoteles']], ['polideportivo', 3, ['polideportivos']], ['gimnasio', 3, ['gimnasios']], ['catedral', 4, ['catedrales']], ['puente', 4, ['puentes']], ['fuente', 4, ['fuentes']], ['castillo', 4, ['castillos']], ['zoológico', 4, ['zoo', 'zoológicos']], ['parada de autobús', 4], ['gasolinera', 4, ['gasolineras']], ['discoteca', 4, ['discotecas']], ['bolera', 4, ['boleras']]] },
+    { s: 'Spanish', q: 'Name a place in a school in Spanish.', a: [
+      ['clase', 1, ['clases']], ['aula', 1, ['sala de clase', 'aulas']], ['patio', 1, ['patios']], ['biblioteca', 1, ['bibliotecas']], ['gimnasio', 1, ['gimnasios']], ['laboratorio', 2, ['laboratorios']], ['cantina', 2, ['cantinas']], ['comedor', 2, ['comedores']], ['pasillo', 2, ['pasillos']], ['sala de profesores', 2], ['despacho', 3, ['despachos']], ['secretaría', 3, ['secretarías']], ['sala de informática', 3], ['campo de deporte', 3], ['vestuario', 3, ['vestuarios']], ['taller', 3, ['talleres']], ['aula de música', 4], ['salón de actos', 4], ['entrada', 4, ['entradas']], ['aseos', 4], ['pista de baloncesto', 4], ['aula de arte', 4], ['conserjería', 4, ['conserjerías']], ['escalera', 4, ['escaleras']], ['sala de arte', 4]] },
+    { s: 'Spanish', q: 'Name an electrical gadget or appliance in Spanish.', a: [
+      ['televisión', 1, ['tele', 'televisiónes']], ['ordenador', 1, ['ordenadores']], ['móvil', 1, ['teléfono', 'móviles']], ['nevera', 1, ['frigorífico', 'neveras']], ['lavadora', 2, ['lavadoras']], ['radio', 2, ['radios']], ['microondas', 2], ['tableta', 2, ['tabletas']], ['lavavajillas', 2], ['horno', 2, ['hornos']], ['cámara', 2, ['cámaras']], ['secador', 2, ['secadores']], ['plancha', 2, ['planchas']], ['aspiradora', 2, ['aspiradoras']], ['tostadora', 3, ['tostadoras']], ['batidora', 3, ['batidoras']], ['cafetera', 3, ['cafeteras']], ['hervidor', 3, ['hervidores']], ['lámpara', 3, ['lámparas']], ['reloj', 3, ['relojes']], ['altavoz', 3, ['altavoces']], ['auriculares', 3], ['cargador', 3, ['cargadores']], ['portátil', 3, ['portátiles']], ['consola', 3, ['consolas']], ['ventilador', 4, ['ventiladores']], ['calefactor', 4, ['calefactores']], ['despertador', 4, ['despertadores']], ['congelador', 4, ['congeladores']], ['cocina', 4, ['cocinas']], ['impresora', 4, ['impresoras']], ['ratón', 4, ['ratónes']], ['teclado', 4, ['teclados']]] },
+    { s: 'Spanish', q: 'Name an item of cutlery, crockery or tableware in Spanish.', a: [
+      ['cuchillo', 1, ['cuchillos']], ['tenedor', 1, ['tenedores']], ['cuchara', 1, ['cucharas']], ['plato', 1, ['platos']], ['vaso', 1, ['vasos']], ['taza', 1, ['tazas']], ['copa', 2, ['copas']], ['tazón', 2, ['tazónes']], ['jarra', 2, ['jarras']], ['botella', 2, ['botellas']], ['servilleta', 2, ['servilletas']], ['bandeja', 2, ['bandejas']], ['fuente', 3, ['fuentes']], ['cucharilla', 3, ['cucharillas']], ['palillos', 3], ['mantel', 3, ['manteles']], ['cuenco', 3, ['cuencos']], ['platillo', 3, ['platillos']], ['salero', 4, ['saleros']], ['azucarero', 4, ['azucareros']], ['tetera', 4, ['teteras']], ['mantequillero', 4, ['mantequilleros']], ['platito', 4, ['platitos']], ['pajita', 4, ['pajitas']], ['tapa', 4, ['tapas']], ['sartén', 4, ['sarténes']], ['olla', 4, ['ollas']], ['cacerola', 4, ['cacerolas']]] },
+    { s: 'Spanish', q: 'Name a feeling or emotion in Spanish.', a: [
+      ['feliz', 1, ['felices']], ['triste', 1, ['tristes']], ['enfadado', 1, ['enfadada']], ['contento', 1, ['contenta']], ['cansado', 2, ['cansada']], ['nervioso', 2, ['nerviosa']], ['aburrido', 2, ['aburrida']], ['asustado', 2, ['asustada']], ['sorprendido', 2, ['sorprendida']], ['enfermo', 2, ['enferma']], ['preocupado', 3, ['preocupada']], ['emocionado', 3, ['emocionada']], ['celoso', 3, ['celosa']], ['orgulloso', 3, ['orgullosa']], ['avergonzado', 3, ['avergonzada']], ['tímido', 3, ['tímida']], ['solo', 3, ['sola']], ['confundido', 3, ['confundida']], ['furioso', 4, ['furiosa']], ['deprimido', 4, ['deprimida']], ['ilusionado', 4, ['ilusionada']], ['decepcionado', 4, ['decepcionada']], ['alegre', 4], ['harto', 4, ['harta']], ['estresado', 4, ['estresada']], ['tranquilo', 4, ['tranquila']], ['relajado', 4, ['relajada']], ['agotado', 4, ['agotada']], ['asombrado', 4, ['asombrada']]] },
+    { s: 'Spanish', q: 'Name a nationality in Spanish.', a: [
+      ['español', 1, ['española']], ['irlandés', 1, ['irlandesa']], ['inglés', 1, ['inglesa']], ['francés', 1, ['francesa']], ['alemán', 1, ['alemana']], ['italiano', 2, ['italiana']], ['portugués', 2, ['portuguesa']], ['escocés', 2, ['escocesa']], ['galés', 2, ['galesa']], ['americano', 2, ['americana']], ['mexicano', 2, ['mexicana']], ['argentino', 2, ['argentina']], ['chino', 3, ['china']], ['japonés', 3, ['japonesa']], ['ruso', 3, ['rusa']], ['griego', 3, ['griega']], ['polaco', 3, ['polaca']], ['holandés', 3, ['holandesa']], ['canadiense', 3], ['australiano', 3, ['australiana']], ['brasileño', 3, ['brasileña']], ['colombiano', 3, ['colombiana']], ['suizo', 4, ['suiza']], ['sueco', 4, ['sueca']], ['noruego', 4, ['noruega']], ['danés', 4, ['danesa']], ['belga', 4], ['austriaco', 4, ['austriaca']], ['indio', 4, ['india']], ['africano', 4, ['africana']], ['cubano', 4, ['cubana']], ['peruano', 4, ['peruana']], ['chileno', 4, ['chilena']], ['turco', 4, ['turca']], ['egipcio', 4, ['egipcia']], ['marroquí', 4]] },
+    { s: 'Spanish', q: 'Name a unit of time in Spanish.', a: [
+      ['día', 1, ['días']], ['hora', 1, ['horas']], ['minuto', 1, ['minutos']], ['segundo', 1, ['segundos']], ['semana', 1, ['semanas']], ['mes', 1], ['año', 1, ['años']], ['fin de semana', 2], ['siglo', 2, ['siglos']], ['década', 3, ['décadas']], ['quincena', 3, ['quincenas']], ['milenio', 3, ['milenios']], ['trimestre', 3, ['trimestres']], ['cuarto de hora', 3], ['media hora', 3], ['noche', 3, ['noches']], ['mañana', 3, ['mañanas']], ['tarde', 3, ['tardes']], ['momento', 4, ['momentos']], ['rato', 4, ['ratos']], ['instante', 4, ['instantes']], ['curso', 4, ['cursos']], ['estación', 4, ['estaciónes']], ['quinquenio', 4, ['quinquenios']], ['verano', 4, ['veranos']]] },
+    { s: 'Spanish', q: 'Name a greeting, farewell or polite phrase in Spanish.', a: [
+      ['hola', 1], ['adiós', 1], ['gracias', 1], ['por favor', 1], ['buenos días', 1], ['buenas noches', 1], ['buenas tardes', 1], ['hasta luego', 2], ['hasta mañana', 2], ['de nada', 2], ['perdón', 2], ['lo siento', 2], ['buen viaje', 3], ['bienvenido', 3, ['bienvenida']], ['hasta pronto', 3], ['hasta la vista', 3], ['que tengas un buen día', 4], ['encantado', 3, ['encantada']], ['mucho gusto', 3], ['chao', 3, ['chau']], ['buen provecho', 3], ['felicidades', 3], ['enhorabuena', 4], ['salud', 3], ['con permiso', 4], ['disculpe', 4], ['perdone', 4], ['nos vemos', 4], ['hasta el lunes', 4], ['buen fin de semana', 4], ['que tengas un buen fin de semana', 4], ['feliz cumpleaños', 4]] },
+    { s: 'Spanish', q: 'Name a Spanish festival or celebration.', a: [
+      ['Navidad', 1], ['cumpleaños', 1], ['Año Nuevo', 1], ['Semana Santa', 2], ['Nochebuena', 2], ['Nochevieja', 2], ['Reyes Magos', 2], ['boda', 2, ['bodas']], ['carnaval', 2, ['carnavales']], ['fiesta', 2, ['fiestas']], ['Pascua', 3], ['la Tomatina', 3], ['San Fermín', 3], ['las Fallas', 3], ['Día de los Muertos', 3], ['Día de la Madre', 3], ['Día del Padre', 3], ['Día de San Valentín', 3], ['Halloween', 3], ['aniversario', 3, ['aniversarios']], ['bautizo', 3, ['bautizos']], ['comunión', 3, ['primera comunión', 'comuniónes']], ['Día de Reyes', 3], ['Feria de Abril', 4], ['Corpus Christi', 4], ['Día de Todos los Santos', 4], ['Fiesta Nacional', 4], ['Día de la Hispanidad', 4], ['Día de la Constitución', 4], ['Inmaculada Concepción', 4], ['Día del Trabajo', 4], ['Domingo de Ramos', 4], ['Viernes Santo', 4]] },
+    { s: 'Spanish', q: 'Name a feature of the landscape in Spanish.', a: [
+      ['montaña', 1, ['montañas']], ['río', 1, ['ríos']], ['playa', 1, ['playas']], ['mar', 1, ['mares']], ['lago', 1, ['lagos']], ['bosque', 1, ['bosques']], ['isla', 2, ['islas']], ['valle', 2, ['valles']], ['desierto', 2, ['desiertos']], ['colina', 2, ['colinas']], ['campo', 2, ['campos']], ['cascada', 2, ['cascadas']], ['océano', 2, ['océanos']], ['volcán', 2, ['volcánes']], ['selva', 3, ['selvas']], ['costa', 3, ['costas']], ['cueva', 3, ['cuevas']], ['glaciar', 3, ['glaciares']], ['pantano', 3, ['pantanos']], ['llanura', 3, ['llanuras']], ['acantilado', 3, ['acantilados']], ['arroyo', 3, ['arroyos']], ['cumbre', 3, ['cumbres']], ['pradera', 4, ['praderas']], ['península', 4, ['penínsulas']], ['bahía', 4, ['bahías']], ['laguna', 4, ['lagunas']], ['estanque', 4, ['estanques']], ['sierra', 4, ['sierras']], ['cabo', 4, ['cabos']], ['cañón', 4, ['cañónes']], ['arrecife', 4, ['arrecifes']], ['meseta', 4, ['mesetas']], ['dunas', 4]] },
+    { s: 'Spanish', q: 'Name a planet in the Solar System in Spanish.', a: [
+      ['Tierra', 1], ['Marte', 1], ['Venus', 1], ['Júpiter', 1], ['Saturno', 1], ['Mercurio', 2], ['Urano', 2], ['Neptuno', 2]] },
+    { s: 'Spanish', q: 'Name a continent in Spanish.', a: [
+      ['África', 1], ['Asia', 1], ['Europa', 1], ['América', 1], ['Oceanía', 2], ['Antártida', 2], ['América del Norte', 2, ['Norteamérica']], ['América del Sur', 2, ['Sudamérica']], ['América Central', 3, ['Centroamérica']], ['Australia', 3], ['Antártica', 3]] },
+    { s: 'Spanish', q: 'Name a shape in Spanish.', a: [
+      ['círculo', 1, ['círculos']], ['cuadrado', 1, ['cuadrados']], ['triángulo', 1, ['triángulos']], ['rectángulo', 1, ['rectángulos']], ['óvalo', 2, ['óvalos']], ['estrella', 2, ['estrellas']], ['corazón', 2, ['corazónes']], ['cruz', 2, ['cruces']], ['rombo', 2, ['rombos']], ['pentágono', 3, ['pentágonos']], ['hexágono', 3, ['hexágonos']], ['octógono', 3, ['octógonos']], ['cubo', 3, ['cubos']], ['esfera', 3, ['esferas']], ['cono', 3, ['conos']], ['cilindro', 3, ['cilindros']], ['pirámide', 3, ['pirámides']], ['semicírculo', 4, ['semicírculos']], ['trapecio', 4, ['trapecios']], ['paralelogramo', 4, ['paralelogramos']], ['heptágono', 4, ['heptágonos']], ['decágono', 4, ['decágonos']], ['prisma', 4, ['prismas']], ['línea', 4, ['líneas']], ['punto', 4, ['puntos']], ['espiral', 4, ['espirales']], ['flecha', 4, ['flechas']], ['media luna', 4]] },
+    { s: 'Spanish', q: 'Name an accessory or item of jewellery in Spanish.', a: [
+      ['reloj', 1, ['relojes']], ['gafas', 1], ['bolso', 1, ['bolsos']], ['anillo', 1, ['anillos']], ['collar', 1, ['collares']], ['gorra', 1, ['gorras']], ['sombrero', 1, ['sombreros']], ['bufanda', 2, ['bufandas']], ['guantes', 2], ['cinturón', 2, ['cinturónes']], ['pulsera', 2, ['pulseras']], ['pendientes', 2], ['corbata', 2, ['corbatas']], ['paraguas', 2], ['gafas de sol', 2], ['mochila', 3, ['mochilas']], ['cartera', 3, ['carteras']], ['diadema', 3, ['diademas']], ['pañuelo', 3, ['pañuelos']], ['tirantes', 3], ['broche', 3, ['broches']], ['pajarita', 3, ['pajaritas']], ['monedero', 3, ['monederos']], ['horquilla', 3, ['horquillas']], ['coletero', 3, ['coleteros']], ['gemelos', 4], ['tiara', 4, ['tiaras']], ['cadena', 4, ['cadenas']], ['medallón', 4, ['medallónes']], ['llavero', 4, ['llaveros']], ['boina', 4, ['boinas']], ['visera', 4, ['viseras']], ['orejeras', 4], ['gorro', 4, ['gorros']], ['diamante', 4, ['diamantes']]] },
+    { s: 'Spanish', q: 'Name a type of home or dwelling in Spanish.', a: [
+      ['casa', 1, ['casas']], ['piso', 1, ['pisos']], ['apartamento', 1, ['apartamentos']], ['chalé', 2, ['chalés']], ['bungaló', 2, ['bungalós']], ['granja', 2, ['granjas']], ['adosado', 2, ['adosados']], ['castillo', 3, ['castillos']], ['palacio', 3, ['palacios']], ['cabaña', 3, ['cabañas']], ['mansión', 3, ['mansiónes']], ['caravana', 3, ['caravanas']], ['barco', 4, ['barcos']], ['casa móvil', 4], ['casa rural', 4], ['casa adosada', 3], ['casa independiente', 3], ['casa de campo', 3], ['rascacielos', 4], ['torre', 4, ['torres']], ['iglesia', 4, ['iglesias']], ['vivienda', 4, ['viviendas']], ['residencia', 4, ['residencias']], ['internado', 4, ['internados']], ['albergue', 4, ['albergues']], ['hotel', 4, ['hoteles']], ['tienda', 4, ['tiendas']], ['iglú', 4, ['iglús']], ['molino', 4, ['molinos']], ['faro', 4, ['faros']], ['duplex', 4, ['duplexes']], ['ático', 4, ['áticos']], ['estudio', 4, ['estudios']], ['bloque de pisos', 4]] },
+    { s: 'Spanish', q: 'Name a dessert or sweet food in Spanish.', a: [
+      ['helado', 1, ['helados']], ['tarta', 1, ['tartas']], ['pastel', 1, ['pasteles']], ['chocolate', 1, ['chocolates']], ['galleta', 1, ['galletas']], ['caramelo', 1, ['caramelos']], ['flan', 2, ['flanes']], ['natillas', 2], ['yogur', 2, ['yogures']], ['pudín', 2, ['pudínes']], ['arroz con leche', 2], ['churro', 2, ['churros']], ['magdalena', 2, ['magdalenas']], ['donut', 3, ['donutes']], ['gelatina', 3, ['gelatinas']], ['mousse', 3, ['mousses']], ['crepe', 3, ['crepes']], ['tiramisú', 3, ['tiramisús']], ['turrón', 3, ['turrónes']], ['mazapán', 3, ['mazapánes']], ['polvorón', 3, ['polvorónes']], ['bizcocho', 3, ['bizcochos']], ['gofre', 3, ['gofres']], ['bombón', 3, ['bombónes']], ['chicle', 3, ['chicles']], ['piruleta', 3, ['piruletas']], ['tarta de queso', 3], ['tarta de manzana', 3], ['sorbete', 4, ['sorbetes']], ['brownie', 4, ['brownies']], ['cheesecake', 4, ['cheesecakes']], ['tortilla de patatas dulce', 4], ['torrija', 4, ['torrijas']], ['merengue', 4, ['merengues']], ['buñuelo', 4, ['buñuelos']], ['crema catalana', 4], ['fruta confitada', 4], ['regaliz', 4, ['regalices']], ['tarta helada', 4], ['mermelada', 4, ['mermeladas']], ['miel', 4, ['mieles']], ['nata', 4, ['natas']]] },
+    { s: 'Spanish', q: 'Name a type of meat or fish in Spanish.', a: [
+      ['pollo', 1, ['pollos']], ['pescado', 1, ['pescados']], ['jamón', 1, ['jamónes']], ['ternera', 1, ['terneras']], ['cerdo', 1, ['cerdos']], ['salchicha', 1, ['salchichas']], ['cordero', 2, ['corderos']], ['bacalao', 2, ['bacalaos']], ['atún', 2, ['atúnes']], ['salmón', 2, ['salmónes']], ['chuleta', 2, ['chuletas']], ['hamburguesa', 2, ['hamburguesas']], ['tocino', 2, ['tocinos']], ['pavo', 2, ['pavos']], ['chorizo', 2, ['chorizos']], ['sardina', 3, ['sardinas']], ['merluza', 3, ['merluzas']], ['gamba', 3, ['gambas']], ['langosta', 3, ['langostas']], ['calamar', 3, ['calamares']], ['bistec', 3, ['bisteces']], ['pato', 3, ['patos']], ['conejo', 3, ['conejos']], ['trucha', 3, ['truchas']], ['anchoa', 3, ['anchoas']], ['mejillón', 3, ['mejillónes']], ['pulpo', 3, ['pulpos']], ['lenguado', 3, ['lenguados']], ['rape', 4, ['rapes']], ['carne picada', 4], ['salchichón', 4, ['salchichónes']], ['morcilla', 4, ['morcillas']], ['lomo', 4, ['lomos']], ['costilla', 4, ['costillas']], ['solomillo', 4, ['solomillos']], ['longaniza', 4, ['longanizas']], ['gallina', 4, ['gallinas']], ['cangrejo', 4, ['cangrejos']], ['dorada', 4, ['doradas']], ['lubina', 4, ['lubinas']]] },
+    { s: 'Spanish', q: 'Name a free-time activity in Spanish.', a: [
+      ['leer', 1], ['nadar', 1], ['bailar', 1], ['cantar', 1], ['ver la tele', 1], ['jugar al fútbol', 1], ['escuchar música', 1], ['montar en bicicleta', 2], ['ir de compras', 2], ['pasear', 2], ['cocinar', 2], ['dibujar', 2], ['tocar la guitarra', 2], ['pintar', 2], ['jugar a los videojuegos', 2], ['salir con amigos', 2], ['ir al cine', 2], ['esquiar', 3], ['pescar', 3], ['correr', 3], ['patinar', 3], ['escribir', 3], ['coleccionar sellos', 3], ['hacer deporte', 3], ['navegar por internet', 3], ['acampar', 3], ['sacar fotos', 3], ['jugar al ajedrez', 4], ['hacer senderismo', 4], ['montar a caballo', 4], ['hacer yoga', 4], ['jardinería', 4], ['coser', 4], ['tejer', 4], ['hacer puzzles', 4], ['ir de excursión', 4], ['surfear', 4]] },
+    { s: 'Spanish', q: 'Name a bathroom item or toiletry in Spanish.', a: [
+      ['jabón', 1, ['jabónes']], ['champú', 1, ['champús']], ['toalla', 1, ['toallas']], ['cepillo de dientes', 1], ['pasta de dientes', 1, ['dentífrico']], ['peine', 2, ['peines']], ['espejo', 2, ['espejos']], ['ducha', 2, ['duchas']], ['bañera', 2, ['bañeras']], ['lavabo', 2, ['lavabos']], ['inodoro', 2, ['váter', 'inodoros']], ['cepillo', 2, ['cepillos']], ['secador', 3, ['secadores']], ['gel de ducha', 3], ['desodorante', 3, ['desodorantes']], ['papel higiénico', 3], ['esponja', 3, ['esponjas']], ['perfume', 3, ['perfumes']], ['crema', 3, ['cremas']], ['maquillaje', 3, ['maquillajes']], ['tijeras', 4], ['maquinilla de afeitar', 4], ['hilo dental', 4], ['colonia', 4, ['colonias']], ['pañuelo', 4, ['pañuelos']], ['cortaúñas', 4], ['esmalte de uñas', 4], ['acondicionador', 4, ['acondicionadores']], ['albornoz', 4, ['albornoces']], ['alfombrilla', 4, ['alfombrillas']], ['báscula', 4, ['básculas']], ['grifo', 4, ['grifos']], ['lima', 4, ['limas']]] },
+    { s: 'Spanish', q: 'Name a flower in Spanish.', a: [
+      ['rosa', 1, ['rosas']], ['tulipán', 1, ['tulipánes']], ['margarita', 1, ['margaritas']], ['girasol', 1, ['girasoles']], ['lirio', 2, ['lirios']], ['clavel', 2, ['claveles']], ['violeta', 2, ['violetas']], ['orquídea', 2, ['orquídeas']], ['amapola', 2, ['amapolas']], ['narciso', 2, ['narcisos']], ['jazmín', 3, ['jazmínes']], ['geranio', 3, ['geranios']], ['lavanda', 3, ['lavandas']], ['azucena', 3, ['azucenas']], ['crisantemo', 3, ['crisantemos']], ['camelia', 3, ['camelias']], ['begonia', 3, ['begonias']], ['dalia', 3, ['dalias']], ['petunia', 3, ['petunias']], ['campanilla', 3, ['campanillas']], ['botón de oro', 3], ['nomeolvides', 3], ['jacinto', 3, ['jacintos']], ['peonía', 4, ['peonías']], ['hortensia', 4, ['hortensias']], ['gardenia', 4, ['gardenias']], ['pensamiento', 4, ['pensamientos']], ['fresia', 4, ['fresias']], ['gladiolo', 4, ['gladiolos']], ['loto', 4, ['lotos']], ['acacia', 4, ['acacias']], ['magnolia', 4, ['magnolias']], ['rododendro', 4, ['rododendros']], ['azalea', 4, ['azaleas']], ['alhelí', 4, ['alhelís']], ['lila', 4, ['lilas']], ['diente de león', 4]] },
+    { s: 'Spanish', q: 'Name a tree in Spanish.', a: [
+      ['pino', 1, ['pinos']], ['roble', 1, ['robles']], ['palmera', 1, ['palmeras']], ['olivo', 1, ['olivos']], ['abeto', 2, ['abetos']], ['haya', 2, ['hayas']], ['naranjo', 2, ['naranjos']], ['limonero', 2, ['limoneros']], ['manzano', 2, ['manzanos']], ['sauce', 2, ['sauces']], ['álamo', 2, ['álamos']], ['castaño', 2, ['castaños']], ['cerezo', 2, ['cerezos']], ['olmo', 3, ['olmos']], ['fresno', 3, ['fresnos']], ['abedul', 3, ['abedules']], ['cipreses', 3, ['ciprés']], ['eucalipto', 3, ['eucaliptos']], ['higuera', 3, ['higueras']], ['almendro', 3, ['almendros']], ['peral', 3, ['perales']], ['acacia', 3, ['acacias']], ['encina', 3, ['encinas']], ['alcornoque', 3, ['alcornoques']], ['baobab', 4, ['baobabes']], ['secuoya', 4, ['secuoyas']], ['arce', 4, ['arces']], ['tejo', 4, ['tejos']], ['avellano', 4, ['avellanos']], ['nogal', 4, ['nogales']], ['sicomoro', 4, ['sicomoros']], ['tilo', 4, ['tilos']], ['bambú', 4, ['bambús']], ['cedro', 4, ['cedros']], ['magnolio', 4, ['magnolios']], ['acebo', 4, ['acebos']]] },
+    { s: 'Spanish', q: 'Name a material in Spanish.', a: [
+      ['madera', 1, ['maderas']], ['plástico', 1, ['plásticos']], ['metal', 1, ['metales']], ['vidrio', 1, ['vidrios']], ['papel', 1, ['papeles']], ['algodón', 1, ['algodónes']], ['lana', 1, ['lanas']], ['cuero', 2, ['cueros']], ['oro', 2, ['oros']], ['plata', 2, ['platas']], ['hierro', 2, ['hierros']], ['acero', 2, ['aceros']], ['cartón', 2, ['cartónes']], ['piedra', 2, ['piedras']], ['cristal', 2, ['cristales']], ['tela', 2, ['telas']], ['seda', 2, ['sedas']], ['cobre', 3, ['cobres']], ['goma', 3, ['gomas']], ['ladrillo', 3, ['ladrillos']], ['cemento', 3, ['cementos']], ['hormigón', 3, ['hormigónes']], ['mármol', 3, ['mármoles']], ['barro', 3, ['barros']], ['cerámica', 3, ['cerámicas']], ['aluminio', 3, ['aluminios']], ['bronce', 3, ['bronces']], ['lino', 3, ['linos']], ['nailon', 3, ['nailones']], ['poliéster', 3, ['poliésteres']], ['terciopelo', 3, ['terciopelos']], ['piel', 3, ['pieles']], ['corcho', 4, ['corchos']], ['porcelana', 4, ['porcelanas']], ['hojalata', 4, ['hojalatas']], ['platino', 4, ['platinos']], ['arcilla', 4, ['arcillas']], ['yeso', 4, ['yesos']], ['paja', 4, ['pajas']], ['bambú', 4, ['bambús']], ['pizarra', 4, ['pizarras']], ['granito', 4, ['granitos']], ['caucho', 4, ['cauchos']], ['vaquero', 4, ['vaqueros']], ['pana', 4, ['panas']]] },
+    { s: 'Spanish', q: 'Name an illness or health complaint in Spanish.', a: [
+      ['gripe', 1, ['gripes']], ['resfriado', 1, ['resfriados']], ['tos', 1], ['dolor de cabeza', 1], ['dolor de estómago', 1], ['fiebre', 1], ['catarro', 2, ['catarros']], ['dolor de garganta', 2], ['dolor de muelas', 2], ['dolor de espalda', 2], ['dolor de oído', 2], ['náuseas', 2], ['alergia', 2, ['alergias']], ['varicela', 3], ['sarampión', 3], ['asma', 3], ['diabetes', 3], ['mareo', 3, ['mareos']], ['diarrea', 3], ['vómitos', 3], ['infección', 3, ['infecciónes']], ['quemadura', 3, ['quemaduras']], ['herida', 3, ['heridas']], ['hemorragia', 3], ['pulmonía', 3], ['paperas', 3], ['rubéola', 3], ['amigdalitis', 3], ['sinusitis', 4], ['bronquitis', 4], ['conjuntivitis', 4], ['gastroenteritis', 4], ['migraña', 4, ['migrañas']], ['insomnio', 4, ['insomnios']], ['fractura', 4, ['fracturas']], ['torcedura', 4, ['torceduras']], ['indigestión', 4, ['indigestiónes']], ['hipo', 4], ['estornudo', 4, ['estornudos']], ['ampolla', 4, ['ampollas']]] },
+{ s: 'Physics', q: 'Name a famous physicist.', a: [
+      ['Albert Einstein', 1, ['Einstein']], ['Isaac Newton', 1, ['Newton']], ['Galileo Galilei', 1, ['Galileo']], ['Stephen Hawking', 1, ['Hawking']],
+      ['Marie Curie', 2, ['Curie']], ['Nikola Tesla', 2, ['Tesla']], ['Michael Faraday', 2, ['Faraday']], ['Ernest Rutherford', 2, ['Rutherford']], ['Niels Bohr', 2, ['Bohr']], ['Robert Oppenheimer', 2, ['Oppenheimer', 'J. Robert Oppenheimer']], ['Archimedes', 2],
+      ['James Clerk Maxwell', 3, ['Maxwell']], ['Max Planck', 3, ['Planck']], ['Richard Feynman', 3, ['Feynman']], ['Erwin Schrödinger', 3, ['Schrodinger', 'Schrödinger']], ['Werner Heisenberg', 3, ['Heisenberg']], ['Lord Kelvin', 3, ['Kelvin', 'William Thomson']], ['James Joule', 3, ['Joule']], ['Georg Ohm', 3, ['Ohm']], ['Alessandro Volta', 3, ['Volta']], ['Robert Hooke', 3, ['Hooke']], ['Robert Boyle', 3, ['Boyle']], ['Johannes Kepler', 3, ['Kepler']], ['Nicolaus Copernicus', 3, ['Copernicus']], ['Peter Higgs', 3, ['Higgs']], ['Enrico Fermi', 3, ['Fermi']], ['Edwin Hubble', 3, ['Hubble']], ['Jocelyn Bell Burnell', 3, ['Bell Burnell', 'Jocelyn Bell']],
+      ['Ernest Walton', 4, ['Walton']], ['William Rowan Hamilton', 4, ['Hamilton']], ['John Tyndall', 4, ['Tyndall']], ['George Stokes', 4, ['Stokes']], ['André-Marie Ampère', 4, ['Ampere', 'Ampère']], ['Paul Dirac', 4, ['Dirac']], ['Heinrich Hertz', 4, ['Hertz']], ['Christiaan Huygens', 4, ['Huygens']], ['Thomas Young', 4], ['Blaise Pascal', 4, ['Pascal']], ['Daniel Bernoulli', 4, ['Bernoulli']], ['John Cockcroft', 4, ['Cockcroft']], ['James Chadwick', 4, ['Chadwick']], ['J. J. Thomson', 4, ['JJ Thomson', 'Joseph John Thomson']], ['Lise Meitner', 4, ['Meitner']], ['Carl Sagan', 4, ['Sagan']], ['Brian Cox', 4], ['Neil deGrasse Tyson', 4, ['Neil Degrasse Tyson']], ['Pierre Curie', 4]] },
+    { s: 'Physics', q: 'Name a unit of measurement used in physics.', a: [
+      ['metre', 1, ['meter', 'm']], ['kilogram', 1, ['kg']], ['second', 1, ['s']], ['newton', 1, ['N']], ['volt', 1, ['V']], ['watt', 1, ['W']],
+      ['joule', 2, ['J']], ['amp', 2, ['ampere', 'A']], ['ohm', 2], ['degree Celsius', 2, ['Celsius', 'degrees Celsius']], ['kelvin', 2, ['K']], ['gram', 2, ['g']], ['kilometre', 2, ['km', 'kilometer']], ['hertz', 2, ['Hz']], ['litre', 2, ['liter', 'l']], ['centimetre', 2, ['cm', 'centimeter']],
+      ['pascal', 3, ['Pa']], ['coulomb', 3, ['C']], ['decibel', 3, ['dB']], ['kilowatt-hour', 3, ['kWh', 'kilowatt hour', 'unit of electricity']], ['metre per second', 3, ['m/s', 'metres per second']], ['light year', 3, ['light-year']], ['calorie', 3], ['millimetre', 3, ['mm', 'millimeter']], ['minute', 3], ['hour', 3],
+      ['tesla', 4, ['T']], ['farad', 4, ['F']], ['becquerel', 4, ['Bq']], ['weber', 4, ['Wb']], ['henry', 4, ['H']], ['candela', 4, ['cd']], ['mole', 4, ['mol']], ['sievert', 4, ['Sv']], ['electronvolt', 4, ['eV', 'electron volt']], ['radian', 4, ['rad']], ['lumen', 4], ['lux', 4], ['astronomical unit', 4, ['AU']], ['parsec', 4]] },
+    { s: 'Art', q: 'Name a famous statue in Ireland.', a: [
+      ['Molly Malone', 1, ['Molly Malone statue', 'the tart with the cart']], ['Daniel O\'Connell', 1, ['O\'Connell', 'O\'Connell Monument', 'Daniel OConnell']], ['Oscar Wilde', 1, ['Oscar Wilde statue']], ['Phil Lynott', 1, ['Phil Lynott statue']],
+      ['James Joyce', 2, ['James Joyce statue']], ['Patrick Kavanagh', 2, ['Patrick Kavanagh statue']], ['Children of Lir', 2, ['Children of Lir sculpture']], ['Cú Chulainn', 2, ['Cuchulainn', 'Cu Chulainn', 'Dying Cú Chulainn']], ['Charles Stewart Parnell', 2, ['Parnell', 'Parnell Monument']], ['Famine memorial', 2, ['Famine statues', 'Famine sculptures']],
+      ['Jim Larkin', 3, ['Larkin', 'James Larkin']], ['Luke Kelly', 3, ['Luke Kelly statue']], ['Anna Livia', 3, ['the floozie in the jacuzzi']], ['Father Mathew', 3, ['Fr Mathew', 'Theobald Mathew']], ['Saint Patrick', 3, ['St Patrick', 'St. Patrick statue']], ['Hands Across the Divide', 3],
+      ['Wellington Monument', 4, ['Wellington Testimonial']], ['Daniel O\'Connell in Ennis', 4], ['Brendan Behan', 4, ['Behan']], ['Wolfe Tone', 4, ['Wolfe Tone statue']], ['Big Fish', 4, ['the Big Fish', 'Salmon of Knowledge']], ['Chief O\'Neill', 4], ['Annie Moore', 4]] },
+    { s: 'Art', q: 'Name a famous statue or sculpture in the world.', a: [
+      ['Statue of Liberty', 1], ['David', 1, ['Michelangelo\'s David', 'statue of David']], ['Christ the Redeemer', 1, ['Cristo Redentor']], ['The Thinker', 1, ['Thinker']], ['Great Sphinx of Giza', 1, ['Sphinx', 'the Sphinx']],
+      ['Venus de Milo', 2, ['Venus of Milo']], ['Mount Rushmore', 2], ['Angel of the North', 2], ['The Little Mermaid', 2, ['Little Mermaid']], ['Easter Island heads', 2, ['Moai', 'Easter Island statues']], ['Terracotta Army', 2, ['Terracotta Warriors']],
+      ['Pietà', 3, ['Pieta']], ['The Kiss', 3], ['Manneken Pis', 3], ['Charging Bull', 3, ['Wall Street Bull']], ['Winged Victory of Samothrace', 3, ['Winged Victory', 'Nike of Samothrace']], ['Discobolus', 3, ['Discus Thrower']], ['Lincoln Memorial', 3, ['Lincoln statue']], ['Spring Temple Buddha', 3],
+      ['Laocoön and His Sons', 4, ['Laocoon']], ['Ecstasy of Saint Teresa', 4, ['Ecstasy of St Teresa']], ['The Motherland Calls', 4], ['Cloud Gate', 4, ['the Bean']], ['Statue of Unity', 4], ['Bust of Nefertiti', 4, ['Nefertiti']], ['Venus of Willendorf', 4], ['Moses', 4, ['Michelangelo\'s Moses']]] },
+    { s: 'Art', q: 'Name a famous building or landmark in Ireland.', a: [
+      ['Newgrange', 1, ['Brú na Bóinne']], ['Cliffs of Moher', 1], ['GPO', 1, ['General Post Office']], ['Croke Park', 1], ['Spire', 1, ['the Spire of Dublin', 'Spire of Dublin']], ['Blarney Castle', 1, ['Blarney Stone']],
+      ['Trinity College', 2, ['Trinity College Dublin']], ['Kilmainham Gaol', 2], ['Dublin Castle', 2], ['Giant\'s Causeway', 2, ['Giants Causeway']], ['Rock of Cashel', 2], ['Leinster House', 2], ['Guinness Storehouse', 2], ['Aviva Stadium', 2, ['Aviva', 'Lansdowne Road']], ['Bunratty Castle', 2], ['Titanic Belfast', 2],
+      ['Custom House', 3], ['Glendalough', 3], ['Ha\'penny Bridge', 3, ['Halfpenny Bridge', 'Hapenny Bridge']], ['Kylemore Abbey', 3], ['Christ Church Cathedral', 3, ['Christchurch']], ['St Patrick\'s Cathedral', 3, ['Saint Patrick\'s Cathedral']], ['Kilkenny Castle', 3], ['Skellig Michael', 3, ['Skelligs']], ['Four Courts', 3], ['Áras an Uachtaráin', 3, ['Aras an Uachtarain']], ['Belfast City Hall', 3],
+      ['Clonmacnoise', 4], ['Poulnabrone dolmen', 4, ['Poulnabrone']], ['Hook Lighthouse', 4], ['Casino at Marino', 4], ['Castletown House', 4], ['Powerscourt House', 4], ['Muckross House', 4], ['Dún Aonghasa', 4, ['Dun Aengus', 'Dún Aengus']], ['Trim Castle', 4], ['Jerpoint Abbey', 4], ['Mount Stewart', 4], ['Carrick-a-Rede', 4, ['Carrick-a-Rede rope bridge']]] },
+    { s: 'Irish', q: 'Name a zoo animal in Irish.', a: [
+      ['leon', 1], ['eilifint', 1], ['tíogar', 1], ['moncaí', 1],
+      ['sioráf', 2], ['séabra', 2], ['béar', 2], ['crogall', 2], ['nathair', 2], ['piongain', 2],
+      ['cangarú', 3], ['goraille', 3], ['srónbheannach', 3], ['dobhareach', 3], ['camall', 3, ['cámhall']], ['pandá', 3, ['panda']],
+      ['liopard', 4], ['iolar', 4], ['flamingó', 4], ['meircít', 4], ['coala', 4], ['sionnach artach', 4]] },
+    { s: 'English', q: 'Name a type of text you might read.', a: [
+      ['novel', 1], ['poem', 1], ['play', 1], ['newspaper', 1], ['magazine', 1],
+      ['short story', 2], ['comic', 2, ['comic book', 'graphic novel']], ['letter', 2], ['diary', 2, ['journal']], ['biography', 2], ['autobiography', 2], ['email', 2], ['blog', 2], ['textbook', 2],
+      ['article', 3], ['review', 3], ['speech', 3], ['report', 3], ['recipe', 3], ['advertisement', 3, ['advert', 'ad']], ['dictionary', 3], ['leaflet', 3, ['flyer', 'pamphlet']], ['memoir', 3], ['script', 3, ['screenplay']],
+      ['encyclopedia', 4, ['encyclopaedia']], ['brochure', 4], ['manifesto', 4], ['essay', 4], ['obituary', 4], ['editorial', 4], ['menu', 4], ['instruction manual', 4, ['manual', 'instructions']], ['travelogue', 4, ['travel writing']], ['anthology', 4]] }
   ];
 
   var TIER_NAMES = ['Not on the list', 'Common', 'Uncommon', 'Rare', 'Very rare'];
@@ -3196,95 +4147,95 @@
     },
     '2026-12-15': {
       'Biology': [
-        'Name a type of habitat studied in Irish ecological fieldwork.',
-        'Name a scientist who contributed to the discovery of the structure of DNA.',
-        'Name a non-specific (first-line) defence of the human body against pathogens.',
-        'Name a type of plant growth response to a stimulus.',
-        'Name a structure that protects or nourishes a developing foetus.',
+        'Name an organ in the human body.',
+        'Name a tree that grows fruit.',
+        'Name a wild mammal found in Ireland.',
+        'Name a disease caused by a virus.',
+        'Name a rodent.',
       ],
       'Chemistry': [
-        'Name a way of removing hardness from water.',
-        'Name an ion that has the same electron arrangement as an argon atom.',
-        'Name a metal that is extracted from its ore by electrolysis.',
-        'Name a factor that affects the rate of a chemical reaction.',
-        'Name a process used in an oil refinery.',
+        'Name an element whose name begins with P.',
+        'Name a product of burning a fuel.',
+        'Name an element whose name begins with N.',
+        'Name a type of chemical reaction.',
+        'Name an element whose name begins with S.',
       ],
       'Physics': [
-        'Name a word used to describe the nature or size of an image formed by a mirror or lens.',
-        'Name a lepton.',
-        'Name a material used to shield against radiation.',
-        'Name a type of thermometer.',
-        'Name a term or quantity used in the photoelectric effect.',
+        'Name a way of heating a home.',
+        'Name a famous physicist.',
+        'Name a type of aircraft or flying machine.',
+        'Name a unit of measurement used in physics.',
+        'Name a device that converts electrical energy into sound.',
       ],
       'Geography': [
-        'Name an institution of the European Union.',
-        'Name a country that was once a republic of the Soviet Union.',
-        'Name a landlocked county in the Republic of Ireland.',
-        'Name a country in Southeast Asia.',
-        'Name a country that borders Iran.',
+        'Name a state of the United States of America.',
+        'Name the capital city of an African country.',
+        'Name a mountain in Ireland.',
+        'Name a country that begins with the letter C.',
+        'Name a waterfall.',
       ],
       'History': [
-        'Name a country that Germany invaded between September 1939 and December 1941.',
-        'Name a Labour Party Prime Minister of the United Kingdom.',
-        'Name a treaty on which the European Communities or European Union were founded or reformed.',
-        'Name someone who has been President of the French Fifth Republic.',
-        'Name a territory that Nazi Germany remilitarised, annexed or occupied between 1936 and March 1939.',
+        'Name a people who invaded or settled in Britain before 1100.',
+        'Name a European country that is a monarchy today.',
+        'Name a country that was once a Spanish colony.',
+        'Name a country that fought in World War I.',
+        'Name a member of the G20.',
       ],
       'English': [
-        'Name a character in The Merchant of Venice.',
-        'Name a story in Dubliners by James Joyce.',
-        'Name a character in Antigone by Sophocles.',
-        'Name a character in Translations by Brian Friel.',
-        'Name a place Gulliver visits in Gulliver\'s Travels.',
+        'Name a character in Matilda by Roald Dahl.',
+        'Name a book in the Diary of a Wimpy Kid series.',
+        'Name a boy in Lord of the Flies.',
+        'Name a type of text you might read.',
+        'Name a character in Little Women.',
       ],
       'Maths': [
-        'Name one of the five strands of the Leaving Cert Maths syllabus.',
-        'Name a unit of volume or capacity.',
-        'Name a pair of angles formed when a line crosses two parallel lines, or on a straight line.',
-        'Name a unit of time.',
-        'Name a type of symmetry.',
+        'Name something you can measure about a shape.',
+        'Name a multiple of 11 up to 132, in words.',
+        'Name a button on a basic calculator.',
+        'Name a type of number.',
+        'Name a factor of 120, in words.',
       ],
       'Home Economics': [
-        'Name an element of design.',
-        'Name a form of saving or investment.',
-        'Name an Irish Act of law that protects consumers.',
-        'Name a way of thickening a sauce.',
-        'Name a tax or deduction paid by consumers in Ireland.',
+        'Name a type of pizza.',
+        'Name a hand tool used for DIY.',
+        'Name a type of mushroom.',
+        'Name an item of cookware.',
+        'Name a type of coffee.',
       ],
       'PE': [
-        'Name a shot in badminton.',
-        'Name a colour on a standard archery target.',
-        'Name an anatomical directional term.',
-        'Name a word or number called when scoring points within a game of tennis.',
-        'Name a way of scoring in American football.',
+        'Name a country that has hosted the men\'s FIFA World Cup.',
+        'Name a sport in which a helmet is worn.',
+        'Name an item of sports clothing or kit.',
+        'Name a muscle in the human body.',
+        'Name a team in the Leinster Senior Football Championship.',
       ],
       'Art': [
-        'Name one of the nine central scenes from Genesis on Michelangelo\'s Sistine Chapel ceiling.',
-        'Name a figure in Botticelli\'s Primavera.',
-        'Name a sculpture by Auguste Rodin.',
-        'Name one of the five surviving paintings of Pieter Bruegel the Elder\'s Months series.',
-        'Name a part of a classical Greek temple such as the Parthenon.',
+        'Name a famous statue or sculpture in the world.',
+        'Name a famous statue in Ireland.',
+        'Name a material used by sculptors.',
+        'Name a famous monument or artefact of ancient Egypt.',
+        'Name a famous building or landmark in Ireland.',
       ],
       'French': [
-        'Name a number from 21 to 30, in French.',
-        'Name a French stressed (disjunctive) pronoun.',
-        'Name a mountain range in France.',
-        'Name a meal in French.',
-        'Name a drink in French.',
+        'Name a piece of tableware or cutlery in French.',
+        'Name a flower in French.',
+        'Name a present-tense form of avoir.',
+        'Name a president of the French Fifth Republic.',
+        'Name a type of French cheese.',
       ],
       'Irish': [
-        'Name a form of the preposition "chuig" with a pronoun (like chugam).',
-        'Name one of the 11 conditional mood (sé/sí) forms of the irregular verbs in Irish (like bheadh).',
+        'Name a job in Irish.',
         'Name a continent in Irish.',
-        'Name one of the common prescribed prose pieces (including the film) on the Leaving Cert Irish course.',
-        'Name a part of speech in Irish (like briathar).',
+        'Name a natural feature of the landscape in Irish.',
+        'Name a zoo animal in Irish.',
+        'Name a sea creature in Irish.',
       ],
       'Spanish': [
-        'Name a piece of furniture in Spanish.',
-        'Name a number from 16 to 30 in Spanish.',
-        'Name a musical instrument in Spanish.',
-        'Name a present-tense form of the verb jugar.',
-        'Name one of the Canary Islands.',
+        'Name a continent in Spanish.',
+        'Name something you carry in your school bag, in Spanish.',
+        'Name a wild animal in Spanish.',
+        'Name a dessert or sweet food in Spanish.',
+        'Name a place in a town or city in Spanish.',
       ],
       'Accounting': [
         'Name one of the six types of error that leave the trial balance agreeing.',
@@ -3296,95 +4247,95 @@
     },
     '2026-12-16': {
       'Biology': [
-        'Name a class of vertebrate animal.',
-        'Name a mineral needed in the human diet.',
-        'Name an abiotic factor of an ecosystem.',
-        'Name a tissue or cell layer found in a plant stem or root.',
-        'Name a technique used in biotechnology or genetic engineering.',
+        'Name an amphibian.',
+        'Name a seabird or waterbird.',
+        'Name a part of the human face.',
+        'Name a type of cancer.',
+        'Name a part of the human arm or hand.',
       ],
       'Chemistry': [
-        'Name a pollutant in car exhaust fumes.',
-        'Name a type of radiation or particle emitted in radioactive decay.',
-        'Name an oxidising agent.',
-        'Name a test or reagent used to identify a gas.',
-        'Name a part of a galvanic (voltaic) cell.',
+        'Name a number prefix used in chemical names (like di- in carbon dioxide).',
+        'Name an element that is radioactive.',
+        'Name a colour of a chemical solid or solution seen in the laboratory.',
+        'Name a colour seen in a flame test.',
+        'Name a type of water.',
       ],
       'Physics': [
-        'Name a part of the electricity transmission system (national grid).',
-        'Name a NASA space shuttle orbiter.',
-        'Name a feature of a vacuum flask that reduces heat transfer.',
-        'Name a device that works by electromagnetic induction.',
-        'Name a device or system that harnesses solar energy.',
+        'Name a part of a wind turbine.',
+        'Name a type of magnet.',
+        'Name a household appliance that contains an electric motor.',
+        'Name a light on a car or other road vehicle.',
+        'Name a radio band or type of radio broadcast.',
       ],
       'Geography': [
-        'Name a range of fold mountains.',
-        'Name a sea that borders Europe.',
-        'Name a country in Oceania.',
-        'Name a major tectonic plate.',
-        'Name the capital city of a G7 country.',
+        'Name a bay on the coast of Ireland.',
+        'Name a type of settlement.',
+        'Name a country in Asia.',
+        'Name a country where English is an official language.',
+        'Name a country in the Middle East.',
       ],
       'History': [
-        'Name a European country that is a monarchy today.',
-        'Name a political club or faction of the French Revolution.',
-        'Name a political party or faction active in Russia in 1917.',
-        'Name someone who has been President of Germany since 1949.',
-        'Name someone who has been President of South Africa since 1994.',
+        'Name a British Prime Minister who took office between 1997 and 2024.',
+        'Name a country that fought in the Vietnam War.',
+        'Name a ruler or leader known as "the Great".',
+        'Name a political party that has been in government in the Republic of Ireland since 1922.',
+        'Name a town or city in Ireland founded or developed by the Vikings.',
       ],
       'English': [
-        'Name a character in Emma by Jane Austen.',
-        'Name a character in Persuasion by Jane Austen.',
-        'Name a character in Dancing at Lughnasa.',
-        'Name a character in To Kill a Mockingbird.',
-        'Name a play by Christopher Marlowe.',
+        'Name a character in the Twilight books.',
+        'Name a character created by Beatrix Potter.',
+        'Name a character in Charlie and the Chocolate Factory.',
+        'Name a character in The Wizard of Oz.',
+        'Name a character in Oliver Twist by Charles Dickens.',
       ],
       'Maths': [
-        'Name a method of mathematical proof.',
-        'Name a polygon with 13 to 20 sides.',
-        'Name a number base that has its own name.',
-        'Name a euro banknote.',
-        'Name a type of mean.',
+        'Name a multiple of 5 up to 100, in words.',
+        'Name a unit fraction in words, such as a half or a quarter.',
+        'Name a number of sides that a polygon can have, from 3 to 20, in words.',
+        'Name a multiple of 3 up to 60, in words.',
+        'Name a word or phrase that tells you to multiply or divide in a word problem.',
       ],
       'Home Economics': [
-        'Name a piece of information that must appear on a food label.',
-        'Name one of the five French mother sauces.',
-        'Name a shellfish.',
-        'Name a type of colour scheme.',
-        'Name a principle of design.',
+        'Name a way of cooking or serving potatoes.',
+        'Name a type of nut.',
+        'Name a type of fabric.',
+        'Name a type of bread.',
+        'Name a cut of beef.',
       ],
       'PE': [
-        'Name an event in the women\'s heptathlon.',
-        'Name a country that has won the men\'s Cricket World Cup.',
-        'Name a part of a golf course.',
-        'Name a type of extra in cricket.',
-        'Name a country that has won the FIFA Women\'s World Cup.',
+        'Name a country that played at the 2023 Rugby World Cup.',
+        'Name a skill in basketball.',
+        'Name a type of aerobic (cardio) exercise.',
+        'Name a country that played at the 2024 European Championship (Euro 2024).',
+        'Name a Grand Slam tennis tournament, or a city that hosts one.',
       ],
       'Art': [
-        'Name one of John Constable\'s six great canvases ("six-footers") of the Stour valley.',
-        'Name one of Johannes Itten\'s seven kinds of colour contrast.',
-        'Name one of the five sibyls painted by Michelangelo on the Sistine Chapel ceiling.',
-        'Name a subject of one of Claude Monet\'s famous series of paintings.',
-        'Name one of Le Corbusier\'s Five Points of a New Architecture.',
+        'Name a painting technique.',
+        'Name a genre of painting.',
+        'Name a feature of the human face (for a portrait drawing).',
+        'Name a type of paintbrush.',
+        'Name a part of a picture\'s composition.',
       ],
       'French': [
-        'Name a present-tense form of dire.',
-        'Name a French reflexive pronoun.',
-        'Name a French article (definite, indefinite or partitive).',
-        'Name a conditional form of être.',
-        'Name a present-tense form of vendre.',
+        'Name a farm animal in French.',
+        'Name a place in a school in French.',
+        'Name a type of TV programme in French.',
+        'Name a language in French.',
+        'Name a continent in French.',
       ],
       'Irish': [
-        'Name one of the five ancient provinces of Ireland in Irish (including Meath).',
-        'Name a sé/sí form of the verb abair (past, present, future, habitual past or conditional), like dúirt.',
-        'Name a sé/sí form of the verb téigh (past, present, future, habitual past or conditional), like chuaigh.',
-        'Name one of the authors of the five short stories from Bláth na dTulach on the Higher Level Leaving Cert Irish course.',
-        'Name a personal number in Irish, used for counting people, from 2 to 10 (like beirt).',
+        'Name an organ of the body in Irish.',
+        'Name a unit of time or a part of the day in Irish.',
+        'Name a dairy product in Irish.',
+        'Name something you would find in a bathroom, in Irish.',
+        'Name a three-dimensional shape in Irish.',
       ],
       'Spanish': [
-        'Name a province of Andalusia in Spain.',
-        'Name a multiple of ten from 10 to 100 in Spanish.',
-        'Name a present-tense form of the verb dar.',
-        'Name a present-tense form of the verb vivir.',
-        'Name a country in South America where Spanish is an official language.',
+        'Name a material in Spanish.',
+        'Name a place in a school in Spanish.',
+        'Name a shape in Spanish.',
+        'Name an electrical gadget or appliance in Spanish.',
+        'Name a feeling or emotion in Spanish.',
       ],
       'Accounting': [
         'Name a heading in an FRS 1 cash flow statement.',
@@ -3396,95 +4347,95 @@
     },
     '2026-12-17': {
       'Biology': [
-        'Name a way in which seeds or fruits are dispersed.',
-        'Name a factor that affects the rate of transpiration.',
-        'Name a factor that affects the rate of an enzyme-controlled reaction.',
-        'Name a part of the human female reproductive system.',
-        'Name a source of genetic variation in a species.',
+        'Name a biome or major type of habitat on Earth.',
+        'Name a mollusc.',
+        'Name a part of a fish.',
+        'Name a farm animal.',
+        'Name a disease caused by bacteria.',
       ],
       'Chemistry': [
-        'Name a way of preventing iron from rusting.',
-        'Name an alkali.',
-        'Name a stage in the treatment of drinking water.',
-        'Name a hydrogen halide.',
-        'Name an industrial process named after a scientist.',
+        'Name an element whose name begins with C.',
+        'Name a type of mixture.',
+        'Name a substance in the kitchen that is acidic.',
+        'Name a poisonous gas.',
+        'Name a named group of elements in the periodic table.',
       ],
       'Physics': [
-        'Name a semiconductor material.',
-        'Name a term used to describe a curved mirror.',
-        'Name a scientist who proposed or developed a model of the atom.',
-        'Name a national space agency.',
-        'Name one of the five largest moons of Uranus.',
+        'Name a type of light bulb or lamp.',
+        'Name a type of cable or connector used with electronic devices.',
+        'Name a household appliance that has an electric heating element.',
+        'Name a wireless technology.',
+        'Name a part of a car.',
       ],
       'Geography': [
-        'Name one of the five original BRICS countries.',
-        'Name a layer of the Earth.',
-        'Name a landform created by coastal deposition.',
-        'Name a country in North Africa.',
-        'Name a landform created by river erosion.',
+        'Name an independent country in the Caribbean.',
+        'Name a country that the equator passes through.',
+        'Name a country that begins with the letter B.',
+        'Name a type of natural hazard.',
+        'Name an Irish county with a coastline.',
       ],
       'History': [
-        'Name a founding member of SEATO (the South-East Asia Treaty Organization).',
-        'Name a party that won seats in the 2022 Northern Ireland Assembly election.',
-        'Name someone who served as Prime Minister of Northern Ireland between 1921 and 1972.',
-        'Name a conference held by Allied leaders during World War II.',
-        'Name a European country that held colonies in Africa in 1914.',
+        'Name a country that fought in the Korean War.',
+        'Name a god or goddess of ancient Egypt.',
+        'Name an epidemic or pandemic from history.',
+        'Name a country that fought in the Pacific War of World War II.',
+        'Name a city-state of ancient Greece.',
       ],
       'English': [
-        'Name a novel by Thomas Hardy.',
-        'Name a character in Wuthering Heights.',
-        'Name a character in Frankenstein.',
-        'Name a poetry collection by W.B. Yeats.',
-        'Name a character in The Playboy of the Western World.',
+        'Name a Hogwarts professor in the Harry Potter books.',
+        'Name a type of composition you can be asked to write in Leaving Cert English Paper 1.',
+        'Name a character in Animal Farm.',
+        'Name a character in Alice\'s Adventures in Wonderland.',
+        'Name a children\'s book by Jacqueline Wilson.',
       ],
       'Maths': [
-        'Name a special line in a triangle.',
-        'Name a month of the year that has 31 days.',
-        'Name an ordinal number from first to tenth.',
-        'Name an item found in a standard geometry set.',
-        'Name one of the steps in the order of operations (BIDMAS or BODMAS).',
+        'Name a possible total when two ordinary dice are rolled, in words.',
+        'Name a shape you might see on a road sign or a national flag.',
+        'Name a multiple of 12 up to 144, in words.',
+        'Name a word or phrase that tells you to subtract in a word problem.',
+        'Name a card value in a standard pack of playing cards.',
       ],
       'Home Economics': [
-        'Name a type of seam used in sewing.',
-        'Name a reflex present in a newborn baby.',
-        'Name a part of an egg.',
-        'Name a part of a three-pin electrical plug.',
-        'Name a nutrient deficiency disease or condition.',
+        'Name a type of meat.',
+        'Name a spice.',
+        'Name a kitchen utensil.',
+        'Name an electrical appliance found in a kitchen.',
+        'Name a type of rice.',
       ],
       'PE': [
-        'Name a way of restarting play in rugby union.',
-        'Name a team in the Munster Senior Football Championship.',
-        'Name a team in the Leinster Senior Football Championship.',
-        'Name a way of restarting play in soccer.',
-        'Name a type of golf club.',
+        'Name a sport in which the ball is kicked.',
+        'Name an event at a primary school sports day.',
+        'Name a water sport.',
+        'Name a team in Formula 1 in 2025.',
+        'Name a Formula 1 driver who raced in 2025.',
       ],
       'Art': [
-        'Name a type of Bronze Age gold ornament found in Ireland.',
-        'Name a term connected with fresco painting.',
-        'Name a type of colour harmony (colour scheme).',
-        'Name a leading figure of the Italian Futurist movement.',
-        'Name one of the named periods or phases of Picasso\'s career.',
+        'Name a painting by Salvador Dalí.',
+        'Name a famous landmark in Rome.',
+        'Name a material used to construct buildings.',
+        'Name a type of paper or card used in art.',
+        'Name a famous landmark in London.',
       ],
       'French': [
-        'Name a French coordinating conjunction from the mnemonic "mais ou et donc or ni car".',
-        'Name a present-tense form of devoir.',
-        'Name a French possessive pronoun (masculine singular).',
-        'Name a piece of furniture in French.',
-        'Name a French indirect object pronoun.',
+        'Name a European country in French.',
+        'Name a type of holiday accommodation in French.',
+        'Name a type of film in French.',
+        'Name a bird in French.',
+        'Name an item of technology in French.',
       ],
       'Irish': [
-        'Name one of the poets of the five common prescribed poems on the Leaving Cert Irish course.',
-        'Name a sé/sí form of the verb tar (past, present, future, habitual past or conditional), like tháinig.',
-        'Name a form of the preposition "de" with a pronoun (like díom).',
-        'Name a form of the preposition "trí" with a pronoun (like tríom).',
-        'Name one of the 11 past tense muid forms of the irregular verbs in Irish (like bhíomar).',
+        'Name an electronic device in Irish.',
+        'Name a baby animal in Irish.',
+        'Name a part of a plant or tree in Irish.',
+        'Name a fruit in Irish.',
+        'Name a planet of the solar system in Irish.',
       ],
       'Spanish': [
-        'Name a present-tense form of the verb decir.',
-        'Name a present subjunctive form of the verb ser.',
-        'Name a Spanish reflexive pronoun.',
-        'Name a present-tense form of the verb querer.',
-        'Name a present-tense form of the verb venir.',
+        'Name a multiple of ten from 10 to 100 in Spanish.',
+        'Name a compass point in Spanish.',
+        'Name an item of cutlery, crockery or tableware in Spanish.',
+        'Name a drink in Spanish.',
+        'Name a pet in Spanish.',
       ],
       'Accounting': [
         'Name a liquidity or working capital ratio on the Leaving Cert course.',
@@ -3496,95 +4447,95 @@
     },
     '2026-12-18': {
       'Biology': [
-        'Name a shape or arrangement of bacterial cells.',
-        'Name an organ or surface used for gas exchange in animals.',
-        'Name a hormone made by a gland other than the pituitary.',
-        'Name a part of a human tooth.',
-        'Name a nutrient or mineral element that a green plant needs from the soil.',
+        'Name a snake.',
+        'Name a freshwater fish found in Irish rivers or lakes.',
+        'Name a method of contraception.',
+        'Name a fungus.',
+        'Name a bird commonly seen in an Irish garden.',
       ],
       'Chemistry': [
-        'Name a hydride of a Period 2 element (lithium to fluorine).',
-        'Name a component of natural gas.',
-        'Name a scientist who has a gas law or gas principle named after them.',
-        'Name a scientist who contributed to a theory of acids and bases.',
-        'Name a scientist who contributed to the development of the periodic table.',
+        'Name a metal.',
+        'Name an element whose name begins with T.',
+        'Name a gemstone.',
+        'Name a metal used in coins or jewellery.',
+        'Name an element whose name begins with B.',
       ],
       'Physics': [
-        'Name a quantity used to describe a wave.',
-        'Name a detector of ionising radiation.',
-        'Name a type of orbit used by artificial satellites.',
-        'Name a space station that has orbited Earth.',
-        'Name a class of subatomic particle in particle physics.',
+        'Name a unit of power.',
+        'Name a physical quantity (something you can measure, like mass).',
+        'Name a part of an aeroplane.',
+        'Name a part of a rocket.',
+        'Name a use of satellites.',
       ],
       'Geography': [
-        'Name a country that borders Kenya.',
-        'Name an ocean current.',
-        'Name a form of precipitation.',
-        'Name a gas in the Earth\'s atmosphere.',
-        'Name an instrument used to measure weather.',
+        'Name a country in North Africa.',
+        'Name a famous lake in the world.',
+        'Name a part or feature of a volcano.',
+        'Name an official language of the European Union.',
+        'Name one of the 30 largest cities in the United States.',
       ],
       'History': [
-        'Name one of the six principal organs of the United Nations.',
-        'Name one of the seven traditional kings of Rome.',
-        'Name a member of the G20.',
-        'Name a founding member of OPEC.',
-        'Name a British Prime Minister who took office between 1997 and 2024.',
+        'Name a battle of World War I on the Western Front.',
+        'Name one of the eleven countries that adopted the euro in 1999.',
+        'Name a European country that held colonies in Africa in 1914.',
+        'Name a country that Germany invaded between September 1939 and December 1941.',
+        'Name a royal house or dynasty that ruled England or Britain.',
       ],
       'English': [
-        'Name a character in A Doll\'s House.',
-        'Name a character in Death of a Salesman.',
-        'Name a boy in Lord of the Flies.',
-        'Name a character in Jane Eyre.',
-        'Name a character in Nineteen Eighty-Four.',
+        'Name a book by Dr. Seuss.',
+        'Name a genre of fiction.',
+        'Name a children\'s book by David Walliams.',
+        'Name a title character in a Shakespeare play.',
+        'Name one of the nine members of the Fellowship of the Ring.',
       ],
       'Maths': [
-        'Name a month of the year that has fewer than 31 days.',
-        'Name a large number word bigger than a thousand.',
-        'Name a euro coin.',
-        'Name a word used to describe correlation between two variables.',
-        'Name a Greek number prefix used in the name of a polygon with 3 to 12 sides.',
+        'Name a multiple of 15 up to 300, in words.',
+        'Name a multiple of 9 up to 108, in words.',
+        'Name a percentage from 5 to 100 that is a multiple of 5, in words.',
+        'Name a word that describes where something is, such as above or below.',
+        'Name a word or phrase that describes how likely an event is.',
       ],
       'Home Economics': [
-        'Name an area of child development.',
-        'Name a method of making cakes.',
-        'Name a body or agency in Ireland that protects or informs consumers.',
-        'Name a part of a washing machine.',
-        'Name a type of light bulb or lamp used in the home.',
+        'Name a berry.',
+        'Name a pasta sauce.',
+        'Name a type of pasta.',
+        'Name a part of an egg.',
+        'Name a type of floor covering.',
       ],
       'PE': [
-        'Name a part of the respiratory system.',
-        'Name a bone of the upper limb or shoulder girdle.',
-        'Name a trophy contested in the tiered All-Ireland senior hurling championships.',
-        'Name a system of the human body.',
-        'Name a position in volleyball.',
+        'Name a team in the United Rugby Championship.',
+        'Name a shot in tennis.',
+        'Name a type of exercise class offered at a gym.',
+        'Name a sport that has the word "ball" in its name.',
+        'Name a piece of equipment used in athletics.',
       ],
       'Art': [
-        'Name a type of carved motif found on the stones of Newgrange.',
-        'Name a part of a Gothic window.',
-        'Name a method of forming a clay pot or object.',
-        'Name one of the eight early Christian monuments of Ravenna on the UNESCO World Heritage list.',
-        'Name a member of the German Expressionist group Die Brücke.',
+        'Name an art movement.',
+        'Name a type of colour harmony (colour scheme).',
+        'Name a type of line used in drawing.',
+        'Name a form of visual art.',
+        'Name a famous landmark in Paris.',
       ],
       'French': [
-        'Name a French modal verb (infinitive).',
-        'Name a present-tense form of vouloir.',
-        'Name a type of meat in French.',
-        'Name a present-tense form of pouvoir.',
-        'Name a French relative pronoun.',
+        'Name a place or building in a town in French (not a shop).',
+        'Name a minibeast in French (insect, spider, snail or worm).',
+        'Name a reflexive verb of daily routine in French (infinitive).',
+        'Name a French article (definite, indefinite or partitive).',
+        'Name a sea creature in French.',
       ],
       'Irish': [
-        'Name a sé/sí form of the verb feic (past, present, future, habitual past or conditional), like chonaic.',
-        'Name a form of the preposition "as" with a pronoun (like asam).',
-        'Name a form of the preposition "roimh" with a pronoun (like romham).',
-        'Name one of the five senses in Irish.',
-        'Name a form of the preposition "um" with a pronoun (like umam).',
+        'Name a bird in Irish.',
+        'Name a shop or building you would find in a town, in Irish.',
+        'Name a musical instrument in Irish.',
+        'Name a mammal that lives wild in Ireland, in Irish.',
+        'Name a member of the family in Irish.',
       ],
       'Spanish': [
-        'Name a compass point in Spanish.',
-        'Name one of the Balearic Islands.',
-        'Name a time of day in Spanish.',
-        'Name a job or profession in Spanish.',
-        'Name a present-tense form of the verb hacer.',
+        'Name a European country in Spanish.',
+        'Name a Spanish festival or celebration.',
+        'Name a bathroom item or toiletry in Spanish.',
+        'Name a sea creature in Spanish.',
+        'Name a feature of the landscape in Spanish.',
       ],
       'Accounting': [
         'Name an accounting concept or convention on the Leaving Cert course.',
@@ -3596,95 +4547,95 @@
     },
     '2026-12-19': {
       'Biology': [
-        'Name a form of asexual reproduction.',
-        'Name a method of natural vegetative propagation in plants.',
-        'Name a stage in the early development of a human from fertilisation to birth.',
-        'Name a type of evidence for evolution.',
-        'Name a reagent or indicator used in a Leaving Cert Biology food test or experiment.',
+        'Name a dinosaur.',
+        'Name a type of whale.',
+        'Name a member of the dog family.',
+        'Name a tree that is native to Ireland.',
+        'Name a part of a bird\'s body.',
       ],
       'Chemistry': [
-        'Name a substance with a giant covalent structure.',
-        'Name a part of a Bunsen burner.',
-        'Name a molecular shape.',
-        'Name an element that has allotropes.',
-        'Name a type of isomerism.',
+        'Name an element whose name begins with a vowel.',
+        'Name an element that is a gas at room temperature.',
+        'Name an acid found in food, drink or the human body.',
+        'Name a fuel used in vehicles.',
+        'Name a material used to make a kitchen pot, pan or cutlery.',
       ],
       'Physics': [
-        'Name a thermometric property used to measure temperature.',
-        'Name a law or rule of electricity and magnetism named after a scientist.',
-        'Name a unit used to measure radioactivity or radiation dose.',
-        'Name a defect of vision.',
-        'Name a factor that increases the stopping distance of a vehicle.',
+        'Name a type of telescope.',
+        'Name a part of a guitar.',
+        'Name a gauge or warning light on a car dashboard.',
+        'Name a type of engine or motor.',
+        'Name a type of motion.',
       ],
       'Geography': [
-        'Name a country on the Arabian Peninsula.',
-        'Name a country in Central Asia.',
-        'Name a national park in Ireland.',
-        'Name a country that borders Ukraine.',
-        'Name a country in Central America.',
+        'Name a major river of the world.',
+        'Name an airport in Ireland.',
+        'Name a biome or type of natural vegetation region.',
+        'Name a city in the United Kingdom.',
+        'Name a country that begins with the letter A.',
       ],
       'History': [
-        'Name an agreement or declaration of the Northern Ireland peace process between 1973 and 2007.',
-        'Name a major political party in Weimar Germany between 1919 and 1933.',
-        'Name an alliance or agreement between European powers made between 1879 and 1907.',
-        'Name a member of the First or Second Triumvirate in ancient Rome.',
-        'Name someone who has led the SDLP.',
+        'Name someone who has been President of South Africa since 1994.',
+        'Name a god or goddess of ancient Greece.',
+        'Name a member of the Commonwealth of Nations.',
+        'Name a United States president who died in office.',
+        'Name a weapon used in medieval warfare.',
       ],
       'English': [
-        'Name a novel by William Golding.',
-        'Name a character in The Plough and the Stars.',
-        'Name a poetry collection by Eavan Boland.',
-        'Name a character in Of Mice and Men.',
-        'Name a character in The Tempest.',
+        'Name a character in The Hobbit.',
+        'Name a magical creature in the Harry Potter books.',
+        'Name a character in Winnie-the-Pooh.',
+        'Name a character in The Jungle Book.',
+        'Name a character in Beauty and the Beast.',
       ],
       'Maths': [
-        'Name a condition that proves two triangles are congruent.',
-        'Name a type of bracket used in maths.',
-        'Name a deduction taken from gross pay on an Irish payslip.',
-        'Name a three-dimensional shape with a curved surface.',
-        'Name a property of addition or multiplication of numbers.',
+        'Name a unit of digital information.',
+        'Name an imperial unit of measurement.',
+        'Name a word for a set number of things, such as a pair or a dozen.',
+        'Name an odd number from 1 to 39, in words.',
+        'Name a unit of time.',
       ],
       'Home Economics': [
-        'Name a pulse.',
-        'Name a category of symbol on a clothing care label.',
+        'Name a type of fastening used on clothing.',
+        'Name a type of tea.',
         'Name a type of offal.',
-        'Name a type of bank account.',
-        'Name a classic knife cut used in cookery.',
+        'Name an item of cutlery or crockery.',
+        'Name a salad leaf.',
       ],
       'PE': [
-        'Name a word that the letters of the goal-setting acronym SMART stand for.',
-        'Name a bone of the cranium.',
-        'Name a country that has hosted or co-hosted the men\'s Rugby World Cup.',
-        'Name a way a batter can be dismissed in cricket.',
-        'Name a lung volume or lung capacity.',
+        'Name a surface that a sport can be played on.',
+        'Name a country that played at the 2023 FIFA Women\'s World Cup.',
+        'Name a joint in the human body.',
+        'Name a country that played at the 2022 FIFA World Cup in Qatar.',
+        'Name a martial art or combat sport.',
       ],
       'Art': [
-        'Name a building or work by Filippo Brunelleschi.',
-        'Name a building or monument at the monastic site of Glendalough.',
-        'Name a painting by Jacques-Louis David.',
-        'Name a term or material used in making stained glass.',
-        'Name a stage of a clay pot between wet clay and finished ware.',
+        'Name a type of camera shot (in photography or film).',
+        'Name a subject of one of Claude Monet\'s famous series of paintings.',
+        'Name a painting by Pablo Picasso.',
+        'Name an architectural style.',
+        'Name a piece of software used for drawing, design or photo editing.',
       ],
       'French': [
-        'Name a future-tense form of avoir.',
-        'Name a number from 80 to 89, in French.',
-        'Name a present-tense form of voir.',
-        'Name a BAGS adjective (beauty, age, goodness, size) that goes before the noun, in the masculine singular.',
-        'Name a present-tense form of prendre.',
+        'Name a job in French.',
+        'Name a meal in French.',
+        'Name a unit of time in French.',
+        'Name a present-tense form of aller.',
+        'Name a river in France.',
       ],
       'Irish': [
-        'Name one of the authors of the common prescribed prose texts on the Leaving Cert Irish course.',
-        'Name a planet of the solar system in Irish.',
-        'Name a form of the verb bí in the present tense with a pronoun (like táim).',
-        'Name one of the poets of the five additional poems recommended for Higher Level Leaving Cert Irish.',
-        'Name a sé/sí form of the verb tabhair (past, present, future, habitual past or conditional), like thug.',
+        'Name one of the five ancient provinces of Ireland in Irish (including Meath).',
+        'Name a flower in Irish.',
+        'Name a pet in Irish.',
+        'Name an appliance you would find in a kitchen, in Irish.',
+        'Name a number from 11 to 20 in Irish (counting).',
       ],
       'Spanish': [
-        'Name a Spanish direct object pronoun.',
-        'Name a multiple of one hundred from 200 to 1000 in Spanish.',
-        'Name a preterite (simple past) form of the verb tener.',
-        'Name a conditional-tense form of the verb poder.',
-        'Name an imperfect-tense form of the verb ser.',
+        'Name a unit of time in Spanish.',
+        'Name a number from 16 to 30 in Spanish.',
+        'Name a piece of furniture in Spanish.',
+        'Name a tree in Spanish.',
+        'Name an illness or health complaint in Spanish.',
       ],
       'Accounting': [
         'Name an investment (shareholder) ratio on the Leaving Cert course.',
@@ -3696,95 +4647,95 @@
     },
     '2026-12-20': {
       'Biology': [
-        'Name a sugar (monosaccharide or disaccharide) studied in Leaving Cert Biology.',
-        'Name a major blood vessel of the human body by name.',
-        'Name a type of lipid.',
-        'Name a major group of plants.',
-        'Name one of the six elements that make up most of the molecules of living things.',
+        'Name a mineral needed in the human diet.',
+        'Name a conifer or evergreen tree.',
+        'Name a primate.',
+        'Name an insect.',
+        'Name a type of deer.',
       ],
       'Chemistry': [
-        'Name an ion that has the same electron arrangement as a neon atom.',
-        'Name a series of lines in the hydrogen emission spectrum.',
-        'Name an oxide of nitrogen.',
-        'Name an element that plants need in large amounts.',
-        'Name a monomer used to make an addition polymer.',
+        'Name a substance in the home that is alkaline.',
+        'Name an element whose name ends in -ium.',
+        'Name a type of variable in an experiment.',
+        'Name a compound that is a gas at room temperature.',
+        'Name a gas used in everyday life.',
       ],
       'Physics': [
-        'Name a medical imaging technique.',
-        'Name a part of a cathode ray tube or oscilloscope.',
-        'Name a safety feature of a car that reduces injury in a crash or helps avoid one.',
-        'Name a type of nuclear reaction.',
-        'Name a rover that has landed on Mars.',
+        'Name a device that supplies electrical energy.',
+        'Name a use of an electromagnet.',
+        'Name a type of screen or display technology.',
+        'Name a type of power station.',
+        'Name a part of a smartphone.',
       ],
       'Geography': [
-        'Name the capital city of a Southeast Asian country.',
-        'Name a landform created by river deposition.',
-        'Name a desert.',
-        'Name an independent country in the Caribbean.',
-        'Name a mountain range in Ireland.',
+        'Name a mineral or ore that is mined.',
+        'Name a province or territory of Canada.',
+        'Name a river in Ireland.',
+        'Name an island off the coast of Ireland.',
+        'Name a volcano.',
       ],
       'History': [
-        'Name one of the ten men who died on hunger strike in the Maze Prison in 1981.',
-        'Name someone who has been an Irish member of the European Commission.',
-        'Name a treaty that settled World War I between 1918 and 1923.',
-        'Name one of the eleven countries that adopted the euro in 1999.',
-        'Name one of the eleven founding fathers of the European Union recognised by the EU.',
+        'Name a god or goddess of ancient Rome.',
+        'Name a crisis, conflict or major event of the Cold War.',
+        'Name a country that large numbers of Irish people emigrated to in the 19th or 20th century.',
+        'Name a leader or figure of the US Civil Rights Movement.',
+        'Name a paramilitary organisation active during the Troubles in Northern Ireland.',
       ],
       'English': [
-        'Name a novel by John McGahern.',
-        'Name a section of T.S. Eliot\'s The Waste Land.',
-        'Name one of the six Mechanicals in A Midsummer Night\'s Dream.',
-        'Name a novel by Mary Shelley.',
+        'Name a character in The Little Mermaid.',
+        'Name a book by Roald Dahl.',
+        'Name a character in Peter Pan.',
         'Name one of the seven Chronicles of Narnia books.',
+        'Name a character in The Chronicles of Narnia.',
       ],
       'Maths': [
-        'Name a metric prefix.',
-        'Name a type of data.',
-        'Name a quantity that appears in a compound interest calculation.',
-        'Name a way of collecting data.',
-        'Name a way of writing a probability.',
+        'Name a mathematical symbol, in words.',
+        'Name an instrument used for measuring.',
+        'Name a place value in a number, such as units or tens.',
+        'Name a word or phrase that tells you to add in a word problem.',
+        'Name a phrase used when telling the time.',
       ],
       'Home Economics': [
-        'Name a source of credit available to a consumer.',
-        'Name one of the Rs of sustainable waste management.',
-        'Name a vegetable in the brassica family.',
-        'Name a type of fastening used on clothing.',
-        'Name a function of eggs in cooking.',
+        'Name a condiment or table sauce.',
+        'Name a piece of furniture.',
+        'Name a root vegetable.',
+        'Name a household bill.',
+        'Name a type of flour.',
       ],
       'PE': [
-        'Name an Olympic cycling discipline.',
-        'Name a function of the skeleton.',
-        'Name a position in netball.',
-        'Name a continent that has hosted the Summer Olympic Games.',
-        'Name a country that has won the men\'s European Championship in football.',
+        'Name a piece of equipment found in a gym.',
+        'Name a sport in which players try to score goals.',
+        'Name a team sport played on a grass pitch.',
+        'Name a type of ball used in sport.',
+        'Name a type of footwear worn for sport.',
       ],
       'Art': [
-        'Name a type of decorated page found in an illuminated Insular Gospel book.',
-        'Name a building or monument on the Rock of Cashel.',
-        'Name one of the twelve apostles shown in Leonardo\'s The Last Supper.',
-        'Name a part of an Irish high cross.',
-        'Name a category of typeface.',
+        'Name one of the New Seven Wonders of the World.',
+        'Name a famous museum or art gallery.',
+        'Name a work by Andy Warhol.',
+        'Name a type of sculpture or three-dimensional artwork.',
+        'Name a painting by Rembrandt.',
       ],
       'French': [
-        'Name a president of the French Fifth Republic.',
-        'Name a present-tense form of finir.',
-        'Name a present-tense form of faire.',
-        'Name a present-tense form of avoir.',
-        'Name a French demonstrative pronoun.',
+        'Name a compass direction in French.',
+        'Name a number from 21 to 30, in French.',
+        'Name a musical instrument in French.',
+        'Name a hobby or free-time activity in French.',
+        'Name a pastry or bakery item in French.',
       ],
       'Irish': [
-        'Name an ordinal number from 11th to 20th, in Irish.',
-        'Name a number from 11 to 20 in Irish (counting).',
-        'Name one of the five short stories from Bláth na dTulach on the Higher Level Leaving Cert Irish course.',
-        'Name one of the 11 present tense muid forms of the irregular verbs in Irish (like táimid).',
-        'Name one of the 11 verbal nouns of the irregular verbs in Irish (like bheith).',
+        'Name an item of tableware or kitchenware in Irish.',
+        'Name a festival or special day in Irish.',
+        'Name a type of meat in Irish.',
+        'Name one of the five senses in Irish.',
+        'Name a country in Asia in Irish.',
       ],
       'Spanish': [
-        'Name a drink in Spanish.',
-        'Name a Spanish negative word (like nada or nunca).',
-        'Name a future-tense form of the verb tener.',
-        'Name a preterite (simple past) form of the verb ir.',
-        'Name a future-tense form of the verb ser.',
+        'Name a musical instrument in Spanish.',
+        'Name an insect or minibeast in Spanish.',
+        'Name a planet in the Solar System in Spanish.',
+        'Name a nationality in Spanish.',
+        'Name a country in South America where Spanish is an official language.',
       ],
       'Accounting': [
         'Name one of the five groups of accounting ratios on the Leaving Cert course.',
@@ -3796,95 +4747,95 @@
     },
     '2026-12-21': {
       'Biology': [
-        'Name a type of connective tissue in the human body.',
-        'Name an enzyme involved in DNA replication or protein synthesis.',
-        'Name a way in which substances cross a cell membrane.',
-        'Name a process in the nitrogen cycle.',
-        'Name a role that an organism can play in a food web.',
+        'Name a bird that cannot fly.',
+        'Name a type of shark.',
+        'Name a bird of prey.',
+        'Name a mammal native to Africa.',
+        'Name a crustacean.',
       ],
       'Chemistry': [
-        'Name a hazard warning symbol used on chemical containers.',
-        'Name a named group of elements in the periodic table.',
-        'Name a type of chemical formula.',
-        'Name a type of electrochemical cell or battery.',
-        'Name a metal that gives a coloured flame in a flame test.',
+        'Name a property of metals.',
+        'Name a compound by its everyday name.',
+        'Name a flammable gas.',
+        'Name a sign that a chemical reaction has taken place.',
+        'Name an element whose name begins with M.',
       ],
       'Physics': [
-        'Name an optical instrument.',
-        'Name a source of natural background radiation.',
-        'Name one of the fundamental forces (interactions) of nature.',
-        'Name a state of matter.',
-        'Name a use of radioactive isotopes.',
+        'Name a colour used in the resistor colour code.',
+        'Name a part of a torch.',
+        'Name a medical imaging technique.',
+        'Name a part of a bicycle.',
+        'Name a particle found in an atom.',
       ],
       'Geography': [
-        'Name a landform created by coastal erosion.',
-        'Name one of the peninsulas of south-west Ireland.',
-        'Name a type of weathering.',
-        'Name a lake on the River Shannon.',
-        'Name a country in South Asia.',
+        'Name a country in Europe.',
+        'Name a lake or lough in Ireland.',
+        'Name a famous mountain.',
+        'Name a country in Southeast Asia.',
+        'Name a country that begins with the letter S.',
       ],
       'History': [
-        'Name someone who has been President of Poland since 1989.',
-        'Name a battle of the Persian invasions of Greece between 490 and 479 BC.',
-        'Name a self-governing Dominion of the British Empire in 1926.',
-        'Name someone who has led the Democratic Unionist Party.',
-        'Name one of the nine countries that joined the EEC or EU between 1973 and 1995.',
+        'Name a country in Africa that was once a British colony.',
+        'Name a type of person in medieval society.',
+        'Name a piece of armour worn by a medieval knight.',
+        'Name a weapon or military vehicle used in World War I.',
+        'Name a part of a medieval castle.',
       ],
       'English': [
-        'Name a character in Juno and the Paycock.',
-        'Name a character in Animal Farm.',
-        'Name one of the odes written by John Keats.',
-        'Name a novel by Kazuo Ishiguro.',
-        'Name one of the nine members of the Fellowship of the Ring.',
+        'Name a character in Pinocchio.',
+        'Name a children\'s book by Julia Donaldson.',
+        'Name a Disney film based on a book, story or fairy tale.',
+        'Name a children\'s book by Michael Morpurgo.',
+        'Name a character in the Sherlock Holmes stories.',
       ],
       'Maths': [
-        'Name a unit of speed.',
-        'Name a form in which the equation of a line can be written.',
-        'Name a way of describing the shape of a distribution.',
-        'Name a word from the SOH-CAH-TOA mnemonic.',
-        'Name a type of fraction.',
+        'Name a main point of the compass, such as north or south-east.',
+        'Name an angle size in degrees that is a multiple of 10 up to 180, in words.',
+        'Name a word for how often something happens at regular intervals, such as daily.',
+        'Name a word for a multiple, such as double or triple.',
+        'Name a multiple of 4 up to 80, in words.',
       ],
       'Home Economics': [
-        'Name a part of a wheat grain.',
-        'Name a type of family structure.',
-        'Name a consumer right.',
-        'Name a vaccine in the Irish childhood immunisation schedule.',
-        'Name a vegetable in the onion (allium) family.',
+        'Name a type of sugar.',
+        'Name a piece of sewing equipment.',
+        'Name a stone fruit (a fruit with a stone in the middle).',
+        'Name a dairy product.',
+        'Name a type of meal or mealtime.',
       ],
       'PE': [
-        'Name an area of activity studied in Leaving Certificate Physical Education.',
-        'Name a marking on a soccer pitch.',
-        'Name a discipline of Olympic aquatics.',
-        'Name a part of a tennis court.',
-        'Name a position on a baseball team.',
+        'Name a country that played at the 2025 Women\'s European Championship (Women\'s Euro 2025).',
+        'Name a skill in Gaelic football.',
+        'Name a club in the Premier League in 2025-26.',
+        'Name a piece of swimming equipment.',
+        'Name a skill in soccer.',
       ],
       'Art': [
-        'Name a decorative motif used in early Irish (Insular) art, such as in the Book of Kells.',
-        'Name an early photographic process of the 19th century.',
-        'Name a part of a traditional cruciform church or cathedral plan.',
-        'Name a monument or building at the monastic site of Clonmacnoise.',
-        'Name a type of perspective used in drawing and painting.',
+        'Name a sculpture by Auguste Rodin.',
+        'Name one of the twelve apostles shown in Leonardo\'s The Last Supper.',
+        'Name a type of ceramic ware or clay body.',
+        'Name a part of a paintbrush.',
+        'Name a material used for drawing.',
       ],
       'French': [
-        'Name a future-tense form of aller.',
-        'Name a farm animal in French.',
-        'Name an imparfait form of avoir.',
-        'Name a number from 90 to 99, in French.',
-        'Name a future-tense form of être.',
+        'Name a shape in French.',
+        'Name a nationality in French (masculine form).',
+        'Name a household appliance or gadget in French.',
+        'Name a famous landmark or tourist attraction in France, in French.',
+        'Name a festival or holiday celebrated in France, in French.',
       ],
       'Irish': [
-        'Name a sé/sí form of the verb bí (past, present, habitual, future or conditional), like bhí.',
-        'Name a form of the preposition "thar" with a pronoun (like tharam).',
-        'Name a sé/sí form of the verb faigh (past, present, future, habitual past or conditional), like fuair.',
-        'Name a sé/sí form of the verb déan (past, present, future, habitual past or conditional), like rinne.',
-        'Name one of the five additional prose texts (Prós Breise) recommended for Higher Level Leaving Cert Irish.',
+        'Name something you would carry in your schoolbag or pencil case, in Irish.',
+        'Name a meal or mealtime in Irish.',
+        'Name a metal in Irish.',
+        'Name a piece of furniture in Irish.',
+        'Name a unit of length, weight or volume in Irish.',
       ],
       'Spanish': [
-        'Name a present-tense form of the verb ir.',
-        'Name a present-tense form of the verb hablar.',
-        'Name a preterite (simple past) form of the verb hacer.',
-        'Name a major river of Spain.',
-        'Name a Spanish indirect object pronoun.',
+        'Name a type of meat or fish in Spanish.',
+        'Name a type of home or dwelling in Spanish.',
+        'Name an accessory or item of jewellery in Spanish.',
+        'Name a time of day in Spanish.',
+        'Name a bird in Spanish.',
       ],
       'Accounting': [
         'Name a book of first entry.',
@@ -3896,95 +4847,95 @@
     },
     '2026-12-22': {
       'Biology': [
-        'Name a type of relationship between organisms in an ecosystem.',
-        'Name a method of contraception.',
-        'Name a type of joint in the human body.',
-        'Name a part of a synovial joint.',
-        'Name a type of immunity.',
+        'Name a marsupial.',
+        'Name a body fluid.',
+        'Name a part of the human leg or foot.',
+        'Name a part of a tree.',
+        'Name a member of the cat family.',
       ],
       'Chemistry': [
-        'Name a compound of calcium.',
-        'Name a polyatomic ion.',
-        'Name a metal that can be extracted from its ore by reduction with carbon.',
-        'Name a stage in the working of a mass spectrometer.',
-        'Name a nitrogen-containing fertiliser.',
+        'Name a type of fire extinguisher.',
+        'Name a physical property of a substance.',
+        'Name a colour that universal indicator can turn.',
+        'Name an element whose name begins with A.',
+        'Name a chemical you would find in a household cleaning cupboard.',
       ],
       'Physics': [
-        'Name an antiparticle.',
-        'Name a scientist credited with discovering a subatomic particle.',
-        'Name a device or feature that protects people and wiring from electrical faults in a home.',
-        'Name a part of a camera.',
-        'Name a site of a famous nuclear or radiological accident.',
+        'Name an optical instrument.',
+        'Name a type or size of battery.',
+        'Name a device that measures time.',
+        'Name a vehicle that travels on water.',
+        'Name a way to reduce friction.',
       ],
       'Geography': [
-        'Name a sedimentary rock.',
-        'Name a county that the River Shannon flows through or along.',
-        'Name a type of seismic wave produced by an earthquake.',
-        'Name a named line of latitude or longitude.',
-        'Name an igneous rock.',
+        'Name an element of the weather.',
+        'Name a country with only red, white and blue on its flag.',
+        'Name an island in the Mediterranean Sea.',
+        'Name a peninsula in the world.',
+        'Name a country in Oceania.',
       ],
       'History': [
-        'Name someone who has been Secretary General of NATO.',
-        'Name a paramilitary organisation active during the Troubles in Northern Ireland.',
-        'Name one of the Twelve Caesars written about by Suetonius.',
-        'Name a political party that has been in government in the Republic of Ireland since 1922.',
-        'Name a former Portuguese colony.',
+        'Name an ancient civilisation.',
+        'Name someone who has been President of the French Fifth Republic.',
+        'Name a city-state of Renaissance Italy.',
+        'Name a famous Roman building or structure.',
+        'Name a Labour Party Prime Minister of the United Kingdom.',
       ],
       'English': [
-        'Name a novel by E.M. Forster.',
-        'Name a character in The Handmaid\'s Tale.',
-        'Name a poetry collection by Philip Larkin.',
-        'Name a poetry collection by Robert Frost.',
-        'Name a character in Dracula.',
+        'Name a character in The Hunger Games books.',
+        'Name a student at Hogwarts in the Harry Potter books.',
+        'Name a character in Cinderella.',
+        'Name a series of children\'s books by Enid Blyton.',
+        'Name a verb tense in English.',
       ],
       'Maths': [
-        'Name a term for a number or result in an arithmetic operation.',
-        'Name a unit of area.',
-        'Name a main point of the compass, such as north or south-east.',
-        'Name a unit of digital information.',
-        'Name a labelled part of the coordinate plane.',
+        'Name an even number from 2 to 40, in words.',
+        'Name a metric prefix.',
+        'Name a number on the face of an ordinary clock, in words.',
+        'Name a number from one to twenty, in words.',
+        'Name a multiple of 25 up to 500, in words.',
       ],
       'Home Economics': [
-        'Name a stage of children\'s play.',
-        'Name a type of vegetarian diet.',
-        'Name a type of processed milk.',
-        'Name a part of a sewing machine.',
-        'Name a social welfare payment available in Ireland.',
+        'Name a traditional Irish dish or food.',
+        'Name a room in a house.',
+        'Name a type of cake.',
+        'Name a way of cooking an egg.',
+        'Name an item that belongs in a first aid kit.',
       ],
       'PE': [
-        'Name a type of stretching.',
-        'Name a match official in a soccer match.',
-        'Name a shot in tennis.',
-        'Name a part of a long bone.',
-        'Name a place on the body where a pulse can be taken.',
+        'Name a skill in hurling.',
+        'Name a bodyweight exercise (one that needs no equipment).',
+        'Name a sport played on a court.',
+        'Name a marking on a soccer pitch.',
+        'Name a piece of protective equipment worn in sport.',
       ],
       'Art': [
-        'Name a building designed by Antoni Gaudí.',
-        'Name a feature of Gothic cathedral architecture.',
-        'Name a Fauvist artist.',
-        'Name a part of a letterform in typography.',
-        'Name a building designed by Charles Rennie Mackintosh.',
+        'Name a work by the street artist Banksy.',
+        'Name a tool or piece of equipment found in an art room.',
+        'Name a type of pattern or print on fabric.',
+        'Name a genre of photography.',
+        'Name a painting by Vincent van Gogh.',
       ],
       'French': [
-        'Name a compass direction in French.',
-        'Name a present-tense form of aller.',
-        'Name a number from 70 to 79, in French.',
-        'Name a present-tense form of venir.',
-        'Name a present-tense form of mettre.',
+        'Name a type of music in French.',
+        'Name a type of home in French.',
+        'Name a country where French is an official language, in French.',
+        'Name a country in North or South America, in French.',
+        'Name a wild animal in French that you might see on safari.',
       ],
       'Irish': [
-        'Name an emphatic pronoun in Irish (like mise).',
-        'Name one of the authors (or the editor) of the five additional prose texts recommended for Higher Level Leaving Cert Irish.',
-        'Name one of the six Celtic nations, in Irish.',
-        'Name one of the 11 past tense (sé/sí) forms of the irregular verbs in Irish (like bhí).',
-        'Name one of the 11 present tense (sé/sí) forms of the irregular verbs in Irish (like tá).',
+        'Name a minibeast (small creature such as an insect) in Irish.',
+        'Name a European country in Irish.',
+        'Name a fraction in Irish.',
+        'Name a language in Irish.',
+        'Name a country in North or South America in Irish.',
       ],
       'Spanish': [
-        'Name a present-tense form of the verb comer.',
-        'Name a Spanish demonstrative adjective (like este or aquel).',
-        'Name a present-tense form of the verb haber (as used in the perfect tense).',
-        'Name a Central American country where Spanish is an official language.',
-        'Name an imperfect-tense form of the verb ir.',
+        'Name a greeting, farewell or polite phrase in Spanish.',
+        'Name a job or profession in Spanish.',
+        'Name a flower in Spanish.',
+        'Name a free-time activity in Spanish.',
+        'Name a multiple of one hundred from 200 to 1000 in Spanish.',
       ],
       'Accounting': [
         'Name one of the six types of error that leave the trial balance agreeing.',
