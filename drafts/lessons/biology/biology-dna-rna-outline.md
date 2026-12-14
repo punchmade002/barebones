@@ -97,6 +97,10 @@ Teaching is 64 of 90.5 minutes (71%). Part 1 is 36.5 minutes; Part 2 is 54.
 - **If choice steps run faster** than 2 minutes (say 1.5, since they make no model call), the 19 scored choice steps
   and 3 checks save about 10 minutes: roughly 80 in all. That is a guess too. Timing one play-through would settle
   it (memory note feedback-label-estimates: offer to measure before deciding).
+- **Two minutes is probably low for some steps.** A1, A4, A5, A6, A9, B0 and C3 each carry three to five facts
+  from their notes block (for A1: three parts, two sugars, the elements). They stay one idea each (a nucleotide,
+  pairing, what holds the rungs) but are heavier than any osmosis step, so the stage-3 taps may push them to 3
+  minutes. That would add about 7 minutes (a guess). The choice in open decision 1 should allow for it.
 - **Why 3 marked rounds and not more.** Part 2 runs 17 teaching steps (34 minutes) before `round-2`. A fourth
   round after Teach B would break that up, at about 4 more minutes and one more Sonnet marking. It isn't added:
   every teaching step already ends on its own check (19 scored taps, 10 typed replies on Haiku), Teach B is
@@ -149,19 +153,20 @@ water molecule removed in condensation, `.salt` for chloride ions. Osmosis's `.s
 reused for deoxyribose. Frames step across steps; motion uses `trav`, and a still arrow or label carries the
 meaning when motion is off.
 
-- **V1 The hook** (2 frames): f1 a human cell, its nucleus, a DNA strip with one gene highlighted ("human insulin
-  gene"); f2 the same strip inside a bacterium, and a chain of amino-acid beads leaving it labelled "human
-  insulin", with a ? over the bacterium. Motion: the strip slides from the human cell to the bacterium.
-- **V2 One nucleotide** (3 frames): f1 the circle, "phosphate"; f2 the pentagon joined to it, "five-carbon sugar:
-  deoxyribose in DNA, ribose in RNA"; f3 the rectangle joined to the sugar, "nitrogenous base", then a box round all
-  three, "one nucleotide", beside a crossed-out box round the base alone, "only the base". Motion: each part slides in.
+- **V1 The hook** (1 frame, one step): a human cell, its nucleus, a DNA strip with one gene highlighted ("human
+  insulin gene"); the strip slides (`trav`) into a bacterium, and a chain of amino-acid beads leaves it labelled
+  "human insulin", with a ? over the bacterium. With motion off, an arrow from the cell to the bacterium carries it.
+- **V2 One nucleotide** (1 frame, one step): the circle ("phosphate"), the pentagon joined to it ("five-carbon sugar:
+  deoxyribose in DNA, ribose in RNA") and the rectangle joined to the sugar ("nitrogenous base"), arriving one after
+  another by `trav` delays; then a box round all three, "one nucleotide", beside a crossed-out box round the base
+  alone, "only the base". With motion off, all three parts and both boxes show at once.
 - **V3 Four letters, one message** (1 frame): the four DNA bases as rectangles A, T, C, G (A and G longer, T and C
   shorter, no names yet); below, a strand of 8 nucleotides reading ATGCCTAG and the same letters in another order,
   GATCCTAG, labelled "same letters, different order, different message".
-- **V4 Joining nucleotides** (2 frames): f1 two nucleotides; the sugar of one bonds to the phosphate of the next and
-  a water molecule leaves ("condensation: water removed"); f2 four nucleotides in a chain, the sugar-phosphate
-  backbone a thick solid line ("strong covalent bonds"), bases sticking out on one side. Motion: the water dot
-  travels away; the nucleotides slide together.
+- **V4 Joining nucleotides** (1 frame, one step): left, two nucleotides, the sugar of one bonding to the phosphate of
+  the next while a water molecule leaves ("condensation: water removed"); right, four nucleotides in a chain, the
+  sugar-phosphate backbone a thick solid line ("strong covalent bonds"), bases sticking out on one side. Motion: the
+  water dot travels away and the nucleotides slide together; still, an arrow shows the water leaving.
 - **V5 The ladder** (2 frames), the notes' diagram: f1 a straight ladder of four base pairs (A-T, C-G, T-A, G-C),
   backbones outside labelled sugar (deoxyribose) and phosphate, bases pointing in, "complementary base pairs",
   with a small sketch of the twisted double helix; f2 the same rungs with hydrogen bonds as dashes, 2 on A-T and 3
@@ -188,8 +193,8 @@ meaning when motion is off.
   non-working version: no working enzyme, little melanin, very pale skin.
 - **V11 What proteins do** (1 frame): four panels from bio10-s2 block 2: an enzyme making a pigment, keratin in a
   hair (structural), a channel in a membrane, insulin fitting a receptor. Each protein's shape fits what it works on.
-- **V12 Cystic fibrosis** (2 frames): f1 a cell membrane with a working CFTR channel, chloride ions (`.salt`)
-  passing out; f2 a faulty channel, ions held in, thick sticky mucus outside.
+- **V12 Cystic fibrosis** (1 frame, one step): side by side, a cell membrane with a working CFTR channel, chloride
+  ions (`.salt`) passing out, and a faulty channel, ions held in, thick sticky mucus outside.
 - **V13 Same genes, different cells** (1 frame): a pancreas cell, a developing red blood cell and a skin cell, each
   with the same row of genes; the insulin gene lit only in the pancreas cell, the haemoglobin gene only in the red
   blood cell.
@@ -224,7 +229,7 @@ meaning when motion is off.
   - `dna-2026-q5.webp`, 2026 HL Q5 from "The diagram below shows the second stage" (row about 330) to the end of
     `exam-images/biology/2026/higher-q5-1.webp`: the picture and (c)-(g) only, cutting (a) and (b). For `exam`.
 
-A picture sits on 29 of the 29 teaching steps (A0 to A11, B0 to B6, C0 to C9; A11 reuses V8 f2). Osmosis had 9
+A picture sits on all 29 teaching steps (A0 to A11, B0 to B6, C0 to C9; A11 reuses V8 f2). Osmosis had 9
 drawn visuals; this has 20 and 3 exam pictures, which is most of the build cost.
 
 ## The steps
@@ -235,8 +240,8 @@ times (19 scored choices; no position holds more than half). Minutes are guesses
 ### Part 1: DNA and RNA
 
 **`intro`** (0.5 min, teaching, next "Go"). Today: what DNA and RNA are made of, how a gene decides what a living
-thing is like, and how a cell reads the code; it carries more marks than anything else in the chapter, and every
-later genetics chapter rests on it. "Nothing's marked, and a guess is fine."
+thing is like, and how a cell reads the code; DNA and RNA structure is examined on most Higher Level papers (9 of
+12, 2015-2026, `01-candidates.md`), and every later genetics chapter rests on it. "Nothing's marked, and a guess is fine."
 
 **Opening check** (2 min, 3 unscored choices). Prerequisites only. A wrong reply teaches the basic in a line. Each
 check's three replies end on the same sentence, word for word.
@@ -268,8 +273,8 @@ carries the information, as the order of letters makes a word. Prompt: "What car
 The number of bases in the strand; the order of the bases along it **(right)**; the sugar in each nucleotide.
 
 **`A3` The backbone** (2 min, teaching, choice, V4; bio10-s1 block 1). The sugar of one nucleotide bonds to the
-phosphate of the next; each bond is made by condensation, which removes a molecule of water (the same as amino
-acids joining, from check-1). The sugar-phosphate chain is the backbone, held by strong covalent bonds, not
+phosphate of the next; each bond is made by condensation, which removes a molecule of water (as when amino
+acids join into proteins, bio8-s1 block 1). The sugar-phosphate chain is the backbone, held by strong covalent bonds, not
 hydrogen bonds. The backbone is the same in all DNA, so the bases carry the information and the backbone gives
 strength. Prompt: "A new nucleotide joins the strand by a bond between…" The sugar of one and the phosphate of the
 next **(right)**; the base of one and the phosphate of the next; the bases of the two nucleotides.
@@ -362,9 +367,9 @@ sequence, base sequence, function, shape; base sequence, amino-acid sequence, fo
 **`B2` What proteins do** (2 min, teaching, choice, V11; bio10-s2 block 2, points 0-2). Proteins do most of the
 work and build much of the structure. Enzymes control the reactions that make substances like pigments; structural
 proteins like keratin (hair, nails) and collagen build the body; channel and transport proteins move substances;
-hormones like insulin and receptors carry signals. Prompt: "A pigment isn't a protein. So how can a gene decide a
-pigment's colour?" The gene codes for an enzyme that makes the pigment **(right)**; the pigment is made of the
-gene's bases; the ribosome turns the gene straight into pigment.
+hormones like insulin and receptors carry signals. Prompt: "Melanin, the dark pigment in skin, isn't a protein. So how
+can a gene decide whether it gets made?" The gene codes for an enzyme that makes it **(right)**; melanin is made
+of the gene's bases; the ribosome turns the gene straight into melanin.
 
 **`B3` Worked example: albinism** (2 min, teaching, worked then choice, V10 f3; bio10-s2 block 3, points 0-1). Bear
 traces it aloud, gene, protein, trait: the gene for the enzyme tyrosinase; tyrosinase is needed to make the dark
@@ -466,7 +471,9 @@ human gene's codons as the same amino acids and makes the same protein; 2 lines.
    the gene decides the seed shape, in two or three sentences. (Far transfer, bio10-s2 block 3, points 5-6; never
    taught directly.) Model: the gene codes for starch-branching enzyme, which helps convert sugar into starch in the
    developing seed, so seeds with a working copy are round; with two non-working copies less starch is made and
-   more sugar kept, the seed takes up more water while developing and wrinkles as it dries.
+   more sugar kept, the seed takes up more water while developing and wrinkles as it dries. Marking: the gene,
+   enzyme, starch, seed shape chain earns "right"; the water and drying detail isn't taught in the lesson, so it is
+   a bonus, never required.
 2. The DNA strand being read is TAC CCA TTT ATT. Codon table: AUG methionine, GGU glycine, AAA lysine; UAA, UAG and
    UGA stop. Give the mRNA, the amino acids in order, and the anticodons. Model: mRNA AUG GGU AAA UAA; methionine,
    glycine, lysine, then stop; anticodons UAC, CCA, UUU, none for UAA.
@@ -531,7 +538,7 @@ exam: no notes, no hints". Box title "2026 Higher Level, Q5: 14 marks".
 4. Fix (1) and close (0.5): the genetic code and the exam come next time.
 Testing: check 1, round 4, so 5 of 15.
 
-## The 5-minute version (teaching 3 of 5; not built): one idea, one check
+## The 5-minute version (teaching 3 of 5, testing 2; not built): one idea, one check
 1. Check (0.5 min, one unscored tap): which part of a nucleotide carries the information? (the base)
 2. Teach (3 min, 1-2 exchanges): V5 f1 and f2. A pairs with T, C with G, held by hydrogen bonds, so one strand
    decides the other. One line: RNA has U instead of T, and U pairs with A.
@@ -630,6 +637,7 @@ translation key, tRNA as adaptors, commas between codons, the working copy and t
 - Point MCQs: `bio10-s1.0.0`, `.0.2`, `.0.3`, `.0.4`, `.0.5`, `.0.6`, `.1.0`, `.1.1`, `.2.0`, `.2.1`, `.2.2`,
   `.2.3`, `.2.5`, `.4.0`, `.4.1`, `.4.2`, `.6.0`, `.6.1`, `.6.3`, `.6.4`, `.6.5`, `.6.6`; `bio10-s2.0.0`;
   `bio10-s3.0.1`, `bio10-s3.2.0`; prerequisites `bio8-s1.1.1`, `bio8-s2.7.1`.
+  `drafts/point-mcqs/biology/out/006.json` and `007.json` hold the same bio10 ids as the live file and add none.
 - Notes: `content/biology/bio10-s1.json` blocks 0-7 and questions[2]; `bio10-s2.json` blocks 0-4 and questions[1],
   questions[2]; `bio10-s3.json` blocks 0-3; prerequisites `bio7-s3.json` block 6, `bio8-s1.json` block 1,
   `bio8-s2.json` block 7. Boundary read: `bio17-s1.json`, `bio17-s2.json`, `bio17-s3.json` headings.
@@ -681,8 +689,8 @@ translation key, tRNA as adaptors, commas between codons, the working copy and t
    - (c) **One lesson, trimmed to about 75 minutes:** cut A7 (percentages, -2) and C7 (counting, -2), both never
      asked 2015-2026; cut B6 (simplification, -2); fold B2 into B3 (-2) and C8 into C9 (-2); drop the A11 half-done
      so `round-1` (f) is the first try (-2); cut `round-1` to (b)-(e), 12 marks (-1.5); fold C0's prediction into C1
-     (-2). About 75 minutes, teaching about 50 (67%). The cost: three notes blocks untaught, two steps that break one
-     idea per exchange (art. 8), and one guided practice gone (art. 13).
+     (-2). About 75 minutes, teaching about 50 (67%). The cost: three notes blocks untaught, two more steps that carry two ideas
+     each (art. 8), and one guided practice gone (art. 13).
    - 60 minutes isn't reachable as one lesson without dropping a whole subsection. The cleanest such cut is
      bio10-s3 (HL only) to its own short lesson later, which leaves about 65 minutes here (a rough guess).
 2. **Marked rounds: 3, or 4?** Kept at 3 (see "Length"). If (a) is chosen, a fourth round after Teach B costs about
