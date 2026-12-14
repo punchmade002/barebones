@@ -10,6 +10,14 @@
       files: ["./lessons/biology-osmosis-visuals.js?v=10", "./lessons/biology-osmosis.js?v=13"],
         audio: "./lessons/audio/biology-osmosis/manifest.js?v=1", // Bear's voice trial (scripts/lesson_audio.py); optional
     },
+    "biology-dna-rna": {
+      subject: "biology", title: "DNA and RNA", chapter: "bio10", minutes: 45,
+      files: ["./lessons/biology-dna-rna-visuals.js?v=1", "./lessons/biology-dna-rna.js?v=1"],
+    },
+    "biology-genetic-code": {
+      subject: "biology", title: "Genes and the genetic code", chapter: "bio10", minutes: 60,
+      files: ["./lessons/biology-genetic-code-visuals.js?v=1", "./lessons/biology-genetic-code.js?v=1"],
+    },
   };
 
   const local = typeof location !== "undefined" && ["localhost", "127.0.0.1"].includes(location.hostname);
