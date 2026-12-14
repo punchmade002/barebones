@@ -12,13 +12,13 @@
     },
     "biology-dna-rna": {
       subject: "biology", title: "DNA and RNA", chapter: "bio10", minutes: 45,
-      files: ["./lessons/biology-dna-rna-visuals.js?v=2", "./lessons/biology-dna-rna.js?v=4"],
-      audio: "./lessons/audio/biology-dna-rna/manifest.js?v=2",
+      files: ["./lessons/biology-dna-rna-visuals.js?v=2", "./lessons/biology-dna-rna.js?v=6"],
+      audio: "./lessons/audio/biology-dna-rna/manifest.js?v=3",
     },
     "biology-genetic-code": {
       subject: "biology", title: "Genes and the genetic code", chapter: "bio10", minutes: 60,
-      files: ["./lessons/biology-genetic-code-visuals.js?v=1", "./lessons/biology-genetic-code.js?v=2"],
-      audio: "./lessons/audio/biology-genetic-code/manifest.js?v=2",
+      files: ["./lessons/biology-genetic-code-visuals.js?v=1", "./lessons/biology-genetic-code.js?v=4"],
+      audio: "./lessons/audio/biology-genetic-code/manifest.js?v=3",
     },
   };
 
