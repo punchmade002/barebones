@@ -33,7 +33,7 @@
     },
     "maths-statistics-1": {
       subject: "maths", title: "Statistics 1: Types of data and averages", chapter: "maths22", minutes: 20, // measured 2026-12-15: one run took 17 min
-      files: ["./lessons/maths-statistics-1-visuals.js?v=4", "./lessons/maths-statistics-1.js?v=5"],
+      files: ["./lessons/maths-statistics-1-visuals.js?v=4", "./lessons/maths-statistics-1.js?v=6"],
       audio: "./lessons/audio/maths-statistics-1/manifest.js?v=3",
     },
   };
