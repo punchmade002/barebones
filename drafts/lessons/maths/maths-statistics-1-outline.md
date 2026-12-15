@@ -1066,3 +1066,109 @@ it was applied. Minutes are guesses at §6's rates; this lesson's total does not
 `split_check.py` in the scratchpad; `node scripts/check_lesson_series.cjs maths` ("ok: 22 lessons, 58 skills"). Not
 opened this round: the 2024 OL Q1 images (finding 7's tap 1 and tap 3 claims rest on the reviewer's reading and the
 earlier rounds').
+
+## Build log (stage 3-4)
+Built 2026-12-15 from this outline (version 4, split) with its open decisions' defaults; reviewed the same day by
+four critics (facts, teacher, learning scientist, novice) and fixed. Files before the review fixes:
+`/private/tmp/claude-501/s/237342769025/scratchpad/stat1-lesson-pre.js` and `stat1-visuals-pre.js` (same folder).
+Minutes are guesses at §6's rates; nothing has been timed.
+
+### What was built
+- `lessons/maths-statistics-1.js`: 24 steps in this outline's order. Part 1: `intro`, `check-1`-`check-3`, `A0`,
+  `A1`-`A5`, `B1`-`B4`, `B4b`, `B5`, `B6`, `round-1`, `half`. Part 2: `E1`, `E1b`, `before`, `exam`, `close`. `A5`
+  optional (the intro's "I'm short on time"); `check-*`, `A0` and `close` unscored; `before` is the redo round. The
+  fix reserve is not a step (the player has no fix steps, §14). The exam step is the stub's, unchanged.
+- `lessons/maths-statistics-1-visuals.js`: the 11 pictures, 15 frames, of "Visuals", with `.stat-*` classes in
+  `bear-chat.css`; preview page `drafts/lessons/maths/maths-statistics-1-visuals-preview.html`.
+- Wiring (§16): `lessons/index.js` lists the visuals file first, then the lesson (both `?v=3`), `minutes: 31` (this
+  outline's Needs line: 30.5, a guess). `app.html`: `lessons/index.js?v=24`, `bear-chat.js?v=72`; `bear-chat.js` loads
+  `bear-chat.css?v=45` (the `.stat-*` classes were added without a bump). `deno run -A scripts/build_subject_pages.ts` run.
+- Checker: `deno test -A tests/lessons.test.cjs` 60 passed, 0 failed (it was 58/2 before the registry fix).
+
+### Steps split, and text written at build
+- **No step was split.** `E1b` stays one step: 6 taps of 27, 47, 48, 27, 52 and 40 words after the fixes (§7: 6 taps,
+  60 words), so the Needs line's trigger ("if E1b runs over") is not met. The learning critic's E1b/E1c split is a
+  question for you (below).
+- Text the outline only describes, written at build: the `intro` taps; the check titles ("Quick check N of 3"), says
+  and right replies; A4's "Here's how I'd answer it for height:" and "Your turn. I'll give the type; you write the
+  reason."; B3's "Your turn. I'll give you the count and the position…"; B6's "A worked example:" and "Now a real
+  Ordinary Level part… Try it alone."; `round-1`'s say and assembled note; E1's taps 4-5; E1b's "Your turn, with the
+  mode below the median and no mean."; `before`'s header tap; `close`'s say; "Work it in your copybook, then type." on
+  B1, B2, B3, B4, E1 and E1b (decision 10); "Accept x, * or / for the signs." in every typed and box note.
+- Build-time wording changes from the outline's quoted text: A0's prompt gains "in one line" and B3's "as a number"
+  (the checker's answer-form rule); "Trap, by name:" → "A trap:"; "Worked:" → "Worked example:"; "the hook" → "the
+  five families from the start"; A3's "(pack example)", A5's last sentence and the source brackets left out of `say`.
+
+### Review findings, and what I did
+Each was re-checked against the repo first: the 2015 OL Q9 scheme (`exam-images/maths/2015/ordinary-p2-q9-ms-4.webp`)
+was opened (Q9(a) is 5C (0, 3, 4, 5), Low Partial "Tick in Numerical Continuous with no explanation"; (b)(iii) is 5B
+(0, 3, 5), Full Credit "Indicates 'middle' of the sample"); every new number was recomputed; the changed pictures were
+measured in a browser (getBBox: no text overlaps, none leaves its viewBox).
+
+| # | Sev. | From | Step | Finding | What I did |
+|---|---|---|---|---|---|
+| 1 | must | facts, teacher, learning | registry | Visuals file not in `lessons/index.js`; checker 58/2 | Fixed as above (visuals first, as §16 and Biology; the teacher's lesson-first order was not used). 60/0. |
+| 2 | minor | facts | registry | `minutes: 30`, outline asks 31 | Set to 31. |
+| 3 | must (teacher), minor (facts), should (learning) | all three | B5, `stat1-V7` f2 | The say and the picture give the county answer away | Question changed to a case the student must classify first (learning's version, which also interleaves A1's trap): "A coach writes down the jersey number of the player who scored each goal this season. Which average can be used for this data? Pick one." Options and right answer unchanged (mode, 3rd); replies say a jersey number is a label. V7 f2 now prints "mode = English (not 6)", aria-label to match. The teacher's ordinal version (teach the median of ordinal labels) is new teaching: a question for you. |
+| 4 | minor | facts | `close` | Model line "No family has either number of children." missing | Added to the note's model. |
+| 5 | minor | facts | checks 3, 5, 6 | No errors | None needed. |
+| 6 | should | teacher | A4 note | "Whole number" marked partly, though it is the same reason as "can't send part of a message" | Note rewritten to the teacher's text: "'It is counted', 'it can only be a whole number' or 'you can't send part of a message' is right…"; the whole-number = partly line removed. |
+| 7 | must (learning), should (teacher) | learning, teacher | E1 trap tap | "The mean is not one of the values" is false and contradicts B1 | Tap now "A trap: the given mean is not the missing number, and averaging the known numbers gives nothing. Use mean × how many." (the teacher's wording: the learning wording names t before the tap that introduces it). Note gains "If 19.6, they took the mean as t: … 19.6 × 5 = 98." |
+| 8 | should | teacher | B4, E1b | A tied mode never taught | B4 gains "If two values tie for most often, both are modes. So when a question says the mode is 4, 4 appears more often than any other value." (4, not the exam's 6). E1b's note gains the 7-or-14 tie line. This fact is not in the `stat-averages` learn pack (B76): listed for you under §4. |
+| 9 | should | teacher | E1b, `before` | No check of the finished list against every fact | E1b's last tap now starts "Check: 3, 4, 8, 10, 10 has median 8, only 10 repeats, and 35 ÷ 5 = 7, so every fact holds." (kept in tap 6, so E1b stays at 6 taps). `before`'s last tap ends "Check your finished list against every fact: each fact it meets earns marks." |
+| 10 | should | teacher | E1, `stat1-V11` | "four numbers" under four bars of 15 reads as "the numbers are 15" | Label now "shared out:" / "each 15", aria-label to match (the teacher's first option; drawing 10, 12, 20, 18 would print the ? block's 18 on the left). |
+| 11 | minor | teacher | A4 say | "Only low partial credit" undersells 3 of 5 | Held (scheme opened). Now "The tick alone earned 3 of 5 marks on 2015 Ordinary Level Q9(a): the reason earns the last 2." |
+| 12 | minor | teacher | A3, `stat1-V4` f1 | EU half sizes feel invented | UK sizes 5, 5.5, 6 in the say, the picture and its aria-label. |
+| 13 | minor | teacher, novice | `close` note | 1.8 or 1.833 not covered | Added "If 1.8 or 1.833, round exactly as asked: 2 decimal places, 1.83." |
+| 14 | minor | teacher | intro | Plan omits finding the numbers from their averages | Tap 1 now ends "Then how to work backwards: from a given mean to a total, and from the averages and range to the numbers themselves." |
+| 15 | must | learning | E1 | (same as 7) | See 7. |
+| 16 | should | learning | E1b | Three new ideas in one step; range backwards never worked before the task; split into E1b/E1c | Not split (adding a step is yours, §2; the outline's trigger is not met, see above). Within the step, tap 3 gains a worked line on a different case: "If the smallest is 5 and the range is 8, the largest is 5 + 8 = 13." (not the worked example's smallest 3, nor the exam's range 11). Split offered below. |
+| 17 | should | learning, novice | `before` | Last tap gives the exam's whole method; "Five habits" but about nine | Last tap shortened to the general habit, with the check line from 9: "When a question gives averages and asks for the values, write the values in order as blanks first, then fill them one fact at a time." The header says "A few habits." (as the Biology `before` steps word it). This reverses the split review's finding 7 (its fact-by-fact recipe). Not numbered "1."-"5.": the Biology `before` steps don't number across taps. Tap 3's 3-of-10 line kept (true, scheme opened by the facts critic); see the question on the exam note. |
+| 18 | should | learning | A3 | Shoe-size trap never checked | The "pages in a book" option is now "A student's shoe size: 5, 5.5, 6 and so on" (wrong; reply: discrete, even with half sizes). |
+| 19 | should | learning | B5 | No retrieval effort | See 3 (jersey numbers). |
+| 20 | should | learning | B2, B6 | Two misconceptions only in notes | B2 tap 1 gains "The middle of an unordered list is not the median." B6 tap 2 gains "Saying 'it's the average height' doesn't explain it: say how many are on each side." ("earns no marks" was not used: the scheme doesn't say it.) |
+| 21 | minor | learning | B1, B2, B6 fade | Half-done skipped | Not changed: B6's 2015 part stays a true solo; its fade is worked, then alone, by choice. |
+| 22 | minor | learning | `close` | Median's answer form not said | Prompt ends "Give two numbers." (open decision 15 kept `close` word for word; this is its one change). |
+| 23 | minor | learning | B4b | No worked range before the check | Tap 1 gains "For 4, 8, 15, 5 and 13, the range is 15 − 4 = 11." (the picture's own list, so no new list meets an exam item). |
+| 24 | minor | learning | timing | Recount | Recorded: about 30.5 minutes plus about 0.5 for the added taps (B4, E1b, B6), so 31; teaching about 67% (59% strict). All guesses; copybook arithmetic in B1-B4, E1, E1b and `round-1` probably runs over, `before` under. One timed play-through should replace these. |
+| 25 | minor | learning | wiring | (same as 1) | See 1. |
+| 26 | should | novice | `before` | Wall of text; 3 of 10 vs "with or without working" | See 17. The exam note's "10 with or without working" is Sonnet's (open decision 11), not shown to the student: kept, and asked below. |
+| 27 | should | novice | B4, `stat1-V7` f1 | The picture's list is never introduced | Tap 1 now says "in the picture, 2 appears 3 times, so the mode is 2, not 3." The picture was not redrawn with the families: their mode 2 appears 2 times, which would blur "the value, not how often". |
+| 28 | should | novice | A0 | The hook is never answered where expected | A0's note: "say they'll find out in the averages part of the lesson." |
+| 29 | should | novice | B6 | Stray "count places" line; "sample" undefined; middle answers not in the note | "Count places in the list: a repeated value takes a place each time it appears." deleted (B2 teaches repeats). Tap 4: "about a sample of girls (a sample is the group that was measured)" (the exam prompt keeps its printed wording). Note: "If 'the middle height' or 'half are taller, half shorter', that indicates the middle (full credit): ask them to add the 250 girls on each side." |
+| 30 | should | novice | E1b | "The 4th can't be found" with no reason | Prompt: "The 4th number can't be found from these facts: several whole numbers fit." Note: "If asked why…: it is above 7 and below 14, so 8 to 13 all fit." and the tie line from 8. |
+| 31 | minor | novice | A4, `stat1-V4` f2 | Two wordings of the height reason | V4 f2 now prints the scheme sentence the say quotes, on two lines: "an infinity of values between any two / consecutive whole numbers (it is measured)"; aria-label to match; viewBox 214 tall. |
+| 32 | minor | novice | E1 | t = 19.6 and 98 + 76 not handled | Note gains both (19.6, see 7; "If 174, they added 98 and 76: ask what the 98 stands for (all five scores)."). |
+| 33 | minor | novice | `stat1-V1` f2 | Sliding block confuses | Sliding block removed; the level line at 1.6 carries the share-out. Aria-label to match. |
+
+**Checked after the fixes:** every tap at most 60 words and every step at most 6 taps (script); notes under §11's
+1,200 (the changed notes: E1 620 and E1b 616 raw; the longest notes, the exam at about 1,173 and `round-1` at about 940 as sent, are unchanged; the checker's own count passes); every new number recomputed (98 + 76 = 174,
+19.6 × 5 = 98, 15 − 4 = 11, 5 + 8 = 13, 35 ÷ 5 = 7); no new list meets an exam item (B4b's line is V14's list: range
+11 only, as before). "mode = English (not 6)" prints a tally count of 6, not a list. Not done: a browser play-through
+(§17.3) and voice recording.
+
+### Questions for you (not changed: they add a step, or new teaching)
+1. **Split `E1b` into E1b (worked) and E1c (half-done)?** The learning critic says one step holds three new ideas. It
+   fits §7 now, so the outline's trigger isn't met. Splitting adds 1 minute (about 32, teaching about 68%, guesses).
+2. **B5, ordinal labels:** the teacher's version adds "for ordinal labels the median can be found too; the mean still
+   can't" and asks which average can't be found for film ratings. That is new teaching (not in this outline). Built:
+   the jersey-number question. Add the ordinal line too?
+3. **Exam note, open decision 11:** it awards 10 "with or without working", while `before` tells the student a right
+   answer with no working earned 3 of 10 on 2025 HL Q4(c). Both are true for their own schemes. Keep, or require a
+   working line for 10?
+4. **Facts not in the sources (§4):** the tied-mode rule (B4, "both are modes") and "a sample is the group that was
+   measured" (B6) are not in the `stat-averages` pack. Add them to the pack's learn text?
+5. **`before`'s last tap (changed at build).** The agreed tap 5 gave the fact-by-fact recipe (median is the middle
+   place, mode fills two places, largest = smallest + range, total = mean × how many). Two reviewers said it hands over
+   the exam's whole method one step before the exam, so the build shortened it to "write the values in order as blanks,
+   fill one fact at a time, check against every fact". Keep the short habit (built), or restore the recipe?
+6. Open decisions 1-15 above are unchanged and still yours, with their defaults built.
+
+### Skeptic fixes after the build fix (2026-12-15)
+- A3: the half-step trap option is now a test score in half marks, since shoe sizes were named in the say and drawn in
+  `stat1-V4` f1 (the outline's A3 rule: no option named in `say` or drawn).
+- A4: "a full reason earns the last 2" (the 2015 scheme also gives 4 for an incomplete reason); the note accepts
+  "whole number" but has Bear add the separate-values test, so A3's trap isn't undone.
+- B6: double quotes inside the say; the note's "middle" answers get the marks, then Bear asks for 164.5 cm and the
+  250 girls, as the say asks.
+- `before`: reversal of the agreed tap 5 moved into Questions for you (item 5).

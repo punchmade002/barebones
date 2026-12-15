@@ -531,6 +531,7 @@ html[data-theme="dark"] .bl-vis { --stat-val: #37322a; --stat-val-s: #bfae8c; --
 .bl-vis .stat-axis { fill: none; stroke: var(--ink-2); stroke-width: 1.5; stroke-linecap: round; }
 .bl-vis .stat-brace { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
 .bl-vis .stat-guide { fill: none; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 4; }
+.bl-vis .stat-plate { fill: var(--panel); stroke: none; }
 .bl-vis .stat-card { fill: var(--panel); stroke: var(--muted); stroke-width: 1.25; }
 .bl-vis .stat-tally { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; }
 .bl-vis .t.stat-hi-t { fill: var(--stat-mid-s); }

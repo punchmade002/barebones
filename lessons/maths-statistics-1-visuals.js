@@ -19,6 +19,11 @@
   }
   // Anything on the move (bear-chat.css .trav): drawn at its start, it slides by (dx, dy), fades, and goes again.
   // The still drawing underneath always carries the meaning, because reduced motion hides moving pieces.
+  // A label on a plate of the card's colour, drawn after the moving blocks so they pass under it, never over it.
+  const P = (x, y, text, cls = "t m", anchor = "middle") => {
+    const w = text.length * (cls.includes("stat-hi-t") ? 7 : 6.2) + 8, x0 = anchor === "start" ? x - 4 : x - w / 2;
+    return `<rect class="stat-plate" x="${x0}" y="${y - 12}" width="${w}" height="17" rx="3"/>${T(x, y, text, cls, anchor)}`;
+  };
   const M = (inner, dx, dy, delay = 0, dur = 2.4) =>
     `<g class="trav" style="--dx:${dx}px;--dy:${dy}px;animation-delay:${delay}s;animation-duration:${dur}s">${inner}</g>`;
   const svg = (w, h, label, body) => `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}">${body}</svg>`;
@@ -53,13 +58,12 @@
         ${T(148, 170, "children in each family", "t m")}`);
     }
     const level = BASE - 1.6 * UNIT; // 95.6, drawn behind the blocks so it never runs through a label
-    return svg(320, 188, "The same five families, 0, 1, 2, 2 and 3 children, one block per child: 0 + 1 + 2 + 2 + 3 = 8 children in total, 8 children ÷ 5 families. A teal dashed level line runs across all five columns at a height of 1.6 blocks, labelled mean = 1.6, and a block moves from the family of 3 to the family of 0 to show sharing out. No block is cut into parts. Under it: no family has 1.6 children.", `
+    return svg(320, 188, "The same five families, 0, 1, 2, 2 and 3 children, one block per child: 0 + 1 + 2 + 2 + 3 = 8 children in total, 8 children ÷ 5 families. A teal dashed level line runs across all five columns at a height of 1.6 blocks, labelled mean = 1.6. No block is cut into parts. Under it: no family has 1.6 children.", `
       ${T(160, 18, "0 + 1 + 2 + 2 + 3 = 8 children")}
       ${T(160, 36, "8 children ÷ 5 families", "t m")}
       <line class="stat-mean" x1="10" y1="${level}" x2="292" y2="${level}"/>
       ${cols}${ground}
       ${T(14, level - 6, "mean = 1.6", "t stat-mean-t", "start")}
-      ${M(child(colX(4), childTop(2)), colX(0) - colX(4), childTop(0) - childTop(2), 0.3, 3)}
       ${T(160, 178, "no family has 1.6 children", "t m")}`);
   }
 
@@ -94,7 +98,7 @@
       const rx = (v) => 172 + (v - 164) * 132; // the ruler: 164 cm at x 172, 165 cm at x 304
       let ticks = "";
       for (let i = 0; i <= 10; i++) ticks += `<line class="stat-axis" x1="${(172 + i * 13.2).toFixed(1)}" y1="56" x2="${(172 + i * 13.2).toFixed(1)}" y2="${i % 10 ? 61 : 68}"/>`;
-      return svg(320, 240, "Separate values or any value in a range. Left, discrete: goals scored drawn as four separate dots 0, 1, 2 and 3 with gaps between, labelled separate values you could list (usually counted). Right, continuous: a ruler zoomed in from 164 cm to 165 cm, with 164.3 and 164.37 marked on it, labelled any value in a range (usually measured). Below, shoe sizes 40, 40.5 and 41 drawn as separate dots with nothing between them, labelled discrete, even with half sizes.", `
+      return svg(320, 240, "Separate values or any value in a range. Left, discrete: goals scored drawn as four separate dots 0, 1, 2 and 3 with gaps between, labelled separate values you could list (usually counted). Right, continuous: a ruler zoomed in from 164 cm to 165 cm, with 164.3 and 164.37 marked on it, labelled any value in a range (usually measured). Below, shoe sizes 5, 5.5 and 6 drawn as separate dots with nothing between them, labelled discrete, even with half sizes.", `
         ${T(82, 18, "discrete")}${T(238, 18, "continuous")}
         ${T(82, 32, "goals scored", "t m")}${T(238, 32, "height in cm", "t m")}
         <line class="stat-guide" x1="160" y1="10" x2="160" y2="136"/>
@@ -108,18 +112,19 @@
         <line class="stat-guide" x1="8" y1="148" x2="312" y2="148"/>
         ${T(160, 168, "shoe sizes")}
         ${dot(110, 186)}${dot(160, 186)}${dot(210, 186)}
-        ${T(110, 210, "40")}${T(160, 210, "40.5")}${T(210, 210, "41")}
+        ${T(110, 210, "5")}${T(160, 210, "5.5")}${T(210, 210, "6")}
         ${T(160, 230, "discrete, even with half sizes", "t m")}`);
     }
     const rows = ["Categorical nominal", "Categorical ordinal", "Numerical discrete", "Numerical continuous"];
-    return svg(320, 200, "The exam's tick-box layout for the variable height: four rows, categorical nominal, categorical ordinal, numerical discrete and numerical continuous, each with a box. The box for numerical continuous is ticked. Under it, Explain your choice, with the explanation line: any value between two whole numbers (measured).", `
+    return svg(320, 214, "The exam's tick-box layout for the variable height: four rows, categorical nominal, categorical ordinal, numerical discrete and numerical continuous, each with a box. The box for numerical continuous is ticked. Under it, Explain your choice, with the explanation: an infinity of values between any two consecutive whole numbers (it is measured).", `
       ${T(16, 20, "height: tick one box", "t", "start")}
       ${rows.map((r, i) => `<rect class="stat-card" x="16" y="${30 + i * 28}" width="288" height="24" rx="5"/>${T(28, 46 + i * 28, r, "t", "start")}` +
         `<rect class="stat-card" x="274" y="${34 + i * 28}" width="16" height="16" rx="2"/>`).join("")}
       <path class="stat-ring" d="M277,126 L282,132 L292,118"/>
       ${T(16, 164, "Explain your choice:", "t", "start")}
-      ${T(16, 184, "any value between two whole numbers (measured)", "t m", "start")}
-      <line class="stat-guide" x1="16" y1="190" x2="304" y2="190"/>`);
+      ${T(16, 184, "an infinity of values between any two", "t m", "start")}
+      ${T(16, 198, "consecutive whole numbers (it is measured)", "t m", "start")}
+      <line class="stat-guide" x1="16" y1="204" x2="304" y2="204"/>`);
   }
 
   // V5 (A5, optional): one value or two. One column of heights for 4 students; two columns, kept in pairs.
@@ -147,20 +152,20 @@
     return { s, xs };
   }
   function V6(frame) {
-    const head = `${T(20, 14, "as given", "t m", "start")}${A(40, 58, 40, 86)}${T(52, 76, "in order", "t m", "start")}`;
+    const head = `${T(20, 14, "as given", "t m", "start")}${A(40, 58, 40, 86)}`, inOrder = P(52, 76, "in order", "t m", "start");
     if (frame === 1) {
       const { s, xs } = ordered([9, 3, 7, 4, 7, 6, 5], 32, 8, 20, 22, 94, [3]);
       return svg(320, 180, "The ordered row. Seven value blocks as given, 9, 3, 7, 4, 7, 6, 5, slide into order below: 3, 4, 5, 6, 7, 7, 9. Both 7s are kept, labelled a repeat counts every time. The 4th block, 6, is marked in orange, labelled median = 6, with 3 before it and 3 after it. Under it: position (7 + 1) ÷ 2 = 4th.", `
-        ${head}${s}
-        ${T(216, 80, "a repeat counts every time", "t m")}${BR(xs(4), xs(6) - 8, 85, -4)}
+        ${head}${s}${inOrder}
+        ${P(216, 80, "a repeat counts every time")}${BR(xs(4), xs(6) - 8, 85, -4)}
         ${BR(xs(0), xs(2) + 32, 130)}${BR(xs(4), xs(6) + 32, 130)}
         ${T(76, 146, "3 before it", "t m")}${T(156, 146, "median = 6", "t stat-hi-t")}${T(236, 146, "3 after it", "t m")}
         ${T(160, 170, "position (7 + 1) ÷ 2 = 4th", "t m")}`);
     }
     const { s, xs } = ordered([4, 10, 7, 2, 9, 6], 36, 10, 27, 22, 94, []);
     return svg(320, 190, "The ordered row with an even count. Six value blocks as given, 4, 10, 7, 2, 9, 6, slide into order below: 2, 4, 6, 7, 9, 10. Position (6 + 1) ÷ 2 = 3.5: halfway between the 3rd and 4th. The 3rd and 4th blocks, 6 and 7, are bracketed, and an orange line between them is labelled median, with (6 + 7) ÷ 2 = 6.5.", `
-      ${head}${s}
-      <line class="stat-mid" x1="160" y1="88" x2="160" y2="128"/>${T(160, 82, "median", "t stat-hi-t")}
+      ${head}${s}${inOrder}
+      <line class="stat-mid" x1="160" y1="88" x2="160" y2="128"/>${P(160, 82, "median", "t stat-hi-t")}
       ${BR(xs(2), xs(3) + 36, 130)}
       ${T(160, 146, "(6 + 7) ÷ 2 = 6.5", "t stat-hi-t")}
       ${T(160, 166, "position (6 + 1) ÷ 2 = 3.5:", "t m")}${T(160, 180, "halfway between the 3rd and 4th", "t m")}`);
@@ -195,11 +200,11 @@
       return s;
     }
     const subj = [["Maths", 4], ["English", 6], ["Art", 3]];
-    return svg(320, 148, "Which average fits labels. A tally of favourite subjects: Maths 4 strokes, English 6 (a gate of five and one more), Art 3. The English row, the longest tally, is ringed in orange, labelled mode: the most common. Beside it, mean of subjects? and median of subjects? are struck through in red: you can't add or order these labels.", `
+    return svg(320, 148, "Which average fits labels. A tally of favourite subjects: Maths 4 strokes, English 6 (a gate of five and one more), Art 3. The English row, the longest tally, is ringed in orange, labelled mode = English (not 6): the mode is the subject, not its count. Beside it, mean of subjects? and median of subjects? are struck through in red: you can't add or order these labels.", `
       ${T(16, 18, "Favourite subject", "t", "start")}
       ${subj.map(([name, n], i) => T(18, 48 + i * 28, name, "t", "start") + tally(80, 44 + i * 28, n)).join("")}
       <rect class="stat-ring" x="10" y="58" width="140" height="28" rx="8"/>
-      ${T(14, 134, "mode: the most common", "t stat-hi-t", "start")}
+      ${T(14, 134, "mode = English (not 6)", "t stat-hi-t", "start")}
       ${T(246, 46, "mean of subjects?")}${strike(189, 303, 46)}
       ${T(246, 72, "median of subjects?")}${strike(182, 310, 72)}
       ${T(246, 102, "you can't add or", "t m")}${T(246, 116, "order these labels", "t m")}`);
@@ -242,10 +247,10 @@
     const h = n * U, y = FLOOR - from * U - h;
     return `<rect class="${cls}" x="${x}" y="${y.toFixed(1)}" width="${w}" height="${h.toFixed(1)}" rx="2"/>${T(x + w / 2, (y + h / 2 + 4).toFixed(1), label, tcls)}`;
   };
-  const V11 = svg(320, 212, "Working back from a mean. Left: four bars levelled at 15, a teal dashed line labelled mean = 15, four numbers. An arrow leads to a tower of the four 15s stacked: 4 × 15 = 60 in total. Right: a second tower as tall, made of the three known numbers 10, 12 and 20 stacked, 10 + 12 + 20 = 42, topped by a dashed block with a question mark: ? = 60 − 42 = 18.", `
+  const V11 = svg(320, 212, "Working back from a mean. Left: the four numbers shared out equally, four bars of 15 each, under a teal dashed line labelled mean = 15, with the words shared out: each 15. An arrow leads to a tower of the four 15s stacked: 4 × 15 = 60 in total. Right: a second tower as tall, made of the three known numbers 10, 12 and 20 stacked, 10 + 12 + 20 = 42, topped by a dashed block with a question mark: ? = 60 − 42 = 18.", `
     ${[10, 30, 50, 70].map((x) => bar(x, 16, 0, 15, "15")).join("")}
     <line class="stat-mean" x1="4" y1="${FLOOR - 15 * U}" x2="92" y2="${FLOOR - 15 * U}"/>${T(48, FLOOR - 15 * U - 8, "mean = 15", "t stat-mean-t")}
-    ${T(48, 186, "four numbers", "t m")}
+    ${T(48, 186, "shared out:", "t m")}${T(48, 200, "each 15", "t m")}
     ${A(96, 156, 118, 156)}
     ${[0, 15, 30, 45].map((f) => bar(124, 40, f, 15, "15", "stat-val", "t")).join("")}
     ${T(144, 186, "4 × 15 = 60", "t m")}${T(144, 200, "in total", "t m")}

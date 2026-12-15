@@ -25,7 +25,8 @@ ROOT = Path(__file__).resolve().parent.parent
 # text keys, so recorded clips stay matched.
 SIGNS = [(r"\s*×\s*", " times "), (r"\s*÷\s*", " divided by "), (r"\s*−\s*", " minus "), (r"(?<=\d)-(?=\d)", " to "),
          (r"\s*=\s*", " equals "), (r"(?<=[\d\s)a-z])\s*\+\s*(?=[\d(a-z])", " plus "), (r"\s*∈\s*N\b", " is in N"),
-         (r"(?<=\d)/(?=\d)", " over "), (r"\s*≤\s*", " is at most "), (r"\s*≥\s*", " is at least ")]
+         (r"(?<=\d)/(?=\d)", " over "), (r"\s*≤\s*", " is at most "), (r"\s*≥\s*", " is at least "),
+         (r"\+\s*(?=\d)", "plus "), (r"(?<=\d) ?cm\b", " centimetres"), (r"(?<=\d) ?kg\b", " kilograms")]
 
 
 def spoken(text: str) -> str:
