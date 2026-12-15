@@ -1172,3 +1172,13 @@ measured in a browser (getBBox: no text overlaps, none leaves its viewBox).
 - B6: double quotes inside the say; the note's "middle" answers get the marks, then Bear asks for 164.5 cm and the
   250 girls, as the say asks.
 - `before`: reversal of the agreed tap 5 moved into Questions for you (item 5).
+
+### User decisions on the build questions (2026-12-15)
+- Q1 split E1b: **no**: "lesson is already a little bit spoonfeedy". Not split. Written into LESSONS.md §5.
+- Q3 working for full marks: **"always encourage showing workings in maths"**. Marks stay as the scheme gives
+  (a bare right exam answer is still 10/10). B1, B2, B3, E1, E1b, the close, round-1 and the exam notes now have Bear
+  urge the working after a bare answer. Round-1 questions 2 to 5 ask "Show your working, then give the number."
+  The exam note dropped "No * applies on this part" to stay under 1200 characters as sent. Written into LESSONS.md §10.
+- Q4 tied mode and "sample" in the pack: **no**. The pack is unchanged.
+- Q2 (B5 ordinal labels) and Q5 (`before`'s last tap): not answered. The built defaults stand.
+- Measured: the user played the lesson in 17 min (the §6 estimate was about 31). Registry `minutes: 20`.

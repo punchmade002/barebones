@@ -159,6 +159,10 @@ Every fact, mark and misconception comes from the repo, and the outline says whe
 Osmosis's order. It is the starting point for the next subject's example, not yet a rule. Where a subject's
 methods call for a different shape, propose it in the outline (stage 2) and let the user decide.
 
+**Not too much scaffolding (user, 2026-12-15).** The user found Statistics 1 "already a little bit spoonfeedy" and
+turned down splitting a step into worked plus half-done. Don't add scaffolding steps beyond the fade below. When a
+reviewer asks for an extra worked or half-done step, leave it out and list it for the user instead.
+
 | Step ids | What | Rules |
 |---|---|---|
 | `intro` | What the skill is and why it matters, in the exam and in life. "Nothing's marked, and a guess is fine." | task next, label "Go" |
@@ -367,6 +371,10 @@ earlier step being there.** Each note carries everything its step needs.
     answers and the conditional traps, and end "Mark each right, partly or wrong, and fix what's wrong." Bear's
     verdict tag sets the badge.
 - Bear replies to what they wrote. He doesn't teach ahead and doesn't move the lesson on: the app does that.
+- **Maths: always encourage the working (user, 2026-12-15).** Every calculating step's note says: a bare right
+  answer still counts, then Bear tells them to write the working line every time. Marked boxes keep the scheme's
+  marks (a bare right answer gets what the scheme gives), and Bear urges the working anyway. Box questions that
+  calculate ask for it: "Show your working, then give the number."
 
 ## 11. Hard limits
 
@@ -644,59 +652,54 @@ separate outline stage; later ones follow stage 6 (§2).
 
 ## 20. Building cost (what an agent spends making a lesson)
 
-§15 is what a lesson costs to *play*. This is what it costs to *build*. Usage comes out of the user's Max plan,
-whose weekly limit is shared with all other work. **Measured 2026-12-15**: this week's use priced at API rates was
-about $246 at 24% of the weekly limit, so **1% of a week ≈ $10 of API-priced use**. That's a guess: it assumes the
-limit is weighted like API prices and that all use was on this Mac. Statistics 1 cost about **$98, about 10% of a
-week**, from outline to build: outline $27, teacher review $19, skeptic fixes $12, split $23 (shared with
-Statistics 2), build $18 (partial). The main chat's own turns aren't included. The scope in §21 can't be built at
-that rate, so these rules are binding.
+§15 is what a lesson costs to *play*; this is what it costs to *build*. Building runs on the user's Max plan (extra
+usage is off), so cost here is **plan capacity, not money**: dollars below are API-price equivalents, used only to
+compare runs. **Measured 2026-12-15**: this week's use priced at about $246 at 24% of the weekly limit, so 1% of a
+week ≈ $10 (a guess: it assumes the limit is weighted like API prices). Price any run with
+`python3 scripts/lesson_cost.py <workflow run dir>`.
 
-**Budget per item** (API-priced, from the agents' transcripts; a target, not yet measured):
+**Where Statistics 1's ~$98 (~10% of a week) went** (measured from the agents' transcripts):
+- **Turns × context, not writing.** Working agents ran 40–70 turns, and their context grew to 400–630k tokens,
+  re-read on every turn. Context was about three quarters of the cost; the text written was the smallest part.
+- **A 72k-token baseline.** Every agent started at about 72k tokens (tool list, CLAUDE.md, memory) before reading
+  anything.
+- **The same images reopened.** One agent opened the same scheme image four times.
+- **Four review rounds,** each fixing errors the one before had made.
+- **The cheap end is real:** a 3-turn agent given its inputs up front cost $0.34.
 
-| Item | Budget | About |
-|---|---|---|
-| Series plan (one chapter, all its lessons) | $5 | 0.5% of a week |
-| One lesson, outline to built and checked | $12 | 1.2% |
-| One chapter test | $5 | 0.5% |
-
-Measure every run: `python3 scripts/lesson_cost.py <workflow run dir>` prices the agents' transcripts. Log the
-figure at the end of the outline. Over budget twice in a row: stop and tell the user, don't absorb it.
+**Budget** (a guess until measured on the next lessons): **$3 a lesson** from outline to built and checked, $1 a
+chapter test, $2 a chapter's series plan and evidence file. If a lesson goes over budget twice in a row, stop and tell
+the user.
 
 **The procedures:**
-1. **Models by stage.** Opus writes the outline and the lesson file, nothing else. Critics, fact checks and the
-   novice run on Sonnet. Mechanical work (tap splitting, transcription diffs, number checks) is a script, or Haiku
-   when it needs reading. No Fable.
-2. **Scripts before agents.** Arithmetic, word and tap counts, note lengths, "no picture prints its answer", and
-   "nothing before the exam cites it" are node scripts, never an agent reading for them. `tests/lessons.test.cjs`
-   runs before any reviewer is spawned.
-3. **Small inputs.** An agent's cost is its context times its turns, so cut the context:
-   - Give each agent the file sections it needs by line range, not "read LESSONS.md" or a whole outline.
-   - **Outline cap: 40 KB.** No version history, no full critique logs: one line per finding, and older logs move
-     to `-v<N>.md`. Statistics 1's outline reached 190 KB, and every agent re-read it on every turn.
-   - Critics get the step text, not the outline's reasoning sections.
-4. **One review round.** One critic pass, run as one Sonnet agent with three lenses (teacher, learning scientist,
-   novice) in one prompt, then one fix. After that, only a diff-only check by script or Haiku of what the fix
-   changed. No second full round unless the user asks. Statistics 1 took four rounds, and each one fixed errors the
-   round before had made.
-5. **Research once per chapter.** The series-plan stage writes `drafts/lessons/<subject>/<chapter>-evidence.md`:
-   tagged past parts, levels, marks, scales read from the scheme images, unwalked parts and misconceptions from the
-   packs. Every lesson in the chapter reads it, instead of each agent re-grepping the bank and re-opening scheme
-   images.
-6. **Template, don't invent.** Copy the last built lesson of the same subject as the skeleton: frame steps, intro,
-   checks, `half`, `before`, exam and `close` wording. Only the teaching steps are new writing.
-7. **Partition, don't rewrite.** A change to an agreed or reviewed file edits the steps named; it never regenerates
-   the file.
-8. **Stub first, once per subject.** The first lesson in a subject plays a 3-step stub in the browser before the full
-   build (maths found Bear unmounted that way). Later lessons in the subject skip it.
-9. **Agent count.** A lesson's outline is at most 3 agents (write, review, fix); its build at most 4 (lesson file,
-   visuals, review, fix). The main chat orchestrates and doesn't re-read what agents wrote: it reads their summaries
-   and the test output.
-10. **Batching.** Lessons of one chapter go through each stage together: one review agent over the chapter's
-    outlines, one fact check over its lessons. Prompts share a fixed prefix (rules, then evidence, then the lesson),
-    so cached reads are reused.
-11. **Voice and screenshots last**, once the text is final: recording is local and free, but every re-record after
-    a text change is wasted.
+1. **Few turns: pre-assemble, then write once.** A script (not an agent) gathers what a stage needs into one bundle
+   file. That means the step text, the chapter evidence, the template lesson and the relevant LESSONS.md sections, by
+   line range. The agent reads the bundle once and writes its file once. Target: at most 5 turns per writing agent.
+   Never "explore the repo".
+2. **Narrow agents.** Use the pinned agent types (`add-content-subject:subject-writer`, `subject-checker`) or a
+   type with only Read and Write, so the baseline stays small. Never the general agent for lesson work.
+3. **Images once.** The series-plan stage reads each scheme and paper image once and writes what it says (scales,
+   marks, answers) into `drafts/lessons/<subject>/<chapter>-evidence.md`. Later stages read that text and never reopen
+   an image. The exam step only needs the image's file path.
+4. **Models.**
+   - Opus writes the outline and the lesson file, and only those.
+   - Reviews and fact checks run on Sonnet.
+   - Mechanical work runs on Haiku or a script.
+   - Haiku costs about 1/40 of Opus. Whether Sonnet or Haiku may write lessons is the user's call, after an A/B test
+     on one lesson.
+5. **Scripts before agents.** Arithmetic, word and tap counts, note lengths, "no picture prints its answer", and
+   prerequisite order are all node scripts. `tests/lessons.test.cjs` runs before any reviewer is spawned.
+6. **One review round.** One Sonnet agent reviews with three lenses (teacher, learning scientist, novice) in one
+   prompt. Then one fix, then a diff-only check by script or Haiku. No second round unless the user asks.
+7. **Template, don't invent.** Start from the last built lesson of the same subject: its frame steps, checks,
+   `half`, `before`, exam and `close`. Only the teaching steps are new writing.
+8. **Partition, don't rewrite.** Changing an agreed file means editing the steps named, never regenerating it.
+9. **Outlines stay short:** under 40 KB, with one line per review finding. Older logs move to `-v<N>.md`.
+10. **Batch a chapter.** A chapter's lessons go through each stage together, with prompts sharing a fixed prefix
+    (rules, then evidence, then the lesson) so cached reads are reused.
+11. **Stub once per subject.** The first lesson in a subject plays a 3-step stub before the full build. Voice and
+    screenshots come last, once the text is final.
+12. **The main chat orchestrates.** It reads the agents' summaries and test output, not their files.
 
 ## 21. Scope: how many lessons
 
@@ -705,21 +708,26 @@ per two subsections (bio10: 3 subsections, 2 lessons), or one per 2.6 maths skil
 lessons). All counts are guesses until each series plan is made. Not included: languages, English and Accounting,
 which have no `content/` notes.
 
-| Subject | Chapters | Subsections or skills | Lessons (guess) | Chapter tests |
-|---|---|---|---|---|
-| Biology | 36 | 163 | 82 | 36 |
-| Business | 20 | 66 | 33 | 20 |
-| Chemistry | 26 | 67 | 34 | 26 |
-| Economics | 18 | 59 | 30 | 18 |
-| Geography | 25 | 98 | 49 | 25 |
-| History | 12 | 128 | 64 | 12 |
-| Home Economics | 36 | 199 | 100 | 36 |
-| PE | 13 | 61 | 31 | 13 |
-| Physics | 26 | 66 | 33 | 26 |
-| Maths | 26 | 361 skills | 139 | 26 |
-| **Total** | **238** | | **about 595** | **238** |
+| Subject | Chapters | Subsections or skills | Lessons (guess) |
+|---|---|---|---|
+| Biology | 36 | 163 | 82 |
+| Business | 20 | 66 | 33 |
+| Chemistry | 26 | 67 | 34 |
+| Economics | 18 | 59 | 30 |
+| Geography | 25 | 98 | 49 |
+| History | 12 | 128 | 64 |
+| Home Economics | 36 | 199 | 100 |
+| PE | 13 | 61 | 31 |
+| Physics | 26 | 66 | 33 |
+| Maths | 26 | 361 skills | 139 |
+| **Total** | **238** | | **about 595, plus 238 chapter tests** |
 
-**Building it**, at §20's budgets: 595 × $12 + 238 × $5 + 238 series plans × $5 ≈ **$9,500, about 9.5 weeks of the
-whole Max plan** with nothing else running, or about 19 weeks at half the plan. At Statistics 1's measured rate (about
-$90 a lesson) it would be about 54 weeks of the whole plan, which is why §20 binds. Both are guesses: measure the first
-lessons built under §20 and redo this table.
+**Building it**, as plan capacity:
+
+| Rate | Cost | Share of the plan |
+|---|---|---|
+| Statistics 1's measured rate (~$90 a lesson) | about $54,000 | about 54 weeks of the whole plan: not viable |
+| §20's budgets ($3 a lesson, $1 a test, $2 a series plan) | 1,785 + 238 + 476 ≈ $2,500 | about 2.5 weeks of the whole plan, or 5 weeks at half |
+
+The budget row is a guess. The floor is near the cost of the text written, so roughly $1 a lesson. The first lessons
+built under §20 must be priced, and this table redone.
