@@ -150,7 +150,20 @@ Sources, best first:
 4. **Irish has no good free model.** ABAIR (TCD) is the best Irish synthesis, free for
    non-commercial use; a paid app needs the team's written permission, so ask them (an email
    costs nothing). Otherwise native-speaker recordings (teachers, Gaeltacht speakers) and the
-   SEC aural audio. Unlicensed Irish VITS models on Hugging Face are not usable as they stand.
+   SEC aural audio. Checked 2026-12-15 (Hugging Face search + model cards):
+   - Chatterbox (the pick for French) has no Irish, and copying an Irish speaker's voice
+     doesn't teach it Irish spelling-to-sound rules.
+   - OmniVoice (k2-fsa) lists Irish, but its weights are CC-BY-NC: listen-test only, can't ship.
+   - "glor-nua-irish-tts-0.6b" (Laneguage, Oct 2026): a Qwen3-TTS fine-tune for Irish, tagged
+     Apache-2.0 but gated (needs the user's Hugging Face login to request access), 18
+     downloads, training data unknown. Usable only once its training data is known to allow it.
+   - ylacombe VITS "irish" and baby-mynah "irish" are Irish-*accented English*, not Irish.
+   - Open native Irish speech to train our own is thin: Living Audio Irish is one *non-native*
+     speaker (62 min); Tatoeba-Speech-Irish and Wikimedia-Speech-Irish are Azure-synthetic;
+     FLEURS Irish (CC-BY-4.0, ~10 h, many speakers, mixed dialects) is the only real option and
+     would blend dialects. Not worth it before ABAIR answers.
+   - Dialect matters for Irish: students learn Connacht, Munster or Ulster, so a voice should
+     be one dialect, labelled, ideally all three. ABAIR has all three.
 
 **Checks on every rendered file** (pipeline, before shipping):
 - *Round trip*: transcribe the file back with Whisper and compare with the text; a mismatch
