@@ -98,8 +98,7 @@ grant select on public.lesson_steps to authenticated;
 
 -- ── Helpers (internal; not callable from the browser) ─────────────────────
 
--- A timestamp, or null when it isn't one, is in the future (5 minutes'
--- clock slack) or is more than 30 days old.
+-- A timestamp, or null when it isn't one. (The callers check the range.)
 create or replace function public.lesson_ts(v text)
 returns timestamptz
 language plpgsql
@@ -151,7 +150,18 @@ as $$
   end;
 $$;
 
+-- true only for JSON true (or "true"/"1"); anything else is false.
+create or replace function public.lesson_bool(v text)
+returns boolean
+language sql
+immutable
+set search_path = ''
+as $$
+  select coalesce(lower(btrim(v)) in ('true', 't', '1'), false);
+$$;
+
 revoke all on function public.lesson_ts(text) from public;
+revoke all on function public.lesson_bool(text) from public;
 revoke all on function public.lesson_int(text) from public;
 revoke all on function public.lesson_ms(text) from public;
 
@@ -275,10 +285,10 @@ begin
        short, sim, device, test, is_admin)
     values
       (v_run_id, v_uid, v_lesson, v_ver, v_started, v_ended, v_status,
-       coalesce((v_run->>'short')::boolean, false),
-       coalesce((v_run->>'sim')::boolean, false),
+       public.lesson_bool(v_run->>'short'),
+       public.lesson_bool(v_run->>'sim'),
        v_device,
-       coalesce((v_run->>'test')::boolean, false),
+       public.lesson_bool(v_run->>'test'),
        v_admin)
     on conflict (run_id) do nothing;
 
@@ -299,8 +309,8 @@ begin
         when v_ended is null then r.ended_at
         when r.ended_at is null then v_ended
         else greatest(r.ended_at, v_ended) end,
-      test = r.test or coalesce((v_run->>'test')::boolean, false),
-      sim = r.sim or coalesce((v_run->>'sim')::boolean, false),
+      test = r.test or public.lesson_bool(v_run->>'test'),
+      sim = r.sim or public.lesson_bool(v_run->>'sim'),
       is_admin = r.is_admin or v_admin,
       updated_at = v_now
     where r.run_id = v_run_id;
@@ -355,17 +365,19 @@ begin
         v_picked := null;
       end if;
 
+      begin
       insert into public.lesson_steps as s
         (run_id, seq, step_id, part, kind, attempt, skipped, shown_at,
          active_ms_to_answer, active_ms_after, wall_ms, beats,
          outcome, got, "of", picked, asks)
       values
         (v_run_id, v_seq::integer, v_step_id, v_part, v_kind, v_attempt::smallint,
-         coalesce((v_step->>'skipped')::boolean, false), v_shown,
+         public.lesson_bool(v_step->>'skipped'), v_shown,
          public.lesson_ms(v_step->>'active_ms_to_answer'),
          public.lesson_ms(v_step->>'active_ms_after'),
          public.lesson_ms(v_step->>'wall_ms'),
-         least(greatest(public.lesson_int(v_step->>'beats'), 0), 500)::integer,
+         case when public.lesson_int(v_step->>'beats') is null then null
+              else least(greatest(public.lesson_int(v_step->>'beats'), 0), 500)::integer end,
          v_outcome, v_got, v_of, v_picked::integer,
          coalesce(least(greatest(public.lesson_int(v_step->>'asks'), 0), 100), 0)::integer)
       on conflict (run_id, seq) do update set
@@ -386,18 +398,17 @@ begin
         asks = excluded.asks,
         updated_at = v_now;
       v_ok_steps := v_ok_steps + 1;
+      exception when others then
+        -- A value the checks above missed: skip this row only, so it can't
+        -- block the browser's queue for good.
+        v_skipped := v_skipped + 1;
+      end;
     end loop;
   end loop;
 
   return jsonb_build_object(
     'runs', v_ok_runs, 'steps', v_ok_steps,
     'skipped', v_skipped, 'foreign', v_foreign, 'dropped', v_dropped);
-exception
-  -- A bad value the checks above missed (say a boolean field holding "x")
-  -- must not block the browser's queue for good: report it and move on.
-  when invalid_text_representation or check_violation or numeric_value_out_of_range
-    or datetime_field_overflow or invalid_datetime_format then
-    return jsonb_build_object('runs', 0, 'steps', 0, 'error', sqlerrm);
 end;
 $$;
 
@@ -575,7 +586,7 @@ begin
     group by b.lesson_id
   ),
   recent as (
-    select r.run_id, r.lesson_id, r.lesson_v, r.started_at, r.ended_at, r.status, r.state,
+    select r.run_id, r.lesson_id, r.lesson_v, r.started_at, r.ended_at, r.status, st.state,
       r.short, r.sim, r.device, r.is_admin, r.excluded,
       round(t.active_ms / 60000.0, 2) as active_min, t.visits
     from public.lesson_runs r
@@ -640,8 +651,7 @@ begin
     raise exception 'Only admins can exclude lesson runs.';
   end if;
   update public.lesson_runs r
-    set excluded = coalesce(admin_exclude_lesson_run.excluded, false),
-        updated_at = now()
+    set excluded = coalesce(admin_exclude_lesson_run.excluded, false)
     where r.run_id = admin_exclude_lesson_run.run_id;
   return found;
 end;

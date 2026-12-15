@@ -391,6 +391,15 @@
     if (error) throw error;
   }
 
+  // Bear lesson run tracker (lesson-tracker.js): { runs: [{ run, steps }] } into lesson_runs / lesson_steps
+  // through record_lesson_events() (supabase/lesson-runs.sql). Throws when it didn't land, so the queue keeps it.
+  async function recordLessonEvents(payload) {
+    if (!payload?.runs?.length) return;
+    const authClient = requireClient();
+    const { error } = await authClient.rpc("record_lesson_events", { payload });
+    if (error) throw error;
+  }
+
   // The signed-in student's own rows from sinceDay ("YYYY-MM-DD") on: [{ day, subject, seconds }].
   // Filtered by user id because admins can read everyone's rows; paged past the API's row cap.
   async function myUsage(sinceDay) {
@@ -433,6 +442,7 @@
   window.BarebonesAuth = {
     rpc,
     recordUsage,
+    recordLessonEvents,
     myUsage,
     adminUsageStats,
     submitFeedback,

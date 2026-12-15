@@ -119,6 +119,7 @@
     if (window.BearMascot) new window.BearMascot(launcher.querySelector(".bear-launch-sprite"), { scale: 1, anim: "idle" });
     renderGuide(); // a guided session carries on after a reload
     if (lesson) lessonAssets(lesson.id).then(() => render()).catch(() => {}); // and so does a lesson (its pictures)
+    track("resume", lesson?.run); // and its run's timing
     startFromLink();
   }
   // ?lesson=<id> (the home page's Today block, the subject page's Lesson tile): open Bear and start it, or carry on
@@ -162,6 +163,7 @@
     // The next person on this tab doesn't get this lesson.
     guide = null;
     saveGuide();
+    track("endRun", "stopped");
     lesson = null;
     saveLesson();
     afterTest = false;
@@ -207,7 +209,7 @@
       if (act === "close") close();
       if (act === "planner") { close(); window.openStudyPlanner?.(); }
       if (act === "full") setFull(!panel.classList.contains("is-full"));
-      if (act === "fresh") { gen++; items = []; queued = []; voiceStop(); lesson = null; dropStageBear(); panel.classList.remove("bl-asking"); saveLesson(); save(); render(false); focusIn(); } // nothing old sent into it
+      if (act === "fresh") { gen++; items = []; queued = []; voiceStop(); track("endRun", "stopped"); lesson = null; dropStageBear(); panel.classList.remove("bl-asking"); saveLesson(); save(); render(false); focusIn(); } // nothing old sent into it
       if (act === "lesson-next") lessonNext();
       if (act === "lesson-short" && lesson) { lesson.short = true; lessonNext(); } // short on time: optional steps are skipped from here on
       if (act === "lesson-beat") lessonBeat();
@@ -740,6 +742,19 @@
   const lessonAssets = (id) => Promise.all([...LESSONS[id].files.map(asset), LESSONS[id].audio && asset(LESSONS[id].audio).catch(() => {})]);
   const lessonData = () => (lesson ? window.BEAR_LESSONS?.[lesson.id] : null);
   const lessonStep = () => lessonData()?.steps[lesson.at];
+  // Run tracker (lesson-tracker.js): active time on each step and how each answer went, for real timings per lesson
+  // and to show a question that's too hard or unclear. Never the typed answer. A tracker fault mustn't touch the
+  // lesson, so every call goes through track(); a lesson from before the tracker (no run) isn't tracked.
+  const tracker = (() => {
+    try {
+      return window.BarebonesLessonTracker?.startLessonTracker({
+        send: (payload) => window.BarebonesAuth.recordLessonEvents(payload), // throws when not there: the queue waits
+        getUserId: () => window.BarebonesAuth?.getSession?.()?.user?.id || null,
+      }) || null;
+    } catch { return null; }
+  })();
+  function track(fn, ...args) { try { if (tracker && lesson?.run) return tracker[fn](...args); } catch { /* never the lesson's problem */ } }
+  const trackStep = (x, attempt = 1) => ({ stepId: x.id, part: x.part || 1, kind: x.task.type, attempt });
 
   // A step's words as the stage shows them: paragraphs one at a time, and a choice step's closing question moved into
   // the card. The voice reads the same split, so what's heard is what's on screen.
@@ -839,7 +854,9 @@
     items = [{ role: "user", content: `Start the ${LESSONS[id].title.toLowerCase()} lesson.` }]; // the chat opens on a student turn
     const now = Date.now();
     showLessonChat = false;
-    lesson = { id, at: 0, wait: "next", startedAt: now, stepAt: now, times: {}, xp: 0, streak: 0, best: 0, right: 0, asked: 0, missed: [] };
+    let run = null; // a lesson already under way is closed as stopped first
+    try { run = tracker?.startRun({ lessonId: id, lessonV: window.BarebonesLessonTracker.lessonVersion(id, LESSONS[id].files), sim: simMode }) || null; } catch { /* untracked */ }
+    lesson = { id, at: 0, wait: "next", startedAt: now, stepAt: now, times: {}, xp: 0, streak: 0, best: 0, right: 0, asked: 0, missed: [], run };
     seenN = 0; // all of it is new
     setFull(true);
     lessonShow();
@@ -852,6 +869,7 @@
     lesson.from = items.length; // the stage shows this step's items only
     lesson.beat = 0; // its paragraphs come one at a time
     lesson.answerAt = null;
+    track("showStep", trackStep(x, redo ? 2 : 1));
     if (x.milestone && !redo) items.push({ role: "mile", kind: x.milestone, ...lessonStats() });
     if (x.visual) extras.push({ type: "visual", id: x.visual.id, frame: x.visual.frame || 1 });
     if (x.img) extras.push({ type: "img", ...x.img });
@@ -877,6 +895,7 @@
     box.picked = i;
     // A prediction with no right option gets no verdict; a miss comes back before the exam question (Duolingo's review).
     const verdict = box.answer >= 0 ? (i === box.answer ? "right" : "not") : null;
+    track("pick", i, verdict);
     if (verdict === "not" && lesson.back == null) lesson.missed.push(x.id);
     const xp = award(verdict, lesson.back != null ? 5 : 10);
     lesson.answerAt = items.length;
@@ -896,6 +915,7 @@
     if (!lesson || busy || lesson.wait !== "next") return;
     if (!lessonStep()) return lessonAssets(lesson.id).then(() => render(), () => render(false, "The lesson couldn't load. Check your connection."));
     const now = Date.now(), x = lessonStep();
+    track("leaveStep", { short: lesson.short });
     lesson.times[x.id] = (lesson.times[x.id] || 0) + (now - lesson.stepAt);
     lesson.stepAt = now;
     const steps = lessonData().steps, missed = (lesson.missed || []).map((id) => steps.findIndex((s) => s.id === id)).filter((n) => n >= 0);
@@ -905,7 +925,7 @@
       else { lesson.at = lesson.back; lesson.back = null; lesson.redo = null; lesson.missed = []; }
     } else {
       let n = lesson.at + 1;
-      while (lesson.short && steps[n]?.optional) n++; // short on time: optional steps are skipped
+      while (lesson.short && steps[n]?.optional) track("skipStep", trackStep(steps[n++])); // short on time: optional steps are skipped
       if (steps[n]?.redo && missed.length) { // the ones they missed, once more, before the exam question
         lesson.back = n;
         lesson.redo = missed;
@@ -919,6 +939,7 @@
   // Done: how long it took, overall and per half (time on each step, a break included, is in the console).
   function lessonEnd(done) {
     if (!lesson) return;
+    track("endRun", done ? "done" : "stopped", { short: lesson.short });
     if (done) {
       const steps = lessonData().steps, mins = (ms) => Math.max(1, Math.round(ms / 60000));
       const part = (p) => steps.filter((x) => x.part === p).reduce((t, x) => t + (lesson.times[x.id] || 0), 0);
@@ -1152,6 +1173,7 @@
     lesson.wait = "answer";
     lesson.answerAt = items.length;
     lesson.draft = "";
+    track("answered"); // the time to answer stops at Check, not when the marking comes back
     saveLesson();
     send(text, { note: lessonNote(true) }, true); // auto: leaves the chat bar alone
   }
@@ -1208,7 +1230,7 @@
     const text = box.questions.map((q, i) => `${i + 1}. ${q}\n${a[i]?.trim() || "(left blank)"}`).join("\n\n");
     if (text.length > MAX_CHARS) return render(false, `That's over ${MAX_CHARS} characters. Can you shorten an answer?`); // 5 × (200 + 500) fits
     const g = guide ? guideNote() : box.lesson && lesson ? { note: lessonNote(true) } : null;
-    if (box.lesson && lesson) { lesson.wait = "answer"; lesson.answerAt = items.length; }
+    if (box.lesson && lesson) { lesson.wait = "answer"; lesson.answerAt = items.length; track("answered"); }
     box.sent = true;
     save();
     saveLesson();
@@ -1384,6 +1406,7 @@
     }
     if (text.length > MAX_CHARS) return render(false, `That's over ${MAX_CHARS} characters. Can you shorten it?`);
     items.push({ role: "user", content: text, ...(extra?.note && { note: extra.note }), ...(extra?.mark && { mark: true }) });
+    if (lesson && !auto) track("ask"); // a question from Ask Bear (counted, never its text)
     if (distressed(text) && !cardFor(text)) items.push({ role: "card", for: text }); // the card comes first, before Bear answers
     save();
     if (!auto) { els.input.value = ""; grow(); } // a message sent for them leaves what they're typing alone
@@ -1424,6 +1447,7 @@
         if (tag) { reply = reply.slice(tag[0].length); verdict = { right: "right", partly: "partly", "not yet": "not" }[tag[1].toLowerCase()]; }
         if (lesson?.wait === "answer") {
           if (mark && (score = bestScore(reply))) verdict = score.got / score.of >= 0.9 ? "right" : score.got / score.of >= 0.4 ? "partly" : "not"; // a lost mark is "nearly"
+          track("outcome", { outcome: verdict, got: score?.got ?? null, of: score?.of ?? null }); // before an unscored step hides it
           const x = lessonStep();
           if (x?.unscored) verdict = score = null; // "a guess is fine": no badge, and the streak can't break
           reward = { verdict, xp: award(verdict, score ? score.got * (x?.id === "exam" ? 2 : 1) * 2 : x?.task.type === "questions" ? 20 : 15, Boolean(score)) };
