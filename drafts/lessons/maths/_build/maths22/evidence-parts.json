@@ -1,0 +1,2377 @@
+{
+ "subject": "maths",
+ "chapter": "maths22",
+ "parts": [
+  {
+   "key": "maths-pp-2015-ordinary-p2-q6#(a)(i), (ii), (iii)",
+   "qid": "maths-pp-2015-ordinary-p2-q6",
+   "label": "(a)(i), (ii), (iii)",
+   "source": "LC Maths Ordinary 2015 — Paper 2 — Q6",
+   "year": 2015,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 6,
+   "marks": 20,
+   "tags": [
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2015/ordinary-p2-q6-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q6-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2015/ordinary-p2-q6-ms-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q6-ms-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q6-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2015-ordinary-p2-q9#(a)",
+   "qid": "maths-pp-2015-ordinary-p2-q9",
+   "label": "(a)",
+   "source": "LC Maths Ordinary 2015 — Paper 2 — Q9",
+   "year": 2015,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 5,
+   "tags": [
+    "stat-data-types"
+   ],
+   "questionImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-3.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-4.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-5.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2015-ordinary-p2-q9#(b)(i)",
+   "qid": "maths-pp-2015-ordinary-p2-q9",
+   "label": "(b)(i)",
+   "source": "LC Maths Ordinary 2015 — Paper 2 — Q9",
+   "year": 2015,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 20,
+   "tags": [
+    "stat-grouped-mean"
+   ],
+   "questionImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-3.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-4.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-5.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2015-ordinary-p2-q9#(b)(ii)",
+   "qid": "maths-pp-2015-ordinary-p2-q9",
+   "label": "(b)(ii)",
+   "source": "LC Maths Ordinary 2015 — Paper 2 — Q9",
+   "year": 2015,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 5,
+   "tags": [
+    "stat-quartiles-iqr"
+   ],
+   "questionImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-3.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-4.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-5.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2015-ordinary-p2-q9#(b)(iii)",
+   "qid": "maths-pp-2015-ordinary-p2-q9",
+   "label": "(b)(iii)",
+   "source": "LC Maths Ordinary 2015 — Paper 2 — Q9",
+   "year": 2015,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 5,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-3.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-4.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-5.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2015-ordinary-p2-q9#(c)(ii)",
+   "qid": "maths-pp-2015-ordinary-p2-q9",
+   "label": "(c)(ii)",
+   "source": "LC Maths Ordinary 2015 — Paper 2 — Q9",
+   "year": 2015,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 10,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-3.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-4.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-5.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2015-ordinary-p2-q9#(c)(iii)",
+   "qid": "maths-pp-2015-ordinary-p2-q9",
+   "label": "(c)(iii)",
+   "source": "LC Maths Ordinary 2015 — Paper 2 — Q9",
+   "year": 2015,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 5,
+   "tags": [
+    "stat-back-to-back"
+   ],
+   "questionImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-3.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-4.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-5.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2015-ordinary-p2-q9#(c)(iv)",
+   "qid": "maths-pp-2015-ordinary-p2-q9",
+   "label": "(c)(iv)",
+   "source": "LC Maths Ordinary 2015 — Paper 2 — Q9",
+   "year": 2015,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 5,
+   "tags": [
+    "stat-back-to-back"
+   ],
+   "questionImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-3.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-4.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-5.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2015-ordinary-p2-q9#(d)(ii)",
+   "qid": "maths-pp-2015-ordinary-p2-q9",
+   "label": "(d)(ii)",
+   "source": "LC Maths Ordinary 2015 — Paper 2 — Q9",
+   "year": 2015,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 5,
+   "tags": [
+    "stat-sd"
+   ],
+   "questionImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2015/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-3.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-4.webp",
+    "exam-images/maths/2015/ordinary-p2-q9-ms-5.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2016-ordinary-p2-q5#(a)",
+   "qid": "maths-pp-2016-ordinary-p2-q5",
+   "label": "(a)",
+   "source": "LC Maths Ordinary 2016 — Paper 2 — Q5",
+   "year": 2016,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 5,
+   "marks": 15,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2016/ordinary-p2-q5-1.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2016/ordinary-p2-q5-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2016-ordinary-p2-q5#(b)",
+   "qid": "maths-pp-2016-ordinary-p2-q5",
+   "label": "(b)",
+   "source": "LC Maths Ordinary 2016 — Paper 2 — Q5",
+   "year": 2016,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 5,
+   "marks": 5,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2016/ordinary-p2-q5-1.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2016/ordinary-p2-q5-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2016-ordinary-p2-q5#(c)",
+   "qid": "maths-pp-2016-ordinary-p2-q5",
+   "label": "(c)",
+   "source": "LC Maths Ordinary 2016 — Paper 2 — Q5",
+   "year": 2016,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 5,
+   "marks": 5,
+   "tags": [
+    "stat-back-to-back"
+   ],
+   "questionImages": [
+    "exam-images/maths/2016/ordinary-p2-q5-1.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2016/ordinary-p2-q5-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2016-ordinary-p2-q8#(b)(i)",
+   "qid": "maths-pp-2016-ordinary-p2-q8",
+   "label": "(b)(i)",
+   "source": "LC Maths Ordinary 2016 — Paper 2 — Q8",
+   "year": 2016,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 5,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2016/ordinary-p2-q8-1.webp",
+    "exam-images/maths/2016/ordinary-p2-q8-2.webp",
+    "exam-images/maths/2016/ordinary-p2-q8-3.webp",
+    "exam-images/maths/2016/ordinary-p2-q8-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2016/ordinary-p2-q8-ms-1.webp",
+    "exam-images/maths/2016/ordinary-p2-q8-ms-2.webp",
+    "exam-images/maths/2016/ordinary-p2-q8-ms-3.webp",
+    "exam-images/maths/2016/ordinary-p2-q8-ms-4.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2016-ordinary-p2-q8#(b)(ii)",
+   "qid": "maths-pp-2016-ordinary-p2-q8",
+   "label": "(b)(ii)",
+   "source": "LC Maths Ordinary 2016 — Paper 2 — Q8",
+   "year": 2016,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 5,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2016/ordinary-p2-q8-1.webp",
+    "exam-images/maths/2016/ordinary-p2-q8-2.webp",
+    "exam-images/maths/2016/ordinary-p2-q8-3.webp",
+    "exam-images/maths/2016/ordinary-p2-q8-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2016/ordinary-p2-q8-ms-1.webp",
+    "exam-images/maths/2016/ordinary-p2-q8-ms-2.webp",
+    "exam-images/maths/2016/ordinary-p2-q8-ms-3.webp",
+    "exam-images/maths/2016/ordinary-p2-q8-ms-4.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2017-higher-p2-q2#(a)",
+   "qid": "maths-pp-2017-higher-p2-q2",
+   "label": "(a)",
+   "source": "LC Maths Higher 2017 — Paper 2 — Q2",
+   "year": 2017,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 2,
+   "marks": 5,
+   "tags": [
+    "stat-correlation-calc"
+   ],
+   "questionImages": [
+    "exam-images/maths/2017/higher-p2-q2-1.webp",
+    "exam-images/maths/2017/higher-p2-q2-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2017/higher-p2-q2-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2017-higher-p2-q2#(b)",
+   "qid": "maths-pp-2017-higher-p2-q2",
+   "label": "(b)",
+   "source": "LC Maths Higher 2017 — Paper 2 — Q2",
+   "year": 2017,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 2,
+   "marks": 5,
+   "tags": [
+    "stat-line-best-fit"
+   ],
+   "questionImages": [
+    "exam-images/maths/2017/higher-p2-q2-1.webp",
+    "exam-images/maths/2017/higher-p2-q2-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2017/higher-p2-q2-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2017-ordinary-p2-q9#(a)(i)",
+   "qid": "maths-pp-2017-ordinary-p2-q9",
+   "label": "(a)(i)",
+   "source": "LC Maths Ordinary 2017 — Paper 2 — Q9",
+   "year": 2017,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 5,
+   "tags": [
+    "stat-data-types"
+   ],
+   "questionImages": [
+    "exam-images/maths/2017/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2017/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-ms-3.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-ms-4.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2017-ordinary-p2-q9#(b)(i)",
+   "qid": "maths-pp-2017-ordinary-p2-q9",
+   "label": "(b)(i)",
+   "source": "LC Maths Ordinary 2017 — Paper 2 — Q9",
+   "year": 2017,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 15,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2017/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2017/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-ms-3.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-ms-4.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2017-ordinary-p2-q9#(b)(ii)",
+   "qid": "maths-pp-2017-ordinary-p2-q9",
+   "label": "(b)(ii)",
+   "source": "LC Maths Ordinary 2017 — Paper 2 — Q9",
+   "year": 2017,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 10,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2017/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2017/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-ms-3.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-ms-4.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2017-ordinary-p2-q9#(b)(iii)",
+   "qid": "maths-pp-2017-ordinary-p2-q9",
+   "label": "(b)(iii)",
+   "source": "LC Maths Ordinary 2017 — Paper 2 — Q9",
+   "year": 2017,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 5,
+   "tags": [
+    "stat-choose-display"
+   ],
+   "questionImages": [
+    "exam-images/maths/2017/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2017/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-ms-3.webp",
+    "exam-images/maths/2017/ordinary-p2-q9-ms-4.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2018-ordinary-p2-q7#(a)",
+   "qid": "maths-pp-2018-ordinary-p2-q7",
+   "label": "(a)",
+   "source": "LC Maths Ordinary 2018 — Paper 2 — Q7",
+   "year": 2018,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 10,
+   "tags": [
+    "stat-quartiles-iqr"
+   ],
+   "questionImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2018-ordinary-p2-q7#(b)",
+   "qid": "maths-pp-2018-ordinary-p2-q7",
+   "label": "(b)",
+   "source": "LC Maths Ordinary 2018 — Paper 2 — Q7",
+   "year": 2018,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 5,
+   "tags": [
+    "stat-choose-display"
+   ],
+   "questionImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2018-ordinary-p2-q7#(c)",
+   "qid": "maths-pp-2018-ordinary-p2-q7",
+   "label": "(c)",
+   "source": "LC Maths Ordinary 2018 — Paper 2 — Q7",
+   "year": 2018,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 10,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2018-ordinary-p2-q7#(d)(i)",
+   "qid": "maths-pp-2018-ordinary-p2-q7",
+   "label": "(d)(i)",
+   "source": "LC Maths Ordinary 2018 — Paper 2 — Q7",
+   "year": 2018,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 10,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2018-ordinary-p2-q7#(d)(ii)",
+   "qid": "maths-pp-2018-ordinary-p2-q7",
+   "label": "(d)(ii)",
+   "source": "LC Maths Ordinary 2018 — Paper 2 — Q7",
+   "year": 2018,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 5,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2018-ordinary-p2-q7#(e)",
+   "qid": "maths-pp-2018-ordinary-p2-q7",
+   "label": "(e)",
+   "source": "LC Maths Ordinary 2018 — Paper 2 — Q7",
+   "year": 2018,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 5,
+   "tags": [
+    "stat-sd",
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2018-ordinary-p2-q7#(f)(i)",
+   "qid": "maths-pp-2018-ordinary-p2-q7",
+   "label": "(f)(i)",
+   "source": "LC Maths Ordinary 2018 — Paper 2 — Q7",
+   "year": 2018,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 10,
+   "tags": [
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2018-ordinary-p2-q7#(f)(ii)",
+   "qid": "maths-pp-2018-ordinary-p2-q7",
+   "label": "(f)(ii)",
+   "source": "LC Maths Ordinary 2018 — Paper 2 — Q7",
+   "year": 2018,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 5,
+   "tags": [
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2018/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2018/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2019-higher-p1-q6#(a)(ii)",
+   "qid": "maths-pp-2019-higher-p1-q6",
+   "label": "(a)(ii)",
+   "source": "LC Maths Higher 2019 — Paper 1 — Q6",
+   "year": 2019,
+   "level": "higher",
+   "paper": "P1",
+   "questionNumber": 6,
+   "marks": 5,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2019/higher-p1-q6-1.webp",
+    "exam-images/maths/2019/higher-p1-q6-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2019/higher-p1-q6-ms-1.webp",
+    "exam-images/maths/2019/higher-p1-q6-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2019-ordinary-p2-q1#(a)",
+   "qid": "maths-pp-2019-ordinary-p2-q1",
+   "label": "(a)",
+   "source": "LC Maths Ordinary 2019 — Paper 2 — Q1",
+   "year": 2019,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 1,
+   "marks": 10,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2019/ordinary-p2-q1-1.webp",
+    "exam-images/maths/2019/ordinary-p2-q1-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2019/ordinary-p2-q1-ms-1.webp",
+    "exam-images/maths/2019/ordinary-p2-q1-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2019-ordinary-p2-q1#(b)",
+   "qid": "maths-pp-2019-ordinary-p2-q1",
+   "label": "(b)",
+   "source": "LC Maths Ordinary 2019 — Paper 2 — Q1",
+   "year": 2019,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 1,
+   "marks": 5,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2019/ordinary-p2-q1-1.webp",
+    "exam-images/maths/2019/ordinary-p2-q1-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2019/ordinary-p2-q1-ms-1.webp",
+    "exam-images/maths/2019/ordinary-p2-q1-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2019-ordinary-p2-q7#(a)",
+   "qid": "maths-pp-2019-ordinary-p2-q7",
+   "label": "(a)",
+   "source": "LC Maths Ordinary 2019 — Paper 2 — Q7",
+   "year": 2019,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 10,
+   "tags": [
+    "stat-quartiles-iqr"
+   ],
+   "questionImages": [
+    "exam-images/maths/2019/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-3.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2019/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2019-ordinary-p2-q7#(b)",
+   "qid": "maths-pp-2019-ordinary-p2-q7",
+   "label": "(b)",
+   "source": "LC Maths Ordinary 2019 — Paper 2 — Q7",
+   "year": 2019,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 10,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2019/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-3.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2019/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2019-ordinary-p2-q7#(c)(i)",
+   "qid": "maths-pp-2019-ordinary-p2-q7",
+   "label": "(c)(i)",
+   "source": "LC Maths Ordinary 2019 — Paper 2 — Q7",
+   "year": 2019,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 15,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2019/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-3.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2019/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2019-ordinary-p2-q7#(c)(ii)",
+   "qid": "maths-pp-2019-ordinary-p2-q7",
+   "label": "(c)(ii)",
+   "source": "LC Maths Ordinary 2019 — Paper 2 — Q7",
+   "year": 2019,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 5,
+   "tags": [
+    "stat-sd"
+   ],
+   "questionImages": [
+    "exam-images/maths/2019/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-3.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2019/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2019/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2020-higher-p2-q8#(e)",
+   "qid": "maths-pp-2020-higher-p2-q8",
+   "label": "(e)",
+   "source": "LC Maths Higher 2020 — Paper 2 — Q8",
+   "year": 2020,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 10,
+   "tags": [
+    "stat-quartiles-iqr",
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2020/higher-p2-q8-1.webp",
+    "exam-images/maths/2020/higher-p2-q8-2.webp",
+    "exam-images/maths/2020/higher-p2-q8-3.webp",
+    "exam-images/maths/2020/higher-p2-q8-4.webp",
+    "exam-images/maths/2020/higher-p2-q8-5.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2020/higher-p2-q8-ms-1.webp",
+    "exam-images/maths/2020/higher-p2-q8-ms-2.webp",
+    "exam-images/maths/2020/higher-p2-q8-ms-3.webp",
+    "exam-images/maths/2020/higher-p2-q8-ms-4.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2020-ordinary-p2-q8#(a)(ii)",
+   "qid": "maths-pp-2020-ordinary-p2-q8",
+   "label": "(a)(ii)",
+   "source": "LC Maths Ordinary 2020 — Paper 2 — Q8",
+   "year": 2020,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 10,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-ms-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2020-ordinary-p2-q8#(a)(iii)",
+   "qid": "maths-pp-2020-ordinary-p2-q8",
+   "label": "(a)(iii)",
+   "source": "LC Maths Ordinary 2020 — Paper 2 — Q8",
+   "year": 2020,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 5,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-ms-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2020-ordinary-p2-q8#(b)(i)",
+   "qid": "maths-pp-2020-ordinary-p2-q8",
+   "label": "(b)(i)",
+   "source": "LC Maths Ordinary 2020 — Paper 2 — Q8",
+   "year": 2020,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 5,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-ms-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2020-ordinary-p2-q8#(b)(ii)",
+   "qid": "maths-pp-2020-ordinary-p2-q8",
+   "label": "(b)(ii)",
+   "source": "LC Maths Ordinary 2020 — Paper 2 — Q8",
+   "year": 2020,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 5,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-ms-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2020-ordinary-p2-q8#(b)(iii)",
+   "qid": "maths-pp-2020-ordinary-p2-q8",
+   "label": "(b)(iii)",
+   "source": "LC Maths Ordinary 2020 — Paper 2 — Q8",
+   "year": 2020,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 5,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-ms-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2020-ordinary-p2-q8#(b)(iv)",
+   "qid": "maths-pp-2020-ordinary-p2-q8",
+   "label": "(b)(iv)",
+   "source": "LC Maths Ordinary 2020 — Paper 2 — Q8",
+   "year": 2020,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 10,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-ms-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2020-ordinary-p2-q8#(b)(v)",
+   "qid": "maths-pp-2020-ordinary-p2-q8",
+   "label": "(b)(v)",
+   "source": "LC Maths Ordinary 2020 — Paper 2 — Q8",
+   "year": 2020,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 10,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2020/ordinary-p2-q8-ms-1.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-2.webp",
+    "exam-images/maths/2020/ordinary-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2021-ordinary-p2-q5#(b)(i)",
+   "qid": "maths-pp-2021-ordinary-p2-q5",
+   "label": "(b)(i)",
+   "source": "LC Maths Ordinary 2021 — Paper 2 — Q5",
+   "year": 2021,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 5,
+   "marks": 10,
+   "tags": [
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2021/ordinary-p2-q5-1.webp",
+    "exam-images/maths/2021/ordinary-p2-q5-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2021/ordinary-p2-q5-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2021-ordinary-p2-q5#(b)(ii)",
+   "qid": "maths-pp-2021-ordinary-p2-q5",
+   "label": "(b)(ii)",
+   "source": "LC Maths Ordinary 2021 — Paper 2 — Q5",
+   "year": 2021,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 5,
+   "marks": 5,
+   "tags": [
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2021/ordinary-p2-q5-1.webp",
+    "exam-images/maths/2021/ordinary-p2-q5-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2021/ordinary-p2-q5-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2021-ordinary-p2-q5#(b)(iii)",
+   "qid": "maths-pp-2021-ordinary-p2-q5",
+   "label": "(b)(iii)",
+   "source": "LC Maths Ordinary 2021 — Paper 2 — Q5",
+   "year": 2021,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 5,
+   "marks": 5,
+   "tags": [
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2021/ordinary-p2-q5-1.webp",
+    "exam-images/maths/2021/ordinary-p2-q5-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2021/ordinary-p2-q5-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2021-ordinary-p2-q7#(a)(i)",
+   "qid": "maths-pp-2021-ordinary-p2-q7",
+   "label": "(a)(i)",
+   "source": "LC Maths Ordinary 2021 — Paper 2 — Q7",
+   "year": 2021,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 15,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2021/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2021/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-ms-3.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-ms-4.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2021-ordinary-p2-q7#(a)(iii)",
+   "qid": "maths-pp-2021-ordinary-p2-q7",
+   "label": "(a)(iii)",
+   "source": "LC Maths Ordinary 2021 — Paper 2 — Q7",
+   "year": 2021,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 5,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2021/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2021/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-ms-3.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-ms-4.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2021-ordinary-p2-q7#(a)(iv)",
+   "qid": "maths-pp-2021-ordinary-p2-q7",
+   "label": "(a)(iv)",
+   "source": "LC Maths Ordinary 2021 — Paper 2 — Q7",
+   "year": 2021,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 10,
+   "tags": [
+    "stat-grouped-mean"
+   ],
+   "questionImages": [
+    "exam-images/maths/2021/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2021/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-ms-3.webp",
+    "exam-images/maths/2021/ordinary-p2-q7-ms-4.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-higher-p2-q8#(a)(i), (ii)",
+   "qid": "maths-pp-2022-higher-p2-q8",
+   "label": "(a)(i), (ii)",
+   "source": "LC Maths Higher 2022 — Paper 2 — Q8",
+   "year": 2022,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 10,
+   "tags": [
+    "stat-line-best-fit"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/higher-p2-q8-1.webp",
+    "exam-images/maths/2022/higher-p2-q8-2.webp",
+    "exam-images/maths/2022/higher-p2-q8-3.webp",
+    "exam-images/maths/2022/higher-p2-q8-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/higher-p2-q8-ms-1.webp",
+    "exam-images/maths/2022/higher-p2-q8-ms-2.webp",
+    "exam-images/maths/2022/higher-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-higher-p2-q8#(a)(iii), (iv)",
+   "qid": "maths-pp-2022-higher-p2-q8",
+   "label": "(a)(iii), (iv)",
+   "source": "LC Maths Higher 2022 — Paper 2 — Q8",
+   "year": 2022,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 5,
+   "tags": [
+    "stat-line-best-fit"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/higher-p2-q8-1.webp",
+    "exam-images/maths/2022/higher-p2-q8-2.webp",
+    "exam-images/maths/2022/higher-p2-q8-3.webp",
+    "exam-images/maths/2022/higher-p2-q8-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/higher-p2-q8-ms-1.webp",
+    "exam-images/maths/2022/higher-p2-q8-ms-2.webp",
+    "exam-images/maths/2022/higher-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-higher-p2-q8#(a)(v), (b)",
+   "qid": "maths-pp-2022-higher-p2-q8",
+   "label": "(a)(v), (b)",
+   "source": "LC Maths Higher 2022 — Paper 2 — Q8",
+   "year": 2022,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 5,
+   "tags": [
+    "stat-correlation-calc",
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/higher-p2-q8-1.webp",
+    "exam-images/maths/2022/higher-p2-q8-2.webp",
+    "exam-images/maths/2022/higher-p2-q8-3.webp",
+    "exam-images/maths/2022/higher-p2-q8-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/higher-p2-q8-ms-1.webp",
+    "exam-images/maths/2022/higher-p2-q8-ms-2.webp",
+    "exam-images/maths/2022/higher-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-higher-p2-q8#(c)",
+   "qid": "maths-pp-2022-higher-p2-q8",
+   "label": "(c)",
+   "source": "LC Maths Higher 2022 — Paper 2 — Q8",
+   "year": 2022,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 10,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/higher-p2-q8-1.webp",
+    "exam-images/maths/2022/higher-p2-q8-2.webp",
+    "exam-images/maths/2022/higher-p2-q8-3.webp",
+    "exam-images/maths/2022/higher-p2-q8-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/higher-p2-q8-ms-1.webp",
+    "exam-images/maths/2022/higher-p2-q8-ms-2.webp",
+    "exam-images/maths/2022/higher-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-ordinary-p2-q3#(a)(i)",
+   "qid": "maths-pp-2022-ordinary-p2-q3",
+   "label": "(a)(i)",
+   "source": "LC Maths Ordinary 2022 — Paper 2 — Q3",
+   "year": 2022,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 3,
+   "marks": 5,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/ordinary-p2-q3-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q3-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/ordinary-p2-q3-ms-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q3-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-ordinary-p2-q3#(a)(ii)",
+   "qid": "maths-pp-2022-ordinary-p2-q3",
+   "label": "(a)(ii)",
+   "source": "LC Maths Ordinary 2022 — Paper 2 — Q3",
+   "year": 2022,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 3,
+   "marks": 5,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/ordinary-p2-q3-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q3-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/ordinary-p2-q3-ms-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q3-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-ordinary-p2-q3#(a)(iii)",
+   "qid": "maths-pp-2022-ordinary-p2-q3",
+   "label": "(a)(iii)",
+   "source": "LC Maths Ordinary 2022 — Paper 2 — Q3",
+   "year": 2022,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 3,
+   "marks": 5,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/ordinary-p2-q3-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q3-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/ordinary-p2-q3-ms-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q3-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-ordinary-p2-q4#(a)",
+   "qid": "maths-pp-2022-ordinary-p2-q4",
+   "label": "(a)",
+   "source": "LC Maths Ordinary 2022 — Paper 2 — Q4",
+   "year": 2022,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 4,
+   "marks": 15,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/ordinary-p2-q4-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q4-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/ordinary-p2-q4-ms-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q4-ms-2.webp",
+    "exam-images/maths/2022/ordinary-p2-q4-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-ordinary-p2-q4#(c)",
+   "qid": "maths-pp-2022-ordinary-p2-q4",
+   "label": "(c)",
+   "source": "LC Maths Ordinary 2022 — Paper 2 — Q4",
+   "year": 2022,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 4,
+   "marks": 5,
+   "tags": [
+    "stat-sd"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/ordinary-p2-q4-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q4-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/ordinary-p2-q4-ms-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q4-ms-2.webp",
+    "exam-images/maths/2022/ordinary-p2-q4-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-ordinary-p2-q7#(a)(i)",
+   "qid": "maths-pp-2022-ordinary-p2-q7",
+   "label": "(a)(i)",
+   "source": "LC Maths Ordinary 2022 — Paper 2 — Q7",
+   "year": 2022,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 15,
+   "tags": [
+    "stat-back-to-back"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-3.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-ordinary-p2-q7#(a)(ii)",
+   "qid": "maths-pp-2022-ordinary-p2-q7",
+   "label": "(a)(ii)",
+   "source": "LC Maths Ordinary 2022 — Paper 2 — Q7",
+   "year": 2022,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 5,
+   "tags": [
+    "stat-back-to-back"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-3.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-ordinary-p2-q7#(a)(iii)",
+   "qid": "maths-pp-2022-ordinary-p2-q7",
+   "label": "(a)(iii)",
+   "source": "LC Maths Ordinary 2022 — Paper 2 — Q7",
+   "year": 2022,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 5,
+   "tags": [
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-3.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2022/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2022-ordinary-p2-q10#(a)",
+   "qid": "maths-pp-2022-ordinary-p2-q10",
+   "label": "(a)",
+   "source": "LC Maths Ordinary 2022 — Paper 2 — Q10",
+   "year": 2022,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 10,
+   "marks": 5,
+   "tags": [
+    "stat-populations-samples"
+   ],
+   "questionImages": [
+    "exam-images/maths/2022/ordinary-p2-q10-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q10-2.webp",
+    "exam-images/maths/2022/ordinary-p2-q10-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2022/ordinary-p2-q10-ms-1.webp",
+    "exam-images/maths/2022/ordinary-p2-q10-ms-2.webp",
+    "exam-images/maths/2022/ordinary-p2-q10-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2023-higher-p2-q5#(a)(i), (ii), (iii)",
+   "qid": "maths-pp-2023-higher-p2-q5",
+   "label": "(a)(i), (ii), (iii)",
+   "source": "LC Maths Higher 2023 — Paper 2 — Q5",
+   "year": 2023,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 5,
+   "marks": 20,
+   "tags": [
+    "stat-correlation-calc",
+    "stat-sd",
+    "stat-averages",
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2023/higher-p2-q5-1.webp",
+    "exam-images/maths/2023/higher-p2-q5-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2023/higher-p2-q5-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2023-ordinary-p2-q3#(b)(i), (ii)",
+   "qid": "maths-pp-2023-ordinary-p2-q3",
+   "label": "(b)(i), (ii)",
+   "source": "LC Maths Ordinary 2023 — Paper 2 — Q3",
+   "year": 2023,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 3,
+   "marks": 10,
+   "tags": [
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2023/ordinary-p2-q3-1.webp",
+    "exam-images/maths/2023/ordinary-p2-q3-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2023/ordinary-p2-q3-ms-1.webp",
+    "exam-images/maths/2023/ordinary-p2-q3-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2023-ordinary-p2-q4#(b)",
+   "qid": "maths-pp-2023-ordinary-p2-q4",
+   "label": "(b)",
+   "source": "LC Maths Ordinary 2023 — Paper 2 — Q4",
+   "year": 2023,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 4,
+   "marks": 10,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2023/ordinary-p2-q4-1.webp",
+    "exam-images/maths/2023/ordinary-p2-q4-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2023/ordinary-p2-q4-ms-1.webp",
+    "exam-images/maths/2023/ordinary-p2-q4-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2023-ordinary-p2-q9#(a)(i), (iii)",
+   "qid": "maths-pp-2023-ordinary-p2-q9",
+   "label": "(a)(i), (iii)",
+   "source": "LC Maths Ordinary 2023 — Paper 2 — Q9",
+   "year": 2023,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 10,
+   "tags": [
+    "stat-srs-bias"
+   ],
+   "questionImages": [
+    "exam-images/maths/2023/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2023/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2023/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2023/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2023/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2023/ordinary-p2-q9-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2023-ordinary-p2-q9#(a)(ii)",
+   "qid": "maths-pp-2023-ordinary-p2-q9",
+   "label": "(a)(ii)",
+   "source": "LC Maths Ordinary 2023 — Paper 2 — Q9",
+   "year": 2023,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 5,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2023/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2023/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2023/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2023/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2023/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2023/ordinary-p2-q9-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2023-ordinary-p2-q9#(a)(iv)",
+   "qid": "maths-pp-2023-ordinary-p2-q9",
+   "label": "(a)(iv)",
+   "source": "LC Maths Ordinary 2023 — Paper 2 — Q9",
+   "year": 2023,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 15,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2023/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2023/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2023/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2023/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2023/ordinary-p2-q9-ms-2.webp",
+    "exam-images/maths/2023/ordinary-p2-q9-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2024-higher-p2-q1#(a)(i), (ii), (iii)",
+   "qid": "maths-pp-2024-higher-p2-q1",
+   "label": "(a)(i), (ii), (iii)",
+   "source": "LC Maths Higher 2024 — Paper 2 — Q1",
+   "year": 2024,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 1,
+   "marks": 15,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2024/higher-p2-q1-1.webp",
+    "exam-images/maths/2024/higher-p2-q1-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2024/higher-p2-q1-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2024-higher-p2-q1#(b), (c)",
+   "qid": "maths-pp-2024-higher-p2-q1",
+   "label": "(b), (c)",
+   "source": "LC Maths Higher 2024 — Paper 2 — Q1",
+   "year": 2024,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 1,
+   "marks": 15,
+   "tags": [
+    "stat-correlation-calc",
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2024/higher-p2-q1-1.webp",
+    "exam-images/maths/2024/higher-p2-q1-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2024/higher-p2-q1-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2024-ordinary-p2-q1#(a)(i), (ii)",
+   "qid": "maths-pp-2024-ordinary-p2-q1",
+   "label": "(a)(i), (ii)",
+   "source": "LC Maths Ordinary 2024 — Paper 2 — Q1",
+   "year": 2024,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 1,
+   "marks": 15,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2024/ordinary-p2-q1-1.webp",
+    "exam-images/maths/2024/ordinary-p2-q1-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2024/ordinary-p2-q1-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2024-ordinary-p2-q1#(a)(iii)",
+   "qid": "maths-pp-2024-ordinary-p2-q1",
+   "label": "(a)(iii)",
+   "source": "LC Maths Ordinary 2024 — Paper 2 — Q1",
+   "year": 2024,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 1,
+   "marks": 5,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2024/ordinary-p2-q1-1.webp",
+    "exam-images/maths/2024/ordinary-p2-q1-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2024/ordinary-p2-q1-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2024-ordinary-p2-q1#(b)",
+   "qid": "maths-pp-2024-ordinary-p2-q1",
+   "label": "(b)",
+   "source": "LC Maths Ordinary 2024 — Paper 2 — Q1",
+   "year": 2024,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 1,
+   "marks": 10,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2024/ordinary-p2-q1-1.webp",
+    "exam-images/maths/2024/ordinary-p2-q1-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2024/ordinary-p2-q1-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2024-ordinary-p2-q7#(a)(i)",
+   "qid": "maths-pp-2024-ordinary-p2-q7",
+   "label": "(a)(i)",
+   "source": "LC Maths Ordinary 2024 — Paper 2 — Q7",
+   "year": 2024,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 10,
+   "tags": [
+    "stat-back-to-back"
+   ],
+   "questionImages": [
+    "exam-images/maths/2024/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-3.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2024/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2024-ordinary-p2-q7#(a)(ii)",
+   "qid": "maths-pp-2024-ordinary-p2-q7",
+   "label": "(a)(ii)",
+   "source": "LC Maths Ordinary 2024 — Paper 2 — Q7",
+   "year": 2024,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 10,
+   "tags": [
+    "stat-sd",
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2024/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-3.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2024/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2024-ordinary-p2-q7#(a)(iii)",
+   "qid": "maths-pp-2024-ordinary-p2-q7",
+   "label": "(a)(iii)",
+   "source": "LC Maths Ordinary 2024 — Paper 2 — Q7",
+   "year": 2024,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 5,
+   "tags": [
+    "stat-compare-hl"
+   ],
+   "questionImages": [
+    "exam-images/maths/2024/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-3.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2024/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2024-ordinary-p2-q7#(a)(iv)",
+   "qid": "maths-pp-2024-ordinary-p2-q7",
+   "label": "(a)(iv)",
+   "source": "LC Maths Ordinary 2024 — Paper 2 — Q7",
+   "year": 2024,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 7,
+   "marks": 5,
+   "tags": [
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2024/ordinary-p2-q7-1.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-2.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-3.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2024/ordinary-p2-q7-ms-1.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-ms-2.webp",
+    "exam-images/maths/2024/ordinary-p2-q7-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2025-higher-p2-q4#(a)(i), (ii)",
+   "qid": "maths-pp-2025-higher-p2-q4",
+   "label": "(a)(i), (ii)",
+   "source": "LC Maths Higher 2025 — Paper 2 — Q4",
+   "year": 2025,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 4,
+   "marks": 15,
+   "tags": [
+    "stat-quartiles-iqr",
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2025/higher-p2-q4-1.webp",
+    "exam-images/maths/2025/higher-p2-q4-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2025/higher-p2-q4-ms-1.webp",
+    "exam-images/maths/2025/higher-p2-q4-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2025-higher-p2-q4#(b)",
+   "qid": "maths-pp-2025-higher-p2-q4",
+   "label": "(b)",
+   "source": "LC Maths Higher 2025 — Paper 2 — Q4",
+   "year": 2025,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 4,
+   "marks": 5,
+   "tags": [
+    "stat-outlier-effect"
+   ],
+   "questionImages": [
+    "exam-images/maths/2025/higher-p2-q4-1.webp",
+    "exam-images/maths/2025/higher-p2-q4-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2025/higher-p2-q4-ms-1.webp",
+    "exam-images/maths/2025/higher-p2-q4-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2025-higher-p2-q4#(c)",
+   "qid": "maths-pp-2025-higher-p2-q4",
+   "label": "(c)",
+   "source": "LC Maths Higher 2025 — Paper 2 — Q4",
+   "year": 2025,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 4,
+   "marks": 10,
+   "tags": [
+    "stat-grouped-mean"
+   ],
+   "questionImages": [
+    "exam-images/maths/2025/higher-p2-q4-1.webp",
+    "exam-images/maths/2025/higher-p2-q4-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2025/higher-p2-q4-ms-1.webp",
+    "exam-images/maths/2025/higher-p2-q4-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2025-higher-p2-q10#(d)",
+   "qid": "maths-pp-2025-higher-p2-q10",
+   "label": "(d)",
+   "source": "LC Maths Higher 2025 — Paper 2 — Q10",
+   "year": 2025,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 10,
+   "marks": 5,
+   "tags": [
+    "stat-sampling-methods-hl"
+   ],
+   "questionImages": [
+    "exam-images/maths/2025/higher-p2-q10-1.webp",
+    "exam-images/maths/2025/higher-p2-q10-2.webp",
+    "exam-images/maths/2025/higher-p2-q10-3.webp",
+    "exam-images/maths/2025/higher-p2-q10-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2025/higher-p2-q10-ms-1.webp",
+    "exam-images/maths/2025/higher-p2-q10-ms-2.webp",
+    "exam-images/maths/2025/higher-p2-q10-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2025-ordinary-p2-q1#(a)(ii)",
+   "qid": "maths-pp-2025-ordinary-p2-q1",
+   "label": "(a)(ii)",
+   "source": "LC Maths Ordinary 2025 — Paper 2 — Q1",
+   "year": 2025,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 1,
+   "marks": 10,
+   "tags": [
+    "stat-averages",
+    "stat-sd"
+   ],
+   "questionImages": [
+    "exam-images/maths/2025/ordinary-p2-q1-1.webp",
+    "exam-images/maths/2025/ordinary-p2-q1-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2025/ordinary-p2-q1-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2025-ordinary-p2-q1#(b)",
+   "qid": "maths-pp-2025-ordinary-p2-q1",
+   "label": "(b)",
+   "source": "LC Maths Ordinary 2025 — Paper 2 — Q1",
+   "year": 2025,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 1,
+   "marks": 10,
+   "tags": [
+    "stat-quartiles-iqr"
+   ],
+   "questionImages": [
+    "exam-images/maths/2025/ordinary-p2-q1-1.webp",
+    "exam-images/maths/2025/ordinary-p2-q1-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2025/ordinary-p2-q1-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2025-ordinary-p2-q6#(b)",
+   "qid": "maths-pp-2025-ordinary-p2-q6",
+   "label": "(b)",
+   "source": "LC Maths Ordinary 2025 — Paper 2 — Q6",
+   "year": 2025,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 6,
+   "marks": 10,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2025/ordinary-p2-q6-1.webp",
+    "exam-images/maths/2025/ordinary-p2-q6-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2025/ordinary-p2-q6-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2025-ordinary-p2-q8#(a)(i)",
+   "qid": "maths-pp-2025-ordinary-p2-q8",
+   "label": "(a)(i)",
+   "source": "LC Maths Ordinary 2025 — Paper 2 — Q8",
+   "year": 2025,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 5,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2025/ordinary-p2-q8-1.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-2.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-3.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2025/ordinary-p2-q8-ms-1.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-ms-2.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2025-ordinary-p2-q8#(a)(ii)",
+   "qid": "maths-pp-2025-ordinary-p2-q8",
+   "label": "(a)(ii)",
+   "source": "LC Maths Ordinary 2025 — Paper 2 — Q8",
+   "year": 2025,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 15,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2025/ordinary-p2-q8-1.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-2.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-3.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2025/ordinary-p2-q8-ms-1.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-ms-2.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2025-ordinary-p2-q8#(b)(i), (ii)",
+   "qid": "maths-pp-2025-ordinary-p2-q8",
+   "label": "(b)(i), (ii)",
+   "source": "LC Maths Ordinary 2025 — Paper 2 — Q8",
+   "year": 2025,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 15,
+   "tags": [
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2025/ordinary-p2-q8-1.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-2.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-3.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2025/ordinary-p2-q8-ms-1.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-ms-2.webp",
+    "exam-images/maths/2025/ordinary-p2-q8-ms-3.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2026-higher-p2-q1#(a)",
+   "qid": "maths-pp-2026-higher-p2-q1",
+   "label": "(a)",
+   "source": "LC Maths Higher 2026 — Paper 2 — Q1",
+   "year": 2026,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 1,
+   "marks": 10,
+   "tags": [
+    "stat-quartiles-iqr",
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2026/higher-p2-q1-1.webp",
+    "exam-images/maths/2026/higher-p2-q1-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2026/higher-p2-q1-ms-1.webp",
+    "exam-images/maths/2026/higher-p2-q1-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2026-higher-p2-q1#(b)",
+   "qid": "maths-pp-2026-higher-p2-q1",
+   "label": "(b)",
+   "source": "LC Maths Higher 2026 — Paper 2 — Q1",
+   "year": 2026,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 1,
+   "marks": 10,
+   "tags": [
+    "stat-charts"
+   ],
+   "questionImages": [
+    "exam-images/maths/2026/higher-p2-q1-1.webp",
+    "exam-images/maths/2026/higher-p2-q1-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2026/higher-p2-q1-ms-1.webp",
+    "exam-images/maths/2026/higher-p2-q1-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2026-higher-p2-q8#(a)",
+   "qid": "maths-pp-2026-higher-p2-q8",
+   "label": "(a)",
+   "source": "LC Maths Higher 2026 — Paper 2 — Q8",
+   "year": 2026,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 5,
+   "tags": [
+    "stat-scatter-correlation"
+   ],
+   "questionImages": [
+    "exam-images/maths/2026/higher-p2-q8-1.webp",
+    "exam-images/maths/2026/higher-p2-q8-2.webp",
+    "exam-images/maths/2026/higher-p2-q8-3.webp",
+    "exam-images/maths/2026/higher-p2-q8-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2026/higher-p2-q8-ms-1.webp",
+    "exam-images/maths/2026/higher-p2-q8-ms-2.webp",
+    "exam-images/maths/2026/higher-p2-q8-ms-3.webp",
+    "exam-images/maths/2026/higher-p2-q8-ms-4.webp",
+    "exam-images/maths/2026/higher-p2-q8-ms-5.webp",
+    "exam-images/maths/2026/higher-p2-q8-ms-6.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2026-higher-p2-q8#(b)(i), (ii), (iii)",
+   "qid": "maths-pp-2026-higher-p2-q8",
+   "label": "(b)(i), (ii), (iii)",
+   "source": "LC Maths Higher 2026 — Paper 2 — Q8",
+   "year": 2026,
+   "level": "higher",
+   "paper": "P2",
+   "questionNumber": 8,
+   "marks": 5,
+   "tags": [
+    "stat-line-best-fit"
+   ],
+   "questionImages": [
+    "exam-images/maths/2026/higher-p2-q8-1.webp",
+    "exam-images/maths/2026/higher-p2-q8-2.webp",
+    "exam-images/maths/2026/higher-p2-q8-3.webp",
+    "exam-images/maths/2026/higher-p2-q8-4.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2026/higher-p2-q8-ms-1.webp",
+    "exam-images/maths/2026/higher-p2-q8-ms-2.webp",
+    "exam-images/maths/2026/higher-p2-q8-ms-3.webp",
+    "exam-images/maths/2026/higher-p2-q8-ms-4.webp",
+    "exam-images/maths/2026/higher-p2-q8-ms-5.webp",
+    "exam-images/maths/2026/higher-p2-q8-ms-6.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2026-ordinary-p2-q5#(a)(i)",
+   "qid": "maths-pp-2026-ordinary-p2-q5",
+   "label": "(a)(i)",
+   "source": "LC Maths Ordinary 2026 — Paper 2 — Q5",
+   "year": 2026,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 5,
+   "marks": 15,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2026/ordinary-p2-q5-1.webp",
+    "exam-images/maths/2026/ordinary-p2-q5-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2026/ordinary-p2-q5-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2026-ordinary-p2-q5#(a)(ii), (iii)",
+   "qid": "maths-pp-2026-ordinary-p2-q5",
+   "label": "(a)(ii), (iii)",
+   "source": "LC Maths Ordinary 2026 — Paper 2 — Q5",
+   "year": 2026,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 5,
+   "marks": 10,
+   "tags": [
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2026/ordinary-p2-q5-1.webp",
+    "exam-images/maths/2026/ordinary-p2-q5-2.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2026/ordinary-p2-q5-ms-1.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2026-ordinary-p2-q9#(a)(i)",
+   "qid": "maths-pp-2026-ordinary-p2-q9",
+   "label": "(a)(i)",
+   "source": "LC Maths Ordinary 2026 — Paper 2 — Q9",
+   "year": 2026,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 15,
+   "tags": [
+    "stat-sd",
+    "stat-averages"
+   ],
+   "questionImages": [
+    "exam-images/maths/2026/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2026/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2026/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2026/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2026/ordinary-p2-q9-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2026-ordinary-p2-q9#(a)(ii)",
+   "qid": "maths-pp-2026-ordinary-p2-q9",
+   "label": "(a)(ii)",
+   "source": "LC Maths Ordinary 2026 — Paper 2 — Q9",
+   "year": 2026,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 5,
+   "tags": [
+    "stat-outliers",
+    "stat-sd"
+   ],
+   "questionImages": [
+    "exam-images/maths/2026/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2026/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2026/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2026/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2026/ordinary-p2-q9-ms-2.webp"
+   ],
+   "offSpec": false
+  },
+  {
+   "key": "maths-pp-2026-ordinary-p2-q9#(b)",
+   "qid": "maths-pp-2026-ordinary-p2-q9",
+   "label": "(b)",
+   "source": "LC Maths Ordinary 2026 — Paper 2 — Q9",
+   "year": 2026,
+   "level": "ordinary",
+   "paper": "P2",
+   "questionNumber": 9,
+   "marks": 5,
+   "tags": [
+    "stat-sd"
+   ],
+   "questionImages": [
+    "exam-images/maths/2026/ordinary-p2-q9-1.webp",
+    "exam-images/maths/2026/ordinary-p2-q9-2.webp",
+    "exam-images/maths/2026/ordinary-p2-q9-3.webp"
+   ],
+   "schemeImages": [
+    "exam-images/maths/2026/ordinary-p2-q9-ms-1.webp",
+    "exam-images/maths/2026/ordinary-p2-q9-ms-2.webp"
+   ],
+   "offSpec": false
+  }
+ ],
+ "offSpecCount": 0
+}
