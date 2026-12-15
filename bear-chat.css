@@ -518,6 +518,23 @@ html[data-theme="dark"] .bl-vis { --dna-p: #4a3a1c; --dna-p-s: #e3a94a; --dna-su
 .bl-vis .dna-win { fill: none; stroke: var(--accent); stroke-width: 2.5; }
 .bl-vis .dna-hi { fill: color-mix(in srgb, var(--accent) 18%, transparent); stroke: var(--accent); stroke-width: 1.5; }
 .bl-vis .dna-x { stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }
+/* Maths statistics symbols (lessons/maths-statistics-1-visuals.js). Every coloured mark also prints its words
+   ("median", "mean = 1.6", "mode = 2"), so colour never carries the meaning alone. Value = sand block or dot,
+   median and anything picked out = dark orange, mean = teal dashed level line, struck out = red line. */
+.bl-vis { --stat-val: #f1ebdf; --stat-val-s: #8c7a5b; --stat-mid: #ffe4cc; --stat-mid-s: #c2410c; --stat-mean: #0f766e; --stat-x: #dc2626; }
+html[data-theme="dark"] .bl-vis { --stat-val: #37322a; --stat-val-s: #bfae8c; --stat-mid: #4a2a14; --stat-mid-s: #fb923c; --stat-mean: #2dd4bf; --stat-x: #f87171; }
+.bl-vis .stat-val { fill: var(--stat-val); stroke: var(--stat-val-s); stroke-width: 1.5; }
+.bl-vis .stat-mid { fill: var(--stat-mid); stroke: var(--stat-mid-s); stroke-width: 2.5; }
+.bl-vis .stat-mean { fill: none; stroke: var(--stat-mean); stroke-width: 2.5; stroke-dasharray: 7 4; stroke-linecap: round; }
+.bl-vis .stat-ring { fill: none; stroke: var(--stat-mid-s); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.bl-vis .stat-x { fill: none; stroke: var(--stat-x); stroke-width: 2.5; stroke-linecap: round; }
+.bl-vis .stat-axis { fill: none; stroke: var(--ink-2); stroke-width: 1.5; stroke-linecap: round; }
+.bl-vis .stat-brace { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.bl-vis .stat-guide { fill: none; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 4; }
+.bl-vis .stat-card { fill: var(--panel); stroke: var(--muted); stroke-width: 1.25; }
+.bl-vis .stat-tally { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; }
+.bl-vis .t.stat-hi-t { fill: var(--stat-mid-s); }
+.bl-vis .t.stat-mean-t { fill: var(--stat-mean); }
 @keyframes bl-trav { 0% { opacity: 0; transform: translate(0, 0); } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx), var(--dy)); } }
 .bl-vis .rise, .bl-vis .fall { transform-origin: 50% 100%; animation: bl-level 4.5s cubic-bezier(0.45, 0, 0.2, 1) infinite; }
 @keyframes bl-level { 0%, 12% { transform: scaleY(var(--from)); } 70%, 100% { transform: scaleY(1); } }
