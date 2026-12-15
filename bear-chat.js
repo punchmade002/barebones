@@ -901,7 +901,8 @@
     box.picked = i;
     // A prediction with no right option gets no verdict; a miss comes back before the exam question (Duolingo's review).
     const verdict = box.answer >= 0 ? (i === box.answer ? "right" : "not") : null;
-    track("pick", i, verdict);
+    const real = x.task.options.findIndex((opt) => opt.right); // an unscored check still has a right option: record it
+    track("pick", i, verdict ?? (real >= 0 ? (i === real ? "right" : "not") : null));
     if (verdict === "not" && lesson.back == null) lesson.missed.push(x.id);
     const xp = award(verdict, lesson.back != null ? 5 : 10);
     lesson.answerAt = items.length;
@@ -1121,6 +1122,7 @@
     const fresh = { step: stageSeen.key !== key, beat: stageSeen.key === key && shown > stageSeen.shown,
       task: done && !(stageSeen.key === key && stageSeen.done), fb: Boolean(reply) && !(stageSeen.key === key && stageSeen.fb) };
     stageSeen = { key, shown, done, fb: Boolean(reply) };
+    if (done && t.type !== "next") track("taskShown"); // the question is up: the reading before it ends here (first call wins)
     const inCls = (on) => (on ? " ls-in" : "");
 
     const part = x.part || 1, partName = d.parts?.[part];

@@ -288,6 +288,8 @@
         skipped: Boolean(v.skipped),
         shown_at: v.shown_at,
         // Unanswered (left, stopped or still open): null, and all of its time is in active_ms_after.
+        // The question came up this far into the visit (after its teaching paragraphs); null on a 'next' step.
+        active_ms_to_task: next || v.taskActive == null ? null : Math.round(v.taskActive),
         active_ms_to_answer: next || !answered ? null : Math.round(v.answerActive),
         active_ms_after: Math.round(next || !answered ? v.active : v.active - v.answerActive),
         wall_ms: Math.max(0, Math.round(now() - v.shownMs)),
@@ -355,7 +357,7 @@
       const t = now();
       visit = {
         seq: seq++, step_id: String(stepId), part: part == null ? null : String(part), kind, attempt,
-        shown_at: iso(t), shownMs: t, active: 0, answerActive: null,
+        shown_at: iso(t), shownMs: t, active: 0, taskActive: null, answerActive: null,
         beats: 0, outcome: null, got: null, of: null, picked: null, asks: 0,
       };
       saveLive();
@@ -367,12 +369,21 @@
       saveLive();
     }
 
+    // The step's question ("Your turn") came up: the reading before it ends here. First call wins.
+    function taskShown() {
+      if (!visit || visit.kind === "next" || visit.taskActive != null || visit.answerActive != null) return;
+      settle();
+      visit.taskActive = visit.active;
+      saveLive();
+    }
+
     // The student submitted an answer (a typed answer, the boxes, a tapped option): the clock to answer stops here,
     // not when Bear's marking comes back.
     function answered() {
       if (!visit) return;
       settle();
       if (visit.answerActive == null) visit.answerActive = visit.active;
+      if (visit.taskActive == null && visit.kind !== "next") visit.taskActive = visit.answerActive; // the question was up by then
       saveLive();
     }
 
@@ -416,7 +427,7 @@
       queue({
         run_id: run.run_id, seq: seq++, lesson_id: run.lesson_id, lesson_v: run.lesson_v,
         step_id: String(stepId), part: part == null ? null : String(part), kind, attempt: 1, skipped: true,
-        shown_at: iso(t), active_ms_to_answer: null, active_ms_after: 0, wall_ms: 0, beats: 0,
+        shown_at: iso(t), active_ms_to_task: null, active_ms_to_answer: null, active_ms_after: 0, wall_ms: 0, beats: 0,
         outcome: null, got: null, of: null, picked: null, asks: 0,
       });
       saveLive();
@@ -554,7 +565,7 @@
     }
 
     return {
-      startRun, resume, showStep, beat, answered, outcome, pick, ask, leaveStep, skipStep, endRun,
+      startRun, resume, showStep, beat, taskShown, answered, outcome, pick, ask, leaveStep, skipStep, endRun,
       tick, markInput, visibilityChanged, pageHide, pageShow, flush,
       readPending, readRing,
       currentRunId: () => run?.run_id || null,

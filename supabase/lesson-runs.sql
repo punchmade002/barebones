@@ -66,6 +66,8 @@ create table if not exists public.lesson_steps (
   attempt smallint not null default 1 check (attempt between 1 and 9),
   skipped boolean not null default false,
   shown_at timestamptz,
+  -- active ms from the step showing to its question ("Your turn") coming up: the reading before it. Null on 'next'.
+  active_ms_to_task integer check (active_ms_to_task between 0 and 14400000),
   active_ms_to_answer integer check (active_ms_to_answer between 0 and 14400000),
   active_ms_after integer check (active_ms_after between 0 and 14400000),
   wall_ms integer check (wall_ms between 0 and 14400000),
@@ -80,6 +82,9 @@ create table if not exists public.lesson_steps (
 );
 
 create index if not exists lesson_steps_step_idx on public.lesson_steps (step_id);
+-- Added after the first draft: a table made by an earlier run of this file gets it here.
+alter table public.lesson_steps add column if not exists active_ms_to_task integer
+  check (active_ms_to_task between 0 and 14400000);
 
 -- Accounts an admin has left out of the stats (all their runs, past and future).
 create table if not exists public.lesson_excluded_users (
@@ -237,6 +242,7 @@ declare
   v_wall bigint;
   v_wall_cap bigint;
   v_ans bigint;
+  v_task bigint;
   v_aft bigint;
   v_sent timestamptz;
   v_shift interval := interval '0';
@@ -452,6 +458,7 @@ begin
       -- figures are cut to fit inside it; with no wall time, there's none.
       v_wall := public.lesson_ms(v_step->>'wall_ms');
       v_ans := public.lesson_ms(v_step->>'active_ms_to_answer');
+      v_task := public.lesson_ms(v_step->>'active_ms_to_task');
       v_aft := public.lesson_ms(v_step->>'active_ms_after');
       v_wall_cap := greatest(0, floor(extract(epoch from (v_now + c_slack - coalesce(v_shown, v_started))) * 1000))::bigint;
       if v_wall > v_wall_cap then
@@ -460,6 +467,7 @@ begin
       if v_wall is null then
         v_ans := null;
         v_aft := null;
+        v_task := null;
       else
         if v_ans > v_wall then
           v_ans := v_wall;
@@ -467,17 +475,24 @@ begin
         if v_aft > v_wall - coalesce(v_ans, 0) then
           v_aft := v_wall - coalesce(v_ans, 0);
         end if;
+        -- the question comes up before it's answered (or, unanswered, within the visit)
+        if v_task > coalesce(v_ans, v_wall) then
+          v_task := coalesce(v_ans, v_wall);
+        end if;
+      end if;
+      if v_kind = 'next' then
+        v_task := null;
       end if;
 
       begin
       insert into public.lesson_steps as s
         (run_id, seq, step_id, part, kind, attempt, skipped, shown_at,
-         active_ms_to_answer, active_ms_after, wall_ms, beats,
+         active_ms_to_task, active_ms_to_answer, active_ms_after, wall_ms, beats,
          outcome, got, "of", picked, asks)
       values
         (v_run_id, v_seq::integer, v_step_id, v_part, v_kind, v_attempt::smallint,
          public.lesson_bool(v_step->>'skipped'), v_shown,
-         v_ans::integer, v_aft::integer, v_wall::integer,
+         v_task::integer, v_ans::integer, v_aft::integer, v_wall::integer,
          case when public.lesson_int(v_step->>'beats') is null then null
               else least(greatest(public.lesson_int(v_step->>'beats'), 0), 500)::integer end,
          v_outcome, v_got, v_of, v_picked::integer,
@@ -489,6 +504,7 @@ begin
         attempt = excluded.attempt,
         skipped = excluded.skipped,
         shown_at = excluded.shown_at,
+        active_ms_to_task = excluded.active_ms_to_task,
         active_ms_to_answer = excluded.active_ms_to_answer,
         active_ms_after = excluded.active_ms_after,
         wall_ms = excluded.wall_ms,
@@ -535,12 +551,17 @@ $$;
 --            finished, stopped, abandoned, in_progress, n_ended, finish_rate,
 --            n_no_steps (ended with no step stored), short_runs, n_incomplete
 --            (finished but a visit is missing or the active time is longer
---            than the run, so not timed); minutes of complete finished FULL
---            runs (n_timed, mean/median/p25/p75 active, median/mean wall);
---            the same for short-mode runs (short_*); replays (replay_n_timed,
---            replay_median_min).
+--            than the run, so not timed). Minutes are on each student's FIRST
+--            TIMED run (complete, finished, full) instead, so stopping once and
+--            finishing in a later run still counts: n_timed, mean/median/p25/
+--            p75 active, median/mean wall, and mean_min split into reading,
+--            answering and feedback (mean_read/answer/feedback_min); the same
+--            for short-mode runs (short_*); later timed full runs by the same
+--            student (replay_n_timed, replay_median_min).
 --   steps:   per lesson, version and step: first attempts of first runs.
---            Time to answer from every answered visit; time after answering
+--            Time to answer from every answered visit, split into reading
+--            before the question comes up (median_read_s) and time on the
+--            question itself (n/mean/median_question_s); time after answering
 --            (time on screen for "next" steps) and total only from visits that
 --            were left and answered; visits left without an answer on their
 --            own (n_unanswered, *_unanswered_s; an abandoned run's last visit
@@ -580,6 +601,18 @@ begin
       max(s.seq) as max_seq,
       max(s.seq) filter (where not s.skipped) as last_seq,
       sum(coalesce(s.active_ms_to_answer, 0) + coalesce(s.active_ms_after, 0)) as active_ms,
+      -- the same time in three parts: reading (a 'next' step, or a question step before its question comes up),
+      -- answering (question up to submit; an unanswered question's time after it came up), feedback (after submit,
+      -- Bear's marking wait included)
+      sum(case
+        when s.kind = 'next' then coalesce(s.active_ms_after, 0)
+        when s.active_ms_to_answer is not null then coalesce(s.active_ms_to_task, 0)
+        else coalesce(s.active_ms_to_task, coalesce(s.active_ms_after, 0)) end) as read_ms,
+      sum(case
+        when s.kind = 'next' then 0
+        when s.active_ms_to_answer is not null then s.active_ms_to_answer - coalesce(s.active_ms_to_task, 0)
+        else coalesce(s.active_ms_after, 0) - coalesce(s.active_ms_to_task, coalesce(s.active_ms_after, 0)) end) as answer_ms,
+      sum(case when s.kind <> 'next' and s.active_ms_to_answer is not null then coalesce(s.active_ms_after, 0) else 0 end) as feedback_ms,
       sum(coalesce(s.wall_ms, 0)) as wall_ms,
       max(s.shown_at + coalesce(s.wall_ms, 0) * interval '1 millisecond') as last_seen
     from public.lesson_steps s
@@ -591,7 +624,7 @@ begin
   allx as (
     select r.run_id, r.user_id, r.lesson_id, r.lesson_v, r.started_at, r.ended_at, r.status,
       r.short, r.sim, r.device, r.is_admin, r.excluded,
-      t.visits, t.max_seq, t.last_seq, t.active_ms, t.wall_ms,
+      t.visits, t.max_seq, t.last_seq, t.active_ms, t.wall_ms, t.read_ms, t.answer_ms, t.feedback_ms,
       left(md5(r.user_id::text), 10) as user_ref,
       exists (select 1 from public.lesson_excluded_users u where u.user_id = r.user_id) as user_excluded,
       case
@@ -613,7 +646,13 @@ begin
     select x.*,
       (x.state = 'finished' and x.complete and x.plausible) as timed,
       row_number() over (partition by x.user_id, x.lesson_id, x.lesson_v order by x.started_at, x.run_id) = 1 as first_v,
-      row_number() over (partition by x.user_id, x.lesson_id order by x.started_at, x.run_id) = 1 as first_all
+      row_number() over (partition by x.user_id, x.lesson_id order by x.started_at, x.run_id) = 1 as first_all,
+      -- each student's first timed run (full and short apart): a student who stopped once and came back later (a new
+      -- run, as a lesson isn't restored across tabs) is timed on the run they finished
+      row_number() over (partition by x.user_id, x.lesson_id, x.lesson_v, (x.state = 'finished' and x.complete and x.plausible), x.short
+        order by x.started_at, x.run_id) = 1 as first_timed_v,
+      row_number() over (partition by x.user_id, x.lesson_id, (x.state = 'finished' and x.complete and x.plausible), x.short
+        order by x.started_at, x.run_id) = 1 as first_timed_all
     from allx x
     where not x.excluded and not x.user_excluded
       and (include_admin or not x.is_admin)
@@ -623,7 +662,8 @@ begin
   rx as (
     select s.*, g.pooled,
       case when g.pooled then null else s.lesson_v end as lv,
-      case when g.pooled then s.first_all else s.first_v end as is_first
+      case when g.pooled then s.first_all else s.first_v end as is_first,
+      s.timed and case when g.pooled then s.first_timed_all else s.first_timed_v end as is_ft
     from scoped s
     cross join (values (false), (true)) as g(pooled)
   ),
@@ -646,26 +686,30 @@ begin
       count(*) filter (where r.is_first and r.short) as short_runs,
       count(*) filter (where r.is_first and r.state = 'finished' and not r.timed) as n_incomplete,
       -- full runs (no optional step skipped)
-      count(*) filter (where r.is_first and r.timed and not r.short) as n_timed,
-      round(avg(r.active_ms) filter (where r.is_first and r.timed and not r.short) / 60000.0, 2) as mean_min,
+      count(*) filter (where r.is_ft and not r.short) as n_timed,
+      round(avg(r.active_ms) filter (where r.is_ft and not r.short) / 60000.0, 2) as mean_min,
       round((percentile_cont(0.5) within group (order by r.active_ms)
-        filter (where r.is_first and r.timed and not r.short))::numeric / 60000.0, 2) as median_min,
+        filter (where r.is_ft and not r.short))::numeric / 60000.0, 2) as median_min,
       round((percentile_cont(0.25) within group (order by r.active_ms)
-        filter (where r.is_first and r.timed and not r.short))::numeric / 60000.0, 2) as p25_min,
+        filter (where r.is_ft and not r.short))::numeric / 60000.0, 2) as p25_min,
       round((percentile_cont(0.75) within group (order by r.active_ms)
-        filter (where r.is_first and r.timed and not r.short))::numeric / 60000.0, 2) as p75_min,
-      round(avg(r.wall_ms) filter (where r.is_first and r.timed and not r.short) / 60000.0, 2) as mean_wall_min,
+        filter (where r.is_ft and not r.short))::numeric / 60000.0, 2) as p75_min,
+      round(avg(r.wall_ms) filter (where r.is_ft and not r.short) / 60000.0, 2) as mean_wall_min,
       round((percentile_cont(0.5) within group (order by r.wall_ms)
-        filter (where r.is_first and r.timed and not r.short))::numeric / 60000.0, 2) as median_wall_min,
+        filter (where r.is_ft and not r.short))::numeric / 60000.0, 2) as median_wall_min,
+      -- mean_min split three ways (means, so the three add up to it)
+      round(avg(r.read_ms) filter (where r.is_ft and not r.short) / 60000.0, 2) as mean_read_min,
+      round(avg(r.answer_ms) filter (where r.is_ft and not r.short) / 60000.0, 2) as mean_answer_min,
+      round(avg(r.feedback_ms) filter (where r.is_ft and not r.short) / 60000.0, 2) as mean_feedback_min,
       -- short-mode runs (optional steps skipped)
-      count(*) filter (where r.is_first and r.timed and r.short) as short_n_timed,
-      round(avg(r.active_ms) filter (where r.is_first and r.timed and r.short) / 60000.0, 2) as short_mean_min,
+      count(*) filter (where r.is_ft and r.short) as short_n_timed,
+      round(avg(r.active_ms) filter (where r.is_ft and r.short) / 60000.0, 2) as short_mean_min,
       round((percentile_cont(0.5) within group (order by r.active_ms)
-        filter (where r.is_first and r.timed and r.short))::numeric / 60000.0, 2) as short_median_min,
-      -- replays (full runs)
-      count(*) filter (where not r.is_first and r.timed and not r.short) as replay_n_timed,
+        filter (where r.is_ft and r.short))::numeric / 60000.0, 2) as short_median_min,
+      -- later timed full runs by the same student (replays)
+      count(*) filter (where r.timed and not r.is_ft and not r.short) as replay_n_timed,
       round((percentile_cont(0.5) within group (order by r.active_ms)
-        filter (where not r.is_first and r.timed and not r.short))::numeric / 60000.0, 2) as replay_median_min,
+        filter (where r.timed and not r.is_ft and not r.short))::numeric / 60000.0, 2) as replay_median_min,
       min(r.started_at) as first_run,
       max(r.started_at) as last_run
     from rx r
@@ -710,6 +754,14 @@ begin
       round(avg(v.active_ms_to_answer) filter (where not v.skipped) / 1000.0, 1) as mean_answer_s,
       round((percentile_cont(0.5) within group (order by v.active_ms_to_answer)
         filter (where not v.skipped))::numeric / 1000.0, 1) as median_answer_s,
+      -- reading before the question, and the question itself (up to submit), for answered visits
+      round((percentile_cont(0.5) within group (order by v.active_ms_to_task)
+        filter (where not v.skipped and v.active_ms_to_answer is not null))::numeric / 1000.0, 1) as median_read_s,
+      count(*) filter (where not v.skipped and v.active_ms_to_answer is not null and v.active_ms_to_task is not null) as n_question_time,
+      round(avg(v.active_ms_to_answer - v.active_ms_to_task)
+        filter (where not v.skipped and v.active_ms_to_task is not null) / 1000.0, 1) as mean_question_s,
+      round((percentile_cont(0.5) within group (order by v.active_ms_to_answer - v.active_ms_to_task)
+        filter (where not v.skipped and v.active_ms_to_task is not null))::numeric / 1000.0, 1) as median_question_s,
       count(*) filter (where v.after_ok) as n_after_time,
       round(avg(v.active_ms_after) filter (where v.after_ok) / 1000.0, 1) as mean_after_s,
       round((percentile_cont(0.5) within group (order by v.active_ms_after)

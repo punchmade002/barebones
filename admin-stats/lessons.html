@@ -325,7 +325,7 @@
       const sections = [
         ["All lessons", `<p class="lede">Each lesson's latest version seen. Measured minutes are full runs only (no optional step skipped), each student's first run, finished with every step visit stored. The registry's <code>minutes</code> (lessons/index.js) is the current estimate, not a measurement. Measured figures show only from ${LOW} timed runs.</p>
           ${overview(d, ids)}`],
-        [esc(lessonName(lesson)), `<p class="lede">${esc(lesson)}${current ? ` · the lesson file is on v${esc(current)} now` : ""}. Times are <b>active</b> time: tab visible, and a gap with no tap or key press counts for at most 5 minutes (the rest of a longer gap is left out, so a long copybook stretch is undercounted; wall time is shown beside it). Every figure is from each student's <b>first run</b> of the lesson, so a replay doesn't count twice; replays are counted on their own. A new <code>?v=</code> on the lesson file starts that version's figures afresh (pick “All versions pooled” to see them together). Test runs, and runs or accounts you excluded, are never counted.</p>
+        [esc(lessonName(lesson)), `<p class="lede">${esc(lesson)}${current ? ` · the lesson file is on v${esc(current)} now` : ""}. Times are <b>active</b> time: tab visible, and a gap with no tap or key press counts for at most 5 minutes (the rest of a longer gap is left out, so a long copybook stretch is undercounted; wall time is shown beside it). Rates are from each student's <b>first run</b> of the lesson, and minutes from their <b>first finished run</b>, so a replay doesn't count twice; replays are counted on their own. A new <code>?v=</code> on the lesson file starts that version's figures afresh (pick “All versions pooled” to see them together). Test runs, and runs or accounts you excluded, are never counted.</p>
           ${picker}${offer}${verNote}
           ${L ? summary(L) : (noStudents ? "" : `<p class="empty">No runs match these switches.</p>`)}`],
         ...(L ? [
@@ -394,16 +394,19 @@
         ${kpi("Students", num(L.first_runs), `first runs: ${num(L.finished)} finished · ${num(L.stopped)} stopped · ${num(L.abandoned)} abandoned · ${num(L.in_progress)} in progress${L.short_runs ? ` · ${num(L.short_runs)} in short mode` : ""}<br>${num(L.replay_runs)} replay${L.replay_runs === 1 ? "" : "s"} counted apart · ${num(L.runs)} runs in all<br>${nTag(L.first_runs, "first runs")}`)}
         ${kpi("Finished", isNum(L.finish_rate) ? `${Math.round(L.finish_rate * 100)}%` : "—", `of first runs that have ended (in-progress ones left out)${L.n_no_steps ? `; ${num(L.n_no_steps)} ended with no step stored` : ""}<br>${nTag(ended, "ended runs")}`)}
         ${kpi("Median minutes", mins(L.median_min), `active, full runs (no step skipped)${isNum(L.p25_min) ? `; middle half ${mins(L.p25_min)}–${mins(L.p75_min)}` : ""}<br>${nTag(L.n_timed, "timed runs")}`)}
-        ${kpi("Mean minutes", mins(L.mean_min), `active, full runs<br>${nTag(L.n_timed, "timed runs")}`)}
+        ${kpi("Mean minutes", mins(L.mean_min), `active, full runs${isNum(L.mean_read_min) ? `: <b>${mins(L.mean_read_min)}</b> reading (teaching) · <b>${mins(L.mean_answer_min)}</b> on questions · <b>${mins(L.mean_feedback_min)}</b> on Bear's feedback (marking wait included)` : ""}<br>${nTag(L.n_timed, "timed runs")}`)}
         ${kpi("Median wall minutes", mins(L.median_wall_min), `whole time on the lesson's screens, same runs (mean ${mins(L.mean_wall_min)})<br>${nTag(L.n_timed, "timed runs")}`)}
         ${kpi("Short mode", mins(L.short_median_min), `median active min of runs that skipped optional steps (mean ${mins(L.short_mean_min)})<br>${nTag(L.short_n_timed, "timed short runs")}`)}
       </div>
-      <p class="stamp" style="margin-top:8px">Timed = finished, every step visit stored, and active time no longer than the run itself; ${num(L.n_incomplete)} finished first run${L.n_incomplete === 1 ? "" : "s"} not timed for that reason. Replays: median ${mins(L.replay_median_min)} active min (${nTag(L.replay_n_timed, "timed replays")}). An open run counts as in progress until its last activity is an hour old, then as abandoned. Runs: ${when(L.first_run)} to ${when(L.last_run)}.</p>`;
+      <p class="stamp" style="margin-top:8px">Timed = each student's first finished run with every step visit stored and active time no longer than the run itself (a student who stopped once and finished later is timed on the finished run). Reading = “next” steps plus a question step's paragraphs before “Your turn” comes up; questions = from “Your turn” to submitting (an unanswered question's time after it came up); feedback = after submitting, which teaches too. ${num(L.n_incomplete)} finished first run${L.n_incomplete === 1 ? "" : "s"} not timed for that reason. Later timed runs by the same students: median ${mins(L.replay_median_min)} active min (${nTag(L.replay_n_timed, "timed replays")}). An open run counts as in progress until its last activity is an hour old, then as abandoned. Runs: ${when(L.first_run)} to ${when(L.last_run)}.</p>`;
     }
 
     // The time a step is judged by: time to answer, or time on screen for a "next" step (there's nothing to answer).
-    const judgeTime = (s) => (s.kind === "next" ? s.median_after_s : s.median_answer_s);
-    const judgeN = (s) => (s.kind === "next" ? s.n_after_time : s.n_answer_time);
+    // For a question step, the time on the question itself (from "Your turn" to submitting), so a long teaching lead-in
+    // above it doesn't make it look hard; time to answer only where that isn't recorded.
+    const qTime = (s) => s.n_question_time > 0;
+    const judgeTime = (s) => (s.kind === "next" ? s.median_after_s : qTime(s) ? s.median_question_s : s.median_answer_s);
+    const judgeN = (s) => (s.kind === "next" ? s.n_after_time : qTime(s) ? s.n_question_time : s.n_answer_time);
     const stepName = (s) => `${esc(s.step_id)}${s.part != null && s.part !== "" ? ` <span class="n">part ${esc(s.part)}</span>` : ""}`;
 
     // Each rule judges a step only on at least LOW observations; with fewer, a rule that would fire goes to
@@ -421,7 +424,7 @@
           add(s, `Questions to Bear: <b>${(s.total_asks / s.n_reached * 5).toFixed(1)} per 5 visits</b> (${num(s.total_asks)} asks, ${num(s.n_reached)} visits) ${nTag(s.n_reached, "visits")}`, s.n_reached);
         const t = judgeTime(s), km = kindMed[s.kind];
         if (isNum(t) && isNum(km) && (byKind[s.kind] || []).length >= 2 && t > 2 * km)
-          add(s, `${s.kind === "next" ? "Median time on screen" : "Median time to answer"}: <b>${secs(t)}</b>, over twice the ${secs(km)} median of this lesson's ${esc(s.kind)} steps ${nTag(judgeN(s), "timed")}`, judgeN(s));
+          add(s, `${s.kind === "next" ? "Median time on screen" : qTime(s) ? "Median time on the question (after reading)" : "Median time to answer"}: <b>${secs(t)}</b>, over twice the ${secs(km)} median of this lesson's ${esc(s.kind)} steps ${nTag(judgeN(s), "timed")}`, judgeN(s));
         if (s.n_reached > 0 && s.n_left_first > 0 && s.n_left_first / s.n_reached >= 0.15)
           add(s, `Students who reached it and stopped here: <b>${pct(s.n_left_first, s.n_reached)}</b> (${num(s.n_left_first)} of ${num(s.n_reached)} stopped or abandoned on their first try at it) ${nTag(s.n_reached, "reached")}`, s.n_reached);
         if (s.n_unanswered > 0 && s.n_unanswered / s.n_reached >= 0.15)
@@ -436,7 +439,7 @@
       const rules = `<ul class="rules">
         <li>first-try right rate under 50% (partly counts as not right)</li>
         <li>more than 1 question to Bear per 5 visits</li>
-        <li>median time to answer over twice the median of the lesson's steps of the same kind (for “next” steps: time on screen)</li>
+        <li>median time on the question (from “Your turn” to submitting) over twice the median of the lesson's steps of the same kind (for “next” steps: time on screen)</li>
         <li>15% or more of the students who reached the step stopping or abandoning the lesson there</li>
         <li>15% or more of the students who reached the step leaving it without an answer</li>
         <li>each rule only on ${LOW} or more observations; fewer go under “too few to judge”</li></ul>`;
@@ -474,7 +477,7 @@
           <td class="nw">${stepName(s)}${flags.has(s.step_id) ? ' <span class="pill hot">look</span>' : ""}</td>
           <td>${esc(s.kind)}</td>
           <td class="n">${num(s.n_reached)}${s.n_skipped ? `<span class="n">${num(s.n_skipped)} skipped</span>` : ""}${s.n_open ? `<span class="n">${num(s.n_open)} still on it</span>` : ""}${s.n_reached < LOW ? `<span class="few">too few</span>` : ""}</td>
-          <td class="n">${s.kind === "next" ? "—" : `${secs(s.median_answer_s)} <span class="n">(${secs(s.mean_answer_s)}) n=${num(s.n_answer_time)}</span>`}</td>
+          <td class="n">${s.kind === "next" ? "—" : `${secs(s.median_answer_s)} <span class="n">(${secs(s.mean_answer_s)}) n=${num(s.n_answer_time)}</span>${qTime(s) ? `<span class="n">reading ${secs(s.median_read_s)} · question ${secs(s.median_question_s)} (${secs(s.mean_question_s)})</span>` : ""}`}</td>
           <td class="n">${secs(s.median_after_s)} <span class="n">(${secs(s.mean_after_s)}) n=${num(s.n_after_time)}</span></td>
           <td class="n">${secs(s.median_total_s)} <span class="n">(${secs(s.mean_total_s)}) n=${num(s.n_total_time)}</span></td>
           <td class="n">${s.kind === "next" ? "—" : `${secs(s.median_unanswered_s)} <span class="n">n=${num(s.n_unanswered)}</span>`}</td>
@@ -540,7 +543,9 @@
       runs.forEach((r) => { const k = `${r.lesson_id}|${r.lesson_v ?? ""}`; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(r); });
       const sumRows = [...groups.entries()].map(([k, rs]) => {
         const real = rs.filter((r) => !r.test);
-        const fin = real.filter((r) => r.status === "done" && isNum(r.active_min));
+        // the server's rule for a timed run: finished, full (not short), every visit 0..n-1 stored
+        const whole = (r) => r.steps.length > 0 && r.steps.every((st) => isNum(st.seq)) && new Set(r.steps.map((st) => st.seq)).size === Math.max(...r.steps.map((st) => st.seq)) + 1;
+        const fin = real.filter((r) => r.status === "done" && !r.short && isNum(r.active_min) && whole(r));
         return `<tr><td>${esc(lessonName(rs[0].lesson_id))} <span class="n">${esc(rs[0].lesson_id)}</span></td><td>v${esc(rs[0].lesson_v ?? "?")}</td>
           <td class="n">${num(real.length)}${rs.length > real.length ? ` <span class="n">+${rs.length - real.length} test</span>` : ""}</td>
           <td class="n">${num(fin.length)}</td>
@@ -550,6 +555,7 @@
       const stepRow = (s) => `<tr>
         <td class="n">${num(s.seq)}</td><td>${esc(s.step_id)}${s.part != null ? ` <span class="n">part ${esc(s.part)}</span>` : ""}</td><td>${esc(s.kind)}</td>
         <td class="n">${num(s.attempt)}${s.skipped ? ' <span class="pill">skipped</span>' : ""}</td>
+        <td class="n">${secs(isNum(s.active_ms_to_task) ? s.active_ms_to_task / 1000 : null)}</td>
         <td class="n">${secs(isNum(s.active_ms_to_answer) ? s.active_ms_to_answer / 1000 : null)}</td>
         <td class="n">${secs(isNum(s.active_ms_after) ? s.active_ms_after / 1000 : null)}</td>
         <td class="n">${secs(isNum(s.wall_ms) ? s.wall_ms / 1000 : null)}</td>
@@ -558,7 +564,7 @@
         <td class="n">${isNum(s.picked) ? `option ${s.picked + 1}` : "—"}</td><td class="n">${num(s.asks ?? 0)}</td></tr>`;
 
       box.innerHTML = head + `
-        <div class="card scroll"><h3>Per lesson</h3><p class="desc">Test runs are listed but not counted. Minutes are active time of finished runs.</p>
+        <div class="card scroll"><h3>Per lesson</h3><p class="desc">Test runs are listed but not counted. Minutes are active time of finished full runs with every step stored (as on the server; short-mode runs left out).</p>
           <table><thead><tr><th>Lesson</th><th>Version</th><th class="n">Runs</th><th class="n">Finished</th><th class="n">Median minutes</th></tr></thead><tbody>${sumRows}</tbody></table></div>
         <div class="card"><h3>Each run</h3><p class="desc">Newest first. Open one to see every step visit.</p>
           ${runs.map((r) => `<details class="run"><summary>
@@ -566,8 +572,8 @@
               <span>${esc(r.status ?? "?")}</span><span>${mins(r.active_min)} active min</span><span class="n">${mins(r.wall_min)} wall min · ${num(r.steps.length)} step visits</span>
               ${r.test ? '<span class="pill">test</span>' : ""}${r.sim ? '<span class="pill">simulator</span>' : ""}${r.short ? '<span class="pill">short</span>' : ""}${r.device ? `<span class="pill">${esc(r.device)}</span>` : ""}
             </summary>
-            <div class="scroll"><table><thead><tr><th class="n">#</th><th>Step</th><th>Kind</th><th class="n">Attempt</th><th class="n">To answer</th><th class="n">Then</th><th class="n">Wall</th><th class="n">Taps</th><th>Outcome</th><th class="n">Score</th><th class="n">Picked</th><th class="n">Asks</th></tr></thead>
-              <tbody>${r.steps.map(stepRow).join("") || `<tr><td colspan="12" class="empty">No steps recorded.</td></tr>`}</tbody></table></div>
+            <div class="scroll"><table><thead><tr><th class="n">#</th><th>Step</th><th>Kind</th><th class="n">Attempt</th><th class="n">Question up</th><th class="n">To answer</th><th class="n">Then</th><th class="n">Wall</th><th class="n">Taps</th><th>Outcome</th><th class="n">Score</th><th class="n">Picked</th><th class="n">Asks</th></tr></thead>
+              <tbody>${r.steps.map(stepRow).join("") || `<tr><td colspan="13" class="empty">No steps recorded.</td></tr>`}</tbody></table></div>
           </details>`).join("")}
         </div>`;
     }

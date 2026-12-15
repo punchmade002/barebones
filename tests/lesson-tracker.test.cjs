@@ -262,13 +262,16 @@ test("the redo round's visit is attempt 2, and skipped optional steps are marked
   assert.equal(h.pending().runs[runId].short, true);
 });
 
-test("an unscored choice keeps the option picked with no outcome; an unscored typed step keeps Bear's verdict", () => {
+test("a choice keeps the option picked and its outcome (a prediction with no right option: none); a typed step keeps Bear's verdict", () => {
   const h = harness({ online: false });
   const t = h.tracker;
   t.startRun({ lessonId: "maths-statistics-1" });
   t.showStep(step("guess", "choice"));
   h.wait(5000);
-  t.pick(3, null);
+  t.pick(3, null); // a prediction: no right option
+  t.leaveStep();
+  t.showStep(step("check-2", "choice"));
+  t.pick(0, "right"); // an unscored check: bear-chat passes the right option's verdict for the stats only
   t.leaveStep();
   t.showStep(step("try", "type"));
   t.answered();
@@ -278,9 +281,10 @@ test("an unscored choice keeps the option picked with no outcome; an unscored ty
   t.answered();
   t.outcome({ outcome: "partly", got: 6, of: 10 });
   t.leaveStep();
-  const [guess, tried, boxes] = h.pending().steps;
+  const [guess, check, tried, boxes] = h.pending().steps;
   assert.equal(guess.picked, 3);
   assert.equal(guess.outcome, null);
+  assert.deepEqual([check.picked, check.outcome], [0, "right"]);
   assert.equal(guess.active_ms_to_answer, 5000);
   assert.equal(tried.outcome, "not");
   assert.deepEqual([boxes.got, boxes.of, boxes.outcome], [6, 10, "partly"]);
@@ -563,6 +567,50 @@ test("the local ring is also cut by size, oldest run first", () => {
   assert.equal(ring.at(-1).steps.length, 400);
 });
 
+test("time before the question comes up is kept apart from time answering it; a 'next' step has none", () => {
+  const h = harness({ online: false });
+  const t = h.tracker;
+  t.startRun({ lessonId: "maths-statistics-1" });
+  t.showStep(step("A0", "next"));
+  h.wait(20000);
+  t.taskShown(); // ignored on a 'next' step
+  t.leaveStep();
+  t.showStep(step("A1", "choice"));
+  h.wait(30000); // reading two paragraphs
+  t.beat();
+  t.taskShown();
+  h.wait(10000); // the render calls it again: first call wins
+  t.taskShown();
+  h.wait(5000);
+  t.pick(1, "right");
+  h.wait(8000);
+  t.leaveStep();
+  t.showStep(step("A2", "type")); // a reload lost the render call: answering marks the question as up
+  h.wait(12000);
+  t.answered();
+  t.leaveStep();
+  const [a0, a1, a2] = h.pending().steps;
+  assert.equal(a0.active_ms_to_task, null);
+  assert.deepEqual([a1.active_ms_to_task, a1.active_ms_to_answer, a1.active_ms_after], [30000, 45000, 8000]);
+  assert.deepEqual([a2.active_ms_to_task, a2.active_ms_to_answer], [12000, 12000]);
+});
+
+test("the question-up time survives a reload", () => {
+  const h = harness({ online: false });
+  h.tracker.startRun({ lessonId: "maths-statistics-1" });
+  h.tracker.showStep(step("A1", "choice"));
+  h.wait(15000);
+  h.tracker.taskShown();
+  h.tracker.pageHide();
+  h.tracker = h.page();
+  assert.equal(h.tracker.resume(), true);
+  h.wait(5000);
+  h.tracker.pick(0, "not");
+  h.tracker.leaveStep();
+  const a1 = h.pending().steps.filter((s) => s.step_id === "A1").at(-1);
+  assert.equal(a1.active_ms_to_task, 15000);
+});
+
 // bear-chat.js hooks: their order is what keeps the outcomes right, and no test would see a hook moved below the
 // line that hides an unscored step's verdict. Checked on the source.
 test("bear-chat.js takes each outcome before the app hides or scores it, and ends the run before the lesson goes", () => {
@@ -576,6 +624,10 @@ test("bear-chat.js takes each outcome before the app hides or scores it, and end
   // lessonPick: track("pick") before award().
   const pickFn = at("function lessonPick(");
   assert.ok(at('track("pick"', pickFn) < at("award(", pickFn));
+  // An unscored check still records right/not from the lesson file's right option (the screen shows no verdict).
+  assert.ok(at("x.task.options.findIndex((opt) => opt.right)", pickFn) < at('track("pick"', pickFn));
+  // The stage tells the tracker when the question comes up.
+  assert.match(src, /if \(done && t\.type !== "next"\) track\("taskShown"\)/);
   // send(): an Ask Bear question is counted only when the student sent it (not an automatic send).
   assert.match(src, /if \(lesson && !auto\) track\("ask"\)/);
   // lessonEnd, the unmount and "fresh": endRun before lesson = null.
