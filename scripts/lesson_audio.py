@@ -21,8 +21,19 @@ MODEL = "hf://gradium/phonon-31m-en"
 ROOT = Path(__file__).resolve().parent.parent
 
 
+# Maths signs said as words (lessons write subtraction with the minus sign −; a hyphen between digits is a range) (the voice model reads raw symbols unreliably). Only what is spoken changes, not the
+# text keys, so recorded clips stay matched.
+SIGNS = [(r"\s*×\s*", " times "), (r"\s*÷\s*", " divided by "), (r"\s*−\s*", " minus "), (r"(?<=\d)-(?=\d)", " to "),
+         (r"\s*=\s*", " equals "), (r"(?<=[\d\s)a-z])\s*\+\s*(?=[\d(a-z])", " plus "), (r"\s*∈\s*N\b", " is in N"),
+         (r"(?<=\d)/(?=\d)", " over "), (r"\s*≤\s*", " is at most "), (r"\s*≥\s*", " is at least ")]
+
+
 def spoken(text: str) -> str:
-    return text.replace("**", "")  # bold marks are for the eye
+    import re
+    text = text.replace("**", "")  # bold marks are for the eye
+    for pat, word in SIGNS:
+        text = re.sub(pat, word, text)
+    return re.sub(r" {2,}", " ", text)
 
 
 def main() -> int:
