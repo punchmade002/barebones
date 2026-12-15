@@ -45,8 +45,8 @@ function resolveLesson(id) {
 
 // The template: the last built lesson of the subject (registry order), not a chapter test, not this lesson. If the
 // subject has none, the last built lesson of any subject, marked crossSubject.
-function templateFor(id, subject, forced) {
-  const reg = registry(), ids = Object.keys(reg).filter((k) => k !== id && reg[k].kind !== "test");
+function templateFor(id, subject, forced, ok = () => true) {
+  const reg = registry(), ids = Object.keys(reg).filter((k) => k !== id && reg[k].kind !== "test" && ok(k));
   if (forced) { if (!reg[forced]) fail(`--template ${forced} is not in lessons/index.js`); return { id: forced, crossSubject: reg[forced].subject !== subject }; }
   const same = ids.filter((k) => reg[k].subject === subject);
   if (same.length) return { id: same[same.length - 1], crossSubject: false };
@@ -116,8 +116,9 @@ function taskTypeOf(s) {
   if (/^(round-\d+|exam)$/.test(s.id)) return "questions";
   if (/^check-/.test(s.id)) return "choice";
   if (/^(intro|half|before)$/.test(s.id)) return "next";
-  if (/\bchoice\b/i.test(h)) return "choice";
-  if (/\btyped?\b|\btype step\b/i.test(h)) return "type";
+  const c = h.search(/\bchoice\b/i), t = h.search(/\btyped?\b|\btype step\b/i); // the first one named wins
+  if (c >= 0 && (t < 0 || c < t)) return "choice";
+  if (t >= 0) return "type";
   if (/\b(questions|box)\b/i.test(h)) return "questions";
   if (/\bnext\b/i.test(h)) return "next";
   return null;
