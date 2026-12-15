@@ -209,6 +209,9 @@
     const { error } = await authClient.auth.signOut();
     if (error) throw error;
     localStorage.removeItem("bb_has_auth_session");
+    // The Bear lesson runs kept in this browser (lesson-tracker.js): the next person on a shared device mustn't see
+    // them. Runs still waiting to send are kept per account and go when that account signs in again.
+    localStorage.removeItem("bb-lesson-runs-v1");
   }
 
   async function sendPasswordReset(email) {
@@ -400,6 +403,28 @@
     if (error) throw error;
   }
 
+  // The same, for a page being hidden or closed: a plain fetch with keepalive, which the browser finishes after the
+  // page has gone (supabase-js's rpc() waits on the session before it fetches, so an unload cancels it). Started
+  // synchronously with the cached token; returns false when it can't start one (signed out, too big for keepalive's
+  // 64 KB). Never throws; whether it landed isn't known, so the caller keeps its queue.
+  function recordLessonEventsKeepalive(payload) {
+    const token = session?.access_token;
+    if (!configured || !token || !payload?.runs?.length || typeof fetch !== "function") return false;
+    const body = JSON.stringify({ payload });
+    if (body.length > 60000) return false;
+    try {
+      fetch(`${url}/rest/v1/rpc/record_lesson_events`, {
+        method: "POST",
+        keepalive: true,
+        headers: { apikey: key, Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+        body,
+      }).catch(() => {});
+      return true;
+    } catch (error) {
+      return false;
+    }
+  }
+
   // The signed-in student's own rows from sinceDay ("YYYY-MM-DD") on: [{ day, subject, seconds }].
   // Filtered by user id because admins can read everyone's rows; paged past the API's row cap.
   async function myUsage(sinceDay) {
@@ -443,6 +468,7 @@
     rpc,
     recordUsage,
     recordLessonEvents,
+    recordLessonEventsKeepalive,
     myUsage,
     adminUsageStats,
     submitFeedback,

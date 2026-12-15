@@ -109,6 +109,7 @@
       .card { padding: 14px 14px 16px; }
       .chapter > h2 { font-size: 1.4rem; }
       section.chapter { margin-top: 32px; }
+      .btn.small { min-height: 44px; padding: 8px 12px; } /* a finger-sized target on phones */
     }
     .reveal { animation: rise .5s var(--ease) both; }
     @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
@@ -119,7 +120,7 @@
   <main class="wrap">
     <header class="top reveal">
       <div>
-        <div class="kicker">bare bones · admin</div>
+        <div class="kicker">bare bones · admin · <a href="./" style="color:inherit">usage stats</a></div>
         <h1>Lesson runs<em>.</em></h1>
       </div>
       <div class="controls" id="top-controls"></div>
@@ -146,8 +147,10 @@
   </main>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <!-- Lesson titles and current versions. Present when this page is served from the app's own folder; harmless 404 elsewhere. -->
-  <script src="../lessons/index.js" onerror="void 0"></script>
+  <!-- Lesson titles, current versions and the registry's minutes. From the app's own folder when this page is served
+       beside it; on the admin deploy (root admin-stats, no ../lessons/) from the live site instead; without either,
+       raw lesson ids. -->
+  <script src="../lessons/index.js" onerror="(function(){var s=document.createElement('script');s.src='https://barebones.ie/lessons/index.js';s.onload=function(){window.dispatchEvent(new Event('bb-lessons-loaded'))};document.head.appendChild(s)})()"></script>
   <script>
     // Same public values as the main site's auth-config.js. The publishable key is
     // meant to be public; admin_lesson_stats() checks admin rights on the server.
@@ -166,7 +169,7 @@
     const LOCAL_KEY = "bb-lesson-runs-v1";
     const $ = (id) => document.getElementById(id);
     const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-    const REG = (window.BarebonesLessons && window.BarebonesLessons.LESSONS) || {};
+    const reg = () => (window.BarebonesLessons && window.BarebonesLessons.LESSONS) || {};
 
     // ── Formatting ──
     const isNum = (v) => typeof v === "number" && isFinite(v);
@@ -181,9 +184,9 @@
     const pct = (k, n) => (n ? `${Math.round((100 * k) / n)}%` : "—");
     const nTag = (n, what = "") => (n < LOW ? `<span class="few">n=${n}${what ? " " + what : ""}, too few to trust</span>` : `<span class="n">n=${n}${what ? " " + what : ""}</span>`);
     const when = (iso) => (iso ? new Date(iso).toLocaleString("en-IE", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "—");
-    const lessonName = (id) => (REG[id] ? `${REG[id].title}` : id);
+    const lessonName = (id) => (reg()[id] ? `${reg()[id].title}` : id);
     const fileVersion = (id) => {
-      const files = REG[id] && REG[id].files;
+      const files = reg()[id] && reg()[id].files;
       if (!files || !files.length) return null;
       const own = files.find((f) => f.includes(`/${id}.js`)) || files[files.length - 1];
       const m = /[?&]v=([^&]+)/.exec(own);
@@ -204,11 +207,11 @@
     const client = window.supabase?.createClient(cfg.supabaseUrl, cfg.supabasePublishableKey, {
       auth: { storageKey: "bb-admin-stats-auth", persistSession: true },
     });
-    const state = { data: null, lesson: null, version: "latest", admin: false, sim: false, allRuns: false, signedIn: false, error: "" };
+    const state = { data: null, lesson: null, version: "latest", admin: false, sim: false, allRuns: false, signedIn: false, error: "", sections: 0 };
 
     function describeError(error) {
       const msg = String(error?.message || error || "");
-      if (/could not find the function|PGRST202|does not exist/i.test(msg) || error?.code === "PGRST202" || error?.code === "42883")
+      if (/could not find the function|PGRST202|function [^ ]+ does not exist/i.test(msg) || error?.code === "PGRST202" || error?.code === "42883")
         return "The SQL isn't applied yet: run supabase/lesson-runs.sql in the Supabase SQL editor. The “This browser” section below works without it.";
       if (/admin/i.test(msg)) return "This account isn't an admin.";
       if (/failed to fetch|network/i.test(msg)) return "Couldn't reach Supabase (offline?).";
@@ -264,14 +267,17 @@
     function renderServer() {
       topControls();
       const box = $("server");
-      if (!state.signedIn) { box.innerHTML = ""; return; }
-      if (state.error) { box.innerHTML = `<section class="chapter"><div class="note"><b>Can't load the stats.</b> ${esc(state.error)}</div></section>`; return; }
+      state.sections = 0;
+      if (!state.signedIn) { box.innerHTML = ""; renderLocal(); return; }
+      if (state.error) { box.innerHTML = `<section class="chapter"><div class="note"><b>Can't load the stats.</b> ${esc(state.error)}</div></section>`; renderLocal(); return; }
       const d = state.data;
-      if (!d) { box.innerHTML = `<section class="chapter"><p class="empty">Loading…</p></section>`; return; }
+      if (!d) { box.innerHTML = `<section class="chapter"><p class="empty">Loading…</p></section>`; renderLocal(); return; }
 
       const ids = lessonIds(d);
       if (!ids.length) {
+        state.sections = 1;
         box.innerHTML = `<section class="chapter reveal"><h2><span>01</span>Lessons</h2><div class="note"><b>No lesson runs on the server yet.</b> Runs arrive as students (or you) play a Bear lesson while signed in. Test runs (localStorage <code>bb_lesson_tracker_test</code> = 1) are never counted.</div></section>`;
+        renderLocal();
         return;
       }
       if (!ids.includes(state.lesson)) state.lesson = ids[0];
@@ -315,28 +321,27 @@
       const verNote = ver == null && versions.length > 1
         ? `<div class="note"><b>Versions pooled.</b> Steps can change between versions, so a step's numbers may mix old and new wording. Pick one version to compare like with like.</div>` : "";
 
-      box.innerHTML = `
-        <section class="chapter reveal">
-          <h2><span>01</span>${esc(lessonName(lesson))}</h2>
-          <p class="lede">${esc(lesson)}${current ? ` · the lesson file is on v${esc(current)} now` : ""}. Times are <b>active</b> time: tab visible, with any gap over 5 minutes since the last tap or key press left out. Test runs and runs you excluded are never counted.</p>
+      // Sections in order, numbered as they're shown.
+      const sections = [
+        ["All lessons", `<p class="lede">Each lesson's latest version seen. Measured minutes are full runs only (no optional step skipped), each student's first run, finished with every step visit stored. The registry's <code>minutes</code> (lessons/index.js) is the current estimate, not a measurement. Measured figures show only from ${LOW} timed runs.</p>
+          ${overview(d, ids)}`],
+        [esc(lessonName(lesson)), `<p class="lede">${esc(lesson)}${current ? ` · the lesson file is on v${esc(current)} now` : ""}. Times are <b>active</b> time: tab visible, and a gap with no tap or key press counts for at most 5 minutes (the rest of a longer gap is left out, so a long copybook stretch is undercounted; wall time is shown beside it). Every figure is from each student's <b>first run</b> of the lesson, so a replay doesn't count twice; replays are counted on their own. A new <code>?v=</code> on the lesson file starts that version's figures afresh (pick “All versions pooled” to see them together). Test runs, and runs or accounts you excluded, are never counted.</p>
           ${picker}${offer}${verNote}
-          ${L ? summary(L) : (noStudents ? "" : `<p class="empty">No runs match these switches.</p>`)}
-        </section>
-        ${L ? `
+          ${L ? summary(L) : (noStudents ? "" : `<p class="empty">No runs match these switches.</p>`)}`],
+        ...(L ? [
+          ["Needs a look", looks(L, steps)],
+          ["Step by step", `<p class="lede">First attempts of first runs (a step's redo round is counted separately). Skipped steps (short mode) aren't in "reached" or the times. A step still on screen in a run in progress is in "reached" but in no time; the last step of an abandoned run (the tab closed on it) counts under "left unanswered" when it had no answer, with its time up to the last copy the browser sent. For question boxes the figures are for the whole step: the tracker doesn't know which box lost the marks (Bear marks by mark point, not by box).</p>
+          ${stepTable(L, steps)}`],
+        ] : []),
+        ["Runs", `<p class="lede">Most recent first. Exclude a run to leave it out of every number above (a run you know was broken or not a real attempt), or exclude its account to leave out all of that account's runs, now and later (one account flooding the stats). Both stay listed so you can put them back. “Student” is a short code for the account, not its name.</p>
+          ${runTable(runs)}`],
+      ];
+      state.sections = sections.length;
+      box.innerHTML = sections.map(([title, html], i) => `
         <section class="chapter reveal">
-          <h2><span>02</span>Needs a look</h2>
-          ${looks(L, steps)}
-        </section>
-        <section class="chapter reveal">
-          <h2><span>03</span>Step by step</h2>
-          <p class="lede">First attempts only (a step's redo round is counted separately). Skipped steps (short mode) aren't in "reached" or the times.</p>
-          ${stepTable(L, steps)}
-        </section>` : ""}
-        <section class="chapter reveal">
-          <h2><span>04</span>Runs</h2>
-          <p class="lede">Most recent first. Exclude a run to leave it out of every number above (a run you know was broken or not a real attempt); it stays listed so you can put it back.</p>
-          ${runTable(runs)}
-        </section>`;
+          <h2><span>${String(i + 1).padStart(2, "0")}</span>${title}</h2>
+          ${html}
+        </section>`).join("");
 
       $("pick-lesson").addEventListener("change", (e) => { state.lesson = e.target.value; state.version = "latest"; renderServer(); });
       $("pick-version").addEventListener("change", (e) => { state.version = e.target.value === versions[0] ? "latest" : e.target.value; renderServer(); });
@@ -349,17 +354,51 @@
         if (error) { alert(describeError(error)); b.disabled = false; return; }
         load();
       }));
+      box.querySelectorAll("[data-exclude-user]").forEach((b) => b.addEventListener("click", async () => {
+        b.disabled = true;
+        const { error } = await client.rpc("admin_exclude_lesson_user", { p_user_ref: b.dataset.excludeUser, p_excluded: b.dataset.to === "1" });
+        if (error) { alert(describeError(error)); b.disabled = false; return; }
+        load();
+      }));
+      box.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => { state.lesson = b.dataset.open; state.version = "latest"; renderServer(); $("pick-lesson")?.scrollIntoView({ block: "center" }); }));
+      renderLocal();
+    }
+
+    // One row per lesson: its latest version's measured minutes beside the registry's estimate.
+    function overview(d, ids) {
+      const rows = ids.map((id) => {
+        const vs = (d.lessons || []).filter((l) => l.lesson_id === id && l.lesson_v != null);
+        const L = vs.sort((a, b) => verSort(a.lesson_v, b.lesson_v))[0] || null;
+        const est = reg()[id] && isNum(reg()[id].minutes) ? reg()[id].minutes : null;
+        const enough = L && L.n_timed >= LOW;
+        return `<tr>
+          <td><button class="btn small" data-open="${esc(id)}">${esc(lessonName(id))}</button> <span class="n">${esc(id)}</span></td>
+          <td>${L ? `v${esc(L.lesson_v)}` : "—"}</td>
+          <td class="n">${est != null ? `${num(est)} <span class="n">current estimate</span>` : `— <span class="n">${Object.keys(reg()).length ? "not in the registry" : "registry not loaded"}</span>`}</td>
+          <td class="n">${enough ? mins(L.median_min) : "—"} ${enough ? `<span class="n">middle half ${mins(L.p25_min)}–${mins(L.p75_min)}</span>` : ""}</td>
+          <td class="n">${enough ? mins(L.mean_min) : "—"}</td>
+          <td class="n">${enough ? mins(L.median_wall_min) : "—"}</td>
+          <td class="n">${L ? nTag(L.n_timed, "timed") : "—"}${L ? `<span class="n">${num(L.n_users)} student${L.n_users === 1 ? "" : "s"} · ${num(L.first_runs)} first runs</span>` : ""}</td>
+          <td class="n">${L && L.short_n_timed >= LOW ? mins(L.short_median_min) : "—"} ${L ? `<span class="n">n=${num(L.short_n_timed)}</span>` : ""}</td>
+        </tr>`;
+      }).join("");
+      return `<div class="card scroll"><table>
+        <thead><tr><th>Lesson</th><th>Latest version</th><th class="n">Registry minutes</th><th class="n">Measured median<br>active min</th><th class="n">Mean<br>active min</th><th class="n">Median<br>wall min</th><th class="n">Timed full runs</th><th class="n">Short mode<br>median min</th></tr></thead>
+        <tbody>${rows}</tbody></table>
+        <p class="stamp">Active minutes count an idle gap for at most 5 minutes, so they are a floor; wall minutes are the whole time on the lesson's screens, tab hidden included. Which of the two should set the registry's minutes is a decision, not something this page settles.</p></div>`;
     }
 
     function summary(L) {
-      const ended = isNum(L.n_ended) ? L.n_ended : L.runs - L.in_progress;
+      const ended = L.n_ended;
       return `<div class="kpis">
-        ${kpi("Runs", num(L.runs), `${num(L.finished)} finished · ${num(L.stopped)} stopped · ${num(L.abandoned)} abandoned · ${num(L.in_progress)} in progress${L.short_runs ? ` · ${num(L.short_runs)} in short mode (optional steps skipped; their minutes are pooled with full runs)` : ""}<br>${nTag(L.runs, "runs")}`)}
-        ${kpi("Finished", isNum(L.finish_rate) ? `${Math.round(L.finish_rate * 100)}%` : "—", `of runs that have ended (in-progress ones left out)<br>${nTag(ended, "ended runs")}`)}
-        ${kpi("Mean minutes", mins(L.mean_min), `active time, finished runs only<br>${nTag(L.n_timed, "finished runs")}`)}
-        ${kpi("Median minutes", mins(L.median_min), `${isNum(L.p25_min) ? `middle half ${mins(L.p25_min)}–${mins(L.p75_min)} min` : "finished runs only"}<br>${nTag(L.n_timed, "finished runs")}`)}
+        ${kpi("Students", num(L.first_runs), `first runs: ${num(L.finished)} finished · ${num(L.stopped)} stopped · ${num(L.abandoned)} abandoned · ${num(L.in_progress)} in progress${L.short_runs ? ` · ${num(L.short_runs)} in short mode` : ""}<br>${num(L.replay_runs)} replay${L.replay_runs === 1 ? "" : "s"} counted apart · ${num(L.runs)} runs in all<br>${nTag(L.first_runs, "first runs")}`)}
+        ${kpi("Finished", isNum(L.finish_rate) ? `${Math.round(L.finish_rate * 100)}%` : "—", `of first runs that have ended (in-progress ones left out)${L.n_no_steps ? `; ${num(L.n_no_steps)} ended with no step stored` : ""}<br>${nTag(ended, "ended runs")}`)}
+        ${kpi("Median minutes", mins(L.median_min), `active, full runs (no step skipped)${isNum(L.p25_min) ? `; middle half ${mins(L.p25_min)}–${mins(L.p75_min)}` : ""}<br>${nTag(L.n_timed, "timed runs")}`)}
+        ${kpi("Mean minutes", mins(L.mean_min), `active, full runs<br>${nTag(L.n_timed, "timed runs")}`)}
+        ${kpi("Median wall minutes", mins(L.median_wall_min), `whole time on the lesson's screens, same runs (mean ${mins(L.mean_wall_min)})<br>${nTag(L.n_timed, "timed runs")}`)}
+        ${kpi("Short mode", mins(L.short_median_min), `median active min of runs that skipped optional steps (mean ${mins(L.short_mean_min)})<br>${nTag(L.short_n_timed, "timed short runs")}`)}
       </div>
-      <p class="stamp" style="margin-top:8px">An open run counts as in progress until it has had no update for an hour, then as abandoned. Runs: ${when(L.first_run)} to ${when(L.last_run)}.</p>`;
+      <p class="stamp" style="margin-top:8px">Timed = finished, every step visit stored, and active time no longer than the run itself; ${num(L.n_incomplete)} finished first run${L.n_incomplete === 1 ? "" : "s"} not timed for that reason. Replays: median ${mins(L.replay_median_min)} active min (${nTag(L.replay_n_timed, "timed replays")}). An open run counts as in progress until its last activity is an hour old, then as abandoned. Runs: ${when(L.first_run)} to ${when(L.last_run)}.</p>`;
     }
 
     // The time a step is judged by: time to answer, or time on screen for a "next" step (there's nothing to answer).
@@ -367,44 +406,50 @@
     const judgeN = (s) => (s.kind === "next" ? s.n_after_time : s.n_answer_time);
     const stepName = (s) => `${esc(s.step_id)}${s.part != null && s.part !== "" ? ` <span class="n">part ${esc(s.part)}</span>` : ""}`;
 
+    // Each rule judges a step only on at least LOW observations; with fewer, a rule that would fire goes to
+    // "too few to judge" instead, so early on the list isn't one admin's wrong answer.
     function flagsFor(L, steps) {
-      const ended = isNum(L.n_ended) ? L.n_ended : L.runs - L.in_progress;
       const byKind = {};
-      steps.forEach((s) => { const t = judgeTime(s); if (isNum(t)) (byKind[s.kind] = byKind[s.kind] || []).push(t); });
+      steps.forEach((s) => { const t = judgeTime(s); if (isNum(t) && judgeN(s) >= LOW) (byKind[s.kind] = byKind[s.kind] || []).push(t); });
       const kindMed = Object.fromEntries(Object.entries(byKind).map(([k, v]) => [k, median(v)]));
-      const out = new Map();
-      const add = (s, why) => { if (!out.has(s.step_id)) out.set(s.step_id, { s, why: [] }); out.get(s.step_id).why.push(why); };
+      const out = new Map(), weak = new Map();
+      const add = (s, why, n) => { const m = n >= LOW ? out : weak; if (!m.has(s.step_id)) m.set(s.step_id, { s, why: [] }); m.get(s.step_id).why.push(why); };
       steps.forEach((s) => {
         if (s.n_scored > 0 && s.n_right / s.n_scored < 0.5)
-          add(s, `First-try right: <b>${pct(s.n_right, s.n_scored)}</b> (${num(s.n_right)} of ${num(s.n_scored)} scored; ${num(s.n_partly)} partly) ${nTag(s.n_scored, "scored")}`);
+          add(s, `First-try right: <b>${pct(s.n_right, s.n_scored)}</b> (${num(s.n_right)} of ${num(s.n_scored)} scored; ${num(s.n_partly)} partly) ${nTag(s.n_scored, "scored")}`, s.n_scored);
         if (s.n_reached > 0 && s.total_asks / s.n_reached > 0.2)
-          add(s, `Questions to Bear: <b>${(s.total_asks / s.n_reached * 5).toFixed(1)} per 5 visits</b> (${num(s.total_asks)} asks, ${num(s.n_reached)} visits) ${nTag(s.n_reached, "visits")}`);
+          add(s, `Questions to Bear: <b>${(s.total_asks / s.n_reached * 5).toFixed(1)} per 5 visits</b> (${num(s.total_asks)} asks, ${num(s.n_reached)} visits) ${nTag(s.n_reached, "visits")}`, s.n_reached);
         const t = judgeTime(s), km = kindMed[s.kind];
         if (isNum(t) && isNum(km) && (byKind[s.kind] || []).length >= 2 && t > 2 * km)
-          add(s, `${s.kind === "next" ? "Median time on screen" : "Median time to answer"}: <b>${secs(t)}</b>, over twice the ${secs(km)} median of this lesson's ${esc(s.kind)} steps ${nTag(judgeN(s), "timed")}`);
-        if (ended > 0 && s.n_left > 0 && s.n_left / ended >= 0.15)
-          add(s, `Runs ending here: <b>${pct(s.n_left, ended)}</b> (${num(s.n_left)} of ${num(ended)} ended runs stopped or were abandoned on this step) ${nTag(ended, "ended runs")}`);
+          add(s, `${s.kind === "next" ? "Median time on screen" : "Median time to answer"}: <b>${secs(t)}</b>, over twice the ${secs(km)} median of this lesson's ${esc(s.kind)} steps ${nTag(judgeN(s), "timed")}`, judgeN(s));
+        if (s.n_reached > 0 && s.n_left_first > 0 && s.n_left_first / s.n_reached >= 0.15)
+          add(s, `Students who reached it and stopped here: <b>${pct(s.n_left_first, s.n_reached)}</b> (${num(s.n_left_first)} of ${num(s.n_reached)} stopped or abandoned on their first try at it) ${nTag(s.n_reached, "reached")}`, s.n_reached);
+        if (s.n_unanswered > 0 && s.n_unanswered / s.n_reached >= 0.15)
+          add(s, `Left without an answer: <b>${pct(s.n_unanswered, s.n_reached)}</b> (${num(s.n_unanswered)} of ${num(s.n_reached)}; median ${secs(s.median_unanswered_s)} on it first) ${nTag(s.n_reached, "reached")}`, s.n_reached);
       });
-      return out;
+      for (const id of out.keys()) weak.delete(id);
+      return { out, weak };
     }
 
     function looks(L, steps) {
-      const flags = flagsFor(L, steps);
+      const { out: flags, weak } = flagsFor(L, steps);
       const rules = `<ul class="rules">
         <li>first-try right rate under 50% (partly counts as not right)</li>
         <li>more than 1 question to Bear per 5 visits</li>
         <li>median time to answer over twice the median of the lesson's steps of the same kind (for “next” steps: time on screen)</li>
-        <li>15% or more of ended runs stopping or abandoned on this step</li></ul>`;
-      if (!flags.size) return `<div class="card"><h3>Nothing flagged</h3><p class="desc">The rules:</p>${rules}</div>`;
-      return `<div class="card"><p class="desc">A step is listed when any of these holds:</p>${rules}
-        <ul class="looks">${[...flags.values()].sort((a, b) => a.s.pos - b.s.pos).map(({ s, why }) =>
-          `<li><b>${stepName(s)}</b> <span class="pill">${esc(s.kind)}</span><div class="why">${why.join("<br>")}</div></li>`).join("")}</ul></div>`;
+        <li>15% or more of the students who reached the step stopping or abandoning the lesson there</li>
+        <li>15% or more of the students who reached the step leaving it without an answer</li>
+        <li>each rule only on ${LOW} or more observations; fewer go under “too few to judge”</li></ul>`;
+      const list = (m) => `<ul class="looks">${[...m.values()].sort((a, b) => a.s.pos - b.s.pos).map(({ s, why }) =>
+        `<li><b>${stepName(s)}</b> <span class="pill">${esc(s.kind)}</span><div class="why">${why.join("<br>")}</div></li>`).join("")}</ul>`;
+      const weakHtml = weak.size ? `<div class="card"><h3>Too few runs yet to judge</h3><p class="desc">A rule would list these, but on fewer than ${LOW} observations.</p>${list(weak)}</div>` : "";
+      if (!flags.size) return `<div class="card"><h3>Nothing flagged</h3><p class="desc">The rules:</p>${rules}</div>${weakHtml}`;
+      return `<div class="card"><p class="desc">A step is listed when any of these holds:</p>${rules}${list(flags)}</div>${weakHtml}`;
     }
 
     function stepTable(L, steps) {
       if (!steps.length) return `<p class="empty">No step visits recorded for this selection.</p>`;
-      const flags = flagsFor(L, steps);
-      const ended = isNum(L.n_ended) ? L.n_ended : L.runs - L.in_progress;
+      const flags = flagsFor(L, steps).out;
       const outcome = (s) => {
         if (!s.n_scored) return `<span class="n">not scored</span>`;
         const w = (k) => `${(100 * k) / s.n_scored}%`;
@@ -420,37 +465,39 @@
       };
       return `<div class="card scroll"><table>
         <thead><tr>
-          <th>#</th><th>Step</th><th>Kind</th><th class="n">Reached</th>
-          <th class="n">Time to answer<br>median (mean)</th><th class="n">Then until leaving<br>median (mean)</th><th class="n">Total on screen<br>median (mean)</th>
-          <th>First try</th><th class="n">Box score<br>mean</th><th class="n">Asks<br>per visit</th><th class="n">Ended here</th><th>Picked</th>
+          <th>Order</th><th>Step</th><th>Kind</th><th class="n">Reached</th>
+          <th class="n">Time to answer<br>median (mean)</th><th class="n">Then until leaving<br>median (mean)</th><th class="n">Total on screen<br>median (mean)</th><th class="n">Left unanswered<br>median time</th>
+          <th>First try</th><th class="n">Box score<br>mean</th><th class="n">Asks<br>per visit</th><th class="n">Stopped here</th><th>Picked</th>
         </tr></thead>
         <tbody>${steps.map((s) => `<tr class="${flags.has(s.step_id) ? "flag" : ""}">
           <td>${num(s.pos + 1)}</td>
           <td class="nw">${stepName(s)}${flags.has(s.step_id) ? ' <span class="pill hot">look</span>' : ""}</td>
           <td>${esc(s.kind)}</td>
-          <td class="n">${num(s.n_reached)}${s.n_skipped ? `<span class="n">${num(s.n_skipped)} skipped</span>` : ""}${s.n_reached < LOW ? `<span class="few">too few</span>` : ""}</td>
+          <td class="n">${num(s.n_reached)}${s.n_skipped ? `<span class="n">${num(s.n_skipped)} skipped</span>` : ""}${s.n_open ? `<span class="n">${num(s.n_open)} still on it</span>` : ""}${s.n_reached < LOW ? `<span class="few">too few</span>` : ""}</td>
           <td class="n">${s.kind === "next" ? "—" : `${secs(s.median_answer_s)} <span class="n">(${secs(s.mean_answer_s)}) n=${num(s.n_answer_time)}</span>`}</td>
           <td class="n">${secs(s.median_after_s)} <span class="n">(${secs(s.mean_after_s)}) n=${num(s.n_after_time)}</span></td>
           <td class="n">${secs(s.median_total_s)} <span class="n">(${secs(s.mean_total_s)}) n=${num(s.n_total_time)}</span></td>
+          <td class="n">${s.kind === "next" ? "—" : `${secs(s.median_unanswered_s)} <span class="n">n=${num(s.n_unanswered)}</span>`}</td>
           <td>${outcome(s)}</td>
-          <td class="n">${s.n_boxes ? `${s.mean_got} / ${s.mean_of} <span class="n">n=${num(s.n_boxes)}</span>` : "—"}</td>
+          <td class="n">${s.n_boxes ? `${isNum(s.mean_frac) ? `${Math.round(s.mean_frac * 100)}%` : "—"} <span class="n">${s.mean_got} / ${s.mean_of} on average · n=${num(s.n_boxes)}</span>` : "—"}</td>
           <td class="n">${s.n_reached ? (s.total_asks / s.n_reached).toFixed(2) : "—"} <span class="n">${num(s.total_asks)} ask${s.total_asks === 1 ? "" : "s"}</span></td>
-          <td class="n">${num(s.n_left)} <span class="n">${pct(s.n_left, ended)} of ${num(ended)} ended</span></td>
+          <td class="n">${num(s.n_left_first)} <span class="n">${pct(s.n_left_first, s.n_reached)} of ${num(s.n_reached)} who reached it</span>${s.n_left_redo ? `<span class="n">+${num(s.n_left_redo)} in the redo round</span>` : ""}</td>
           <td class="nw">${picks(s)}</td>
         </tr>`).join("")}</tbody></table>
-        <p class="stamp">Option numbers count from 1 in the order the lesson lists them. "Ended here" counts stopped and abandoned runs whose last recorded step was this one.</p></div>`;
+        <p class="stamp">Order is the median visit number, so redo-round visits and skipped steps can shift it; it isn't the step's index in the lesson file. "Then until leaving" and "Total" are answered visits only (time on screen for “next” steps); visits left without an answer are their own column. Box score is the mean of each visit's got/out of (Bear's total can be out of a different number between visits), with the mean marks beside it. Option numbers count from 1 in the order the lesson lists them. "Stopped here" counts first runs that were stopped or abandoned with this step, on its first try, as their last visit.</p></div>`;
     }
 
     function runTable(runs) {
       if (!runs.length) return `<p class="empty">No runs for this selection.</p>`;
       const shown = state.allRuns ? runs : runs.slice(0, 50);
       return `<div class="card scroll"><table>
-        <thead><tr><th>Started</th><th>Version</th><th>Status</th><th class="n">Active min</th><th class="n">Step visits</th><th>Device</th><th>Flags</th><th></th></tr></thead>
-        <tbody>${shown.map((r) => `<tr style="${r.excluded ? "opacity:.55" : ""}">
-          <td>${when(r.started_at)}</td><td>v${esc(r.lesson_v)}</td><td>${esc(r.state.replace("_", " "))}</td>
-          <td class="n">${mins(r.active_min)}</td><td class="n">${num(r.visits)}</td><td>${esc(r.device || "—")}</td>
-          <td>${r.is_admin ? '<span class="pill">admin</span>' : ""}${r.sim ? '<span class="pill">simulator</span>' : ""}${r.short ? '<span class="pill">short</span>' : ""}${r.excluded ? '<span class="pill hot">excluded</span>' : ""}</td>
-          <td><button class="btn small" data-exclude="${esc(r.run_id)}" data-to="${r.excluded ? "0" : "1"}">${r.excluded ? "Put back" : "Exclude"}</button></td>
+        <thead><tr><th>Started</th><th>Version</th><th>Student</th><th>Status</th><th class="n">Active min</th><th class="n">Wall min</th><th class="n">Step visits</th><th>Device</th><th>Flags</th><th></th></tr></thead>
+        <tbody>${shown.map((r) => `<tr style="${r.excluded || r.user_excluded ? "opacity:.55" : ""}">
+          <td>${when(r.started_at)}</td><td>v${esc(r.lesson_v)}</td><td><code>${esc(r.user_ref)}</code></td><td>${esc(r.state.replace("_", " "))}</td>
+          <td class="n">${mins(r.active_min)}</td><td class="n">${mins(r.wall_min)}</td><td class="n">${num(r.visits)}</td><td>${esc(r.device || "—")}</td>
+          <td>${r.replay ? '<span class="pill">replay</span>' : ""}${r.is_admin ? '<span class="pill">admin</span>' : ""}${r.sim ? '<span class="pill">simulator</span>' : ""}${r.short ? '<span class="pill">short</span>' : ""}${r.state === "finished" && !r.complete ? '<span class="pill">visit missing</span>' : ""}${!r.plausible ? '<span class="pill hot">active longer than the run</span>' : ""}${r.excluded ? '<span class="pill hot">excluded</span>' : ""}${r.user_excluded ? '<span class="pill hot">account excluded</span>' : ""}</td>
+          <td class="nw"><button class="btn small" data-exclude="${esc(r.run_id)}" data-to="${r.excluded ? "0" : "1"}">${r.excluded ? "Put back" : "Exclude"}</button>
+            <button class="btn small" data-exclude-user="${esc(r.user_ref)}" data-to="${r.user_excluded ? "0" : "1"}">${r.user_excluded ? "Put account back" : "Exclude account"}</button></td>
         </tr>`).join("")}</tbody></table>
         ${runs.length > shown.length ? `<button class="btn" id="all-runs" style="margin-top:10px">Show all ${num(runs.length)}</button>` : ""}</div>`;
     }
@@ -483,7 +530,7 @@
     function renderLocal() {
       const box = $("local");
       const { runs, error } = readLocal();
-      const head = `<h2><span>05</span>This browser</h2>
+      const head = `<h2>${state.signedIn && state.sections ? `<span>${String(state.sections + 1).padStart(2, "0")}</span>` : ""}This browser</h2>
         <p class="lede">Runs played in this browser, read from its own storage (${LOCAL_KEY}, the last 30). This works before the SQL is applied and without signing in, but only when this page is opened from the same site address as the app (for example the local server that serves the app); on a different address the browser keeps a separate store and this section is empty. It is one browser's runs, not students'.</p>`;
       if (error) { box.innerHTML = head + `<div class="note"><b>Can't read it.</b> ${esc(error)}</div>`; return; }
       if (!runs.length) { box.innerHTML = head + `<p class="empty">No lesson runs stored in this browser on this site address.</p>`; return; }
@@ -528,6 +575,7 @@
     // ── Start ──
     renderLocal();
     window.addEventListener("storage", (e) => { if (e.key === LOCAL_KEY) renderLocal(); });
+    window.addEventListener("bb-lessons-loaded", () => { renderServer(); renderLocal(); }); // the registry came from the live site
     if (!client) {
       $("server").innerHTML = `<section class="chapter"><div class="note"><b>Couldn't load the Supabase library</b> (offline?). The “This browser” section still works.</div></section>`;
     } else {

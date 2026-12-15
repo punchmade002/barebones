@@ -751,6 +751,8 @@
     try {
       return window.BarebonesLessonTracker?.startLessonTracker({
         send: (payload) => window.BarebonesAuth.recordLessonEvents(payload), // throws when not there: the queue waits
+        // Hidden or closing: a request the browser finishes after the page is gone (false when it can't start one).
+        sendKeepalive: (payload) => Boolean(window.BarebonesAuth?.recordLessonEventsKeepalive?.(payload)),
         getUserId: () => window.BarebonesAuth?.getSession?.()?.user?.id || null,
         // Active only while the lesson is on screen: the tab shown and Bear's panel open (closing it leaves the lesson set).
         isVisible: () => document.visibilityState === "visible" && Boolean(panel) && !panel.hidden,

@@ -14,11 +14,20 @@
    Events queue in localStorage per account and go every ~30 s, when a step
    ends, and when the tab is hidden or closed, through record_lesson_events()
    (supabase/lesson-runs.sql), which upserts by run and by (run, seq). A failed
-   send keeps the queue and backs off; the next visit retries. When the tab is
-   hidden or closed the open step is queued as it stands, so a run that's
-   abandoned still says where it stopped; the final version replaces it.
+   send keeps the queue and backs off; the next visit retries. The open step is
+   queued as it stands with every ~30 s send and when the tab is hidden or
+   closed, so a run that's abandoned still says where it stopped; the final
+   version replaces it (the server keeps whichever copy has more wall time).
+   Hidden or closed, the open run goes with a keepalive request (sendKeepalive),
+   which the browser finishes after the page is gone; it isn't taken off the
+   queue, so the next visit sends it again if it didn't land. Each send carries
+   the browser's clock (sent_at) so the server can correct a fast or slow one.
    The last RING_RUNS runs also stay in localStorage (bb-lesson-runs-v1)
-   whatever happens to sending, so this browser's own runs can be read. */
+   whatever happens to sending, so this browser's own runs can be read; auth.js
+   clears it on sign-out.
+   A tab duplicated while a lesson is open copies sessionStorage, and with it
+   the open run: the run is claimed by one page at a time (a heartbeat in
+   localStorage), so the copy doesn't carry on with it and goes untracked. */
 (function () {
   const TICK_MS = 5000;
   const FLUSH_MS = 30000;
@@ -27,8 +36,15 @@
   const MAX_BACKOFF_MS = 15 * 60 * 1000;
   const BATCH_STEPS = 60; // record_lesson_events saves at most 60 steps and 30 runs per call
   const BATCH_RUNS = 30;
-  const MAX_PENDING_STEPS = 3000;
+  // Storage limits, chosen rather than measured: one step event is about 355 characters (measured with this file,
+  // 2026-12-15), so 600 waiting steps is about 213,000 characters.
+  const MAX_PENDING_STEPS = 600;
   const RING_RUNS = 30;
+  const RING_MAX_CHARS = 400000; // the ring is cut from its oldest run past this (a 24-step run is about 8,500)
+  const MAX_AGE_MS = 30 * 24 * 3600 * 1000; // the server refuses runs that started over 30 days ago
+  const KEEPALIVE_MAX_CHARS = 60000; // browsers allow 64 KB of keepalive bodies in flight
+  const CLAIM_KEY = "bb-lesson-claim-v1"; // localStorage: which page holds each open run
+  const CLAIM_STALE_MS = TICK_MS * 4; // a claim not renewed for this long is a page that's gone
   const PENDING_PREFIX = "bb-lesson-pending-v1:";
   const RING_KEY = "bb-lesson-runs-v1";
   const LIVE_KEY = "bb-lesson-live-v1"; // sessionStorage: the open run, so a reload carries on with it
@@ -85,7 +101,8 @@
 
   function createLessonTracker(options = {}) {
     const {
-      send, // async ({ runs: [{ run, steps }] }) => void; throws when it didn't land
+      send, // async ({ sent_at, runs: [{ run, steps }] }) => void; throws when it didn't land
+      sendKeepalive = null, // (payload) => true when a request that outlives the page was started, for hide / unload
       getUserId = () => null, // the signed-in account, or null
       storage = memoryStorage(), // localStorage: the send queue and the ring of recent runs
       session = memoryStorage(), // sessionStorage: the open run, for a reload
@@ -108,6 +125,7 @@
     let again = false; // something new was queued while a send was out
     let failures = 0;
     let retryAt = 0;
+    const pageId = randomUuid(); // this page, for the run claim (not the injected uuid: that numbers runs)
 
     const read = (store, key, fallback) => {
       try {
@@ -165,6 +183,12 @@
       return p && typeof p === "object" && p.runs && Array.isArray(p.steps) ? p : { runs: {}, sent: {}, steps: [] };
     }
     function writePending(userId, p) {
+      // Runs the server would refuse (started over 30 days ago) are dropped with their steps.
+      const old = new Set(Object.keys(p.runs).filter((id) => now() - Date.parse(p.runs[id]?.started_at) > MAX_AGE_MS));
+      if (old.size) {
+        p.steps = p.steps.filter((s) => !old.has(s.run_id));
+        for (const id of old) { delete p.runs[id]; delete p.sent?.[id]; }
+      }
       // A run record is dropped once its latest version was sent and none of its steps wait.
       const waiting = new Set(p.steps.map((s) => s.run_id));
       for (const id of Object.keys(p.runs)) {
@@ -201,7 +225,33 @@
         if (i >= 0) entry.steps[i] = step;
         else entry.steps.push(step);
       }
-      write(storage, RING_KEY, ring.slice(-RING_RUNS));
+      let keep = ring.slice(-RING_RUNS);
+      let json = JSON.stringify(keep);
+      while (keep.length > 1 && json.length > RING_MAX_CHARS) { keep = keep.slice(1); json = JSON.stringify(keep); }
+      try { storage.setItem(RING_KEY, json); } catch (error) { /* storage full: not kept */ }
+    }
+
+    // ── Run claim ── One page carries a run at a time. A reload releases it on pagehide, so the reloaded page can
+    // take it; a duplicated tab finds it held (renewed every tick) and leaves it alone.
+    function claims() {
+      const c = read(storage, CLAIM_KEY, {});
+      return c && typeof c === "object" ? c : {};
+    }
+    function heldElsewhere(runId) {
+      const c = claims()[runId];
+      return Boolean(c && c.page !== pageId && now() - c.at < CLAIM_STALE_MS);
+    }
+    function claim(runId) {
+      const c = claims();
+      for (const [id, v] of Object.entries(c)) if (!v || now() - v.at > MAX_AGE_MS) delete c[id];
+      c[runId] = { page: pageId, at: now() };
+      write(storage, CLAIM_KEY, c);
+    }
+    function release(runId) {
+      const c = claims();
+      if (c[runId]?.page !== pageId) return;
+      delete c[runId];
+      write(storage, CLAIM_KEY, Object.keys(c).length ? c : null);
     }
 
     // The account isn't always known when a run starts (auth still loading): once it is, what the run has so far
@@ -277,15 +327,19 @@
       seq = 0;
       visit = null;
       queue(null);
+      claim(run.run_id);
       saveLive();
       return run.run_id;
     }
 
     // After a reload: carry on with the run the lesson was on. Time while the page was gone isn't active time.
+    // Not when another live page holds it (a duplicated tab): this page's copy of the lesson goes untracked.
     function resume(runId) {
       if (run?.run_id === runId) return true;
       const entry = read(session, LIVE_KEY, {})[runId];
       if (!entry?.run) return false;
+      if (heldElsewhere(runId)) return false;
+      claim(runId);
       ({ run, owner, seq } = entry);
       visit = entry.visit || null;
       lastTick = now();
@@ -380,6 +434,7 @@
       owner = null;
       visit = null;
       saveLive(id);
+      release(id);
       flush();
     }
 
@@ -392,22 +447,77 @@
 
     function tick() {
       settle();
-      if (run) saveLive();
-      if (now() - lastFlush >= FLUSH_MS) flush();
+      if (run) { saveLive(); claim(run.run_id); }
+      if (now() - lastFlush >= FLUSH_MS) {
+        // The step on screen goes too, as it stands, so the server knows where the student is even if the page is
+        // then closed and its last request lost. Only while it's being looked at (hiding already sent it) and while
+        // the student is active: a tab left open and untouched stops sending, and the run reads as abandoned an hour
+        // after its last activity until they come back.
+        if (run && visit && visible && now() - lastInput <= IDLE_MS) queue(eventOf(visit));
+        flush();
+      }
     }
 
     function visibilityChanged() {
       settle(); // the stretch before the change counts as it was
       if (visible) markInput();
-      else { snapshot(); flush(); }
+      else { snapshot(); if (!unloadSend()) flush(); }
     }
 
     function pageHide() {
       snapshot();
-      flush();
+      if (!unloadSend()) flush();
+      if (run) release(run.run_id); // a reload's new page can take the run straight away
+    }
+
+    // Back from the back/forward cache: this page holds its run again.
+    function pageShow(event) {
+      if (event?.persisted && run) claim(run.run_id);
+    }
+
+    // The page may be about to go: send the open run's queue (or the first batch) with a request the browser
+    // finishes after the page has gone. Started synchronously, nothing awaited. Not taken off the queue: if it didn't
+    // land, the next visit sends it again, and the server's upsert makes the repeat harmless.
+    function unloadSend() {
+      if (!sendKeepalive || now() < retryAt) return false; // backing off (offline, or the RPC isn't there yet): the ordinary path waits too
+      const userId = getUserId();
+      if (!userId) return false;
+      bindOwner();
+      const p = readPending(userId);
+      let payload;
+      if (run && p.runs[run.run_id]) {
+        let steps = p.steps.filter((s) => s.run_id === run.run_id).slice(-BATCH_STEPS);
+        payload = { sent_at: iso(now()), runs: [{ run: p.runs[run.run_id], steps }] };
+        while (steps.length && JSON.stringify(payload).length > KEEPALIVE_MAX_CHARS) {
+          steps = steps.slice(1); // the newest (the step on screen) are kept
+          payload.runs[0].steps = steps;
+        }
+      } else {
+        const batch = takeBatch(p);
+        if (!batch) return false;
+        payload = { sent_at: iso(now()), runs: batch.runs };
+      }
+      if (JSON.stringify(payload).length > KEEPALIVE_MAX_CHARS) return false;
+      try { return Boolean(sendKeepalive(payload)); } catch (error) { return false; }
     }
 
     // ── Sending ──
+    // The next batch: the oldest waiting steps (at most BATCH_STEPS) with their runs, and run records changed since
+    // they were last sent (at most BATCH_RUNS runs in all).
+    function takeBatch(p) {
+      const steps = p.steps.slice(0, BATCH_STEPS);
+      const ids = [...new Set(steps.map((s) => s.run_id))];
+      for (const id of Object.keys(p.runs)) if (!ids.includes(id) && p.sent?.[id] !== JSON.stringify(p.runs[id])) ids.push(id);
+      const runIds = ids.filter((id) => p.runs[id]).slice(0, BATCH_RUNS);
+      if (!runIds.length) return null;
+      const runs = runIds.map((id) => ({ run: p.runs[id], steps: steps.filter((s) => s.run_id === id) }));
+      return {
+        runs,
+        sentRuns: Object.fromEntries(runIds.map((id) => [id, JSON.stringify(p.runs[id])])),
+        sentSteps: new Map(runs.flatMap((b) => b.steps).map((s) => [stepKey(s), JSON.stringify(s)])),
+      };
+    }
+
     async function flush() {
       if (flushing) { again = true; return flushing; }
       again = false;
@@ -416,19 +526,13 @@
       bindOwner();
       const userId = getUserId();
       if (!userId) return;
-      const p = readPending(userId);
-      const steps = p.steps.slice(0, BATCH_STEPS);
-      const ids = [...new Set(steps.map((s) => s.run_id))];
-      for (const id of Object.keys(p.runs)) if (!ids.includes(id) && p.sent?.[id] !== JSON.stringify(p.runs[id])) ids.push(id);
-      const runIds = ids.filter((id) => p.runs[id]).slice(0, BATCH_RUNS);
-      if (!runIds.length) return;
-      const batch = runIds.map((id) => ({ run: p.runs[id], steps: steps.filter((s) => s.run_id === id) }));
-      const sentRuns = Object.fromEntries(runIds.map((id) => [id, JSON.stringify(p.runs[id])]));
-      const sentSteps = new Map(batch.flatMap((b) => b.steps).map((s) => [stepKey(s), JSON.stringify(s)]));
+      const taken = takeBatch(readPending(userId));
+      if (!taken) return;
+      const { runs: batch, sentRuns, sentSteps } = taken;
 
       flushing = (async () => {
         try {
-          await send({ runs: batch });
+          await send({ sent_at: iso(now()), runs: batch });
           failures = 0;
           retryAt = 0;
           // Take off what was sent; anything added or changed while the request was out stays.
@@ -451,7 +555,7 @@
 
     return {
       startRun, resume, showStep, beat, answered, outcome, pick, ask, leaveStep, skipStep, endRun,
-      tick, markInput, visibilityChanged, pageHide, flush,
+      tick, markInput, visibilityChanged, pageHide, pageShow, flush,
       readPending, readRing,
       currentRunId: () => run?.run_id || null,
     };
@@ -464,16 +568,18 @@
       device: () => deviceKind(window),
       ...options,
     });
-    ["pointerdown", "keydown", "wheel", "touchstart", "scroll"].forEach((type) => {
+    // Real input only: "scroll" would also catch the app's own scrolling (a new step, Bear's reply arriving).
+    ["pointerdown", "keydown", "wheel", "touchstart"].forEach((type) => {
       window.addEventListener(type, tracker.markInput, { passive: true, capture: true });
     });
     document.addEventListener("visibilitychange", tracker.visibilityChanged);
     window.addEventListener("pagehide", tracker.pageHide);
+    window.addEventListener("pageshow", tracker.pageShow);
     setInterval(tracker.tick, TICK_MS);
     return tracker;
   }
 
-  const api = { createLessonTracker, startLessonTracker, lessonVersion, deviceKind, TICK_MS, FLUSH_MS, IDLE_MS, RING_KEY, RING_RUNS, PENDING_PREFIX, TEST_KEY };
+  const api = { createLessonTracker, startLessonTracker, lessonVersion, deviceKind, TICK_MS, FLUSH_MS, IDLE_MS, RING_KEY, RING_RUNS, PENDING_PREFIX, TEST_KEY, CLAIM_KEY, MAX_PENDING_STEPS };
   if (typeof window !== "undefined") window.BarebonesLessonTracker = api;
   if (typeof module !== "undefined") module.exports = api;
 })();

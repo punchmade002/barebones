@@ -2,7 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
-const { createLessonTracker, lessonVersion, TICK_MS, IDLE_MS, RING_KEY, RING_RUNS, PENDING_PREFIX, TEST_KEY } = require("../lesson-tracker.js");
+const { createLessonTracker, lessonVersion, TICK_MS, FLUSH_MS, IDLE_MS, RING_KEY, RING_RUNS, PENDING_PREFIX, TEST_KEY, CLAIM_KEY, MAX_PENDING_STEPS } = require("../lesson-tracker.js");
 
 function memoryStorage() {
   const map = new Map();
@@ -17,9 +17,9 @@ function memoryStorage() {
 const flushed = async () => { for (let i = 0; i < 5; i++) await new Promise((r) => setImmediate(r)); };
 
 // A page with the tracker on it. Pages made from the same harness share localStorage and sessionStorage (a reload).
-function harness({ user = "u1", online = true } = {}) {
+function harness({ user = "u1", online = true, keepalive = null } = {}) {
   const shared = { clock: Date.UTC(2026, 11, 15, 10, 0, 0), storage: memoryStorage(), session: memoryStorage(), ids: 0 };
-  const state = { user, online, visible: true, sent: [], calls: 0 };
+  const state = { user, online, visible: true, sent: [], calls: 0, beacons: [] };
   function page() {
     return createLessonTracker({
       now: () => shared.clock,
@@ -34,6 +34,7 @@ function harness({ user = "u1", online = true } = {}) {
         if (!state.online) throw new Error("offline");
         state.sent.push(JSON.parse(JSON.stringify(payload)));
       },
+      sendKeepalive: keepalive && ((payload) => { state.beacons.push(JSON.parse(JSON.stringify(payload))); return keepalive(); }),
     });
   }
   const h = {
@@ -407,8 +408,228 @@ test("lesson_v is the ?v= of the lesson's own file, not its visuals", () => {
   for (const [id, l] of Object.entries(LESSONS)) assert.match(lessonVersion(id, l.files), /^\d+$/, id);
 });
 
-test("app.html loads the tracker before Bear", () => {
-  const html = fs.readFileSync(path.join(__dirname, "..", "app.html"), "utf8");
-  const tracker = html.indexOf("./lesson-tracker.js?v=");
-  assert.ok(tracker > 0 && tracker < html.indexOf("./bear-chat.js?v="));
+test("app.html and every subject page load the tracker before Bear, at the same versions", () => {
+  const root = path.join(__dirname, "..");
+  const pages = ["app.html", ...fs.readdirSync(path.join(root, "app")).filter((d) => fs.existsSync(path.join(root, "app", d, "index.html"))).map((d) => `app/${d}/index.html`)];
+  assert.ok(pages.length > 10);
+  const versions = (html) => [/lesson-tracker\.js\?v=(\d+)/.exec(html)?.[1], /bear-chat\.js\?v=(\d+)/.exec(html)?.[1]];
+  const want = versions(fs.readFileSync(path.join(root, "app.html"), "utf8"));
+  for (const page of pages) {
+    const html = fs.readFileSync(path.join(root, page), "utf8");
+    const tracker = html.indexOf("lesson-tracker.js?v=");
+    assert.ok(tracker > 0 && tracker < html.indexOf("bear-chat.js?v="), page);
+    assert.deepEqual(versions(html), want, page);
+  }
+});
+
+test("every ~30 s send also carries the step on screen as it stands, so the server knows where the student is", async () => {
+  const h = harness();
+  const t = h.tracker;
+  const runId = t.startRun({ lessonId: "maths-statistics-1" });
+  t.markInput();
+  t.showStep(step("one"));
+  h.wait(FLUSH_MS + TICK_MS);
+  await flushed();
+  const open = h.sentSteps().filter((s) => s.step_id === "one");
+  assert.equal(open.length, 1);
+  assert.equal(open[0].run_id, runId);
+  assert.ok(open[0].active_ms_after > 0 && open[0].active_ms_after <= open[0].wall_ms);
+  // Hidden: hiding sends it once more; the sends after that add no copy while it stays hidden.
+  h.state.visible = false;
+  t.visibilityChanged();
+  await flushed();
+  const copies = () => h.sentSteps().filter((s) => s.step_id === "one").length;
+  const afterHide = copies();
+  assert.equal(afterHide, 2);
+  h.wait(FLUSH_MS * 3);
+  await flushed();
+  assert.equal(copies(), afterHide);
+});
+
+test("every send carries the browser's clock (sent_at) so the server can correct a fast or slow one", async () => {
+  const h = harness();
+  h.tracker.startRun({ lessonId: "maths-statistics-1" });
+  h.tracker.showStep(step("one"));
+  h.advance(2000);
+  h.tracker.leaveStep();
+  await flushed();
+  assert.ok(h.state.sent.length > 0);
+  for (const p of h.state.sent) assert.equal(p.sent_at, new Date(h.shared.clock).toISOString());
+});
+
+test("hidden or closed: the open run goes at once with a keepalive request, and stays queued in case it didn't land", async () => {
+  const h = harness({ keepalive: () => true });
+  const t = h.tracker;
+  const runId = t.startRun({ lessonId: "maths-statistics-1" });
+  await flushed();
+  t.showStep(step("one"));
+  h.advance(3000);
+  t.leaveStep();
+  await flushed();
+  t.showStep(step("two", "choice"));
+  h.wait(5000);
+  const calls = h.state.calls;
+  t.pageHide();
+  assert.equal(h.state.beacons.length, 1); // started synchronously, in the pagehide handler
+  assert.equal(h.state.calls, calls); // and the ordinary send (which an unload cancels) wasn't used
+  const [b] = h.state.beacons;
+  assert.equal(b.runs.length, 1);
+  assert.equal(b.runs[0].run.run_id, runId);
+  assert.deepEqual(b.runs[0].steps.map((s) => s.step_id), ["two"]);
+  assert.equal(b.runs[0].steps[0].active_ms_after, 5000);
+  assert.ok(b.sent_at);
+  assert.ok(JSON.stringify(b).length < 60000);
+  assert.deepEqual(h.pending().steps.map((s) => s.step_id), ["two"]); // still queued
+  // Hiding the tab does the same.
+  h.tracker = h.page();
+  assert.equal(h.tracker.resume(runId), true);
+  h.state.visible = false;
+  h.tracker.visibilityChanged();
+  assert.equal(h.state.beacons.length, 2);
+});
+
+test("with no keepalive request possible, hiding falls back to the ordinary send", async () => {
+  const h = harness({ keepalive: () => false });
+  const t = h.tracker;
+  t.startRun({ lessonId: "maths-statistics-1" });
+  t.showStep(step("one"));
+  h.wait(5000);
+  h.state.visible = false;
+  t.visibilityChanged();
+  await flushed();
+  assert.equal(h.state.beacons.length, 1);
+  assert.deepEqual(h.sentSteps().map((s) => s.step_id), ["one"]);
+});
+
+test("a duplicated tab doesn't carry on with the open run; a reload or a page that's gone does", () => {
+  const h = harness({ online: false });
+  const original = h.tracker;
+  const runId = original.startRun({ lessonId: "maths-statistics-1" });
+  original.showStep(step("one"));
+  h.wait(5000);
+  // Duplicate Tab: a second page with a copy of the tab's sessionStorage, while the first is still open.
+  const copy = h.page();
+  assert.equal(copy.resume(runId), false);
+  copy.leaveStep(); // its lesson calls go nowhere
+  copy.endRun("stopped");
+  h.wait(5000);
+  original.leaveStep();
+  original.showStep(step("two"));
+  original.leaveStep();
+  assert.deepEqual(h.pending().steps.map((s) => [s.seq, s.step_id]), [[0, "one"], [1, "two"]]);
+  assert.equal(h.pending().runs[runId].status, "open"); // the copy's Stop didn't stop it
+  // A page that died without pagehide: its claim goes stale, then the run can be taken.
+  const later = h.page();
+  assert.equal(later.resume(runId), false);
+  h.advance(TICK_MS * 5);
+  assert.equal(later.resume(runId), true);
+  // pagehide releases it at once (a reload).
+  later.pageHide();
+  const reloaded = h.page();
+  assert.equal(reloaded.resume(runId), true);
+  reloaded.endRun("done");
+  assert.equal(JSON.parse(h.shared.storage.getItem(CLAIM_KEY) || "{}")[runId], undefined);
+});
+
+test("storage stays bounded: the queue keeps the newest steps, and runs the server would refuse (over 30 days) go", () => {
+  const h = harness({ online: false });
+  const t = h.tracker;
+  const old = t.startRun({ lessonId: "maths-statistics-1" });
+  t.showStep(step("a"));
+  t.leaveStep();
+  t.endRun("stopped");
+  h.advance(31 * 24 * 3600 * 1000);
+  t.startRun({ lessonId: "maths-statistics-1" });
+  for (let i = 0; i < MAX_PENDING_STEPS + 50; i++) { t.showStep(step(`s${i}`)); t.leaveStep(); }
+  const p = h.pending();
+  assert.equal(p.steps.length, MAX_PENDING_STEPS);
+  assert.equal(p.steps.at(-1).step_id, `s${MAX_PENDING_STEPS + 49}`);
+  assert.equal(p.runs[old], undefined);
+  assert.ok(p.steps.every((s) => s.run_id !== old));
+});
+
+test("the local ring is also cut by size, oldest run first", () => {
+  const h = harness({ online: false });
+  const t = h.tracker;
+  for (let r = 0; r < 3; r++) {
+    t.startRun({ lessonId: "maths-statistics-1" });
+    for (let i = 0; i < 400; i++) { t.showStep(step(`s${i}`)); t.leaveStep(); }
+    t.endRun("done");
+  }
+  const raw = h.shared.storage.getItem(RING_KEY);
+  assert.ok(raw.length <= 400000, String(raw.length));
+  const ring = JSON.parse(raw);
+  assert.ok(ring.length >= 1 && ring.length < 3);
+  assert.equal(ring.at(-1).steps.length, 400);
+});
+
+// bear-chat.js hooks: their order is what keeps the outcomes right, and no test would see a hook moved below the
+// line that hides an unscored step's verdict. Checked on the source.
+test("bear-chat.js takes each outcome before the app hides or scores it, and ends the run before the lesson goes", () => {
+  const src = fs.readFileSync(path.join(__dirname, "..", "bear-chat.js"), "utf8");
+  const at = (needle, from = 0) => { const i = src.indexOf(needle, from); assert.ok(i >= 0, `missing: ${needle}`); return i; };
+  // request(): the marking reply. track("outcome") before the unscored nulling and before award().
+  const req = at("async function request()");
+  const outcome = at('track("outcome"', req);
+  assert.ok(outcome < at("if (x?.unscored) verdict = score = null", req));
+  assert.ok(outcome < at("award(", req));
+  // lessonPick: track("pick") before award().
+  const pickFn = at("function lessonPick(");
+  assert.ok(at('track("pick"', pickFn) < at("award(", pickFn));
+  // send(): an Ask Bear question is counted only when the student sent it (not an automatic send).
+  assert.match(src, /if \(lesson && !auto\) track\("ask"\)/);
+  // lessonEnd, the unmount and "fresh": endRun before lesson = null.
+  const end = at("function lessonEnd(");
+  assert.ok(at('track("endRun"', end) < at("lesson = null", end));
+  const fresh = at('act === "fresh"');
+  assert.ok(at('track("endRun"', fresh) < at("lesson = null", fresh));
+  const unmountEnd = at('track("endRun", "stopped");');
+  assert.ok(unmountEnd < at("lesson = null", unmountEnd));
+  // The keepalive send is wired.
+  assert.match(src, /sendKeepalive: \(payload\) => Boolean\(window\.BarebonesAuth\?\.recordLessonEventsKeepalive\?\.\(payload\)\)/);
+});
+
+test("auth.js clears this browser's lesson runs on sign-out", () => {
+  const src = fs.readFileSync(path.join(__dirname, "..", "auth.js"), "utf8");
+  const signOut = src.indexOf("async function signOut(");
+  const next = src.indexOf("async function", signOut + 10);
+  assert.ok(src.slice(signOut, next).includes('localStorage.removeItem("bb-lesson-runs-v1")'));
+});
+
+test("while sends are failing (backing off), hiding the tab doesn't fire keepalive requests either", async () => {
+  const h = harness({ online: false, keepalive: () => true });
+  const t = h.tracker;
+  t.startRun({ lessonId: "maths-statistics-1" });
+  t.showStep(step("one"));
+  t.leaveStep(); // an ordinary send fails: backing off
+  await flushed();
+  t.showStep(step("two"));
+  h.advance(2000);
+  h.state.visible = false;
+  t.visibilityChanged();
+  assert.equal(h.state.beacons.length, 0);
+  h.state.visible = true;
+  t.visibilityChanged();
+  h.advance(20 * 60 * 1000); // past the longest wait
+  h.state.visible = false;
+  t.visibilityChanged();
+  assert.equal(h.state.beacons.length, 1);
+});
+
+test("a tab left open and untouched stops sending the step on screen once idle", async () => {
+  const h = harness();
+  const t = h.tracker;
+  t.startRun({ lessonId: "maths-statistics-1" });
+  t.markInput();
+  t.showStep(step("one"));
+  h.wait(IDLE_MS + FLUSH_MS);
+  await flushed();
+  const calls = h.state.calls;
+  h.wait(FLUSH_MS * 10);
+  await flushed();
+  assert.equal(h.state.calls, calls);
+  t.markInput(); // back: it goes again on the next send
+  h.wait(FLUSH_MS + TICK_MS);
+  await flushed();
+  assert.ok(h.state.calls > calls);
 });
