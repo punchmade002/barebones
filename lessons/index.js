@@ -32,8 +32,8 @@
       audio: "./lessons/audio/biology-bio10-test/manifest.js?v=1",
     },
     "maths-statistics-1": {
-      subject: "maths", title: "Statistics 1: Types of data and averages", chapter: "maths22", minutes: 30,
-      files: ["./lessons/maths-statistics-1.js?v=1"],
+      subject: "maths", title: "Statistics 1: Types of data and averages", chapter: "maths22", minutes: 31,
+      files: ["./lessons/maths-statistics-1-visuals.js?v=2", "./lessons/maths-statistics-1.js?v=2"],
     },
   };
 
