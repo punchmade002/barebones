@@ -150,9 +150,12 @@
     }
 
     // ── Storage ──
-    function saveLive() {
+    // Only this page's own run is written: a page with no lesson (home, another subject) must leave a run open in this
+    // tab alone, so the lesson's page can carry on with it. endRun removes it.
+    function saveLive(dropId = null) {
+      if (!run && !dropId) return;
       const live = read(session, LIVE_KEY, {});
-      for (const id of Object.keys(live)) if (!run || id !== run.run_id) delete live[id];
+      if (dropId) delete live[dropId];
       if (run) live[run.run_id] = { run, owner, seq, visit };
       write(session, LIVE_KEY, Object.keys(live).length ? live : null);
     }
@@ -372,10 +375,11 @@
       if (short) run.short = true;
       run = { ...run, status: status === "done" ? "done" : "stopped", ended_at: iso(now()) };
       queue(null);
+      const id = run.run_id;
       run = null;
       owner = null;
       visit = null;
-      saveLive();
+      saveLive(id);
       flush();
     }
 

@@ -4,7 +4,7 @@
     python3 scripts/lesson_cost.py --self-test
 
 Each message is counted once (a streamed reply repeats its usage on several lines). Prices are $/M tokens:
-input, output, cache read, cache write. 1% of the weekly Max limit is about $10 of this (LESSONS.md §20, a guess).
+input, output, cache read, cache write. This is API-priced, for comparing runs only: it does not convert to plan % (measure that with get_usage, LESSONS.md §20).
 """
 import glob
 import json
@@ -49,6 +49,6 @@ if __name__ == "__main__":
         files = [arg] if arg.endswith(".jsonl") else glob.glob(os.path.join(arg, "**", "*.jsonl"), recursive=True)
         c = cost(line for f in files for line in open(f, errors="ignore"))
         grand += c
-        print(f"{arg}: ${c:.2f} (about {c / 10:.1f}% of a week)")
+        print(f"{arg}: ${c:.2f}")
     if len(sys.argv) > 2:
-        print(f"total: ${grand:.2f} (about {grand / 10:.1f}% of a week)")
+        print(f"total: ${grand:.2f}")

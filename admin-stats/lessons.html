@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#EDEBE6" />
+  <title>bare bones · lesson runs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap" rel="stylesheet" />
+  <style>
+    /* Same layout and class names as admin-stats/index.html (master), dressed in DESIGN.md's tokens. */
+    :root {
+      color-scheme: light;
+      --bg: #EDEBE6; --panel: #FFFFFF; --panel-2: #F5F3EE; --panel-3: #ECEAE5;
+      --ink: #1A1916; --ink-2: #38362F; --muted: #7A7870; --line: #DEDAD2; --grid: #ECEAE5;
+      --accent: #F97316; --accent-2: #FB923C; --accent-light: #FED7AA; --accent-xlight: #FFF1E0; --accent-xxlight: #FFFAF4;
+      --accent-strong: #C2410C; --accent-dark: #7C2D12;
+      --good: #16A34A; --bad: #DC2626;
+      --r-xs: 8px; --r-sm: 12px; --r-md: 18px; --r-lg: 24px; --r-xl: 32px; --r-full: 999px;
+      --s1: 0 2px 10px rgba(0,0,0,0.06); --so: 0 4px 22px rgba(249,115,22,0.32);
+      --t: 180ms; --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --sans: "Outfit", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: max(32px, env(safe-area-inset-top)) max(28px, env(safe-area-inset-right)) 80px max(28px, env(safe-area-inset-left)); }
+    header.top { display: flex; align-items: end; justify-content: space-between; gap: 24px; flex-wrap: wrap; border-bottom: 2px solid var(--ink); padding-bottom: 18px; }
+    .kicker { font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+    h1 { font: 800 clamp(2.4rem, 5.5vw, 4.2rem)/.98 var(--sans); letter-spacing: -.03em; margin: 6px 0 0; }
+    h1 em { color: var(--accent); font-style: normal; }
+    .controls { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .seg { display: inline-flex; border: 1.5px solid var(--line); border-radius: var(--r-full); padding: 3px; background: var(--panel-2); }
+    .seg button, .btn { font: 600 .85rem var(--sans); border: 0; background: none; color: var(--ink-2); padding: 7px 14px; border-radius: var(--r-full); cursor: pointer; transition: background var(--t) var(--ease), color var(--t) var(--ease); }
+    .seg button[aria-pressed="true"] { background: var(--accent); color: #fff; box-shadow: var(--so); }
+    .btn { border: 1.5px solid var(--line); background: var(--panel); border-radius: var(--r-sm); }
+    .btn:hover, .seg button:hover:not([aria-pressed="true"]) { color: var(--accent-strong); background: var(--accent-xlight); }
+    .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: var(--so); }
+    .btn.primary:hover { background: var(--accent-strong); color: #fff; }
+    .btn.small { padding: 3px 10px; font-size: .78rem; }
+    button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    select { font: 600 .85rem var(--sans); color: var(--ink); background: var(--panel); border: 1.5px solid var(--line); border-radius: var(--r-sm); padding: 7px 10px; max-width: 100%; }
+    .stamp { font-size: .8rem; color: var(--muted); }
+    .field { display: flex; flex-direction: column; gap: 3px; font-size: .72rem; font-weight: 600; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+
+    section.chapter { margin-top: 44px; }
+    .chapter > h2 { display: flex; align-items: baseline; gap: 14px; font: 800 1.7rem/1 var(--sans); letter-spacing: -.025em; margin: 0 0 16px; }
+    .chapter > h2 span { font: 600 .72rem var(--sans); letter-spacing: .16em; color: var(--accent-strong); text-transform: uppercase; }
+    .lede { color: var(--ink-2); max-width: 70ch; margin: -6px 0 16px; font-size: .92rem; }
+
+    .kpis { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); background: var(--panel); border: 1.5px solid var(--line); border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--s1); }
+    .kpi { padding: 16px 18px 14px; box-shadow: 1px 0 var(--line), 0 1px var(--line); }
+    .kpi .label { font-size: .8rem; color: var(--muted); font-weight: 500; }
+    .kpi .value { font: 800 2rem/1.1 var(--sans); letter-spacing: -.02em; margin: 6px 0 4px; font-variant-numeric: tabular-nums; }
+    .kpi .value small { font-size: .5em; color: var(--muted); font-weight: 600; }
+    .kpi .sub { font-size: .78rem; color: var(--muted); }
+
+    .card { background: var(--panel); border: 1.5px solid var(--line); border-radius: var(--r-lg); padding: 18px 20px 20px; min-width: 0; box-shadow: var(--s1); margin-bottom: 16px; }
+    .card h3 { margin: 0; font-size: 1rem; font-weight: 700; letter-spacing: -.01em; }
+    .card .desc { margin: 2px 0 14px; font-size: .82rem; color: var(--muted); }
+    .empty { color: var(--muted); font-size: .9rem; padding: 10px 0; }
+    .note { background: var(--accent-xxlight); border: 1.5px solid var(--accent-light); border-radius: var(--r-md); padding: 14px 16px; color: var(--ink-2); font-size: .9rem; margin-bottom: 16px; }
+    .note b { color: var(--accent-dark); }
+    .note .btn { margin-top: 10px; }
+    .err { color: var(--bad); font-size: .85rem; min-height: 1.2em; margin: 10px 0 0; }
+
+    .n { color: var(--muted); font-size: .74rem; font-weight: 500; white-space: nowrap; }
+    .few { display: inline-block; font-size: .7rem; font-weight: 700; color: var(--accent-dark); background: var(--accent-xlight); border: 1px solid var(--accent-light); padding: 0 7px; border-radius: var(--r-full); white-space: nowrap; }
+    .pill { font-size: .7rem; font-weight: 700; padding: 1px 7px; border-radius: var(--r-full); background: var(--panel-3); color: var(--ink-2); margin-left: 4px; white-space: nowrap; }
+    .pill.hot { background: var(--accent); color: #fff; }
+
+    table { width: 100%; border-collapse: collapse; font-size: .85rem; font-variant-numeric: tabular-nums; }
+    th { text-align: left; font-weight: 600; color: var(--muted); font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; padding: 0 10px 8px 0; border-bottom: 1.5px solid var(--line); vertical-align: bottom; }
+    td { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--grid); vertical-align: top; }
+    td.n, th.n { text-align: right; }
+    td .n { display: block; }
+    tr.flag td:first-child { box-shadow: inset 3px 0 var(--accent); padding-left: 8px; }
+    .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .scroll > table { min-width: 1100px; }
+    td.nw { white-space: nowrap; }
+    .bar3 { display: flex; height: 8px; border-radius: var(--r-full); overflow: hidden; background: var(--panel-3); margin-top: 4px; min-width: 80px; }
+    .bar3 i { display: block; }
+
+    ul.looks { list-style: none; margin: 0; padding: 0; }
+    ul.looks li { padding: 10px 0; border-bottom: 1px solid var(--grid); }
+    ul.looks li:last-child { border-bottom: 0; }
+    ul.looks b { font-weight: 700; }
+    ul.looks .why { color: var(--ink-2); font-size: .9rem; }
+    .rules { font-size: .82rem; color: var(--muted); margin: 0 0 12px; padding-left: 18px; }
+
+    details.run { border-top: 1px solid var(--grid); padding: 8px 0; }
+    details.run summary { cursor: pointer; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; font-size: .88rem; }
+    details.run summary b { font-weight: 700; }
+    details.run .scroll { margin-top: 8px; }
+
+    /* sign-in */
+    .gate form { width: min(420px, 100%); }
+    .gate label { display: block; font-size: .8rem; font-weight: 600; color: var(--ink-2); margin: 12px 0 4px; }
+    .gate input { width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: var(--r-sm); background: var(--panel-2); color: var(--ink); }
+    .gate .row { display: flex; gap: 10px; margin-top: 18px; }
+    .gate .primary { flex: 1; }
+
+    @media (max-width: 640px) {
+      .wrap { padding: max(18px, env(safe-area-inset-top)) 14px 60px; }
+      .kpis { grid-template-columns: repeat(2, 1fr); }
+      .kpi { padding: 12px 14px; } .kpi .value { font-size: 1.6rem; }
+      .card { padding: 14px 14px 16px; }
+      .chapter > h2 { font-size: 1.4rem; }
+      section.chapter { margin-top: 32px; }
+    }
+    .reveal { animation: rise .5s var(--ease) both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+    @media (prefers-reduced-motion: reduce) { .reveal { animation: none; } * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top reveal">
+      <div>
+        <div class="kicker">bare bones · admin</div>
+        <h1>Lesson runs<em>.</em></h1>
+      </div>
+      <div class="controls" id="top-controls"></div>
+    </header>
+
+    <section class="chapter gate" id="gate" hidden>
+      <div class="card">
+        <form id="signin">
+          <h3>Sign in as an admin</h3>
+          <p class="desc">The numbers come from admin_lesson_stats(), which refuses anyone not in public.admins.</p>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="text" inputmode="email" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required />
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required />
+          <div class="row"><button class="btn primary" type="submit">Sign in</button></div>
+          <p class="err" id="err" role="alert"></p>
+        </form>
+      </div>
+    </section>
+
+    <div id="server"></div>
+
+    <section class="chapter" id="local"></section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- Lesson titles and current versions. Present when this page is served from the app's own folder; harmless 404 elsewhere. -->
+  <script src="../lessons/index.js" onerror="void 0"></script>
+  <script>
+    // Same public values as the main site's auth-config.js. The publishable key is
+    // meant to be public; admin_lesson_stats() checks admin rights on the server.
+    window.BAREBONES_AUTH_CONFIG = window.BAREBONES_AUTH_CONFIG || {
+      supabaseUrl: "https://xzncacwvwaxqcwwtpqql.supabase.co",
+      supabasePublishableKey: "sb_publishable_B-1baqgz5mxNq_Rd5hEM9w_XoWoV_Yx",
+    };
+  </script>
+  <script>
+  /* Lesson run stats. Server part: admin_lesson_stats() (supabase/lesson-runs.sql).
+     "This browser" part: the runs bear-chat.js keeps in localStorage (bb-lesson-runs-v1),
+     readable before the SQL is applied. No made-up numbers: every figure shows its n. */
+  (function () {
+    "use strict";
+    const LOW = 5; // below this many, a figure is shown but flagged as too few to trust
+    const LOCAL_KEY = "bb-lesson-runs-v1";
+    const $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+    const REG = (window.BarebonesLessons && window.BarebonesLessons.LESSONS) || {};
+
+    // ── Formatting ──
+    const isNum = (v) => typeof v === "number" && isFinite(v);
+    const num = (v) => (isNum(v) ? Math.round(v).toLocaleString("en-IE") : "—");
+    const secs = (s) => {
+      if (!isNum(s)) return "—";
+      if (s < 60) return `${Math.round(s)}s`;
+      const m = Math.floor(s / 60), r = Math.round(s - m * 60);
+      return r === 60 ? `${m + 1}m 00s` : `${m}m ${String(r).padStart(2, "0")}s`;
+    };
+    const mins = (m) => (isNum(m) ? (m < 10 ? m.toFixed(1) : Math.round(m).toString()) : "—");
+    const pct = (k, n) => (n ? `${Math.round((100 * k) / n)}%` : "—");
+    const nTag = (n, what = "") => (n < LOW ? `<span class="few">n=${n}${what ? " " + what : ""}, too few to trust</span>` : `<span class="n">n=${n}${what ? " " + what : ""}</span>`);
+    const when = (iso) => (iso ? new Date(iso).toLocaleString("en-IE", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "—");
+    const lessonName = (id) => (REG[id] ? `${REG[id].title}` : id);
+    const fileVersion = (id) => {
+      const files = REG[id] && REG[id].files;
+      if (!files || !files.length) return null;
+      const own = files.find((f) => f.includes(`/${id}.js`)) || files[files.length - 1];
+      const m = /[?&]v=([^&]+)/.exec(own);
+      return m ? m[1] : null;
+    };
+    const verSort = (a, b) => (parseFloat(b) - parseFloat(a)) || String(b).localeCompare(String(a));
+    const median = (xs) => {
+      const v = xs.filter(isNum).sort((a, b) => a - b);
+      if (!v.length) return null;
+      const h = v.length / 2;
+      return v.length % 2 ? v[Math.floor(h)] : (v[h - 1] + v[h]) / 2;
+    };
+    const mean = (xs) => { const v = xs.filter(isNum); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+    const kpi = (label, value, sub) => `<div class="kpi"><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${sub}</div></div>`;
+
+    // ── Server state ──
+    const cfg = window.BAREBONES_AUTH_CONFIG || {};
+    const client = window.supabase?.createClient(cfg.supabaseUrl, cfg.supabasePublishableKey, {
+      auth: { storageKey: "bb-admin-stats-auth", persistSession: true },
+    });
+    const state = { data: null, lesson: null, version: "latest", admin: false, sim: false, allRuns: false, signedIn: false, error: "" };
+
+    function describeError(error) {
+      const msg = String(error?.message || error || "");
+      if (/could not find the function|PGRST202|does not exist/i.test(msg) || error?.code === "PGRST202" || error?.code === "42883")
+        return "The SQL isn't applied yet: run supabase/lesson-runs.sql in the Supabase SQL editor. The “This browser” section below works without it.";
+      if (/admin/i.test(msg)) return "This account isn't an admin.";
+      if (/failed to fetch|network/i.test(msg)) return "Couldn't reach Supabase (offline?).";
+      return msg;
+    }
+
+    async function load() {
+      state.error = "";
+      const { data, error } = await client.rpc("admin_lesson_stats", { p_lesson: null, include_admin: state.admin, include_sim: state.sim });
+      if (error) { state.data = null; state.error = describeError(error); renderServer(); return; }
+      state.data = data;
+      renderServer();
+    }
+
+    $("signin").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      $("err").textContent = "";
+      const email = $("email").value.trim().toLowerCase();
+      if (!email.includes("@")) { $("err").textContent = "Use the email on your account, not the username."; return; }
+      const button = e.submitter; if (button) button.disabled = true;
+      try {
+        const { error } = await client.auth.signInWithPassword({ email, password: $("password").value });
+        if (error) throw error;
+        state.signedIn = true;
+        $("gate").hidden = true;
+        await load();
+      } catch (error) {
+        $("err").textContent = /invalid login/i.test(error.message) ? "Wrong email or password." : describeError(error);
+      } finally { if (button) button.disabled = false; }
+    });
+
+    function topControls() {
+      $("top-controls").innerHTML = state.signedIn
+        ? `<button class="btn" id="refresh">Refresh</button><button class="btn" id="signout">Sign out</button>${state.data ? `<span class="stamp">As of ${when(state.data.generated_at)}</span>` : ""}`
+        : "";
+      $("refresh")?.addEventListener("click", () => load());
+      $("signout")?.addEventListener("click", async () => {
+        await client.auth.signOut();
+        Object.assign(state, { data: null, signedIn: false, error: "" });
+        $("gate").hidden = false; renderServer();
+      });
+    }
+
+    // ── Server render ──
+    function lessonIds(d) {
+      const ids = new Set();
+      (d.lessons || []).forEach((l) => ids.add(l.lesson_id));
+      (d.hidden || []).forEach((h) => ids.add(h.lesson_id));
+      (d.runs || []).forEach((r) => ids.add(r.lesson_id)); // a lesson whose runs are all excluded, so they can be put back
+      return [...ids].sort((a, b) => lessonName(a).localeCompare(lessonName(b)));
+    }
+
+    function renderServer() {
+      topControls();
+      const box = $("server");
+      if (!state.signedIn) { box.innerHTML = ""; return; }
+      if (state.error) { box.innerHTML = `<section class="chapter"><div class="note"><b>Can't load the stats.</b> ${esc(state.error)}</div></section>`; return; }
+      const d = state.data;
+      if (!d) { box.innerHTML = `<section class="chapter"><p class="empty">Loading…</p></section>`; return; }
+
+      const ids = lessonIds(d);
+      if (!ids.length) {
+        box.innerHTML = `<section class="chapter reveal"><h2><span>01</span>Lessons</h2><div class="note"><b>No lesson runs on the server yet.</b> Runs arrive as students (or you) play a Bear lesson while signed in. Test runs (localStorage <code>bb_lesson_tracker_test</code> = 1) are never counted.</div></section>`;
+        return;
+      }
+      if (!ids.includes(state.lesson)) state.lesson = ids[0];
+      const lesson = state.lesson;
+      const rows = (d.lessons || []).filter((l) => l.lesson_id === lesson);
+      const versions = rows.map((l) => l.lesson_v).filter((v) => v != null).sort(verSort);
+      let ver = state.version === "latest" ? (versions[0] ?? null) : state.version === "all" ? null : state.version;
+      if (ver != null && !versions.includes(ver)) ver = versions[0] ?? null;
+      const L = rows.find((l) => (l.lesson_v ?? null) === ver) || null;
+      const hid = (d.hidden || []).find((h) => h.lesson_id === lesson) || { students: 0, admin: 0, sim: 0 };
+      const steps = (d.steps || []).filter((s) => s.lesson_id === lesson && (s.lesson_v ?? null) === ver);
+      const runs = (d.runs || []).filter((r) => r.lesson_id === lesson && (ver == null || r.lesson_v === ver));
+      const current = fileVersion(lesson);
+
+      const picker = `
+        <div class="controls" style="margin-bottom:16px">
+          <label class="field">Lesson
+            <select id="pick-lesson">${ids.map((id) => `<option value="${esc(id)}" ${id === lesson ? "selected" : ""}>${esc(lessonName(id))}</option>`).join("")}</select>
+          </label>
+          <label class="field">Version
+            <select id="pick-version">
+              ${versions.map((v, i) => `<option value="${esc(v)}" ${v === ver ? "selected" : ""}>v${esc(v)}${i === 0 ? " (latest seen)" : ""}${current && v === current ? " · live now" : ""}</option>`).join("")}
+              <option value="all" ${ver == null ? "selected" : ""}>All versions pooled</option>
+            </select>
+          </label>
+          <div class="field">Also count
+            <div class="seg" role="group" aria-label="Also count">
+              <button data-tog="admin" aria-pressed="${state.admin}">Admin runs</button>
+              <button data-tog="sim" aria-pressed="${state.sim}">Simulator runs</button>
+            </div>
+          </div>
+        </div>`;
+
+      const excludedHere = runs.filter((r) => r.excluded).length;
+      const noStudents = !state.admin && !state.sim && hid.students === 0;
+      const offer = !L && excludedHere && excludedHere === runs.length
+        ? `<div class="note"><b>Every run of this lesson that these switches show is excluded</b> (${num(excludedHere)}). Put one back under Runs to count it again.</div>`
+        : noStudents && (hid.admin || hid.sim)
+        ? `<div class="note"><b>No student runs of this lesson yet.</b> There ${hid.admin === 1 ? "is" : "are"} ${num(hid.admin)} admin run${hid.admin === 1 ? "" : "s"} and ${num(hid.sim)} simulator run${hid.sim === 1 ? "" : "s"} (some may be both). They don't show how students do, but they do show the tracker working.<br><button class="btn primary" id="show-mine">Show admin and simulator runs</button></div>`
+        : noStudents ? `<div class="note"><b>No student runs of this lesson yet.</b></div>` : "";
+      const verNote = ver == null && versions.length > 1
+        ? `<div class="note"><b>Versions pooled.</b> Steps can change between versions, so a step's numbers may mix old and new wording. Pick one version to compare like with like.</div>` : "";
+
+      box.innerHTML = `
+        <section class="chapter reveal">
+          <h2><span>01</span>${esc(lessonName(lesson))}</h2>
+          <p class="lede">${esc(lesson)}${current ? ` · the lesson file is on v${esc(current)} now` : ""}. Times are <b>active</b> time: tab visible, with any gap over 5 minutes since the last tap or key press left out. Test runs and runs you excluded are never counted.</p>
+          ${picker}${offer}${verNote}
+          ${L ? summary(L) : (noStudents ? "" : `<p class="empty">No runs match these switches.</p>`)}
+        </section>
+        ${L ? `
+        <section class="chapter reveal">
+          <h2><span>02</span>Needs a look</h2>
+          ${looks(L, steps)}
+        </section>
+        <section class="chapter reveal">
+          <h2><span>03</span>Step by step</h2>
+          <p class="lede">First attempts only (a step's redo round is counted separately). Skipped steps (short mode) aren't in "reached" or the times.</p>
+          ${stepTable(L, steps)}
+        </section>` : ""}
+        <section class="chapter reveal">
+          <h2><span>04</span>Runs</h2>
+          <p class="lede">Most recent first. Exclude a run to leave it out of every number above (a run you know was broken or not a real attempt); it stays listed so you can put it back.</p>
+          ${runTable(runs)}
+        </section>`;
+
+      $("pick-lesson").addEventListener("change", (e) => { state.lesson = e.target.value; state.version = "latest"; renderServer(); });
+      $("pick-version").addEventListener("change", (e) => { state.version = e.target.value === versions[0] ? "latest" : e.target.value; renderServer(); });
+      box.querySelectorAll("[data-tog]").forEach((b) => b.addEventListener("click", () => { state[b.dataset.tog] = !state[b.dataset.tog]; load(); }));
+      $("show-mine")?.addEventListener("click", () => { state.admin = true; state.sim = true; load(); });
+      $("all-runs")?.addEventListener("click", () => { state.allRuns = true; renderServer(); });
+      box.querySelectorAll("[data-exclude]").forEach((b) => b.addEventListener("click", async () => {
+        b.disabled = true;
+        const { error } = await client.rpc("admin_exclude_lesson_run", { run_id: b.dataset.exclude, excluded: b.dataset.to === "1" });
+        if (error) { alert(describeError(error)); b.disabled = false; return; }
+        load();
+      }));
+    }
+
+    function summary(L) {
+      const ended = isNum(L.n_ended) ? L.n_ended : L.runs - L.in_progress;
+      return `<div class="kpis">
+        ${kpi("Runs", num(L.runs), `${num(L.finished)} finished · ${num(L.stopped)} stopped · ${num(L.abandoned)} abandoned · ${num(L.in_progress)} in progress${L.short_runs ? ` · ${num(L.short_runs)} in short mode (optional steps skipped; their minutes are pooled with full runs)` : ""}<br>${nTag(L.runs, "runs")}`)}
+        ${kpi("Finished", isNum(L.finish_rate) ? `${Math.round(L.finish_rate * 100)}%` : "—", `of runs that have ended (in-progress ones left out)<br>${nTag(ended, "ended runs")}`)}
+        ${kpi("Mean minutes", mins(L.mean_min), `active time, finished runs only<br>${nTag(L.n_timed, "finished runs")}`)}
+        ${kpi("Median minutes", mins(L.median_min), `${isNum(L.p25_min) ? `middle half ${mins(L.p25_min)}–${mins(L.p75_min)} min` : "finished runs only"}<br>${nTag(L.n_timed, "finished runs")}`)}
+      </div>
+      <p class="stamp" style="margin-top:8px">An open run counts as in progress until it has had no update for an hour, then as abandoned. Runs: ${when(L.first_run)} to ${when(L.last_run)}.</p>`;
+    }
+
+    // The time a step is judged by: time to answer, or time on screen for a "next" step (there's nothing to answer).
+    const judgeTime = (s) => (s.kind === "next" ? s.median_after_s : s.median_answer_s);
+    const judgeN = (s) => (s.kind === "next" ? s.n_after_time : s.n_answer_time);
+    const stepName = (s) => `${esc(s.step_id)}${s.part != null && s.part !== "" ? ` <span class="n">part ${esc(s.part)}</span>` : ""}`;
+
+    function flagsFor(L, steps) {
+      const ended = isNum(L.n_ended) ? L.n_ended : L.runs - L.in_progress;
+      const byKind = {};
+      steps.forEach((s) => { const t = judgeTime(s); if (isNum(t)) (byKind[s.kind] = byKind[s.kind] || []).push(t); });
+      const kindMed = Object.fromEntries(Object.entries(byKind).map(([k, v]) => [k, median(v)]));
+      const out = new Map();
+      const add = (s, why) => { if (!out.has(s.step_id)) out.set(s.step_id, { s, why: [] }); out.get(s.step_id).why.push(why); };
+      steps.forEach((s) => {
+        if (s.n_scored > 0 && s.n_right / s.n_scored < 0.5)
+          add(s, `First-try right: <b>${pct(s.n_right, s.n_scored)}</b> (${num(s.n_right)} of ${num(s.n_scored)} scored; ${num(s.n_partly)} partly) ${nTag(s.n_scored, "scored")}`);
+        if (s.n_reached > 0 && s.total_asks / s.n_reached > 0.2)
+          add(s, `Questions to Bear: <b>${(s.total_asks / s.n_reached * 5).toFixed(1)} per 5 visits</b> (${num(s.total_asks)} asks, ${num(s.n_reached)} visits) ${nTag(s.n_reached, "visits")}`);
+        const t = judgeTime(s), km = kindMed[s.kind];
+        if (isNum(t) && isNum(km) && (byKind[s.kind] || []).length >= 2 && t > 2 * km)
+          add(s, `${s.kind === "next" ? "Median time on screen" : "Median time to answer"}: <b>${secs(t)}</b>, over twice the ${secs(km)} median of this lesson's ${esc(s.kind)} steps ${nTag(judgeN(s), "timed")}`);
+        if (ended > 0 && s.n_left > 0 && s.n_left / ended >= 0.15)
+          add(s, `Runs ending here: <b>${pct(s.n_left, ended)}</b> (${num(s.n_left)} of ${num(ended)} ended runs stopped or were abandoned on this step) ${nTag(ended, "ended runs")}`);
+      });
+      return out;
+    }
+
+    function looks(L, steps) {
+      const flags = flagsFor(L, steps);
+      const rules = `<ul class="rules">
+        <li>first-try right rate under 50% (partly counts as not right)</li>
+        <li>more than 1 question to Bear per 5 visits</li>
+        <li>median time to answer over twice the median of the lesson's steps of the same kind (for “next” steps: time on screen)</li>
+        <li>15% or more of ended runs stopping or abandoned on this step</li></ul>`;
+      if (!flags.size) return `<div class="card"><h3>Nothing flagged</h3><p class="desc">The rules:</p>${rules}</div>`;
+      return `<div class="card"><p class="desc">A step is listed when any of these holds:</p>${rules}
+        <ul class="looks">${[...flags.values()].sort((a, b) => a.s.pos - b.s.pos).map(({ s, why }) =>
+          `<li><b>${stepName(s)}</b> <span class="pill">${esc(s.kind)}</span><div class="why">${why.join("<br>")}</div></li>`).join("")}</ul></div>`;
+    }
+
+    function stepTable(L, steps) {
+      if (!steps.length) return `<p class="empty">No step visits recorded for this selection.</p>`;
+      const flags = flagsFor(L, steps);
+      const ended = isNum(L.n_ended) ? L.n_ended : L.runs - L.in_progress;
+      const outcome = (s) => {
+        if (!s.n_scored) return `<span class="n">not scored</span>`;
+        const w = (k) => `${(100 * k) / s.n_scored}%`;
+        return `${pct(s.n_right, s.n_scored)} right · ${pct(s.n_partly, s.n_scored)} partly · ${pct(s.n_not, s.n_scored)} not
+          <div class="bar3" aria-hidden="true"><i style="width:${w(s.n_right)};background:var(--good)"></i><i style="width:${w(s.n_partly)};background:var(--accent-2)"></i><i style="width:${w(s.n_not)};background:var(--bad)"></i></div>
+          ${nTag(s.n_scored, "scored")}${s.n_redo ? `<span class="n">redo round: ${pct(s.n_redo_right, s.n_redo_scored)} right of ${num(s.n_redo_scored)}</span>` : ""}`;
+      };
+      const picks = (s) => {
+        if (!s.picked) return "—";
+        const total = Object.values(s.picked).reduce((a, b) => a + b, 0);
+        return Object.entries(s.picked).sort((a, b) => Number(a[0]) - Number(b[0]))
+          .map(([k, v]) => `option ${Number(k) + 1}: ${num(v)} <span class="n">(${pct(v, total)})</span>`).join("<br>") + `<span class="n">n=${total}</span>`;
+      };
+      return `<div class="card scroll"><table>
+        <thead><tr>
+          <th>#</th><th>Step</th><th>Kind</th><th class="n">Reached</th>
+          <th class="n">Time to answer<br>median (mean)</th><th class="n">Then until leaving<br>median (mean)</th><th class="n">Total on screen<br>median (mean)</th>
+          <th>First try</th><th class="n">Box score<br>mean</th><th class="n">Asks<br>per visit</th><th class="n">Ended here</th><th>Picked</th>
+        </tr></thead>
+        <tbody>${steps.map((s) => `<tr class="${flags.has(s.step_id) ? "flag" : ""}">
+          <td>${num(s.pos + 1)}</td>
+          <td class="nw">${stepName(s)}${flags.has(s.step_id) ? ' <span class="pill hot">look</span>' : ""}</td>
+          <td>${esc(s.kind)}</td>
+          <td class="n">${num(s.n_reached)}${s.n_skipped ? `<span class="n">${num(s.n_skipped)} skipped</span>` : ""}${s.n_reached < LOW ? `<span class="few">too few</span>` : ""}</td>
+          <td class="n">${s.kind === "next" ? "—" : `${secs(s.median_answer_s)} <span class="n">(${secs(s.mean_answer_s)}) n=${num(s.n_answer_time)}</span>`}</td>
+          <td class="n">${secs(s.median_after_s)} <span class="n">(${secs(s.mean_after_s)}) n=${num(s.n_after_time)}</span></td>
+          <td class="n">${secs(s.median_total_s)} <span class="n">(${secs(s.mean_total_s)}) n=${num(s.n_total_time)}</span></td>
+          <td>${outcome(s)}</td>
+          <td class="n">${s.n_boxes ? `${s.mean_got} / ${s.mean_of} <span class="n">n=${num(s.n_boxes)}</span>` : "—"}</td>
+          <td class="n">${s.n_reached ? (s.total_asks / s.n_reached).toFixed(2) : "—"} <span class="n">${num(s.total_asks)} ask${s.total_asks === 1 ? "" : "s"}</span></td>
+          <td class="n">${num(s.n_left)} <span class="n">${pct(s.n_left, ended)} of ${num(ended)} ended</span></td>
+          <td class="nw">${picks(s)}</td>
+        </tr>`).join("")}</tbody></table>
+        <p class="stamp">Option numbers count from 1 in the order the lesson lists them. "Ended here" counts stopped and abandoned runs whose last recorded step was this one.</p></div>`;
+    }
+
+    function runTable(runs) {
+      if (!runs.length) return `<p class="empty">No runs for this selection.</p>`;
+      const shown = state.allRuns ? runs : runs.slice(0, 50);
+      return `<div class="card scroll"><table>
+        <thead><tr><th>Started</th><th>Version</th><th>Status</th><th class="n">Active min</th><th class="n">Step visits</th><th>Device</th><th>Flags</th><th></th></tr></thead>
+        <tbody>${shown.map((r) => `<tr style="${r.excluded ? "opacity:.55" : ""}">
+          <td>${when(r.started_at)}</td><td>v${esc(r.lesson_v)}</td><td>${esc(r.state.replace("_", " "))}</td>
+          <td class="n">${mins(r.active_min)}</td><td class="n">${num(r.visits)}</td><td>${esc(r.device || "—")}</td>
+          <td>${r.is_admin ? '<span class="pill">admin</span>' : ""}${r.sim ? '<span class="pill">simulator</span>' : ""}${r.short ? '<span class="pill">short</span>' : ""}${r.excluded ? '<span class="pill hot">excluded</span>' : ""}</td>
+          <td><button class="btn small" data-exclude="${esc(r.run_id)}" data-to="${r.excluded ? "0" : "1"}">${r.excluded ? "Put back" : "Exclude"}</button></td>
+        </tr>`).join("")}</tbody></table>
+        ${runs.length > shown.length ? `<button class="btn" id="all-runs" style="margin-top:10px">Show all ${num(runs.length)}</button>` : ""}</div>`;
+    }
+
+    // ── This browser (localStorage, no sign-in, no SQL needed) ──
+    function readLocal() {
+      let raw;
+      try { raw = JSON.parse(localStorage.getItem(LOCAL_KEY) || "null"); } catch (e) { return { error: `${LOCAL_KEY} isn't valid JSON.` }; }
+      if (!raw) return { runs: [] };
+      let list = Array.isArray(raw) ? raw : Array.isArray(raw.runs) ? raw.runs : (raw.run_id || raw.run) ? [raw] : Object.values(raw);
+      list = list.filter((x) => x && typeof x === "object");
+      // A flat list of step events: group them by run.
+      if (list.length && list.every((x) => x.seq != null && x.step_id && !x.steps && !x.events)) {
+        const g = new Map();
+        list.forEach((e) => { if (!g.has(e.run_id)) g.set(e.run_id, { run_id: e.run_id, lesson_id: e.lesson_id, lesson_v: e.lesson_v, steps: [] }); g.get(e.run_id).steps.push(e); });
+        list = [...g.values()];
+      }
+      const runs = list.map((x) => {
+        const run = x.run && typeof x.run === "object" ? { ...x.run } : { ...x };
+        const steps = (Array.isArray(x.steps) ? x.steps : Array.isArray(x.events) ? x.events : Array.isArray(run.steps) ? run.steps : Array.isArray(run.events) ? run.events : [])
+          .filter((s) => s && typeof s === "object").sort((a, b) => (a.seq ?? 0) - (b.seq ?? 0));
+        const active = steps.reduce((a, s) => a + (isNum(s.active_ms_to_answer) ? s.active_ms_to_answer : 0) + (isNum(s.active_ms_after) ? s.active_ms_after : 0), 0);
+        const wall = steps.reduce((a, s) => a + (isNum(s.wall_ms) ? s.wall_ms : 0), 0);
+        return { ...run, steps, active_min: steps.length ? active / 60000 : null, wall_min: steps.length ? wall / 60000 : null };
+      });
+      runs.sort((a, b) => String(b.started_at || "").localeCompare(String(a.started_at || "")));
+      return { runs };
+    }
+
+    function renderLocal() {
+      const box = $("local");
+      const { runs, error } = readLocal();
+      const head = `<h2><span>05</span>This browser</h2>
+        <p class="lede">Runs played in this browser, read from its own storage (${LOCAL_KEY}, the last 30). This works before the SQL is applied and without signing in, but only when this page is opened from the same site address as the app (for example the local server that serves the app); on a different address the browser keeps a separate store and this section is empty. It is one browser's runs, not students'.</p>`;
+      if (error) { box.innerHTML = head + `<div class="note"><b>Can't read it.</b> ${esc(error)}</div>`; return; }
+      if (!runs.length) { box.innerHTML = head + `<p class="empty">No lesson runs stored in this browser on this site address.</p>`; return; }
+
+      // Per lesson and version.
+      const groups = new Map();
+      runs.forEach((r) => { const k = `${r.lesson_id}|${r.lesson_v ?? ""}`; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(r); });
+      const sumRows = [...groups.entries()].map(([k, rs]) => {
+        const real = rs.filter((r) => !r.test);
+        const fin = real.filter((r) => r.status === "done" && isNum(r.active_min));
+        return `<tr><td>${esc(lessonName(rs[0].lesson_id))} <span class="n">${esc(rs[0].lesson_id)}</span></td><td>v${esc(rs[0].lesson_v ?? "?")}</td>
+          <td class="n">${num(real.length)}${rs.length > real.length ? ` <span class="n">+${rs.length - real.length} test</span>` : ""}</td>
+          <td class="n">${num(fin.length)}</td>
+          <td class="n">${mins(median(fin.map((r) => r.active_min)))} <span class="n">mean ${mins(mean(fin.map((r) => r.active_min)))}</span> ${nTag(fin.length, "finished")}</td></tr>`;
+      }).join("");
+
+      const stepRow = (s) => `<tr>
+        <td class="n">${num(s.seq)}</td><td>${esc(s.step_id)}${s.part != null ? ` <span class="n">part ${esc(s.part)}</span>` : ""}</td><td>${esc(s.kind)}</td>
+        <td class="n">${num(s.attempt)}${s.skipped ? ' <span class="pill">skipped</span>' : ""}</td>
+        <td class="n">${secs(isNum(s.active_ms_to_answer) ? s.active_ms_to_answer / 1000 : null)}</td>
+        <td class="n">${secs(isNum(s.active_ms_after) ? s.active_ms_after / 1000 : null)}</td>
+        <td class="n">${secs(isNum(s.wall_ms) ? s.wall_ms / 1000 : null)}</td>
+        <td class="n">${num(s.beats)}</td><td>${esc(s.outcome ?? "—")}</td>
+        <td class="n">${isNum(s.of) ? `${s.got ?? "—"} / ${s.of}` : "—"}</td>
+        <td class="n">${isNum(s.picked) ? `option ${s.picked + 1}` : "—"}</td><td class="n">${num(s.asks ?? 0)}</td></tr>`;
+
+      box.innerHTML = head + `
+        <div class="card scroll"><h3>Per lesson</h3><p class="desc">Test runs are listed but not counted. Minutes are active time of finished runs.</p>
+          <table><thead><tr><th>Lesson</th><th>Version</th><th class="n">Runs</th><th class="n">Finished</th><th class="n">Median minutes</th></tr></thead><tbody>${sumRows}</tbody></table></div>
+        <div class="card"><h3>Each run</h3><p class="desc">Newest first. Open one to see every step visit.</p>
+          ${runs.map((r) => `<details class="run"><summary>
+              <b>${esc(lessonName(r.lesson_id))}</b><span>v${esc(r.lesson_v ?? "?")}</span><span>${when(r.started_at)}</span>
+              <span>${esc(r.status ?? "?")}</span><span>${mins(r.active_min)} active min</span><span class="n">${mins(r.wall_min)} wall min · ${num(r.steps.length)} step visits</span>
+              ${r.test ? '<span class="pill">test</span>' : ""}${r.sim ? '<span class="pill">simulator</span>' : ""}${r.short ? '<span class="pill">short</span>' : ""}${r.device ? `<span class="pill">${esc(r.device)}</span>` : ""}
+            </summary>
+            <div class="scroll"><table><thead><tr><th class="n">#</th><th>Step</th><th>Kind</th><th class="n">Attempt</th><th class="n">To answer</th><th class="n">Then</th><th class="n">Wall</th><th class="n">Taps</th><th>Outcome</th><th class="n">Score</th><th class="n">Picked</th><th class="n">Asks</th></tr></thead>
+              <tbody>${r.steps.map(stepRow).join("") || `<tr><td colspan="12" class="empty">No steps recorded.</td></tr>`}</tbody></table></div>
+          </details>`).join("")}
+        </div>`;
+    }
+
+    // ── Start ──
+    renderLocal();
+    window.addEventListener("storage", (e) => { if (e.key === LOCAL_KEY) renderLocal(); });
+    if (!client) {
+      $("server").innerHTML = `<section class="chapter"><div class="note"><b>Couldn't load the Supabase library</b> (offline?). The “This browser” section still works.</div></section>`;
+    } else {
+      client.auth.getSession().then(({ data }) => {
+        if (data.session) { state.signedIn = true; renderServer(); load(); }
+        else $("gate").hidden = false;
+      }).catch(() => { $("gate").hidden = false; });
+    }
+  })();
+  </script>
+</body>
+</html>

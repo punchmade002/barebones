@@ -160,10 +160,12 @@ as $$
   select coalesce(lower(btrim(v)) in ('true', 't', '1'), false);
 $$;
 
-revoke all on function public.lesson_ts(text) from public;
-revoke all on function public.lesson_bool(text) from public;
-revoke all on function public.lesson_int(text) from public;
-revoke all on function public.lesson_ms(text) from public;
+-- Supabase's default privileges grant EXECUTE on new public functions to anon
+-- and authenticated directly, so revoking from public alone isn't enough.
+revoke all on function public.lesson_ts(text) from public, anon, authenticated;
+revoke all on function public.lesson_bool(text) from public, anon, authenticated;
+revoke all on function public.lesson_int(text) from public, anon, authenticated;
+revoke all on function public.lesson_ms(text) from public, anon, authenticated;
 
 -- ── Writing ──────────────────────────────────────────────────────────────
 
@@ -299,7 +301,7 @@ begin
     end if;
 
     -- Resends are harmless: the furthest status wins (done > stopped > open),
-    -- the latest end time is kept, a test run stays a test run.
+    -- the latest end time is kept, short / test / sim only ever turn on.
     update public.lesson_runs r set
       status = case
         when array_position(array['open', 'stopped', 'done'], v_status)
@@ -309,6 +311,7 @@ begin
         when v_ended is null then r.ended_at
         when r.ended_at is null then v_ended
         else greatest(r.ended_at, v_ended) end,
+      short = r.short or public.lesson_bool(v_run->>'short'),
       test = r.test or public.lesson_bool(v_run->>'test'),
       sim = r.sim or public.lesson_bool(v_run->>'sim'),
       is_admin = r.is_admin or v_admin,
@@ -416,11 +419,13 @@ $$;
 
 -- One JSON object:
 --   lessons: per lesson and version (lesson_v = null on the "all versions" row):
---            runs, finished, stopped, abandoned, in_progress, finish_rate,
---            n_timed, mean/median/p25/p75 active minutes of finished runs
+--            runs, finished, stopped, abandoned, in_progress, n_ended,
+--            finish_rate (finished / n_ended), n_timed, and mean/median/p25/p75
+--            active minutes of finished runs
 --   steps:   per lesson, version and step (first attempts, skipped visits left out)
 --   hidden:  per lesson, runs the admin / simulator switches are hiding
---   runs:    the 300 most recent runs in scope (for excluding odd ones)
+--   runs:    each lesson's 300 most recent runs in scope, excluded ones too
+--            (so they can be put back)
 -- Test runs and excluded runs are never counted. An open run counts as
 -- in progress until it has had no update for 1 hour, then as abandoned.
 create or replace function public.admin_lesson_stats(
@@ -463,7 +468,7 @@ begin
   run_time as (
     select s.run_id,
       sum(coalesce(s.active_ms_to_answer, 0) + coalesce(s.active_ms_after, 0)) as active_ms,
-      max(s.seq) as last_seq,
+      max(s.seq) filter (where not s.skipped) as last_seq,
       count(*) as visits
     from public.lesson_steps s
     join scoped r on r.run_id = s.run_id
@@ -478,6 +483,9 @@ begin
       count(*) filter (where r.state = 'stopped') as stopped,
       count(*) filter (where r.state = 'abandoned') as abandoned,
       count(*) filter (where r.state = 'in_progress') as in_progress,
+      count(*) filter (where r.state <> 'in_progress') as n_ended,
+      round(count(*) filter (where r.state = 'finished')::numeric
+        / nullif(count(*) filter (where r.state <> 'in_progress'), 0), 3) as finish_rate,
       count(*) filter (where r.short) as short_runs,
       count(t.active_ms) filter (where r.state = 'finished') as n_timed,
       round(avg(t.active_ms) filter (where r.state = 'finished') / 60000.0, 2) as mean_min,
@@ -528,6 +536,7 @@ begin
       round(avg(v.active_ms_after) filter (where not v.skipped) / 1000.0, 1) as mean_after_s,
       round((percentile_cont(0.5) within group (order by v.active_ms_after)
         filter (where not v.skipped))::numeric / 1000.0, 1) as median_after_s,
+      count(*) filter (where not v.skipped and (v.active_ms_to_answer is not null or v.active_ms_after is not null)) as n_total_time,
       round(avg(coalesce(v.active_ms_to_answer, 0) + coalesce(v.active_ms_after, 0))
         filter (where not v.skipped and (v.active_ms_to_answer is not null or v.active_ms_after is not null)) / 1000.0, 1) as mean_total_s,
       round((percentile_cont(0.5) within group (order by coalesce(v.active_ms_to_answer, 0) + coalesce(v.active_ms_after, 0))
@@ -606,8 +615,10 @@ begin
       and (p_lesson is null or r.lesson_id = p_lesson)
       and (include_admin or not r.is_admin)
       and (include_sim or not r.sim)
-    order by r.started_at desc
-    limit 300
+  ),
+  recent_capped as (
+    select x.*, row_number() over (partition by x.lesson_id order by x.started_at desc) as nth
+    from recent x
   )
   select jsonb_build_object(
     'generated_at', now(),
@@ -631,7 +642,7 @@ begin
         and rd.lesson_v is not distinct from s.lesson_v
     ), '[]'::jsonb),
     'hidden', coalesce((select jsonb_agg(to_jsonb(h) order by h.lesson_id) from hidden h), '[]'::jsonb),
-    'runs', coalesce((select jsonb_agg(to_jsonb(x) order by x.started_at desc) from recent x), '[]'::jsonb)
+    'runs', coalesce((select jsonb_agg(to_jsonb(x) - 'nth' order by x.started_at desc) from recent_capped x where x.nth <= 300), '[]'::jsonb)
   ) into result;
 
   return result;
@@ -657,9 +668,9 @@ begin
 end;
 $$;
 
-revoke all on function public.record_lesson_events(jsonb) from public;
-revoke all on function public.admin_lesson_stats(text, boolean, boolean) from public;
-revoke all on function public.admin_exclude_lesson_run(uuid, boolean) from public;
+revoke all on function public.record_lesson_events(jsonb) from public, anon;
+revoke all on function public.admin_lesson_stats(text, boolean, boolean) from public, anon;
+revoke all on function public.admin_exclude_lesson_run(uuid, boolean) from public, anon;
 grant execute on function public.record_lesson_events(jsonb) to authenticated;
 grant execute on function public.admin_lesson_stats(text, boolean, boolean) to authenticated;
 grant execute on function public.admin_exclude_lesson_run(uuid, boolean) to authenticated;

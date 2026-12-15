@@ -10,7 +10,8 @@ from what was written before this file existed. They drifted on everything liste
   osmosis.
 - Numbers marked *(proposed)* are not agreed yet (§18): follow them until the user decides.
 
-**Content subjects come first.** Language subjects and Maths are later or separate. Each subject's first lesson is
+**Content subjects come first.** Language subjects and Maths are later or separate. Language lessons follow §22 where
+it differs from the rest of this file. Each subject's first lesson is
 an example: it should show how that subject's methods and goals differ. Once several subjects are agreed, this
 file becomes the principles Bear uses to make the rest. Until then it is a working draft.
 
@@ -597,7 +598,10 @@ Outlines still write these (§2), marked "not built". Building them is open (§1
 - **The chapter test** (§19): offered only after the chapter's lessons, or open to anyone at any time? Do Ordinary
   Level students skip its Higher Level questions?
 - **Bear's voice:** on or muted by default? With it on, screen-reader users hear two voices.
-- **Does the shape differ by subject?** The next subject's example lesson should answer this.
+- **Does the shape differ by subject?** The next subject's example lesson should answer this. For languages it does
+  (§22).
+- **Marking typed answers in a language lesson** (§22): code against accepted forms, Sonnet, or something else?
+  Haiku can't do it. Left for later on purpose (user, 2026-12-15: "needs proper thought later").
 - **When Bear is unavailable:** what happens mid-lesson?
 - **Proposed limits** (follow until agreed):
   - 60 words a tap (osmosis's longest is 56, average 28);
@@ -653,53 +657,73 @@ separate outline stage; later ones follow stage 6 (§2).
 ## 20. Building cost (what an agent spends making a lesson)
 
 §15 is what a lesson costs to *play*; this is what it costs to *build*. Building runs on the user's Max plan (extra
-usage is off), so cost here is **plan capacity, not money**: dollars below are API-price equivalents, used only to
-compare runs. **Measured 2026-12-15**: this week's use priced at about $246 at 24% of the weekly limit, so 1% of a
-week ≈ $10 (a guess: it assumes the limit is weighted like API prices). Price any run with
-`python3 scripts/lesson_cost.py <workflow run dir>`.
+usage is off), so the cost is **plan capacity: the weekly percent from `get_usage`, measured before and after a build**.
+`python3 scripts/lesson_cost.py <workflow run dir>` prices a run at API rates. Use those dollars only to compare runs:
+they don't convert to plan %. (An earlier dollar-to-percent conversion was wrong. The user built 3-4 lessons this week, plus a
+lot of other work, at about 25% of the weekly limit.) Ignore the script's "% of a week" column. How to measure:
+`drafts/lessons/COST_PLAYBOOK.md` §3.
 
-**Where Statistics 1's ~$98 (~10% of a week) went** (measured from the agents' transcripts):
-- **Turns × context, not writing.** Working agents ran 40–70 turns, and their context grew to 400–630k tokens,
-  re-read on every turn. Context was about three quarters of the cost; the text written was the smallest part.
-- **A 72k-token baseline.** Every agent started at about 72k tokens (tool list, CLAUDE.md, memory) before reading
-  anything.
-- **The same images reopened.** One agent opened the same scheme image four times.
-- **Four review rounds,** each fixing errors the one before had made.
-- **The cheap end is real:** a 3-turn agent given its inputs up front cost $0.34.
+**The model split (user, 2026-12-15):** "lets keep it to sonnet for the writing, opus for the planning. Apart from
+those we should be working at the absolute cost floor".
 
-**Budget** (a guess until measured on the next lessons): **$3 a lesson** from outline to built and checked, $1 a
-chapter test, $2 a chapter's series plan and evidence file. If a lesson goes over budget twice in a row, stop and tell
-the user.
+**The process for each lesson and the 100 ways to save** are in `drafts/lessons/COST_PLAYBOOK.md`. The cost rules
+never override §2's gates, §17's checks, teaching first (§6) or plain language (§7).
+
+**What Statistics 1's build showed** (measured 2026-12-15 from the agents' transcripts):
+- Working agents ran 40-70 turns, and their context grew to 400-630k tokens, re-read every turn. Context was about
+  three quarters of the API-priced cost; the text written was the smallest part.
+- Every agent started at about 72k tokens before reading anything.
+- One agent opened the same scheme image four times.
+- There were four review rounds, each fixing errors the one before had made.
+- A 3-turn agent given its inputs up front cost $0.34.
+
+**Budget:** to be set from plan % measured on the first lessons built this way.
+- Until then, these API-priced targets are for comparing runs only, and they are guesses: $3 a lesson, $1 a chapter
+  test, $2 a chapter's series plan and evidence file.
+- If a lesson goes well over them twice in a row, stop and tell the user.
 
 **The procedures:**
-1. **Few turns: pre-assemble, then write once.** A script (not an agent) gathers what a stage needs into one bundle
-   file. That means the step text, the chapter evidence, the template lesson and the relevant LESSONS.md sections, by
-   line range. The agent reads the bundle once and writes its file once. Target: at most 5 turns per writing agent.
-   Never "explore the repo".
-2. **Narrow agents.** Use the pinned agent types (`add-content-subject:subject-writer`, `subject-checker`) or a
-   type with only Read and Write, so the baseline stays small. Never the general agent for lesson work.
-3. **Images once.** The series-plan stage reads each scheme and paper image once and writes what it says (scales,
+1. **Few turns: pre-assemble, then write once.** A script, not an agent, gathers what a stage needs into one bundle
+   file: the step text, the chapter evidence, the template lesson, and the relevant LESSONS.md sections, cut out by
+   heading. The agent gets the bundle (inlined in its prompt where possible) and writes its file once. Target: at
+   most 5 turns per agent (the playbook sets each stage's cap). Never "explore the repo".
+2. **Narrow agents.** Use pinned agent types with only the tools they need (the playbook names them), so the baseline
+   stays small. Never the general agent for lesson work.
+3. **Images once.** A Haiku agent reads each scheme and paper image once per chapter and writes what it says (scales,
    marks, answers) into `drafts/lessons/<subject>/<chapter>-evidence.md`. Later stages read that text and never reopen
-   an image. The exam step only needs the image's file path.
-4. **Models.**
-   - Opus writes the outline and the lesson file, and only those.
-   - Reviews and fact checks run on Sonnet.
-   - Mechanical work runs on Haiku or a script.
-   - Haiku costs about 1/40 of Opus. Whether Sonnet or Haiku may write lessons is the user's call, after an A/B test
-     on one lesson.
-5. **Scripts before agents.** Arithmetic, word and tap counts, note lengths, "no picture prints its answer", and
-   prerequisite order are all node scripts. `tests/lessons.test.cjs` runs before any reviewer is spawned.
-6. **One review round.** One Sonnet agent reviews with three lenses (teacher, learning scientist, novice) in one
-   prompt. Then one fix, then a diff-only check by script or Haiku. No second round unless the user asks.
-7. **Template, don't invent.** Start from the last built lesson of the same subject: its frame steps, checks,
-   `half`, `before`, exam and `close`. Only the teaching steps are new writing.
+   an image. The one exception is the exam's scheme image for §17.2. The exam step only needs the image's file path.
+4. **Models, by the user's split:**
+   - Opus writes the series plan and the outline, and edits to them, and nothing else.
+   - Sonnet writes the lesson file, the visuals and the chapter test, and fixes them.
+   - Haiku does the evidence, the reviews and the fact checks.
+   - A script does everything countable.
+   - Using Sonnet for anything that isn't writing (a review, say) is the user's call.
+5. **Scripts before agents.** These are all node scripts:
+   - arithmetic;
+   - word and tap counts;
+   - note lengths;
+   - "no picture prints its answer";
+   - the minutes count;
+   - id checks;
+   - prerequisite order;
+   - wiring.
+
+   `tests/lessons.test.cjs` runs before any reviewer is spawned.
+6. **One review round.** One Haiku agent reviews with three lenses (teacher, learning scientist, novice) in one prompt,
+   from a yes/no checklist. Then one fix (Opus for an outline, Sonnet for a lesson), then a diff-only check by script.
+   No second round unless the user asks.
+7. **Template, don't invent.** Start from the last built lesson of the same subject: its frame steps, checks, `half`,
+   `before`, exam and `close`. A script writes the step skeleton; only the teaching text is new writing.
 8. **Partition, don't rewrite.** Changing an agreed file means editing the steps named, never regenerating it.
-9. **Outlines stay short:** under 40 KB, with one line per review finding. Older logs move to `-v<N>.md`.
-10. **Batch a chapter.** A chapter's lessons go through each stage together, with prompts sharing a fixed prefix
-    (rules, then evidence, then the lesson) so cached reads are reused.
+9. **Outlines stay short:** under 40 KB, with review logs in a separate `<id>-log.md`. Older versions move to
+   `-v<N>.md`.
+10. **Batch a chapter.** The evidence, bundles and skeletons for a chapter are made together. Prompts share a fixed
+    prefix (rules, then evidence, then the lesson), so cached reads are reused. Nothing that waits on a gate is batched
+    past it.
 11. **Stub once per subject.** The first lesson in a subject plays a 3-step stub before the full build. Voice and
     screenshots come last, once the text is final.
-12. **The main chat orchestrates.** It reads the agents' summaries and test output, not their files.
+12. **The main chat orchestrates.** It reads script pass or fail and the agents' one-line summaries, not their files.
+    It records plan % before and after each build.
 
 ## 21. Scope: how many lessons
 
@@ -722,12 +746,53 @@ which have no `content/` notes.
 | Maths | 26 | 361 skills | 139 |
 | **Total** | **238** | | **about 595, plus 238 chapter tests** |
 
-**Building it**, as plan capacity:
+**Building it:** to be measured. The figure is the plan % per lesson from the first builds under §20, × 595 lessons,
+plus the chapter tests and series plans. Log each build's plan % before and after in `drafts/lessons/cost-log.csv`
+(`drafts/lessons/COST_PLAYBOOK.md` §3), and fill this in after the first three lessons.
 
-| Rate | Cost | Share of the plan |
-|---|---|---|
-| Statistics 1's measured rate (~$90 a lesson) | about $54,000 | about 54 weeks of the whole plan: not viable |
-| §20's budgets ($3 a lesson, $1 a test, $2 a series plan) | 1,785 + 238 + 476 ≈ $2,500 | about 2.5 weeks of the whole plan, or 5 weeks at half |
+Any estimate before then is a guess, and must say so. The only figure so far is the user's week: 3-4 lessons, plus a
+lot of other work, used about 25% of the weekly limit. That isn't split by task, so it gives no per-lesson rate.
 
-The budget row is a guess. The floor is near the cost of the text written, so roughly $1 a lesson. The first lessons
-built under §20 must be priced, and this table redone.
+## 22. Language subjects
+
+Agreed with the user point by point, 2026-12-15. Everything above applies unless this section says otherwise. The
+first French lesson outline (stage 2) is the example that tests it. The language systems themselves are in
+`LANGUAGES.md`; the learning rules are LEARNING.md art. 16, 31, 32, 34 and Part VII (art. 37-41).
+
+- **Sources of truth (replaces §4's notes).** The checked language data: vocab packets, verb tables, the oral topic
+  bank, and SEC texts (aural transcripts, reading texts). A line in the language that isn't in them is added there and
+  checked (LANGUAGES.md §4) before a lesson may use it.
+- **Model answers.** Bear has checked model oral and written answers to draw from. The student attempts first, in the
+  language; Bear then corrects and improves it (art. 31). He never writes their answer from their English.
+- **Bear's live replies.** He corrects only the student's own sentence, with the smallest change that fixes it, and
+  points to the rule card. He prompts the fix before giving it (art. 39). He never writes new teaching in the
+  language on the spot (art. 32).
+- **Slips cost marks** (art. 16): a written slip is fixed every time; a spoken one after the student finishes.
+- **Marking typed answers in the language: open** (§18). Haiku never checks target-language text, so a lesson can't
+  use `type` for it until this is decided. Outlines mark each step that needs it.
+- **Voice.** Every line in another language is read by a model made for that language; Imogen reads only English.
+  - French, Spanish and German: the same base model (Chatterbox Multilingual), each with its own native speaker's
+    reference clip.
+  - Irish: Glór Nua, with a native speaker listening to every lesson line (LANGUAGES.md §3d).
+  - Lines in the language are marked in `say` so the voice script sends them to the right model (the marking is
+    settled at the first build).
+- **Two new step types.** `listen`: play a clip (an aural section or question, or a recorded line), then answer.
+  `say`: the student records themself and compares with the recorded line. Both need their limits in §11 and checks
+  in `tests/lessons.test.cjs` before a lesson uses them; their fields are settled at the first build.
+- **Planning the series (changes §3).** A teaching point is either vocab or grammar, never both. A lesson still
+  mixes modes in one sitting: for example a vocab block, a grammar block, a listening task and a speaking task in
+  one 30-minute lesson.
+- **Level (changes §12).** Higher and Ordinary Level get separate series. Material from a paper common to both
+  levels can be shared between them.
+- **The exam ending (changes §12).**
+  - Aural and reading: real bank parts, played or shown by question.
+  - Writing: check the real task lengths against §11's 500-character box first. Irish compositions fall under the
+    open essay question (§18).
+  - Oral: there is no past paper, but the topics are predictable. Build an oral bank of the standard examiner
+    questions per topic from public guidance (the SEC oral marking scheme, Chief Examiner's Reports, published
+    teacher guidance), used for which questions come up and what scores, never copied. The ending draws a question
+    from it, marked against the oral bands.
+- **Pictures (changes §13).** Every new idea gets a picture or its audio. Tense timelines are drawn. Sraith pictiúr
+  use the SEC's own pictures.
+- **Teaching share (§6) depends on context, as the fade does.** Guided speaking or writing (Bear models it first,
+  hints are there, or it's half-done) counts as teaching. Unaided or marked speaking or writing counts as testing.

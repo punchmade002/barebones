@@ -330,6 +330,7 @@
     if (!panel) build();
     panel.hidden = false;
     launcher.hidden = true;
+    track("visibilityChanged"); // the lesson's clock runs again
     renderGuide();
     requestAnimationFrame(() => { panel.classList.add("is-open"); scrollDown(); focusIn(); });
   }
@@ -339,6 +340,7 @@
     if (!panel || panel.hidden) return;
     panel.classList.remove("is-open");
     panel.hidden = true;
+    track("visibilityChanged"); // and stops while the panel is shut
     if (launcher) { launcher.hidden = false; launcher.focus(); }
     renderGuide();
   }
@@ -750,6 +752,8 @@
       return window.BarebonesLessonTracker?.startLessonTracker({
         send: (payload) => window.BarebonesAuth.recordLessonEvents(payload), // throws when not there: the queue waits
         getUserId: () => window.BarebonesAuth?.getSession?.()?.user?.id || null,
+        // Active only while the lesson is on screen: the tab shown and Bear's panel open (closing it leaves the lesson set).
+        isVisible: () => document.visibilityState === "visible" && Boolean(panel) && !panel.hidden,
       }) || null;
     } catch { return null; }
   })();
@@ -1180,6 +1184,7 @@
   function lessonBeat() {
     if (!lesson) return;
     lesson.beat = (lesson.beat ?? 0) + 1;
+    track("beat");
     saveLesson();
     render();
     voiceStep();

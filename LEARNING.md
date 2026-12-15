@@ -112,6 +112,10 @@ prerequisite, not the thing the question asked.
 *Misconception*: confront the wrong idea directly. *Couldn't recall*: more
 spaced recall, no re-teaching. *Exam technique*: knew it, wrote the wrong thing
 for the scheme. *Slip*: ignore it unless it keeps happening.
+*In languages* a slip costs marks (a missing accent, a wrong ending), so it is
+never ignored: a written slip is fixed every time, and a spoken one is
+corrected once the student has finished speaking, not mid-sentence. (User's
+decision, 2026-12-15.)
 
 **17. Correct it before it sets.** A mistake practised is a mistake learned.
 Fix it straight away, then ask a similar question. [Rosenshine 5, 6, 7]
@@ -191,14 +195,22 @@ for the answers. A version that gave hints instead avoided the harm.
 *In barebones:* Bear never answers a question the student is practising. Help
 comes in stages: a nudge, then a hint, then one worked step. A pasted homework
 question gets "what have you tried?" first. We judge Bear by how students do
-without him, never by how they do with him.
+without him, never by how they do with him. In languages the student writes or
+says their answer in the language first; Bear then corrects and improves it,
+drawing on checked model answers. He never writes it for them from their
+English. (User's decision, 2026-12-15.)
 
 **32. Built properly, a tutor can beat a good class.** In a Harvard physics
 trial, an AI tutor designed on these same principles produced more than double
 the learning gains of an active-learning class, in less time. It was given the
 correct solutions and went one step at a time. [Kestin 2025]
 *In barebones:* Bear answers from our own notes and marking schemes, never from
-general knowledge, and teaches one step at a time (article 8).
+general knowledge, and teaches one step at a time (article 8). In languages,
+our checked language data takes the place of the notes: vocab packets, verb
+tables, the oral topic bank and SEC texts. There Bear corrects only the
+student's own sentence, with the smallest change that fixes it, and points to
+the rule card. He never writes new teaching in the language on the spot.
+(User's decision, 2026-12-15.)
 
 **33. Agreeing is not teaching.** Chat models are trained to please: they
 accept "I get it", praise half-right reasoning and back down when a student
@@ -211,9 +223,12 @@ with correct facts.
 with a picture can beat the same words written on screen. For longer or more
 complex material it reverses: speech disappears as you hear it, and text lets
 you look back. [Ginns 2005; Leahy & Sweller 2016]
-*In barebones:* voice is optional. It's for the student explaining things back
-out loud, for oral exam practice, and for Bear talking over a diagram. Long or
-complex explanations stay on screen.
+*In barebones:* Bear's English voice is optional. It's for the student
+explaining things back out loud, for oral exam practice, and for Bear talking
+over a diagram. Long or complex explanations stay on screen. In languages,
+listening is examined, so audio is part of the content: every line in the
+language comes with a recording, read by a voice made for that language
+(LANGUAGES.md §3d). (User's decision, 2026-12-15.)
 
 **35. Practise the way you'll be tested.** The Leaving Cert is handwritten:
 diagrams, graphs, laid-out maths.
@@ -226,6 +241,43 @@ matters more than how clever Bear is.
 *In barebones:* the study plan is the home screen, students promise Bear their
 sessions, and keeping them earns Bear new accessories. Nothing is ever taken
 away for missing one (article 22).
+
+## VII. Learning a language
+
+Everything above still applies. A language adds a skill on top of the facts:
+the student has to hear it, say it and write it, and small slips cost marks.
+(Part added by the user's decision, 2026-12-15.)
+
+**37. Test words, don't reread them.** Students who kept being tested on
+Swahili–English word pairs recalled about 80% of them a week later; students
+who kept restudying them instead recalled far fewer. [Karpicke & Roediger 2008]
+*In barebones:* vocab packets are learned by recall from the first look
+(article 5), never as lists to read.
+
+**38. Teach grammar out loud.** Stating the rule beat leaving students to
+pick it up from examples, and the gains lasted. [Norris & Ortega 2000]
+*In barebones:* every grammar point gets a rule card that states the rule
+plainly, then drills.
+
+**39. Prompt the fix before giving it.** Getting the student to correct their
+own mistake did better than simply saying the right form for them. [Lyster &
+Saito 2010]
+*In barebones:* Bear first points at what is wrong ("check the verb ending")
+and lets the student fix it. He gives the right form only if the second try
+fails (article 31).
+
+**40. Pronunciation can be taught, one sound at a time.** Teaching it works,
+and it shows most clearly on specific sounds rather than on overall accent.
+[Lee, Jang & Plonsky 2015; Saito & Plonsky 2019]
+*In barebones:* speaking practice targets named sounds (French *u* and *ou*,
+Irish broad and slender consonants), and the student compares their recording
+with the recorded line.
+
+**41. Learn in phrases, not scripts.** Students taught to notice set phrases
+were rated more fluent in interviews than students taught grammar and words
+separately. [Boers et al. 2006; a small study of 32 students]
+*In barebones:* oral answers are built from a bank of set phrases per topic,
+not memorised essays.
 
 ---
 
@@ -255,11 +307,31 @@ away for missing one (article 22).
 - **Leahy & Sweller** (2016), *Instructional Science*: the transient
   information effect, where long spoken text does worse than the same text
   written. (Exact title not checked.)
+- **Karpicke & Roediger** (2008). The critical importance of retrieval for
+  learning. *Science* 319, 966–968. About 40 university students.
+- **Norris & Ortega** (2000). Effectiveness of L2 instruction: a research
+  synthesis and quantitative meta-analysis. *Language Learning* 50, 417–528.
+  49 studies from 1980 to 1998.
+- **Lyster & Saito** (2010). Oral feedback in classroom SLA: a meta-analysis.
+  *Studies in Second Language Acquisition* 32, 265–302. 15 classroom studies,
+  827 learners; younger learners gained more.
+- **Lee, Jang & Plonsky** (2015). The effectiveness of second language
+  pronunciation instruction: a meta-analysis. 86 studies. (Journal, given as
+  *Applied Linguistics* 36(3), not checked.)
+- **Saito & Plonsky** (2019). Effects of second language pronunciation
+  teaching revisited: a proposed measurement framework and meta-analysis.
+  *Language Learning*. 77 studies.
+- **Boers**, Eyckmans, Kappel, Stengers & Demecheleer (2006). Formulaic
+  sequences and perceived oral proficiency: putting a Lexical Approach to the
+  test. *Language Teaching Research* 10(3), 245–261.
 
 Articles 1 to 30 come from research that didn't study chatbots, and much of it
 comes from classroom teaching, younger pupils or university students. Applying
 it to a one-to-one tutor for 16–18-year-olds is our judgement. Articles 31, 32
 and 34 rest on studies checked from their published summaries, not read in
-full. Articles 33, 35 and 36 are our own judgement. Full notes, and the 28
+full. Articles 33, 35 and 36 are our own judgement. Articles 37 to 41 rest on
+second-language studies checked from their abstracts and summaries
+(2026-12-15), not read in full; most studied university students or adult
+learners, so applying them to Leaving Cert students is our judgement. Full notes, and the 28
 behaviour rules Bear is tested against, are in
 `drafts/bear/teaching-research-overview.md`.
