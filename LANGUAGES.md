@@ -156,7 +156,9 @@ Sources, best first:
    - OmniVoice (k2-fsa) lists Irish, but its weights are CC-BY-NC: listen-test only, can't ship.
    - "glor-nua-irish-tts-0.6b" (Laneguage, Oct 2026): a Qwen3-TTS fine-tune for Irish, tagged
      Apache-2.0 but gated (needs the user's Hugging Face login to request access), 18
-     downloads, training data unknown. Usable only once its training data is known to allow it.
+     downloads. Access granted 2026-12-15: trained on Common Voice Irish (CC0, mostly learner
+     speech, Munster-leaning), so the licence allows shipping, but the author calls it a
+     research release, not a production voice. Listening test: `drafts/lang/irish/voice-test/`.
    - ylacombe VITS "irish" and baby-mynah "irish" are Irish-*accented English*, not Irish.
    - Open native Irish speech to train our own is thin: Living Audio Irish is one *non-native*
      speaker (62 min); Tatoeba-Speech-Irish and Wikimedia-Speech-Irish are Azure-synthetic;
