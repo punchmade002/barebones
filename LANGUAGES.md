@@ -147,7 +147,7 @@ Sources, best first:
    Since time is free: render 3–5 takes per line and keep the one that passes the round trip.
    Ruled out by licence (non-commercial weights): Voxtral TTS, XTTS-v2, Fish Audio, F5-TTS,
    Higgs. Paid cloud voices (ElevenLabs, Azure, Google) are out for now.
-4. **Irish has no good free model.** ABAIR (TCD) is the best Irish synthesis, free for
+4. **Irish** (superseded by §3d: Glór Nua chosen 2026-12-15). ABAIR (TCD) is the best Irish synthesis, free for
    non-commercial use; a paid app needs the team's written permission, so ask them (an email
    costs nothing). Otherwise native-speaker recordings (teachers, Gaeltacht speakers) and the
    SEC aural audio. Checked 2026-12-15 (Hugging Face search + model cards):
@@ -175,6 +175,9 @@ Sources, best first:
   unverified), the human listens to every line, not a sample.
 - *Human listening pass*: the teacher check (§5) includes listening to a sample of the audio,
   and every flagged line.
+- *Signal check*, first and on every file: loudness and spectral flatness compared with a
+  known-good sample of the same voice. Catches audio that is the right length but garbled
+  (the Mac GPU turned every Glór Nua take into noise, 2026-12-15; a length check missed it).
 - *Report button* on every audio clip in the app ("this sounds wrong"), feeding a re-check list.
 - The voice per language is the user's pick from side-by-side samples of the same lines.
 
@@ -196,6 +199,39 @@ Sources, best first:
    - *Cost*: a 10-minute mock is a handful of short model calls plus a few minutes of speech
      recognition (guess: tens of cent each, to measure before pricing it; Master tier).
    - *Irish*: the weak link (speech recognition and scoring); likely French/Spanish first.
+
+## 3d. Amendment 2026-12-15: voices chosen
+
+The user listened to side-by-side tests (pages in `drafts/lang/<l>/voice-test/`, scripts and
+environments in `~/.cache/lang-voice-test/`) and picked:
+
+| Language | Voice | Licence | Decided |
+|---|---|---|---|
+| French | **Chatterbox Multilingual**, copying a native speaker's teaching-style clip (~15 s) | MIT (inaudible watermark) | 2026-12-14, over Qwen3-TTS (deleted) and Chatterbox's built-in voice |
+| Spanish, German, Italian | Chatterbox Multilingual, same way | MIT | Assumed; each gets its own listening test before it ships |
+| Irish | **Glór Nua** v0.1.0-pre (Laneguage), one built-in voice, no copying | Apache-2.0 (trained on Common Voice Irish, CC0) | 2026-12-15: "that'll definitely do" |
+
+**French (and the other Chatterbox languages):**
+- The voice copied must be a **native speaker who agreed to it**, recorded speaking slowly and
+  clearly, like a teacher. The test copied a LibriVox reader (Ezwa, *La Grammaire de
+  Mademoiselle Lili*, public domain); that was for the test only, not to ship.
+- 3 takes per line. Chatterbox sometimes runs on (babble or repeats): 2 of 18 takes with the
+  native clip, 8 of 36 otherwise. The length check and the Whisper check pick the good take.
+- Runs on the Mac GPU (MPS). Needs `setuptools<80` for its watermark library.
+
+**Irish:**
+- **Munster-leaning** (89% of the author's test clips), so label it Munster in the app. Connacht
+  and Ulster students hear a dialect that isn't theirs; native recordings or ABAIR per dialect
+  can fill that later.
+- The author calls it a research release: trained mostly on **learner** speech, with no
+  native-listener check yet, and asks to be contacted before anyone builds on it. So:
+  - a native speaker listens to **every** Irish line before it ships, not a sample;
+  - write to the author (via the model page) before launch. Courtesy only: the licence allows it.
+- **CPU only.** The Mac GPU garbles its audio into noise; on the CPU it matches the author's
+  samples. About 25 s per take. Pinned to `qwen-tts 0.1.1` and `transformers 4.57.3`. Load from
+  the local snapshot path, because its offline mode breaks the loader.
+- Write numbers in words in the source text; how it reads digits is unchecked.
+- Access needed the user's Hugging Face account (gated); the model is 4.7 GB in the cache.
 
 ## 3b. How this follows LEARNING.md
 
@@ -229,8 +265,9 @@ Haiku never writes or checks target-language text.
 - Teacher check: who, how many items per language, before or after launch.
 - Aural audio is stored (agreed); still open: whether the SEC's reuse terms let us serve it to
   students from our own host.
-- Irish dialect for audio; ABAIR access and licence.
-- Target-language voice per language (listening test, §3c); native-speaker recordings: who, how many lines.
+- Irish: other dialects later (ABAIR permission or native recordings); Glór Nua is Munster (§3d).
+- Voices are chosen (§3d). Still open: the native French speaker whose voice we copy, and who
+  does the native listening pass for Irish.
 - Pronunciation scoring service (step 2 of §3c): which, and which tier gets it.
 - Whether the NCCA's redeveloped MFL specs (approved May 2025, first-exam year not found)
   change anything for 2027–28.
