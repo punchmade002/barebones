@@ -647,11 +647,12 @@ begin
       (x.state = 'finished' and x.complete and x.plausible) as timed,
       row_number() over (partition by x.user_id, x.lesson_id, x.lesson_v order by x.started_at, x.run_id) = 1 as first_v,
       row_number() over (partition by x.user_id, x.lesson_id order by x.started_at, x.run_id) = 1 as first_all,
-      -- each student's first timed run (full and short apart): a student who stopped once and came back later (a new
-      -- run, as a lesson isn't restored across tabs) is timed on the run they finished
-      row_number() over (partition by x.user_id, x.lesson_id, x.lesson_v, (x.state = 'finished' and x.complete and x.plausible), x.short
+      -- each student's first timed run: a student who stopped once and came back later (a new run, as a lesson isn't
+      -- restored across tabs) is timed on the run they finished. Short or full, it's their first: a full run after a
+      -- finished short one is a replay (they've seen the lesson).
+      row_number() over (partition by x.user_id, x.lesson_id, x.lesson_v, (x.state = 'finished' and x.complete and x.plausible)
         order by x.started_at, x.run_id) = 1 as first_timed_v,
-      row_number() over (partition by x.user_id, x.lesson_id, (x.state = 'finished' and x.complete and x.plausible), x.short
+      row_number() over (partition by x.user_id, x.lesson_id, (x.state = 'finished' and x.complete and x.plausible)
         order by x.started_at, x.run_id) = 1 as first_timed_all
     from allx x
     where not x.excluded and not x.user_excluded
