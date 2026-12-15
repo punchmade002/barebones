@@ -527,7 +527,7 @@ html[data-theme="dark"] .bl-vis { --stat-val: #37322a; --stat-val-s: #bfae8c; --
 .bl-vis .stat-mid { fill: var(--stat-mid); stroke: var(--stat-mid-s); stroke-width: 2.5; }
 .bl-vis .stat-mean { fill: none; stroke: var(--stat-mean); stroke-width: 2.5; stroke-dasharray: 7 4; stroke-linecap: round; }
 .bl-vis .stat-ring { fill: none; stroke: var(--stat-mid-s); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
-.bl-vis .stat-x { fill: none; stroke: var(--stat-x); stroke-width: 2.5; stroke-linecap: round; }
+.bl-vis .stat-x { fill: none; stroke: var(--stat-x); stroke-width: 1.75; stroke-linecap: round; }
 .bl-vis .stat-axis { fill: none; stroke: var(--ink-2); stroke-width: 1.5; stroke-linecap: round; }
 .bl-vis .stat-brace { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
 .bl-vis .stat-guide { fill: none; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 4; }

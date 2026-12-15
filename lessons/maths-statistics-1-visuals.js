@@ -28,14 +28,14 @@
     `<rect class="${cls}" x="${x}" y="${y}" width="${w}" height="${h}" rx="4"/>${T(x + w / 2, y + h / 2 + 4, label, tcls)}`;
   // A square bracket from x1 to x2 along y, its ends turned by d (d > 0: ends point up, for a bracket under things).
   const BR = (x1, x2, y, d = 5) => `<path class="stat-brace" d="M${x1},${y - d} V${y} H${x2} V${y - d}"/>`;
-  // A struck-out phrase: the red line runs through the middle of 11px text.
-  const strike = (x1, x2, baseline) => `<line class="stat-x" x1="${x1}" y1="${baseline - 3.5}" x2="${x2}" y2="${baseline - 3.5}"/>`;
+  // A struck-out phrase: a thin red line through the middle of 12px text, thin enough to read the words under it.
+  const strike = (x1, x2, baseline) => `<line class="stat-x" x1="${x1}" y1="${baseline - 4}" x2="${x2}" y2="${baseline - 3.5}"/>`;
 
   // V1: the mean as a share-out. Five families with 0, 1, 2, 2 and 3 children, one block per child.
   // f1 (A0, the hook): the mean is a ?. f2 (B1): the total shared out, and a level line at 1.6. No block is cut.
   const KIDS = [0, 1, 2, 2, 3];
   const colX = (i) => 14 + i * 56; // each column 44 wide; centres 36, 92, 148, 204, 260
-  const BASE = 150, UNIT = 24; // a block is 22 tall with a 2 gap, so 1 child = 24
+  const BASE = 134, UNIT = 24; // a block is 22 tall with a 2 gap, so 1 child = 24
   const child = (x, y) => `<rect class="stat-val" x="${x}" y="${y}" width="44" height="22" rx="4"/>${T(x + 22, y + 17, "child", "t m")}`;
   const childTop = (k) => BASE - (k + 1) * UNIT + 2; // the k-th block up (0 is the bottom one)
   function V1(frame) {
@@ -46,21 +46,21 @@
     }).join("");
     const ground = `<line class="stat-axis" x1="8" y1="${BASE + 1}" x2="${frame === 1 ? 284 : 292}" y2="${BASE + 1}"/>`;
     if (frame === 1) {
-      return svg(320, 196, "Children in five families, drawn as five columns of blocks, one block per child, each block labelled child. The columns hold 0, 1, 2, 2 and 3 blocks, with the number printed under each column. Beside them the mean is shown only as a big question mark.", `
+      return svg(320, 180, "Children in five families, drawn as five columns of blocks, one block per child, each block labelled child. The columns hold 0, 1, 2, 2 and 3 blocks, with the number printed under each column. Beside them the mean is shown only as a big question mark.", `
         ${T(150, 18, "Children in five families")}
         ${cols}${ground}
-        ${T(302, 86, "mean", "t m")}${T(302, 118, "?", "t q")}
-        ${T(148, 186, "children in each family", "t m")}`);
+        ${T(302, 72, "mean", "t m")}${T(302, 104, "?", "t q")}
+        ${T(148, 170, "children in each family", "t m")}`);
     }
-    const level = BASE - 1.6 * UNIT; // 111.6
-    return svg(320, 204, "The same five families, 0, 1, 2, 2 and 3 children, one block per child: 0 + 1 + 2 + 2 + 3 = 8 children in total, 8 children ÷ 5 families. A teal dashed level line runs across all five columns at a height of 1.6 blocks, labelled mean = 1.6, and a block moves from the family of 3 to the family of 0 to show sharing out. No block is cut into parts. Under it: no family has 1.6 children.", `
+    const level = BASE - 1.6 * UNIT; // 95.6, drawn behind the blocks so it never runs through a label
+    return svg(320, 188, "The same five families, 0, 1, 2, 2 and 3 children, one block per child: 0 + 1 + 2 + 2 + 3 = 8 children in total, 8 children ÷ 5 families. A teal dashed level line runs across all five columns at a height of 1.6 blocks, labelled mean = 1.6, and a block moves from the family of 3 to the family of 0 to show sharing out. No block is cut into parts. Under it: no family has 1.6 children.", `
       ${T(160, 18, "0 + 1 + 2 + 2 + 3 = 8 children")}
       ${T(160, 36, "8 children ÷ 5 families", "t m")}
-      ${cols}${ground}
       <line class="stat-mean" x1="10" y1="${level}" x2="292" y2="${level}"/>
+      ${cols}${ground}
       ${T(14, level - 6, "mean = 1.6", "t stat-mean-t", "start")}
       ${M(child(colX(4), childTop(2)), colX(0) - colX(4), childTop(0) - childTop(2), 0.3, 3)}
-      ${T(160, 194, "no family has 1.6 children", "t m")}`);
+      ${T(160, 178, "no family has 1.6 children", "t m")}`);
   }
 
   // V2 (A1): numbers or labels. Two piles of variable cards; a shirt No. 9 sits with the labels.
@@ -125,14 +125,15 @@
   // V5 (A5, optional): one value or two. One column of heights for 4 students; two columns, kept in pairs.
   const cell = (x, y, w, label, cls = "t m") => `<rect class="stat-card" x="${x}" y="${y}" width="${w}" height="20" rx="0"/>${T(x + w / 2, y + 14, label, cls)}`;
   const HEIGHTS = [152, 160, 171, 148], SPANS = [150, 163, 170, 146];
-  const V5 = svg(320, 200, "One value or two. Left: a one-column table, height, for 4 students A to D (152, 160, 171, 148 cm), labelled univariate: one value each. Right: a two-column table, height and arm span, for the same 4 students, each row ringed as a pair, labelled bivariate: two values each, kept in pairs.", `
-    ${cell(40, 30, 80, "height", "t")}
-    ${HEIGHTS.map((h, i) => T(28, 64 + i * 20, "ABCD"[i], "t m") + cell(40, 50 + i * 20, 80, String(h))).join("")}
-    ${cell(184, 30, 60, "height", "t")}${cell(244, 30, 60, "arm span", "t")}
-    ${HEIGHTS.map((h, i) => T(172, 64 + i * 20, "ABCD"[i], "t m") + cell(184, 50 + i * 20, 60, String(h)) + cell(244, 50 + i * 20, 60, String(SPANS[i]))).join("")}
-    ${HEIGHTS.map((_, i) => `<rect class="stat-brace" x="181" y="${52 + i * 20}" width="126" height="16" rx="8"/>`).join("")}
-    ${T(80, 156, "univariate")}${T(80, 172, "one value each", "t m")}
-    ${T(244, 156, "bivariate")}${T(244, 172, "two values each,", "t m")}${T(244, 186, "kept in pairs", "t m")}`);
+  const V5 = svg(320, 200, "One value or two, for the same 4 students A to D. Left: a one-column table, height (152, 160, 171, 148 cm), labelled univariate: one value each. Right: a two-column table, height and arm span, each row bracketed as a pair, labelled bivariate: two values each, kept in pairs.", `
+    ${T(160, 16, "the same 4 students, A to D", "t m")}
+    ${cell(44, 30, 80, "height", "t")}
+    ${HEIGHTS.map((h, i) => T(32, 64 + i * 20, "ABCD"[i], "t m") + cell(44, 50 + i * 20, 80, String(h))).join("")}
+    ${cell(172, 30, 60, "height", "t")}${cell(232, 30, 60, "arm span", "t")}
+    ${HEIGHTS.map((h, i) => T(160, 64 + i * 20, "ABCD"[i], "t m") + cell(172, 50 + i * 20, 60, String(h)) + cell(232, 50 + i * 20, 60, String(SPANS[i]))).join("")}
+    ${HEIGHTS.map((_, i) => `<path class="stat-brace" d="M297,${53 + i * 20} H302 V${67 + i * 20} H297"/>`).join("")}
+    ${T(84, 156, "univariate")}${T(84, 172, "one value each", "t m")}
+    ${T(232, 156, "bivariate")}${T(232, 172, "two values each,", "t m")}${T(232, 186, "kept in pairs", "t m")}`);
 
   // V6: the ordered row. The values as given (top) slide into order (bottom); both rows are drawn still too.
   // f1 (B2): 7 values, the 4th is the median. f2 (B3): 6 values, the median is halfway between the 3rd and 4th.
@@ -142,7 +143,7 @@
     const xs = (k) => x0 + k * (w + gap);
     let s = vals.map((v, i) => blk(xs(i), topY, w, 28, String(v))).join("");
     s += sorted.map(([v], k) => blk(xs(k), rowY, w, 28, String(v), midAt.includes(k) ? "stat-mid" : "stat-val")).join("");
-    s += vals.map((v, i) => M(blk(xs(i), topY, w, 28, String(v)), xs(to[i]) - xs(i), rowY - topY, 0.15 * i, 3)).join("");
+    s += vals.map((v, i) => M(blk(xs(i), topY, w, 28, String(v), midAt.includes(to[i]) ? "stat-mid" : "stat-val"), xs(to[i]) - xs(i), rowY - topY, 0.15 * i, 3)).join("");
     return { s, xs };
   }
   function V6(frame) {
@@ -171,16 +172,16 @@
   function V7(frame) {
     if (frame === 1) {
       const nx = (v) => 16 + v * 16;
-      let axis = `<line class="stat-axis" x1="10" y1="124" x2="182" y2="124"/>`;
-      for (let v = 0; v <= 10; v++) axis += `<line class="stat-axis" x1="${nx(v)}" y1="124" x2="${nx(v)}" y2="128"/>${T(nx(v), 142, String(v), "t m")}`;
-      const dots = [[2, 3], [6, 2], [9, 1]].map(([v, n]) => Array.from({ length: n }, (_, k) => dot(nx(v), 113 - 14 * k, "stat-val", 6)).join("")).join("");
-      return svg(320, 194, "The mode. The values 2, 6, 2, 9, 2, 6 stacked as dots over a number line from 0 to 10: three dots at 2, two at 6, one at 9. The column at 2 is ringed in orange, labelled mode = 2 (the value). Beside it: 2 appears 3 times, and 3 is how often, not the mode. A key across the bottom: mean: share out, median: middle, mode: most common.", `
+      let axis = `<line class="stat-axis" x1="10" y1="84" x2="182" y2="84"/>`;
+      for (let v = 0; v <= 10; v++) axis += `<line class="stat-axis" x1="${nx(v)}" y1="84" x2="${nx(v)}" y2="88"/>${T(nx(v), 102, String(v), "t m")}`;
+      const dots = [[2, 3], [6, 2], [9, 1]].map(([v, n]) => Array.from({ length: n }, (_, k) => dot(nx(v), 73 - 14 * k, "stat-val", 6)).join("")).join("");
+      return svg(320, 154, "The mode. The values 2, 6, 2, 9, 2, 6 stacked as dots over a number line from 0 to 10: three dots at 2, two at 6, one at 9. The column at 2 is ringed in orange, labelled mode = 2 (the value). Beside it: 2 appears 3 times, and 3 is how often, not the mode. A key across the bottom: mean: share out, median: middle, mode: most common.", `
         ${axis}${dots}
-        <rect class="stat-ring" x="${nx(2) - 11}" y="76" width="22" height="45" rx="11"/>
-        ${T(14, 62, "mode = 2 (the value)", "t stat-hi-t", "start")}
-        ${T(198, 92, "2 appears 3 times:", "t m", "start")}${T(198, 106, "3 is how often,", "t m", "start")}${T(198, 120, "not the mode", "t m", "start")}
-        <rect class="box" x="8" y="160" width="304" height="26" rx="8"/>
-        ${T(160, 177, "mean: share out · median: middle · mode: most common", "t m")}`);
+        <rect class="stat-ring" x="${nx(2) - 11}" y="36" width="22" height="45" rx="11"/>
+        ${T(14, 24, "mode = 2 (the value)", "t stat-hi-t", "start")}
+        ${T(198, 52, "2 appears 3 times:", "t m", "start")}${T(198, 66, "3 is how often,", "t m", "start")}${T(198, 80, "not the mode", "t m", "start")}
+        <rect class="box" x="8" y="118" width="304" height="26" rx="8"/>
+        ${T(160, 135, "mean: share out · median: middle · mode: most common", "t m")}`);
     }
     // One tally: groups of five drawn as four strokes and a slash across, then single strokes.
     function tally(x, cy, n) {
@@ -199,15 +200,15 @@
       ${subj.map(([name, n], i) => T(18, 48 + i * 28, name, "t", "start") + tally(80, 44 + i * 28, n)).join("")}
       <rect class="stat-ring" x="10" y="58" width="140" height="28" rx="8"/>
       ${T(14, 134, "mode: the most common", "t stat-hi-t", "start")}
-      ${T(246, 46, "mean of subjects?", "t m")}${strike(198, 294, 46)}
-      ${T(246, 72, "median of subjects?", "t m")}${strike(192, 300, 72)}
+      ${T(246, 46, "mean of subjects?")}${strike(189, 303, 46)}
+      ${T(246, 72, "median of subjects?")}${strike(182, 310, 72)}
       ${T(246, 102, "you can't add or", "t m")}${T(246, 116, "order these labels", "t m")}`);
   }
 
   // V14 (B4b): the range. 4, 8, 15, 5, 13 on a number line, the smallest and largest ringed, one number between.
-  const rx14 = (v) => 24 + v * 17;
-  let axis14 = `<line class="stat-axis" x1="16" y1="98" x2="304" y2="98"/>`;
-  for (let v = 0; v <= 16; v++) axis14 += `<line class="stat-axis" x1="${rx14(v)}" y1="98" x2="${rx14(v)}" y2="102"/>`;
+  const rx14 = (v) => 22 + (v - 3) * 21; // the line runs from 3 to 16
+  let axis14 = `<line class="stat-axis" x1="14" y1="98" x2="303" y2="98"/>`;
+  for (let v = 3; v <= 16; v++) axis14 += `<line class="stat-axis" x1="${rx14(v)}" y1="98" x2="${rx14(v)}" y2="102"/>`;
   const V14 = svg(320, 158, "The range. The values 4, 8, 15, 5 and 13 as dots on a number line. The smallest, 4, and the largest, 15, are ringed in orange, and a bracket between them is labelled range = 15 − 4 = 11. Below, 4 to 15 is struck through in red: one number, not an interval.", `
     ${T(160, 16, "values: 4, 8, 15, 5, 13", "t m")}
     ${T((rx14(4) + rx14(15)) / 2, 36, "range = 15 − 4 = 11", "t stat-hi-t")}${BR(rx14(4), rx14(15), 44, -6)}
@@ -236,44 +237,44 @@
 
   // V11 (E1): working back from a mean. Four numbers levelled at their mean 15 make a total of 4 × 15 = 60; three
   // known numbers 10, 12, 20 stack to 42; the dashed fourth fills the rest, 60 − 42 = 18.
-  const U = 1.6, FLOOR = 168; // 1 unit = 1.6 px
+  const U = 2.2, FLOOR = 168; // 1 unit = 2.2 px
   const bar = (x, w, from, n, label, cls = "stat-val", tcls = "t m") => {
     const h = n * U, y = FLOOR - from * U - h;
     return `<rect class="${cls}" x="${x}" y="${y.toFixed(1)}" width="${w}" height="${h.toFixed(1)}" rx="2"/>${T(x + w / 2, (y + h / 2 + 4).toFixed(1), label, tcls)}`;
   };
   const V11 = svg(320, 212, "Working back from a mean. Left: four bars levelled at 15, a teal dashed line labelled mean = 15, four numbers. An arrow leads to a tower of the four 15s stacked: 4 × 15 = 60 in total. Right: a second tower as tall, made of the three known numbers 10, 12 and 20 stacked, 10 + 12 + 20 = 42, topped by a dashed block with a question mark: ? = 60 − 42 = 18.", `
     ${[10, 30, 50, 70].map((x) => bar(x, 16, 0, 15, "15")).join("")}
-    <line class="stat-mean" x1="4" y1="${FLOOR - 15 * U}" x2="92" y2="${FLOOR - 15 * U}"/>${T(48, 132, "mean = 15", "t stat-mean-t")}
+    <line class="stat-mean" x1="4" y1="${FLOOR - 15 * U}" x2="92" y2="${FLOOR - 15 * U}"/>${T(48, FLOOR - 15 * U - 8, "mean = 15", "t stat-mean-t")}
     ${T(48, 186, "four numbers", "t m")}
     ${A(96, 156, 118, 156)}
     ${[0, 15, 30, 45].map((f) => bar(124, 40, f, 15, "15", "stat-val", "t")).join("")}
     ${T(144, 186, "4 × 15 = 60", "t m")}${T(144, 200, "in total", "t m")}
     <line class="stat-guide" x1="164" y1="${FLOOR - 60 * U}" x2="230" y2="${FLOOR - 60 * U}"/>
     ${bar(230, 40, 0, 10, "10")}${bar(230, 40, 10, 12, "12")}${bar(230, 40, 22, 20, "20", "stat-val", "t")}${bar(230, 40, 42, 18, "?", "hide", "t")}
-    ${T(144, 62, "60", "t")}${T(250, 62, "60", "t")}
+    ${T(144, FLOOR - 60 * U - 8, "60", "t")}${T(250, FLOOR - 60 * U - 8, "60", "t")}
     ${T(250, 186, "10 + 12 + 20 = 42", "t m")}${T(250, 202, "? = 60 − 42 = 18")}`);
 
   // V15 (E1b): finding a list from its averages. Five boxes, smallest to largest, filled one fact at a time: the
   // median 8 into the 3rd, the mode 10 into the 4th and 5th, the given 3 into the 1st, and the 2nd last from the total.
   const bx = (i) => 20 + i * 58; // boxes 48 wide; centres 44, 102, 160, 218, 276
   const LIST = [3, 4, 8, 10, 10];
-  // Each number drops in from 32 above its box (a moving copy), in the fill order: 8, then the 10s, then 3, then 4.
-  const chipN = (i) => blk(bx(i) + 9, 40, 30, 24, String(LIST[i]));
+  // Each number drops in from 32 above its place in its box (a moving copy, clear of the text above), in the fill order: 8, then the 10s, then 3, then 4.
+  const chipN = (i) => blk(bx(i) + 9, 46, 30, 24, String(LIST[i]), i === 2 ? "stat-mid" : "stat-val");
   const fillDelay = (i) => ({ 2: 0, 3: 0.7, 4: 0.7, 0: 1.4, 1: 2.1 })[i];
-  const V15 = svg(320, 226, "Finding a list from its averages. Five boxes in a row, 1st to 5th, smallest to largest. The facts: median 8, mode 10, mean 7, smallest 3. They fill in this order: 8 drops into the 3rd box (median: the 3rd of 5); two 10s drop into the 4th and 5th (mode 10: at least twice, and above 8); 3 sits in the 1st (given); the 2nd fills last from the total: total = 5 × 7 = 35, so 35 − 3 − 8 − 10 − 10 = 4. The list: 3, 4, 8, 10, 10.", `
+  const V15 = svg(320, 252, "Finding a list from its averages. Five boxes in a row, 1st to 5th, smallest to largest. The facts: median 8, mode 10, mean 7, smallest 3. They fill in this order: 8 drops into the 3rd box (median: the 3rd of 5); two 10s drop into the 4th and 5th (mode 10: at least twice, and above 8); 3 sits in the 1st (given); the 2nd fills last from the total: total = 5 × 7 = 35, so 35 − 3 − 8 − 10 − 10 = 4. The list: 3, 4, 8, 10, 10.", `
     ${T(160, 18, "Five whole numbers, smallest to largest")}
     ${T(160, 36, "median 8 · mode 10 · mean 7 · smallest 3", "t m")}
-    ${["1st", "2nd", "3rd", "4th", "5th"].map((p, i) => T(bx(i) + 24, 58, p, "t m")).join("")}
-    ${LIST.map((_, i) => `<rect class="${i === 2 ? "stat-mid" : "stat-card"}" x="${bx(i)}" y="66" width="48" height="36" rx="6"/>`).join("")}
-    ${LIST.map((n, i) => T(bx(i) + 24, 89, String(n))).join("")}
+    ${LIST.map((_, i) => `<rect class="${i === 2 ? "stat-mid" : "stat-card"}" x="${bx(i)}" y="72" width="48" height="36" rx="6"/>`).join("")}
+    ${LIST.map((n, i) => T(bx(i) + 24, 95, String(n))).join("")}
     ${LIST.map((_, i) => M(chipN(i), 0, 32, fillDelay(i), 3.2)).join("")}
-    ${T(bx(0) + 24, 122, "given", "t m")}${T(bx(1) + 24, 122, "from total", "t m")}${T(bx(2) + 24, 122, "median", "t stat-hi-t")}
-    ${BR(bx(3), bx(4) + 48, 110)}${T((bx(3) + bx(4) + 48) / 2, 124, "mode", "t m")}
-    ${T(16, 148, "1. median 8: the 3rd of 5", "t m", "start")}
-    ${T(16, 164, "2. mode 10: at least twice, and above 8", "t m", "start")}
-    ${T(16, 180, "3. smallest 3: given", "t m", "start")}
-    ${T(16, 196, "4. total = 5 × 7 = 35,", "t m", "start")}
-    ${T(30, 212, "so 35 − 3 − 8 − 10 − 10 = 4", "t m", "start")}`);
+    ${["1st", "2nd", "3rd", "4th", "5th"].map((p, i) => T(bx(i) + 24, 124, p, "t m")).join("")}
+    ${BR(bx(3), bx(4) + 48, 136, 4)}
+    ${T(bx(0) + 24, 152, "given", "t m")}${T(bx(1) + 24, 152, "from total", "t m")}${T(bx(2) + 24, 152, "median", "t stat-hi-t")}${T((bx(3) + bx(4) + 48) / 2, 152, "mode", "t m")}
+    ${T(16, 178, "1. median 8: the 3rd of 5", "t m", "start")}
+    ${T(16, 194, "2. mode 10: at least twice, and above 8", "t m", "start")}
+    ${T(16, 210, "3. smallest 3: given", "t m", "start")}
+    ${T(16, 226, "4. total = 5 × 7 = 35,", "t m", "start")}
+    ${T(30, 242, "so 35 − 3 − 8 − 10 − 10 = 4", "t m", "start")}`);
 
   // Bear can't see the picture: its label is what he's told was shown (bear-chat.js shownNote).
   const pic = (html) => ({ html, desc: html.match(/aria-label="([^"]*)"/)[1] });
