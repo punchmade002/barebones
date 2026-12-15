@@ -7,6 +7,9 @@
   // Local testing on the Claude subscription: run scripts/bear-sim/server.ts and open a subject page with ?bear=sim.
 
   const KB_SUBJECTS = { biology: "Biology" }; // subjects whose knowledge map is loaded (scripts/kb_import.py)
+  // A subject with Bear lessons but no notes to search yet (maths) gets Bear for its lessons only: no free chat
+  // (scripts/kb_import.py --lesson-only builds its course map).
+  const LESSON_SUBJECTS = { maths: "Maths" };
   const SIM_URL = "http://127.0.0.1:8788";
   const MAX_CHARS = 4000; // as the function
   const MAX_SENT = 20;
@@ -19,6 +22,8 @@
   if (bearParam === "live") sessionStorage.removeItem("bb_bear_sim");
   const simMode = desktop || (local && sessionStorage.getItem("bb_bear_sim") === "1");
   const subject = document.body.dataset.subject || "";
+  const LESSON_ONLY = !KB_SUBJECTS[subject] && Boolean(LESSON_SUBJECTS[subject]);
+  const SUBJECT_NAME = KB_SUBJECTS[subject] || LESSON_SUBJECTS[subject] || "";
   const storeKey = `bb_bear_chat_${subject}`;
 
   // Fixed and hand-checked, never written by the model (BEAR.md Boundaries). Re-check every number before launch.
@@ -89,7 +94,7 @@
   }
 
   function setAccess(admin) {
-    const allowed = (Boolean(admin) || simMode) && Boolean(KB_SUBJECTS[subject]);
+    const allowed = (Boolean(admin) || simMode) && Boolean(SUBJECT_NAME);
     if (allowed && !launcher) mount();
     if (!allowed && launcher) unmount();
   }
@@ -174,7 +179,7 @@
       <header class="bear-head">
         <div class="bear-title">
           <h2>Bear</h2>
-          <p>${esc(KB_SUBJECTS[subject])}${simMode ? " · local simulator" : " · admins only for now"}</p>
+          <p>${esc(SUBJECT_NAME)}${simMode ? " · local simulator" : " · admins only for now"}</p>
         </div>
         <button type="button" class="bear-icon-btn bear-full-btn" data-act="full"></button>
         <button type="button" class="bear-icon-btn" data-act="fresh" title="New chat" aria-label="Start a new chat">${svg("fresh")}</button>
@@ -185,7 +190,7 @@
       <p class="sr-only" aria-live="polite" data-bear-say></p>
       <form class="bear-bar">
         <label class="sr-only" for="bearInput">Message Bear</label>
-        <textarea id="bearInput" class="bear-input" rows="1" maxlength="${MAX_CHARS}" placeholder="Ask about ${esc(KB_SUBJECTS[subject])}…"></textarea>
+        <textarea id="bearInput" class="bear-input" rows="1" maxlength="${MAX_CHARS}" placeholder="${LESSON_ONLY ? "Ask about this step…" : `Ask about ${esc(SUBJECT_NAME)}…`}"></textarea>
         <button type="submit" class="bear-send" aria-label="Send">${svg("send")}</button>
       </form>`;
     document.body.appendChild(panel);
@@ -1300,6 +1305,7 @@
   function render(pending = busy, error = "") {
     if (!panel) return;
     thinking(pending); // first, so the opening line is the random one
+    els.form.hidden = LESSON_ONLY && !lesson; // no free chat where Bear has no notes to search
     const fresh = Math.min(seenN ?? items.length, items.length); // new since the last render: they arrive with motion
     seenN = items.length;
     // After a lesson, its whole chat would be a wall of text above the end card: it folds away behind one button.
@@ -1312,9 +1318,9 @@
         : `${m.score ? scoreHtml(m.score) : ""}${m.verdict ? verdictHtml(m.verdict, at) : ""}<div class="bear-msg from-bear${m.step ? " bl-step" : ""}">${paragraphs(m.content)}</div>${extrasHtml(m, at)}${m.support ? supportCard() : ""}`;
       return at >= fresh ? `<div class="bl-new">${h}</div>` : h;
     }).join("");
-    const empty = items.length ? "" : `<div class="bear-empty"><p>Ask me anything on the ${esc(KB_SUBJECTS[subject])} course. I'll check the notes and past papers before I answer.</p>
+    const empty = items.length ? "" : `<div class="bear-empty"><p>${LESSON_ONLY ? `In ${esc(SUBJECT_NAME)}, I take you through lessons for now. Pick one to start.` : `Ask me anything on the ${esc(SUBJECT_NAME)} course. I'll check the notes and past papers before I answer.`}</p>
       <div class="bear-starters">${Object.entries(LESSONS).filter(([, l]) => l.subject === subject)
-        .map(([id, l]) => `<button type="button" class="bear-starter bl-start" data-lesson-start="${esc(id)}">${l.kind === "test" ? "" : "Lesson: "}${esc(l.title)}</button>`).join("")}${["What's on my plan today?", "Explain osmosis simply", "What does the marking scheme want for enzymes?"]
+        .map(([id, l]) => `<button type="button" class="bear-starter bl-start" data-lesson-start="${esc(id)}">${l.kind === "test" ? "" : "Lesson: "}${esc(l.title)}</button>`).join("")}${LESSON_ONLY ? "" : ["What's on my plan today?", "Explain osmosis simply", "What does the marking scheme want for enzymes?"]
         .map((s) => `<button type="button" class="bear-starter" data-starter="${esc(s)}">${esc(s)}</button>`).join("")}
         ${simMode && window.openStudyPlanner ? '<button type="button" class="bear-starter" data-act="planner">Change my study plan</button>' : ""}</div></div>`;
     const status = pending ? `<p class="bear-status is-thinking"><span class="bear-pencil" aria-hidden="true">✎</span><span data-think>${THINKING[thinkAt]}</span></p>`

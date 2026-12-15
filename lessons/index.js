@@ -31,6 +31,10 @@
       files: ["./lessons/biology-bio10-test.js?v=2"],
       audio: "./lessons/audio/biology-bio10-test/manifest.js?v=1",
     },
+    "maths-statistics-1": {
+      subject: "maths", title: "Statistics 1: Types of data and averages", chapter: "maths22", minutes: 30,
+      files: ["./lessons/maths-statistics-1.js?v=1"],
+    },
   };
 
   const desktop = typeof location !== "undefined" && location.protocol === "barebones:"; // the Mac app, Bear on the subscription

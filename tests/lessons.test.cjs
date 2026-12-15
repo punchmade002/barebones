@@ -102,8 +102,13 @@ for (const id of ids) {
     a.equal(lesson.title, reg.title, "the registry title and the lesson title match");
     a.ok(id.startsWith(`${reg.subject}-`), "the id starts with the subject");
     a.ok(Number.isFinite(reg.minutes) && reg.minutes > 0, "minutes is a number (a guess, said so)");
-    const chapterFiles = fs.readdirSync(path.join(ROOT, "content", reg.subject)).filter((f) => f.startsWith(`${reg.chapter}-`));
-    a.ok(chapterFiles.length > 0, `chapter ${reg.chapter} has notes in content/${reg.subject}/`);
+    if (fs.existsSync(path.join(ROOT, "content", reg.subject))) {
+      const chapterFiles = fs.readdirSync(path.join(ROOT, "content", reg.subject)).filter((f) => f.startsWith(`${reg.chapter}-`));
+      a.ok(chapterFiles.length > 0, `chapter ${reg.chapter} has notes in content/${reg.subject}/`);
+    } else { // maths has no content/ notes: its chapters are in the skills map
+      const sk = JSON.parse(read(`pipeline/requirements/${reg.subject}/skills.json`)), list = Array.isArray(sk) ? sk : sk.skills || Object.values(sk);
+      a.ok(list.some((x) => x.chapter === reg.chapter), `chapter ${reg.chapter} is in pipeline/requirements/${reg.subject}/skills.json`);
+    }
     for (const f of reg.files) {
       a.match(f, /^\.\/lessons\/[a-z0-9-]+\.js\?v=\d+$/, `${f}: ./lessons/<name>.js?v=N`);
       a.ok(fs.existsSync(path.join(ROOT, f.replace(/\?.*$/, ""))), `${f} exists`);
@@ -315,7 +320,9 @@ for (const id of ids) {
 test("every lesson question is asked directly (LESSONS.md §7, Ask directly)", () => {
   // What a script can see of the rule. The cover test and the model test are still a reader's job.
   const INDIRECT = /\b(how could|why might|what do you think|why do you think|can you|back to the start|as before|the one above|which mark, and why)\b|\bdecides?\b|,? and why\?$/i;
-  const LENGTH = /\b(lines?|sentences?|words?)\b|\(\d+ marks?\)|\bFinish\b|\bStart it\b/i;
+  // A maths answer's length is its form, said as an instruction: "Give a whole number", "Give the five numbers",
+  // "correct to 2 decimal places", "Write the equation". (Not any mention of a number: "Find the number of…" doesn't say it.)
+  const LENGTH = /\b(lines?|sentences?|words?)\b|\(\d+ marks?\)|\bFinish\b|\bStart it\b|\bGive (a|an|the|your|each|both|one)\b[^.?!]*\b(whole numbers?|fractions?|decimals?|numbers?|values?|list|group|totals?|answers?|equations?)\b|\bcorrect to \d+ decimal places?\b|\bWrite (the|an|one) equation\b/i;
   const [a, done] = soft();
   for (const [id, L] of Object.entries(data)) {
     for (const x of L?.steps || []) {

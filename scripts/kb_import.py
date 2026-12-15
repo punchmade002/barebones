@@ -17,6 +17,7 @@ It also builds the condensed course map (kb_maps) that goes in Bear's prompt.
     python3 scripts/kb_import.py biology --out DIR        # also write DIR/<subject>-chunks.json and -map.json
     python3 scripts/kb_import.py biology --push           # upsert changed chunks, delete stale ones
     python3 scripts/kb_import.py --self-test
+    python3 scripts/kb_import.py maths --lesson-only --out DIR   # a map for Bear's lessons only (no notes yet)
 
 --push needs SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY in the environment.
 """
@@ -336,10 +337,33 @@ def self_test():
     print("self-test ok")
 
 
+def lesson_only(subject, out):
+    """A course map for a subject with Bear lessons but no notes to chunk yet (maths: no content/maths). Bear runs its
+    lessons, whose step notes carry what he needs, and says the rest of the course isn't in his notes yet."""
+    skills = json.loads((ROOT / "pipeline" / "requirements" / subject / "skills.json").read_text())
+    skills = skills if isinstance(skills, list) else skills.get("skills", list(skills.values()))
+    chapters = []
+    for s in skills:
+        if s.get("chapter") and not any(c["id"] == s["chapter"] for c in chapters):
+            chapters.append({"id": s["chapter"], "title": s["chapter"], "subsections": []})
+    m = {"subject": subject, "chapters": chapters}
+    prompt = (f"COURSE MAP: {subject}. LESSONS ONLY: Bear's notes for this subject aren't built yet, so there is nothing to "
+              "search. Run the lesson: each lesson step's note says what to check and how to mark. If the student asks "
+              "something outside the lesson, say in one line that in this subject Bear can only take them through lessons "
+              "for now, then bring them back to the lesson step.")
+    print(f"{subject}: lesson-only course map, {len(chapters)} chapters, no chunks")
+    if out:
+        out.mkdir(parents=True, exist_ok=True)
+        (out / f"{subject}-map.json").write_text(json.dumps({"map": m, "prompt": prompt}, ensure_ascii=False, indent=1))
+        (out / f"{subject}-chunks.json").write_text("[]")
+
+
 def main(argv):
     if argv[:1] == ["--self-test"]:
         return self_test()
     subject = argv[0]
+    if "--lesson-only" in argv:
+        return lesson_only(subject, Path(argv[argv.index("--out") + 1]) if "--out" in argv else None)
     rebuild = argv[argv.index("--rebuild") + 1] if "--rebuild" in argv else ROOT / "pipeline" / "_data" / "rebuild"
     chunks, m, prompt = build(subject, rebuild)
     counts = defaultdict(int)
