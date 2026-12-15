@@ -241,11 +241,12 @@ guided before solo): model answers and picture-series tellings before the studen
 writing models before marked attempts. Art. 12 (mostly right): drills start with frequent
 regular verbs. Art. 16–17 (different mistakes, correct before it sets): marked writing tags each
 error and sends the student to its drill straight away. Art. 18 (traps in advance): CER traps
-become rule cards and oral tips. Art. 34 (short things spoken): voice for oral practice only.
+become rule cards and oral tips. Art. 34 (amended 2026-12-15): every line in the language has a recording; Bear's English voice stays optional.
 Art. 35 (practise the way you're tested): orals are spoken, and writing can be handwritten and
 photographed (handwriting checker, system 5), as in the exam.
 Teaching first (LESSONS.md): language lessons are not part of this build; Bear-led lessons per
-topic come later, in their own sessions, as for content subjects.
+topic come later, in their own sessions, as for content subjects. Their rules were agreed
+2026-12-15: LESSONS.md §22, and LEARNING.md art. 16, 31, 32, 34 and Part VII (art. 37-41).
 
 ## 4. Hard problem: is the target-language text right?
 
