@@ -45,7 +45,8 @@ Plan % is the real cost; dollars only compare runs ("How to measure" below).
   - `scripts/lesson_audio.py`;
   - `scripts/lesson_cost.py`;
   - `scripts/bear-sim/`.
-- **Must be written** (named below, not written yet):
+- **Written 2026-12-15** (each has `--self-test`, run against maths Statistics 1/2; helpers `scripts/_lesson_lib.cjs`,
+  `scripts/lib_lesson_outline.cjs`, `scripts/lesson_lib.cjs` are not commands):
   - `scripts/next_lesson.cjs`
   - `scripts/evidence_bundle.cjs`
   - `scripts/check_evidence.cjs`
@@ -57,8 +58,11 @@ Plan % is the real cost; dollars only compare runs ("How to measure" below).
   - `scripts/diff_steps.cjs`
   - `scripts/make_preview.cjs`
   - `scripts/wire_lesson.cjs`
-  - `scripts/play_lesson.ts`
-  - a `--log` option for `lesson_cost.py`, which also creates `drafts/lessons/cost-log.csv`
+  - `scripts/play_lesson.ts` (prints the play-through plan; Playwright is not installed, so it does not drive a browser yet)
+  - `scripts/lesson_cost.py --log`, which also creates `drafts/lessons/cost-log.csv`
+- **Conventions:** chapter arguments are `<subject>/<chapter>` (one word with a slash, e.g. `maths/maths22`); bundles and
+  working files go to `drafts/lessons/<subject>/_build/<id or chapter>/`; chapter evidence is
+  `drafts/lessons/<subject>/<chapter>-evidence.md`.
 - **Other files to write once:**
   - `drafts/lessons/REVIEW_CHECKLIST.md`, by the main chat;
   - the three agent briefs below, by the main chat;
@@ -66,7 +70,7 @@ Plan % is the real cost; dollars only compare runs ("How to measure" below).
 - **Until a check's script exists,** that check goes on the Haiku reviewer's list, and the report marks it unscripted.
 
 **Agent types:**
-- **Exist today:** `add-content-subject:subject-writer` (Sonnet; Read, Write, Edit, Bash, Glob, Grep) and
+- **Exist today:** `lesson-planner`, `lesson-writer`, `lesson-checker` (in `.claude/agents/`), `add-content-subject:subject-writer` (Sonnet; Read, Write, Edit, Bash, Glob, Grep) and
   `subject-checker` (Haiku; Read, Write, Grep, Bash), in `~/.claude/skills/add-content-subject/agents/`.
 - **To create:**
   - `lesson-planner` (Opus; Read, Write, Edit);
@@ -78,15 +82,15 @@ Plan % is the real cost; dollars only compare runs ("How to measure" below).
 
 | # | Stage | Who | Inputs | Output | Max turns | Gate |
 |---|---|---|---|---|---|---|
-| C1 | Evidence | Haiku (`lesson-checker`), one agent per batch of about 8 exam parts | `evidence_bundle.cjs <subject> <chapter>` writes, for each on-spec part tagged to the chapter: paper, year, level, question, marks, the question-crop and scheme-crop image paths, and a fixed template to fill in. All of a batch's images are read in one turn (parallel reads). Haiku reading schemes accurately is a guess, and no later stage reopens them, so on the first chapter compare 5 transcribed parts against the images by hand (the main chat or the user). | `drafts/lessons/<subject>/<chapter>-evidence.md`: per part, the question text, scheme marks and scale, model answer, lost-mark notes. Then `check_evidence.cjs` checks that every part is there, each part's marks match the bank's, and each image is listed once. | 3 per batch | none |
-| C2 | Series plan | Opus (`lesson-planner`) | `series_bundle.cjs <subject> <chapter>`: the chapter's skills or subsections with prereqs and levels; tagged-part counts per skill (the logic from `check_lesson_series.cjs`); the evidence file's summary table; LESSONS.md §3; an agreed chapter of `series.json` as the format | the chapter's entry in `series.json` and `series.md`, with each lesson's exam part chosen (item 75), then `node scripts/check_lesson_series.cjs <subject>` (maths; other subjects need an equivalent checker for subsections) | 3 | **The user agrees the plan** |
+| C1 | Evidence | Haiku (`lesson-checker`), one agent per batch of about 8 exam parts | `evidence_bundle.cjs <subject>/<chapter>` writes, for each on-spec part tagged to the chapter: paper, year, level, question, marks, the question-crop and scheme-crop image paths, and a fixed template to fill in. All of a batch's images are read in one turn (parallel reads). Haiku reading schemes accurately is a guess, and no later stage reopens them, so on the first chapter compare 5 transcribed parts against the images by hand (the main chat or the user). | `drafts/lessons/<subject>/<chapter>-evidence.md`: per part, the question text, scheme marks and scale, model answer, lost-mark notes. Then `check_evidence.cjs` checks that every part is there, each part's marks match the bank's, and each image is listed once. | 3 per batch | none |
+| C2 | Series plan | Opus (`lesson-planner`) | `series_bundle.cjs <subject>/<chapter>`: the chapter's skills or subsections with prereqs and levels; tagged-part counts per skill (the logic from `check_lesson_series.cjs`); the evidence file's summary table; LESSONS.md §3; an agreed chapter of `series.json` as the format | the chapter's entry in `series.json` and `series.md`, with each lesson's exam part chosen (item 75), then `node scripts/check_lesson_series.cjs <subject>` (maths; other subjects need an equivalent checker for subsections) | 3 | **The user agrees the plan** |
 
 ### For each lesson
 
 | # | Stage | Who | Inputs | Output | Max turns | Gate |
 |---|---|---|---|---|---|---|
-| 1 | Pick and record | script + main chat | `next_lesson.cjs <subject>` prints the next unbuilt lesson in series order, with its topics and chapter. The main chat calls `get_usage` and notes the weekly and 5-hour %. | the lesson id, and a "before" line in `drafts/lessons/cost-log.csv` | 0 agent turns | none |
-| 2 | Outline bundle | script | `lesson_bundle.cjs <id> outline` builds it in a fixed order (see 31):<br>(a) the LESSONS.md sections an outline needs (§2 outline parts, §5, §6, §7, §9, §12), cut out by heading;<br>(b) the subject template: the last agreed outline's step table only;<br>(c) the chapter's evidence for this lesson's topics;<br>(d) the notes blocks for those topics, as compact JSON;<br>(e) the point-MCQ distractors for those subsections;<br>(f) the lesson's series entry and the ids it may use. | `drafts/lessons/<subject>/.bundle/<id>-outline.md`, failing if it is over the size cap | 0 | none |
+| 1 | Pick and record | script + main chat | `next_lesson.cjs <subject>[/<chapter>]` prints the next unbuilt lesson in series order, with its topics and chapter. The main chat calls `get_usage` and notes the weekly and 5-hour %. | the lesson id, and a "before" line in `drafts/lessons/cost-log.csv` | 0 agent turns | none |
+| 2 | Outline bundle | script | `lesson_bundle.cjs <id> outline` builds it in a fixed order (see 31):<br>(a) the LESSONS.md sections an outline needs (§2 outline parts, §5, §6, §7, §9, §12), cut out by heading;<br>(b) the subject template: the last agreed outline's step table only;<br>(c) the chapter's evidence for this lesson's topics;<br>(d) the notes blocks for those topics, as compact JSON;<br>(e) the point-MCQ distractors for those subsections;<br>(f) the lesson's series entry and the ids it may use. | `drafts/lessons/<subject>/_build/<id>/bundle-outline.md`, failing if it is over the size cap | 0 | none |
 | 3 | Outline | Opus (`lesson-planner`) | the bundle, inlined in the prompt | `<id>-outline.md`: §2's 11 parts, under 40 KB, review log in `<id>-log.md` | 2 (write, reply) | none |
 | 4 | Outline checks | script | the outline | `check_outline.cjs`:<br>- size under 40 KB;<br>- all 11 parts present;<br>- minutes recounted at §6's rates, with teaching at least half;<br>- every series topic covered;<br>- every id exists in the repo;<br>- the exam part is on-spec with its scheme image present;<br>- the worked example isn't the exam part. | 0 | none |
 | 5 | Outline review | Haiku (`lesson-checker`) | the outline, `drafts/lessons/REVIEW_CHECKLIST.md` (the three lenses of §2 as yes/no questions, written once), the script's minute count, the evidence excerpt | `<id>-review.json`: one line per finding, tagged teacher / learning scientist / novice. Requests for more scaffolding are tagged "for the user" (§5). | 2 | none |

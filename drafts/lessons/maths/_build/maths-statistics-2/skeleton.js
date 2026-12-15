@@ -10,7 +10,7 @@
 
   const steps = [
     // ── Part 1: Averages from tables and grouped data ──
-    { id: "intro", title: "Types of data and averages", optional: true, part: 1, say: "", task: { type: "next", label: "Go", short: "I'm short on time" } },
+    { id: "intro", title: "Averages from tables, and working backwards", optional: true, part: 1, say: "", task: { type: "next", label: "Go", short: "I'm short on time" } },
     { id: "check-1", title: "Quick check 1 of 3", unscored: true, part: 1, say: "",
       task: { type: "choice", prompt: "", options: [
         { text: "", right: true, reply: "" },
