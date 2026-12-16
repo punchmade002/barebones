@@ -47,6 +47,21 @@ Deno.test("crowd rarity: first player gets the guessed tier, then real counts ta
   assertEquals(crowdTier(4, 1, 1).tier, 2, "one earlier player moves a very rare guess to uncommon, not common");
 });
 
+Deno.test("crowd rarity only takes over once enough others have answered", async () => {
+  const store = memoryStore();
+  const deps = { questions, store, model: fakeModel(null).model };
+  const q = "Name a famous painter.";
+  const tierFor = async (player: string, answer: string) => {
+    const r = await judge(ask(q, answer, { player }), deps);
+    return "tier" in r ? r.tier : 0;
+  };
+  const henry = questions[q].a.find((a) => a[0] === "Paul Henry")!;
+  assertEquals(henry[1], 4);
+  for (let n = 0; n < 29; n++) await tierFor(`crowd-player-${n}`, "Paul Henry");
+  assertEquals(await tierFor("crowd-player-29", "Paul Henry"), henry[1], "29 others: still the listed tier");
+  assertEquals(await tierFor("crowd-player-30", "Paul Henry"), 1, "30 others, all the same answer: common");
+});
+
 Deno.test("fixed-count questions never go to the model", () => {
   assert(closed("Name one of the first 20 elements of the periodic table.", questions["Name one of the first 20 elements of the periodic table."]));
   assert(closed("Name one of the five kingdoms of living things.", questions["Name one of the five kingdoms of living things."]));
@@ -68,6 +83,7 @@ Deno.test("listed answers are settled without the model; a new answer asks it on
   assert("valid" in again && again.valid && again.name === "Hilma af Klint");
   assertEquals(calls.length, 1, "the second player's answer came from the saved verdict");
   assert("players" in again && again.players === 2 && again.same === 1, "player 0 said Picasso, player 1 Hilma af Klint");
+  assertEquals(again.tier, 4, "two players aren't enough to move the guessed tier");
 });
 
 Deno.test("the model's name for a listed thing takes the listed name and tier", async () => {

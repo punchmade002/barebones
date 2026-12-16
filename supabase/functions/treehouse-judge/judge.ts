@@ -5,8 +5,8 @@
 //   1. the question's own answer list (exact, after the same tidying the game does): no model call
 //   2. a verdict already given for the same tidied answer to the same question: no model call
 //   3. the model (Claude Haiku), if today's call allowance isn't used up; its verdict is saved for everyone
-// A right answer is then counted for the day, and its tier comes from how many other players gave it (crowd rarity),
-// starting from the listed or model-guessed tier while few have played.
+// A right answer is then counted for the day. Once CROWD_FROM other players have answered the question, its tier
+// comes from how many of them gave it (crowd rarity); before that, the listed or model-guessed tier stands.
 
 export type Answer = [string, number, string[]?];
 export type Question = { s: string; a: Answer[] };
@@ -30,6 +30,9 @@ export type Model = (system: string, user: string) => Promise<ModelReply>;
 
 export const MAX_ANSWER = 60; // the game's input maxlength
 export const CROWD = true; // false: score on the listed/model tier only, still counting answers
+// Below this many other players on a question, the listed/model tier stands: one or two players are noise
+// (one earlier "capriccio" took the next player from very rare to uncommon in testing).
+export const CROWD_FROM = 30;
 
 // ---------------------------------------------------------------- tidying (as key()/keyFor() in daily-game.js)
 const LANGUAGES = ["French", "Irish", "Spanish"];
@@ -172,7 +175,7 @@ export async function judge(input: Input, deps: { questions: Record<string, Ques
   const crowd = crowdTier(verdict.tier, counts.others, counts.same);
   return {
     status: 200, valid: true, name: verdict.name, source: verdict.source,
-    tier: CROWD ? crowd.tier : verdict.tier, prior: verdict.tier, share: crowd.share, players: counts.others, same: counts.same,
+    tier: CROWD && counts.others >= CROWD_FROM ? crowd.tier : verdict.tier, prior: verdict.tier, share: crowd.share, players: counts.others, same: counts.same,
   };
 }
 

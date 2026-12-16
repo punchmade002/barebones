@@ -17,7 +17,7 @@ import { judge, type Model, type Question, SCHEMA, type Store, type Verdict, mem
 
 const MODEL = "claude-haiku-5-5";
 const PER_PLAYER = 80; // model calls a day: 13 subjects × 5 questions, with room for retries
-const PER_DAY = 20_000; // new answers judged a day, at most about $3 (measured $0.00014 a call on Haiku 5.5)
+const PER_DAY = 20_000; // new answers judged a day, at most about $3 (measured $0.00015 a call on Haiku 5.5)
 const env = (name: string) => Deno.env.get(name) || "";
 const questions: Record<string, Question> = JSON.parse(await Deno.readTextFile(new URL("./questions.json", import.meta.url)));
 
@@ -78,7 +78,7 @@ const callModel: Model = async (system, user) => {
         model: MODEL,
         max_tokens: 2000,
         // Brief thinking at low effort: 31/31 on hard test answers (thinking off got 27/31: it took Fiona as a Disney
-        // princess and Kerry as an Irish county name). Median 0.6 s, about 1160 tokens in and 50 out per call.
+        // princess and Kerry as an Irish county name). Median 0.65 s, about 1220 tokens in and 52 out per call.
         thinking: { type: "adaptive" },
         output_config: { effort: "low", format: { type: "json_schema", schema: SCHEMA } },
         system,
