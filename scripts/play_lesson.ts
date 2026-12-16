@@ -71,7 +71,7 @@ export function plan(steps: Step[]): Row[] {
 // Null when some questions step has no teaches: then the player offers no refresher.
 export function refresher(steps: Step[]): string[] | null {
   const boxes = steps.filter((s) => s.task?.type === "questions");
-  if (!boxes.length || boxes.some((s) => !Array.isArray(s.task?.teaches))) return null;
+  if (!boxes.length || boxes.some((s) => !Array.isArray(s.task?.teaches) || s.task!.teaches!.length !== (s.task!.questions?.length || 0))) return null;
   const order = (ids: string[]) => steps.map((s) => s.id).filter((id) => ids.includes(id)).join(", ") || "nothing (no links)";
   return boxes.map((s, k) => {
     const t = s.task!.teaches!;

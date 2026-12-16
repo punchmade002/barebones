@@ -33,9 +33,10 @@ Run it with `deno test -A tests/lessons.test.cjs`.
   needs to have a lot of time and thought behind it." Design before code.
 - Bear leads it. Bear's teaching is fixed text, written and checked here. The model only answers what the
   student types, and marks their boxes.
-- **A chapter is a numbered series, then two chapter tests** (user, 2026-12-14: "break them up into prob 1, 2, 3 etc,
-  each covering a few different topics, then create a revision package for the end as well, where nothing is
-  taught but everything is tested. This should become standard practice"):
+- **A chapter is a numbered series, then two chapter tests** (two since user, 2026-12-16; the series and one test,
+  user, 2026-12-14: "break them up into prob 1, 2, 3 etc, each covering a few different topics, then create a
+  revision package for the end as well, where nothing is taught but everything is tested. This should become
+  standard practice"):
   - The chapter's lessons are numbered and titled by the series, basic first: "Probability 1: Outcomes and
     chance", "Probability 2: Counting arrangements"… Planning the series is §3.
   - Each lesson covers a few related topics (skills, or the chapter's learning outcomes), so a student can tell
@@ -327,7 +328,7 @@ it with no `BEAR_LESSONS` set.
 | `milestone` | `"half"`: the halfway card |
 | `redo` | on `before`: missed taps replay before this step |
 
-There is no `optional` flag and no skipping. The "I'm short on time" button and its `optional` steps were removed
+There is no `optional` flag and no short-on-time skipping. The "I'm short on time" button and its `optional` steps were removed
 (user, 2026-12-16); the refresher (§23) replaced them.
 
 | Task | Fields | What happens |
@@ -865,7 +866,8 @@ removed (§8, §14).
 - Authors never write that line or the tag in a note: the player adds it (`REFRESH_ASK` in `bear-chat.js`, about 90
   characters). It counts against §11's 1,200 characters, and the player leaves it out when it won't fit. So a box
   of two or more questions leaves that much room in its note; `tests/lessons.test.cjs` checks it.
-- If the tag is missing, the player reads Bear's "1. Right / 2. Wrong" lines (for a one-question box, its score).
+- If the tag is missing, the player reads Bear's "1. Right / 2. Wrong" lines, in his reply or in the marking of a
+  follow-up question box he sends (for a one-question box, its score).
   If it can't read those either, it re-teaches all the round's linked steps.
 
 **Writing `teaches`** (every lesson from now on).

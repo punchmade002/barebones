@@ -34,7 +34,7 @@ Under "## The steps", "### Part 1: <name>" and "### Part 2: <name>" headings may
   - Prompt: "<the question, to LESSONS.md §7 Ask directly>"        (type, choice and questions steps)
   - Model: <the model answer, written first>
   - Reply: "<text>"  one bullet per wrong choice option (at most ${LIMITS.replyWords} words); a choice has exactly ${LIMITS.options} options
-  - Note: "<what Bear is told: aim, model answer, traps>"  (at most about ${LIMITS.noteChars - 160} characters, since the player cuts the note as sent at ${LIMITS.noteChars})
+  - Note: "<what Bear is told: aim, model answer, traps>"  (at most about ${LIMITS.noteChars - 160} characters, since the player cuts the note as sent at ${LIMITS.noteChars}; a box of two or more questions about 90 fewer, for the refresher's line, LESSONS.md §23)
   - Source: <notes block, scheme line, or paper part>
   - Teaches: 1: A1, A2; 2: B3   (round-N and exam only: per question, in order, the teaching steps whose text teaches what its model answer needs; usually 1-3, at most 4; in lesson order; never intro, check-N, A0, half, before, close, round-N, exam or an unscored step; together the rounds and the exam lead back to every important teaching step, LESSONS.md §23)
   Check steps (check-1..) may be bullets instead: "- **\`check-1\`** (<what it checks>)": the checker counts them as 0.5 minute choice steps, unscored.
@@ -200,7 +200,7 @@ function build(id, mode, opts) {
     if (!seen.size || ![...seen].some((t) => /^The exam\b/i.test(t))) warn(`${of} has no "## The exam" section: the exam step's facts and marks are not in the bundle`);
     const tf = "tests/lessons.test.cjs", tsrc = read(tf), lim = /const LIMITS = \{[\s\S]*?\n\};/.exec(tsrc), note = /const NOTE_SENT = [\s\S]*?\n {2}\(x\.task\.type[^\n]*;/.exec(tsrc);
     parts.push(mdBlock(`The limits \`${tf}\` enforces`, "```js\n" + (lim ? lim[0] : "(LIMITS block not found)") + "\n" + (note ? note[0] : "") + "\n```"));
-    parts.push(mdBlock("Your output", `Fill \`drafts/lessons/${subject}/_build/${id}/skeleton.js\` (made by \`node scripts/lesson_skeleton.cjs ${id}\`) into \`lessons/${id}.js\`: every string, and every empty \`teaches\` list from the outline's Teaches lines (LESSONS.md §23); no step added, removed or renamed. The visuals go in \`lessons/${id}-visuals.js\`. The workflow runs the tests; you have no shell.`));
+    parts.push(mdBlock("Your output", `Fill \`drafts/lessons/${subject}/_build/${id}/skeleton.js\` (made by \`node scripts/lesson_skeleton.cjs ${id}\`) into \`lessons/${id}.js\`: every string, and every empty \`teaches\` list from the outline's Teaches lines (where the outline has none, work them out from the steps' text under LESSONS.md §23); no step added, removed or renamed. The visuals go in \`lessons/${id}-visuals.js\`. The workflow runs the tests; you have no shell.`));
   }
   const text = parts.join("\n").replace(/\n{3,}/g, "\n\n");
   return { text, warns, subject };

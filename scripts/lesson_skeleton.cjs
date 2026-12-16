@@ -70,7 +70,9 @@ function skeleton(id, md, opts = {}) {
       task = `task: { type: "choice", prompt: "", options: [\n` +
         [0, 1, 2].map((n) => `        { text: ""${n === k ? ", right: true" : ""}, reply: "" },`).join("\n") + `\n      ] }`;
     } else if (type === "questions") {
-      const n = s.id === "exam" ? 1 : Math.min(L.LIMITS.questionsPerBox, Number((/(\d+) questions/.exec(s.header + " " + s.block) || [])[1]) || 5);
+      // The question count: "N questions" in the outline, else its Teaches line's count, else 1 for the exam and 5 for a round.
+      const stated = Number((/(\d+) questions/.exec(s.header + " " + s.block) || [])[1]) || 0;
+      const n = Math.min(L.LIMITS.questionsPerBox, stated || (s.teaches && s.teaches.length) || (s.id === "exam" ? 1 : 5));
       multi = true;
       const bt = s.id === "exam" ? "" : `Round ${(/^round-(\d+)$/.exec(s.id) || [])[1] || ""}`.trim();
       // teaches (LESSONS.md §23): one list of step ids per question, from the outline's "- Teaches:" line when it has
@@ -88,7 +90,8 @@ function skeleton(id, md, opts = {}) {
     `// Lesson file skeleton for ${id}, from drafts/lessons/${info.subject}/${id}-outline.md (scripts/lesson_skeleton.cjs). Every step the outline lists is here, with its id,`,
     `// title, part, task type and flags; fill every "" (say, prompt, options' text and reply, questions, note), keep every id, add and remove no step.`,
     `// Each questions step's teaches (LESSONS.md §23): one list per question of the teaching steps its model answer needs (1-3, at most 4, in lesson order; never intro,`,
-    `// check-N, A0, half, before, close, round-N, exam or an unscored step). Fill every empty [] from the outline's "Teaches:" line.`,
+    `// check-N, A0, half, before, close, round-N, exam or an unscored step). Fill every empty [] from the outline's "Teaches:" line;`,
+    `// where the outline has none, work them out from the steps' text under LESSONS.md §23.`,
     `// Template: ${tf.template ? `lessons/${tf.template.id}.js${tf.template.crossSubject ? " (another subject's)" : ""}` : "none"}. Registry entry for lessons/index.js (LESSONS.md §16), not written by this script:`,
     `//   ${q(id)}: { subject: ${q(info.subject)}, title: ${q(title)}, chapter: ${q(info.chapter || "")}, minutes: <guess>, files: ["./lessons/${id}-visuals.js?v=1", "./lessons/${id}.js?v=1"], audio: "./lessons/audio/${id}/manifest.js?v=1" },`,
     `// Choice steps: exactly 3 options, one right: true (it sits in a different position in turn; keep no more than half in one place, §9).`,
@@ -133,7 +136,7 @@ function selfTest() {
     "**`intro`** (0.5 min, teaching, next)", "- **`check-1`** (x)", "- **`check-2`** (y)",
     "**`A0` Hook** (1 min, teaching, unscored typed, `t-V1` f1)", "**`A1` Pick** (0.5 min, teaching, choice, `t-V2`)", "**`A2` Pick two** (0.5 min, teaching, choice)",
     "**`round-1` Marked round 1** (2 min, practice, Sonnet; 4 questions)", "- Teaches: 1: A1; 2: A1, A2; 3: `A2`; 4: A1", "**`half`** (0.5 min, `milestone: \"half\"`)",
-    "### Part 2: Second part", "**`before` Habits** (0.5 min, teaching, `redo: true`, next)", "**`exam` A real exam question** (5 min, exam, img `t-2025.webp`)", "**`close` Back** (1 min, unscored typed)", "## Visuals", "",
+    "### Part 2: Second part", "**`before` Habits** (0.5 min, teaching, `redo: true`, next)", "**`exam` A real exam question** (5 min, exam, img `t-2025.webp`)", "- Teaches: 1: A1; 2: A1, A2", "**`close` Back** (1 min, unscored typed)", "## Visuals", "",
   ].join("\n");
   const tmpl = { template: null, frame: {}, partNames: null };
   const r = skeleton("maths-selftest-1", md, { info: { subject: "maths", chapter: "maths99", reg: null, lesson: { title: "Self test" } }, template: tmpl });
@@ -146,10 +149,13 @@ function selfTest() {
   assert.ok(by.A0.unscored && by.A0.task.type === "type" && by.A0.visual.id === "t-V1" && by.A0.visual.frame === 1);
   assert.ok(by.half.milestone === "half" && by.before.redo);
   assert.deepStrictEqual(JSON.parse(JSON.stringify(by["round-1"].task.teaches)), [["A1"], ["A1", "A2"], ["A2"], ["A1"]], "teaches copied from the outline's Teaches line");
-  assert.deepStrictEqual(JSON.parse(JSON.stringify(by.exam.task.teaches)), [[]], "no Teaches line: an empty list per question");
+  assert.deepStrictEqual(JSON.parse(JSON.stringify(by.exam.task.teaches)), [["A1"], ["A1", "A2"]]);
+  const bare = load(skeleton("maths-selftest-1", md.replace(/\n- Teaches:[^\n]*/g, ""), { info: { subject: "maths", chapter: "maths99", reg: null, lesson: { title: "Self test" } }, template: tmpl }).text, "maths-selftest-1");
+  const bx = Object.fromEntries(bare.steps.map((s) => [s.id, s]));
+  assert.deepStrictEqual(JSON.parse(JSON.stringify([bx["round-1"].task.teaches, bx.exam.task.teaches])), [[[], [], [], []], [[]]], "no Teaches line: an empty list per question");
   assert.deepStrictEqual([...lesson.steps.map((s) => s.part)], [1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2], "the half step ends part 1");
   assert.strictEqual(by["round-1"].task.questions.length, 4);
-  assert.strictEqual(by.exam.task.questions.length, 1);
+  assert.strictEqual(by.exam.task.questions.length, 2, "a Teaches line sets the exam's question count");
   assert.strictEqual(by.exam.img.src, "./lessons/img/t-2025.webp");
   const pos = lesson.steps.filter((s) => s.task.type === "choice").map((s) => s.task.options.findIndex((o) => o.right));
   assert.ok(pos.every((p, i) => i === 0 || p !== pos[i - 1]), "the right option moves from step to step");

@@ -1255,8 +1255,10 @@
     for (const [, q, v] of reply.matchAll(/^[\s*_]*(\d{1,2})[.):][\s*_]*(right|correct|partly|partially|wrong|not yet|incorrect)\b/gim)) {
       if (!said.has(Number(q))) said.set(Number(q), /^(right|correct)$/i.test(v));
     }
-    if (said.size) return [...Array(n).keys()].filter((i) => said.get(i + 1) !== true);
+    // One question: his numbered lines are its mark points, so the score (or any point not right) decides.
     if (n === 1 && score) return score.got === score.of ? [] : [0];
+    if (n === 1 && said.size) return [...said.values()].every(Boolean) ? [] : [0];
+    if (said.size) return [...Array(n).keys()].filter((i) => said.get(i + 1) !== true);
     return null;
   }
 
@@ -1522,13 +1524,15 @@
         let reply = String(body.reply || ""), verdict = null, score = null;
         const missTag = reply.match(/\[missed:\s*([^\]]*)\]/i); // a refresher round: which questions to teach
         if (missTag) reply = reply.replace(missTag[0], "").trim();
+        // He sometimes puts the per-question marking in a box of follow-up questions instead of the reply.
+        const markText = [reply, ...(Array.isArray(body.extras) ? body.extras : []).map((e) => (typeof e?.marking === "string" ? e.marking : ""))].join("\n");
         const tag = reply.match(/^\s*\[(right|partly|not yet)\]\s*/i);
         if (tag) { reply = reply.slice(tag[0].length); verdict = { right: "right", partly: "partly", "not yet": "not" }[tag[1].toLowerCase()]; }
         if (lesson?.wait === "answer") {
           if (mark && (score = bestScore(reply))) verdict = score.got / score.of >= 0.9 ? "right" : score.got / score.of >= 0.4 ? "partly" : "not"; // a lost mark is "nearly"
           track("outcome", { outcome: verdict, got: score?.got ?? null, of: score?.of ?? null }); // before an unscored step hides it
           const x = lessonStep();
-          if (mark && lesson.mode === "refresh" && x?.task.type === "questions") lesson.marked = { at: lesson.at, missed: missedOf(missTag?.[1] ?? null, reply, x.task.questions.length, score) };
+          if (mark && lesson.mode === "refresh" && x?.task.type === "questions") lesson.marked = { at: lesson.at, missed: missedOf(missTag?.[1] ?? null, markText, x.task.questions.length, score) };
           if (x?.unscored) verdict = score = null; // "a guess is fine": no badge, and the streak can't break
           reward = { verdict, xp: award(verdict, score ? score.got * (x?.id === "exam" ? 2 : 1) * 2 : x?.task.type === "questions" ? 20 : 15, Boolean(score)) };
         } else verdict = null; // a side question: no badge
