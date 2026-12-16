@@ -660,8 +660,11 @@ separate outline stage; later ones follow stage 6 (§2).
 usage is off), so the cost is **plan capacity: the weekly percent from `get_usage`, measured before and after a build**.
 `python3 scripts/lesson_cost.py <workflow run dir>` prices a run at API rates. Use those dollars only to compare runs:
 they don't convert to plan %. (An earlier dollar-to-percent conversion was wrong. The user built 3-4 lessons this week, plus a
-lot of other work, at about 25% of the weekly limit.) Ignore the script's "% of a week" column. How to measure:
-`drafts/lessons/COST_PLAYBOOK.md` §3.
+lot of other work, at about 25% of the weekly limit.) How to measure: `drafts/lessons/COST_PLAYBOOK.md` §3. A measured
+replay of one stage (Statistics 1's build: 3.9 times fewer output tokens, 24 times fewer API-priced dollars, the same
+scripted checks passing, agents only) is in its §4. It measured one rule, only the lesson agent types, and points to
+two more that are not measured yet: a fresh session for `/add-lesson`, and one `node scripts/lesson_phase.cjs <id>
+<phase>` command per stage.
 
 **The model split (user, 2026-12-15):** "lets keep it to sonnet for the writing, opus for the planning. Apart from
 those we should be working at the absolute cost floor".

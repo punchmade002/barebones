@@ -184,6 +184,19 @@ function build(id, mode, opts) {
     if (!steps) fail(`${of} has no "## The steps" section`);
     parts.push(`## The agreed outline: its step section\n\n${steps}\n`);
     if (vis) parts.push(`## The agreed outline: its visuals list\n\n${vis}\n`);
+    // The sections the steps lean on: the exam (a step only says See "The exam"), the optional steps, the branches,
+    // the fix rule and the misconceptions, plus any section a step names with See "...". Without the exam section the
+    // writer guesses the exam question and its marks (found by the Statistics 1 replay, 2026-12-15).
+    const named = [...steps.matchAll(/\bSee "([^"]+)"/g)].map((m) => m[1].toLowerCase());
+    const wanted = (h) => /^(The exam|Optional steps|Branches|Fix rule|Misconceptions)\b/i.test(h) || named.some((n) => h.toLowerCase().startsWith(n));
+    const seen = new Set();
+    for (const h of L.headingsOf(o).filter((x) => x.level === 2 && wanted(x.text) && !/^(The steps|Visuals)\b/i.test(x.text))) {
+      if (seen.has(h.text)) continue;
+      seen.add(h.text);
+      const lines = o.split("\n"), end = L.headingsOf(o).find((x) => x.line > h.line && x.level <= 2);
+      parts.push(`## The agreed outline: ${h.text}\n\n${lines.slice(h.line + 1, end ? end.line : lines.length).join("\n").trim()}\n`);
+    }
+    if (!seen.size || ![...seen].some((t) => /^The exam\b/i.test(t))) warn(`${of} has no "## The exam" section: the exam step's facts and marks are not in the bundle`);
     const tf = "tests/lessons.test.cjs", tsrc = read(tf), lim = /const LIMITS = \{[\s\S]*?\n\};/.exec(tsrc), note = /const NOTE_SENT = [\s\S]*?\n {2}\(x\.task\.type[^\n]*;/.exec(tsrc);
     parts.push(mdBlock(`The limits \`${tf}\` enforces`, "```js\n" + (lim ? lim[0] : "(LIMITS block not found)") + "\n" + (note ? note[0] : "") + "\n```"));
     parts.push(mdBlock("Your output", `Fill \`drafts/lessons/${subject}/_build/${id}/skeleton.js\` (made by \`node scripts/lesson_skeleton.cjs ${id}\`) into \`lessons/${id}.js\`: every string, no step added, removed or renamed. The visuals go in \`lessons/${id}-visuals.js\`. The workflow runs the tests; you have no shell.`));

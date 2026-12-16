@@ -354,7 +354,10 @@ Each item says what to do and why it saves. "(guess)" marks a saving not yet mea
 **API-priced dollars (only to compare runs):**
 - Run `python3 scripts/lesson_cost.py <workflow run dir>`. It prices each agent's tokens at API rates, counting each
   message once.
-- **Ignore its "about X% of a week" column.** It divides by $10, the old ratio that turned out wrong (LESSONS.md §20).
+- It prints turns and tokens by kind as well as dollars. Read output tokens first: the plan seems to weigh cache
+  reads lightly, and the dollar figure is mostly cache reads on a long run.
+- `--agent-type lesson- --since <UTC time>` over the whole projects folder counts only the lesson agents of this build.
+- Price the orchestrating chat too (its own session `.jsonl`, with `--since`): see §4.
 - Use the dollars to compare stages and runs: which agent cost most, and whether a change helped. Never convert them
   to plan %.
 
@@ -362,3 +365,74 @@ Each item says what to do and why it saves. "(guess)" marks a saving not yet mea
 - Average their plan %.
 - Multiply by 595 lessons, plus the chapter tests and series plans (LESSONS.md §21), and replace §21's "to be
   measured" with that figure, labelled measured.
+
+## 4. Measured: the Statistics 1 build stage, replayed (2026-12-15)
+
+The build stage of `maths-statistics-1` was run again through the process in §1, from the same agreed outline, into a
+scratch copy (`drafts/lessons/maths/_build/maths-statistics-1/bench-*`; nothing under `lessons/` was touched). Both
+columns are measured from the agents' transcripts.
+
+| Build stage of Statistics 1 | Old run (workflow `wf_dc98f21b`) | Replay (§1 process) | Less by |
+|---|---|---|---|
+| Agents | 8 (7 Opus, 1 Sonnet): lesson, visuals, 4 reviews, fix, verify | 3 (2 Sonnet writers, 1 Haiku review) | |
+| Context each agent starts with | 72k to 84k tokens | 11k to 12k tokens | 6 times |
+| Agent turns | 222 | 21 | 11 times |
+| Output tokens | 263k | 67k | 3.9 times |
+| Cache writes | 1,775k | 186k | 9.5 times |
+| Cache reads | 37.6M | 0.8M | 46 times |
+| API-priced | $21.26 | $0.87 | 24 times |
+
+- **The table is the agents only.** With the chat that drove each run counted in, as it actually ran:
+
+  | | Old run | Replay | Less by |
+  |---|---|---|---|
+  | Agents | $21.26, 263k output | $0.87, 67k output | 24 times; 3.9 times |
+  | The chat driving them | $1.49, 12k output (12 turns; it only waited) | $7.76, 69k output (50 turns on Fable, at about 220k tokens of context; it was also writing scripts and this section) | |
+  | Together, as run | $22.75, 275k output | $8.63, 136k output | 2.6 times; 2 times |
+
+  The replay's chat is not what a lesson build would cost: a build needs about 10 turns of it, not 50. What a fresh
+  session running `lesson_phase.cjs` costs has **not been run**, so it is not claimed here. A new session still starts
+  with about 70k tokens of its own tools and connectors.
+- **How much of the plan the agents' saving is worth is between 4 and 24 times (a range, not a measurement).** 4 times
+  if the plan counts only output; 24 times if it weighs tokens as the API does.
+- **Plan %, as read:** weekly 34% before and 35% after; the 5-hour window 4% before and 11% after. That covers the
+  replay, this long Fable chat and another session working at the same time, so it cannot be split between them.
+- **The same scripted checks on both lessons:** 60 of 60 lesson tests; extra checks 0 errors (4 warnings shipped, 3
+  replay); 24 steps with the same ids, task types and pictures; the same right option on all 10 choice steps; the exam
+  step word for word the same; 15 picture frames each, none with a label outside its picture. The replay has 4,345
+  words against 4,796.
+- **What that does not show.**
+  - Nobody has played the replay. The play-through stays the test of quality (LESSONS.md §17).
+  - The shipped lesson was reviewed by four Opus agents and then changed after the user played it. The replay had one
+    Haiku review: 5 findings, of which 2 were real and fixed (two pictures printed their own step's answer) and 3 were
+    not for the writer (two about the unscored quick checks, one asking to delete an agreed step). **That sorting was
+    done by hand.** The checklist and the prompts now do it: each finding is marked for the writer or for the user.
+  - The pictures were looked at in the light theme only, on a page that also loaded the shipped lesson's styles. Every
+    `stat-` class the replay uses is defined in its own CSS file. Two label overlaps the page reported were moving
+    copies caught mid-animation, not a layout fault.
+- **Same starting point:** the outline sections the bundle uses (steps, visuals, exam, optional steps, fix rule,
+  misconceptions) did not change by a line between the old build and the replay.
+
+**What the replay found wrong in the process (all fixed the same day):**
+1. The build bundle left out the outline's "The exam" section, so the writer guessed the exam question and its marks.
+   `lesson_bundle.cjs --build` now includes the exam, optional steps, branches, fix rule and misconceptions.
+2. `drafts/lessons/REVIEW_CHECKLIST.md` was named in the checker's brief but did not exist. It does now.
+3. Nothing extracted a lesson's words for the review. `scripts/lesson_text.cjs` does, with each picture's labels.
+4. The review now gets the exam's marking-scheme image automatically (the bank id in the outline's "The exam").
+
+**Three leaks the 100 items missed:**
+1. **Agent type sets the starting context.** A general-purpose or workflow agent starts with about 72k tokens (every
+   tool, skill and connector listed), on any model. The three lesson agent types start with about 11k. Never use
+   another type for lesson work.
+2. **The orchestrating chat is now the largest cost** (see the table above). The fix is not measured yet: run
+   `/add-lesson` in a fresh session, on the cheapest model that follows it, with
+   `node scripts/lesson_phase.cjs <id> <phase>`: one command per stage, a few lines of output, and the agents' prompts
+   printed ready to pass on. That chat reads no rulebook, bundle or lesson file. Fable costs twice Opus per output
+   token, so it is the wrong model to orchestrate on.
+3. **Fixes go back to the agent that wrote the file** (a follow-up message), not to a new agent that must read
+   everything again. Each of the replay's three fixes took 2 to 4 turns.
+
+**Still unmeasured:** the outline stage (Opus), the evidence stage (Haiku reading images), the orchestrating chat in a
+fresh session, and `lesson_phase.cjs wire` with `--write` (every other phase has run on a real lesson). So a
+whole-lesson figure is a guess: about $2 to $4 of agents, API-priced, against about $120 for Statistics 1.
+
