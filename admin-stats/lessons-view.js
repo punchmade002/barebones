@@ -49,7 +49,7 @@
   function overview(d, ids, reg) {
     return ids.map((id) => {
       const L = latestRow(d, id);
-      return { id, L, est: estimate(reg, id), enough: Boolean(L && L.n_timed >= LOW), shortEnough: Boolean(L && L.short_n_timed >= LOW) };
+      return { id, L, est: estimate(reg, id), enough: Boolean(L && L.n_timed >= LOW), refreshEnough: Boolean(L && L.refresh_n_timed >= LOW) };
     });
   }
 

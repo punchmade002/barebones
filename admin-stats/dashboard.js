@@ -1052,7 +1052,7 @@
       ? `<div class="note"><b>Versions pooled.</b> Steps can change between versions, so a step's numbers may mix old and new wording. Pick one version to compare like with like.</div>` : "";
 
     return `${busy}
-      ${card("lcard", "All lessons", `Each lesson's latest version seen. Measured minutes are full runs only (no optional step skipped), each student's first run, finished with every step visit stored. The registry's minutes (lessons/index.js) are the current estimate, not a measurement. Measured figures show only from ${LOW} timed runs.`, overviewHtml(d, ids))}
+      ${card("lcard", "All lessons", `Each lesson's latest version seen. Measured minutes are full lessons only (refreshers left out), each student's first run, finished with every step visit stored. The registry's minutes (lessons/index.js) are the current estimate, not a measurement. Measured figures show only from ${LOW} timed runs.`, overviewHtml(d, ids))}
       <div class="lpick">
         <h3 class="lhead">${esc(lname(lesson))}</h3>
         <p class="lede">${esc(lesson)}${current ? ` · the lesson file is on v${esc(current)} now` : ""}. Times are <b>active</b> time: tab visible, and a gap with no tap or key press counts for at most 5 minutes (the rest of a longer gap is left out, so a long copybook stretch is undercounted; wall time is shown beside it). Rates are from each student's <b>first run</b> of the lesson, and minutes from their <b>first finished run</b>, so a replay doesn't count twice; replays are counted on their own. A new <code>?v=</code> on the lesson file starts that version's figures afresh (pick “All versions pooled” to see them together). Test runs, and runs or accounts you excluded, are never counted.</p>
@@ -1060,13 +1060,13 @@
         ${L ? summaryHtml(L) : noStudents ? "" : empty("No runs match these switches.")}
       </div>
       ${L ? looksHtml(steps) : ""}
-      ${L ? card("lcard", "Step by step", `First attempts of first runs (a step's redo round is counted separately). Skipped steps (short mode) aren't in "reached" or the times. A step still on screen in a run in progress is in "reached" but in no time; the last step of an abandoned run (the tab closed on it) counts under "left unanswered" when it had no answer, with its time up to the last copy the browser sent. For question boxes the figures are for the whole step: the tracker doesn't know which box lost the marks (Bear marks by mark point, not by box).`, stepTableHtml(steps)) : ""}
+      ${L ? card("lcard", "Step by step", `First attempts of first runs (a step's redo round is counted separately). Refreshers never count here: a refresher teaches only what a student missed, so it would skew a step's figures. A step still on screen in a run in progress is in "reached" but in no time; the last step of an abandoned run (the tab closed on it) counts under "left unanswered" when it had no answer, with its time up to the last copy the browser sent. For question boxes the figures are for the whole step: the tracker doesn't know which box lost the marks (Bear marks by mark point, not by box).`, stepTableHtml(steps)) : ""}
       ${card("lcard", "Runs", "Most recent first. Exclude a run to leave it out of every number above (a run you know was broken or not a real attempt), or exclude its account to leave out all of that account's runs, now and later (one account flooding the stats). Both stay listed so you can put them back. “Student” is a short code for the account, not its name.", runTableHtml(runs))}`;
   }
 
   // One row per lesson: its latest version's measured minutes beside the registry's estimate.
   function overviewHtml(d, ids) {
-    const rows = LV.overview(d, ids, lessonReg).map(({ id, L, est, enough, shortEnough }) => `<tr>
+    const rows = LV.overview(d, ids, lessonReg).map(({ id, L, est, enough, refreshEnough }) => `<tr>
         <td><button type="button" class="btn small" data-lesson-open="${esc(id)}">${esc(lname(id))}</button>${lname(id) !== id ? ` <span class="ln">${esc(id)}</span>` : ""}</td>
         <td>${L ? `v${esc(L.lesson_v)}` : "—"}</td>
         <td class="n">${est.state === "loaded" ? `${lnum(est.minutes)} <span class="ln">current estimate</span>` : `— <span class="ln">${est.state === "missing" ? "not in the registry" : "registry not loaded"}</span>`}</td>
@@ -1074,10 +1074,10 @@
         <td class="n">${enough ? lmins(L.mean_min) : "—"}</td>
         <td class="n">${enough ? lmins(L.median_wall_min) : "—"}</td>
         <td class="n">${L ? `${nTag(L.n_timed, "timed")}<span class="ln">${lnum(L.n_users)} ${plural(L.n_users, "student")} · ${lnum(L.first_runs)} first ${plural(L.first_runs, "run")}</span>` : "—"}</td>
-        <td class="n">${L ? `${shortEnough ? lmins(L.short_median_min) : "—"} <span class="ln">n=${lnum(L.short_n_timed)}</span>` : "—"}</td>
+        <td class="n">${L ? `${refreshEnough ? lmins(L.refresh_median_min) : "—"} <span class="ln">n=${lnum(L.refresh_n_timed)}</span>` : "—"}</td>
       </tr>`).join("");
     return `<div class="scroll"><table class="wide">
-      <thead><tr><th>Lesson</th><th>Latest version</th><th class="n">Registry minutes</th><th class="n">Measured median<br>active min</th><th class="n">Mean<br>active min</th><th class="n">Median<br>wall min</th><th class="n">Timed full runs</th><th class="n">Short mode<br>median min</th></tr></thead>
+      <thead><tr><th>Lesson</th><th>Latest version</th><th class="n">Registry minutes</th><th class="n">Measured median<br>active min</th><th class="n">Mean<br>active min</th><th class="n">Median<br>wall min</th><th class="n">Timed full runs</th><th class="n">Refresher<br>median min</th></tr></thead>
       <tbody>${rows}</tbody></table></div>
       <p class="footnote">Active minutes count an idle gap for at most 5 minutes, so they are a floor; wall minutes are the whole time on the lesson's screens, tab hidden included. Which of the two should set the registry's minutes is a decision, not something this page settles.</p>`;
   }
@@ -1090,14 +1090,14 @@
     const bar = whole > 0
       ? `<div class="bar3" role="img" aria-label="Reading ${lmins(parts[0])}, questions ${lmins(parts[1])}, feedback ${lmins(parts[2])} minutes"><i style="width:${(100 * parts[0]) / whole}%;background:var(--s1)"></i><i style="width:${(100 * parts[1]) / whole}%;background:var(--s2)"></i><i style="width:${(100 * parts[2]) / whole}%;background:var(--s3)"></i></div>` : "";
     return `<div class="kpis">
-        ${kpi("Students", lnum(L.first_runs), null, `first runs: ${lnum(L.finished)} finished · ${lnum(L.stopped)} stopped · ${lnum(L.abandoned)} abandoned · ${lnum(L.in_progress)} in progress${L.short_runs ? ` · ${lnum(L.short_runs)} in short mode` : ""}<br>${lnum(L.replay_runs)} ${plural(L.replay_runs, "replay")} counted apart · ${lnum(L.runs)} ${plural(L.runs, "run")} in all<br>${nTag(L.first_runs, "first runs")}`)}
+        ${kpi("Students", lnum(L.first_runs), null, `first runs: ${lnum(L.finished)} finished · ${lnum(L.stopped)} stopped · ${lnum(L.abandoned)} abandoned · ${lnum(L.in_progress)} in progress<br>${lnum(L.replay_runs)} ${plural(L.replay_runs, "replay")} counted apart · ${lnum(L.runs)} ${plural(L.runs, "run")} in all<br>${nTag(L.first_runs, "first runs")}`)}
         ${kpi("Finished", LV.isNum(L.finish_rate) ? `${Math.round(L.finish_rate * 100)}%` : "—", null, `of first runs that have ended (in-progress ones left out)${L.n_no_steps ? `; ${lnum(L.n_no_steps)} ended with no step stored` : ""}<br>${nTag(L.n_ended, "ended runs")}`)}
-        ${kpi("Median minutes", lmins(L.median_min), null, `active, full runs (no step skipped)${LV.isNum(L.p25_min) ? `; middle half ${lmins(L.p25_min)}–${lmins(L.p75_min)}` : ""}<br>${nTag(L.n_timed, "timed runs")}`)}
+        ${kpi("Median minutes", lmins(L.median_min), null, `active, full lessons (refreshers left out)${LV.isNum(L.p25_min) ? `; middle half ${lmins(L.p25_min)}–${lmins(L.p75_min)}` : ""}<br>${nTag(L.n_timed, "timed runs")}`)}
         ${kpi("Mean minutes", lmins(L.mean_min), null, `active, full runs${split}${bar}${nTag(L.n_timed, "timed runs")}`)}
         ${kpi("Median wall minutes", lmins(L.median_wall_min), null, `whole time on the lesson's screens, same runs (mean ${lmins(L.mean_wall_min)})<br>${nTag(L.n_timed, "timed runs")}`)}
-        ${kpi("Short mode", lmins(L.short_median_min), null, `median active min of runs that skipped optional steps (mean ${lmins(L.short_mean_min)})<br>${nTag(L.short_n_timed, "timed short runs")}`)}
+        ${kpi("Refresher", lmins(L.refresh_median_min), null, `median active min of each student's first finished refresher (mean ${lmins(L.refresh_mean_min)}); ${lnum(L.refresh_runs)} ${plural(L.refresh_runs, "refresher")} by ${lnum(L.refresh_users)} ${plural(L.refresh_users, "student")}, ${lnum(L.refresh_finished)} finished<br>${nTag(L.refresh_n_timed, "timed refreshers")}`)}
       </div>
-      <p class="footnote">Timed = each student's first finished run with every step visit stored and active time no longer than the run itself (a student who stopped once and finished later is timed on the finished run). Reading = “next” steps plus a question step's paragraphs before “Your turn” comes up; questions = from “Your turn” to submitting (an unanswered question's time after it came up); feedback = after submitting, which teaches too. ${lnum(L.n_incomplete)} finished first ${plural(L.n_incomplete, "run")} not timed for that reason. Later timed runs by the same students: median ${lmins(L.replay_median_min)} active min (${nTag(L.replay_n_timed, "timed replays")}). An open run counts as in progress until its last activity is an hour old, then as abandoned. Runs: ${when(L.first_run)} to ${when(L.last_run)}.</p>`;
+      <p class="footnote">Timed = each student's first finished run with every step visit stored and active time no longer than the run itself (a student who stopped once and finished later is timed on the finished run). A full lesson taken after a refresher counts as a replay (they've seen the questions). Reading = “next” steps plus a question step's paragraphs before “Your turn” comes up; questions = from “Your turn” to submitting (an unanswered question's time after it came up); feedback = after submitting, which teaches too. ${lnum(L.n_incomplete)} finished first ${plural(L.n_incomplete, "run")} not timed for that reason. Later timed runs by the same students: median ${lmins(L.replay_median_min)} active min (${nTag(L.replay_n_timed, "timed replays")}). An open run counts as in progress until its last activity is an hour old, then as abandoned. Runs: ${when(L.first_run)} to ${when(L.last_run)}.</p>`;
   }
 
   // One "Needs a look" reason, written out with its numbers.
@@ -1177,7 +1177,7 @@
       <tbody>${shown.map((r) => `<tr class="${r.excluded || r.user_excluded ? "out" : ""}">
         <td class="nw">${when(r.started_at)}</td><td>v${esc(r.lesson_v)}</td><td><code>${esc(r.user_ref)}</code></td><td>${esc(String(r.state ?? "—").replace("_", " "))}</td>
         <td class="n">${lmins(r.active_min)}</td><td class="n">${lmins(r.wall_min)}</td><td class="n">${lnum(r.visits)}</td><td>${esc(r.device || "—")}</td>
-        <td>${pill(r.replay, "replay")}${pill(r.is_admin, "admin")}${pill(r.sim, "simulator")}${pill(r.short, "short")}${pill(r.state === "finished" && !r.complete, "visit missing")}${pill(!r.plausible, "active longer than the run", true)}${pill(r.excluded, "excluded", true)}${pill(r.user_excluded, "account excluded", true)}</td>
+        <td>${pill(r.replay, "replay")}${pill(r.is_admin, "admin")}${pill(r.sim, "simulator")}${pill(r.refresh, "refresher")}${pill(r.state === "finished" && !r.complete, "visit missing")}${pill(!r.plausible, "active longer than the run", true)}${pill(r.excluded, "excluded", true)}${pill(r.user_excluded, "account excluded", true)}</td>
         <td class="nw"><button type="button" class="btn small" data-lesson-exclude="${esc(r.run_id)}" data-to="${r.excluded ? "0" : "1"}">${r.excluded ? "Put back" : "Exclude"}</button>
           <button type="button" class="btn small" data-lesson-exclude-user="${esc(r.user_ref)}" data-to="${r.user_excluded ? "0" : "1"}">${r.user_excluded ? "Put account back" : "Exclude account"}</button></td>
       </tr>`).join("")}</tbody></table></div>
