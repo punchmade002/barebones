@@ -5,8 +5,8 @@
 //
 // Maths text is plain text: the player has no KaTeX. Step ids follow the outline: A = Teach A (stat-data-types),
 // B = Teach B (stat-averages for a list, with the range in B4b), E = Teach E (working backwards, E1 and E1b). The
-// outline's fix reserve is not a step: the player has no fix steps (LESSONS.md §14). A5 is optional: it is skipped once
-// the student taps "I'm short on time" on the intro.
+// outline's fix reserve is not a step: the player has no fix steps (LESSONS.md §14). Each marked round
+// and the exam list, per question, the steps that teach it (`teaches`): a refresher re-teaches only those it misses.
 (function () {
   "use strict";
 
@@ -14,7 +14,7 @@
 
   const steps = [
     // ── Part 1: types of data, and the averages of a list ──
-    { id: "intro", title: "Types of data and averages", part: 1, say: "Today: the kinds of data, then the three averages of a list, the mean, the median and the mode, and the range of a list. Then how to work backwards: from a given mean to a total, and from the averages and range to the numbers themselves.\n\nAverages are on the Ordinary Level Paper 2 every year from 2015 to 2026, and on the Higher Level papers in 7 of those 12 years. Every later statistics lesson uses the mean and the median.\n\nIf you're short on time, tap the \"I'm short on time\" button and I'll skip one extra step that nothing later in the lesson needs.\n\nHave your copybook, a pen and a calculator ready. First, three quick questions so I know where to start. Nothing's marked, and a guess is fine.", task: { type: "next", label: "Go", short: "I'm short on time" } },
+    { id: "intro", title: "Types of data and averages", part: 1, say: "Today: the kinds of data, then the three averages of a list, the mean, the median and the mode, and the range of a list. Then how to work backwards: from a given mean to a total, and from the averages and range to the numbers themselves.\n\nAverages are on the Ordinary Level Paper 2 every year from 2015 to 2026, and on the Higher Level papers in 7 of those 12 years. Every later statistics lesson uses the mean and the median.\n\nHave your copybook, a pen and a calculator ready. First, three quick questions so I know where to start. Nothing's marked, and a guess is fine.", task: { type: "next", label: "Go" } },
 
     // ── Opening check: prerequisites only, not scored ──
     { id: "check-1", title: "Quick check 1 of 3", unscored: true, part: 1, say: "First check: the order of operations.", task: { type: "choice", prompt: "Calculate 2 × 5 + 3 × 4. Pick one.", options: [
@@ -60,7 +60,7 @@
     { id: "A4", title: "Tick, then explain", part: 1, say: "On the paper this comes as \"Tick one box … Explain your choice.\" The tick alone earned 3 of 5 marks on 2015 Ordinary Level Q9(a): a full reason earns the last 2.\n\nHere's how I'd answer it for height: \"Numerical continuous. Height is a number and can take an infinity of values between any two consecutive whole numbers (it is measured).\"\n\nYour turn. I'll give the type; you write the reason.", visual: { id: "stat1-V4", frame: 2 },
       task: { type: "type", prompt: "The number of text messages each student sent yesterday is numerical discrete data. Explain why it is numerical discrete: say what kind of values the number of messages can take. One line.",
         note: "Half-done. Model: messages are counted, so they take separate values you could list (12, 13, 14), not any value in a range. 'It is counted', 'it can only be a whole number' or 'you can't send part of a message' is right; after 'whole number', add that the test is separate values you could list, since half shoe sizes are discrete too. If they only say 'it's a number', it's partly: that makes it numerical, not discrete; ask whether it takes separate values or any value in a range. Accept x, * or / for the signs. 1 line." } },
-    { id: "A5", title: "One value or two", optional: true, part: 1, say: "**Univariate** data records one value for each person or thing (the heights of a class). **Bivariate** data records two values for each, kept in pairs (the height and arm span of each student).\n\nBivariate data is what scatter plots show (Statistics 7).", visual: { id: "stat1-V5" },
+    { id: "A5", title: "One value or two", part: 1, say: "**Univariate** data records one value for each person or thing (the heights of a class). **Bivariate** data records two values for each, kept in pairs (the height and arm span of each student).\n\nBivariate data is what scatter plots show (Statistics 7).", visual: { id: "stat1-V5" },
       task: { type: "choice", prompt: "Which of these is bivariate data? Pick one.", options: [
         { text: "The weights of 30 dogs", reply: "The weights are one value for each dog, so univariate. The cars have two values each, age and price, kept in pairs: that one is bivariate." },
         { text: "The age and the price of each of 30 used cars", right: true, reply: "Yes. Two values for each car, kept in pairs." },
@@ -98,7 +98,7 @@
 
     // ── Round 1 (marked, invented questions) ──
     { id: "round-1", title: "Marked round 1", part: 1, say: "Your first marked round. Notes closed. Work each one in your copybook first, then type your answers.",
-      task: { type: "questions", title: "Round 1", questions: [
+      task: { type: "questions", teaches: [["A1", "A2", "A3", "A4"], ["B1"], ["B2", "B3"], ["B4"], ["B4b"]], title: "Round 1", questions: [
         "Classify the mass of a newborn baby as categorical nominal, categorical ordinal, numerical discrete or numerical continuous, and give a reason in one line.",
         "Find the mean of 2, 4, 4, 5 and 10. Show your working, then give the number.",
         "Find the median of 11, 3, 8, 6, 14 and 9. Show your working, then give the number.",
@@ -122,7 +122,7 @@
 
     // ── Exam: 2025 OL Q6(b), 10 marks (copied from the stub, verified in a browser run) ──
     { id: "exam", title: "A real exam question", part: 2, say: "This is 2025 Ordinary Level, Paper 2, Question 6(b). Answer as you would in the exam: no notes, no hints. Do your working in your copybook, then type the key lines of your working and the five numbers.", img: IMG,
-      task: { type: "questions", title: "2025 Ordinary Level, Q6(b): 10 marks", questions: ["(b) Eoin writes down 5 positive whole numbers, from smallest to largest. For these 5 numbers: the median is 9; the mode is 6; the range is 11; the mean is 10. Find the 5 numbers that Eoin writes down. (10 marks)"],
+      task: { type: "questions", teaches: [["E1", "E1b"]], title: "2025 Ordinary Level, Q6(b): 10 marks", questions: ["(b) Eoin writes down 5 positive whole numbers, from smallest to largest. For these 5 numbers: the median is 9; the mode is 6; the range is 11; the mean is 10. Find the 5 numbers that Eoin writes down. (10 marks)"],
         note: "Exam marking: 2025 OL Q6(b), out of 10. Scale 10D (0, 3, 5, 7, 10): award only 0, 3, 5, 7 or 10. Model: 6, 6, 9, 12, 17 (3rd: the median, 9; the mode 6 is below 9, so 1st and 2nd; largest 6 + 11 = 17; total 5 × 10 = 50, 4th 50 − 38 = 12). Scheme items: 1. Median of 9; 2. Mode of 6, 6; 3. Range of 11; 4. Mean of 10. Count an item correct when their five numbers have it (6, 6, 9, 10, 17 has the median, mode and range, but a mean of 9.6: three items). Fewer than five numbers: count the items their working shows. The mode item needs 6 more often than any other number. Low Partial (3): work of merit, for example, displays some knowledge of mean or median or range or mode; or one item correct. Mid Partial (5): two items correct. High Partial (7): three items correct. 10: all four, with or without working; if none, still 10: urge them to always show working. Accept x, * or / for the signs. Say which items their numbers meet and give the score out of 10." } },
 
     // ── Close ──

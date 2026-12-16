@@ -99,8 +99,8 @@ function parseOutline(md) {
     const s = {
       id, title, line: i + 1, header: `${id} ${title} ${hdr}`.trim(), block: lines.slice(j + 1, stop).join("\n"),
       minutes: mins ? Number(mins[1]) : null, minutesStated: !!mins, kind: kind ? kind[1] : null, hasParen: /^\(/.test(hdr.trim()),
-      unscored: /\bunscored\b/.test(hdr) || /^check-/.test(id), optional: /\boptional\b/i.test(hdr), redo: /redo: true/.test(hdr),
-      milestone: /milestone/.test(hdr) || id === "half", short: /\bshort\b/.test(hdr) && id === "intro",
+      unscored: /\bunscored\b/.test(hdr) || /^check-/.test(id), redo: /redo: true/.test(hdr),
+      milestone: /milestone/.test(hdr) || id === "half", teaches: teachesOf(lines.slice(j + 1, stop).join("\n")),
       visuals: [...hdr.matchAll(/`([a-z0-9]+-V\d+[a-z]?)`(?:\s*f(\d+))?/g)].map((v) => ({ id: v[1], frame: v[2] ? Number(v[2]) : null })),
     };
     s.taskType = taskTypeOf(s);
@@ -109,6 +109,13 @@ function parseOutline(md) {
     res.steps.push(s);
   });
   return res;
+}
+// A marked round's or the exam's "- Teaches:" bullet (LESSONS.md §23), as one list of step ids per question:
+// "- Teaches: 1: A1, A2; 2: B3" -> [["A1", "A2"], ["B3"]]. Null when the step has no such line.
+function teachesOf(block) {
+  const m = /^\s*-\s*Teaches:\s*(.+)$/m.exec(block);
+  if (!m) return null;
+  return m[1].replace(/`/g, "").split(";").map((part) => part.replace(/^\s*(?:Q\s*)?\d+\s*[:.)]\s*/i, "").split(/[,\s]+/).map((x) => x.trim()).filter((x) => new RegExp(`^(?:${STEP_ID})$`).test(x))).filter((l, i, all) => l.length || i < all.length - 1);
 }
 // The task type from the header: fixed by id for the frame steps, otherwise from the words choice / typed / questions / next.
 function taskTypeOf(s) {
@@ -142,4 +149,4 @@ const REQUIRED_SECTIONS = [
   ["Open decisions", /^Open decisions\b/i],
 ];
 
-module.exports = { ROOT, abs, exists, read, readJSON, kb, fail, LIMITS, RATE, words, STEP_ID, registry, resolveLesson, templateFor, headingsOf, sectionByHeading, rule, parseOutline, taskTypeOf, rateMinutes, REQUIRED_SECTIONS };
+module.exports = { ROOT, abs, exists, read, readJSON, kb, fail, LIMITS, RATE, words, STEP_ID, registry, resolveLesson, templateFor, headingsOf, sectionByHeading, rule, parseOutline, teachesOf, taskTypeOf, rateMinutes, REQUIRED_SECTIONS };

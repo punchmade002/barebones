@@ -244,13 +244,13 @@ test("a page with no lesson in the same tab leaves the open run alone, so the le
   assert.equal(h.shared.session.getItem("bb-lesson-live-v1"), null); // ended: gone from the tab
 });
 
-test("the redo round's visit is attempt 2, and skipped optional steps are marked", () => {
+test("the redo round's visit is attempt 2, a skipped step is marked, and a refresher run says so", () => {
   const h = harness({ online: false });
   const t = h.tracker;
-  const runId = t.startRun({ lessonId: "maths-statistics-1" });
+  const runId = t.startRun({ lessonId: "maths-statistics-1", refresh: true });
   t.showStep(step("c1", "choice"));
   t.pick(0, "not");
-  t.leaveStep({ short: true });
+  t.leaveStep();
   t.skipStep(step("extra", "type", 1, 2));
   t.showStep(step("c1", "choice", 2));
   t.pick(1, "right");
@@ -259,7 +259,8 @@ test("the redo round's visit is attempt 2, and skipped optional steps are marked
   assert.deepEqual(s.map((e) => [e.seq, e.step_id, e.attempt, e.skipped, e.outcome]),
     [[0, "c1", 1, false, "not"], [1, "extra", 1, true, null], [2, "c1", 2, false, "right"]]);
   assert.equal(s[1].part, "2");
-  assert.equal(h.pending().runs[runId].short, true);
+  assert.equal(h.pending().runs[runId].refresh, true);
+  assert.equal("short" in h.pending().runs[runId], false);
 });
 
 test("a choice keeps the option picked and its outcome (a prediction with no right option: none); a typed step keeps Bear's verdict", () => {

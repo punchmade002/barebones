@@ -156,18 +156,19 @@ select public.t_as(:B);
 select public.t_note('X10 lesson id not in registry accepted: ' || (public.record_lesson_events(jsonb_build_object(
   'run', public.t_run(gen_random_uuid()::text, 'done', 'zz-not-a-lesson', 'x'), 'steps', '[]'::jsonb))->>'runs'));
 
--- X11. Short-mode runs have their own minutes; the headline minutes are full runs only.
+-- X11. Full then refresher, one student: the full run has the headline minutes, the refresher (revision after the
+-- lesson) still gives refresher minutes, as it's the student's first timed refresher.
 select public.t_as(:F);
-select public.record_lesson_events(jsonb_build_object('run', public.t_run(gen_random_uuid()::text, 'done', 'maths-short', '1') || '{"short":true}'::jsonb,
-  'steps', jsonb_build_array(public.t_step(0, 'a', 'next', null, 60000))));
-select public.t_as(:G);
-select public.record_lesson_events(jsonb_build_object('run', public.t_run(gen_random_uuid()::text, 'done', 'maths-short', '1'),
+select public.record_lesson_events(jsonb_build_object('run', public.t_run(gen_random_uuid()::text, 'done', 'maths-refresh', '1', false, false, '50 minutes'),
   'steps', jsonb_build_array(public.t_step(0, 'a', 'next', null, 600000))));
+select public.record_lesson_events(jsonb_build_object('run', public.t_run(gen_random_uuid()::text, 'done', 'maths-refresh', '1', false, false, '20 minutes') || '{"refresh":true}'::jsonb,
+  'steps', jsonb_build_array(public.t_step(0, 'a', 'next', null, 60000))));
 select public.t_as(:D);
-select public.t_ok((l->>'mean_min')::numeric = 10.00 and (l->>'n_timed')::int = 1 and (l->>'short_mean_min')::numeric = 1.00
-  and (l->>'short_n_timed')::int = 1 and (l->>'short_runs')::int = 1,
-  'X11 short (1 min) + full (10 min): full mean 10.00 (n 1), short mean 1.00 (n 1): ' || l::text)
-from (select public.admin_lesson_stats('maths-short') as j) x, jsonb_array_elements(j->'lessons') l where l->>'lesson_v' = '1';
+select public.t_ok((l->>'mean_min')::numeric = 10.00 and (l->>'n_timed')::int = 1 and (l->>'refresh_mean_min')::numeric = 1.00
+  and (l->>'refresh_n_timed')::int = 1 and (l->>'refresh_runs')::int = 1 and (l->>'refresh_users')::int = 1
+  and (l->>'first_runs')::int = 1 and (l->>'replay_runs')::int = 0 and (l->>'runs')::int = 2,
+  'X11 full (10 min) then refresher (1 min): full mean 10.00 (n 1), refresher mean 1.00 (n 1), 1 refresher: ' || l::text)
+from (select public.admin_lesson_stats('maths-refresh') as j) x, jsonb_array_elements(j->'lessons') l where l->>'lesson_v' = '1';
 
 -- X12. A payload far over the caps isn't walked: only the first 30 runs are read.
 select public.t_as(:A);
@@ -334,17 +335,46 @@ select public.t_ok((s->>'median_read_s')::numeric = 20.0 and (s->>'median_questi
 from (select public.admin_lesson_stats('maths-split') as j) x, jsonb_array_elements(j->'steps') s where s->>'lesson_v' = '1' and s->>'step_id' = 'q';
 reset role;
 
--- X23. Short then full: a student's finished short run is their first timed run; a full run after it is a replay,
--- so it stays out of the headline minutes.
+-- X23. Refresher then full, one student: the finished refresher is their first run and first timed run, so the full
+-- run after it is a replay (they've seen the questions) and stays out of the headline minutes.
 set role authenticated;
 select public.t_as(:H);
-select public.record_lesson_events(jsonb_build_object('run', public.t_run('80000000-0000-4000-8000-000000000023', 'done', 'maths-shortfull', '1', false, false, '50 minutes') || '{"short":true}'::jsonb,
+select public.record_lesson_events(jsonb_build_object('run', public.t_run('80000000-0000-4000-8000-000000000023', 'done', 'maths-refreshfull', '1', false, false, '50 minutes') || '{"refresh":true}'::jsonb,
   'steps', jsonb_build_array(public.t_step(0, 'a', 'next', null, 60000))));
-select public.record_lesson_events(jsonb_build_object('run', public.t_run('80000000-0000-4000-8000-000000000123', 'done', 'maths-shortfull', '1', false, false, '20 minutes'),
+select public.record_lesson_events(jsonb_build_object('run', public.t_run('80000000-0000-4000-8000-000000000123', 'done', 'maths-refreshfull', '1', false, false, '20 minutes'),
   'steps', jsonb_build_array(public.t_step(0, 'a', 'next', null, 300000))));
 select public.t_as(:D);
-select public.t_ok((l->>'short_n_timed')::int = 1 and (l->>'n_timed')::int = 0 and l->>'mean_min' is null
+select public.t_ok((l->>'refresh_n_timed')::int = 1 and (l->>'n_timed')::int = 0 and l->>'mean_min' is null
+  and (l->>'first_runs')::int = 0 and (l->>'replay_runs')::int = 1
   and (l->>'replay_n_timed')::int = 1 and (l->>'replay_median_min')::numeric = 5.00,
-  'X23 short then full: short timed 1, full timed 0, the full run is a replay (5.00): ' || l::text)
-from (select public.admin_lesson_stats('maths-shortfull') as j) x, jsonb_array_elements(j->'lessons') l where l->>'lesson_v' = '1';
+  'X23 refresher then full: refresher timed 1, full timed 0, the full run is a replay (5.00): ' || l::text)
+from (select public.admin_lesson_stats('maths-refreshfull') as j) x, jsonb_array_elements(j->'lessons') l where l->>'lesson_v' = '1';
+reset role;
+
+-- X24. A refresher never feeds a step: G's refresher, stopped on A1 after getting it wrong, adds no A1 row (not its
+-- right rate, times or "left here"); J's full first run does.
+set role authenticated;
+select public.t_as(:G);
+select public.record_lesson_events(jsonb_build_object('run', public.t_run('80000000-0000-4000-8000-000000000024', 'stopped', 'maths-refresh-steps', '1') || '{"refresh":true}'::jsonb,
+  'steps', jsonb_build_array(public.t_step(0, 'A1', 'type', 40000, 5000, 'not', null, 0, 0, 5))));
+select public.t_as(:D);
+select public.t_ok(not exists (select 1 from (select public.admin_lesson_stats('maths-refresh-steps') as j) x, jsonb_array_elements(j->'steps') s
+  where s->>'step_id' = 'A1' and (s->>'n_reached')::int > 0),
+  'X24 refresher (A1 not, left there): no A1 step row');
+select public.t_as(:J);
+select public.record_lesson_events(jsonb_build_object('run', public.t_run('80000000-0000-4000-8000-000000000124', 'done', 'maths-refresh-steps', '1'),
+  'steps', jsonb_build_array(public.t_step(0, 'A1', 'type', 30000, 5000, 'right', null, 0, 5, 5))));
+select public.t_as(:D);
+select public.t_ok((s->>'n_reached')::int = 1 and (s->>'n_right')::int = 1 and (s->>'n_not')::int = 0
+  and (s->>'n_left')::int = 0 and (s->>'n_users')::int = 1 and (s->>'median_answer_s')::numeric = 30.0,
+  'X24 full first run feeds A1 (reached 1, right 1), the refresher adds nothing (not 0, left 0): ' || s::text)
+from (select public.admin_lesson_stats('maths-refresh-steps') as j) x, jsonb_array_elements(j->'steps') s where s->>'lesson_v' = '1' and s->>'step_id' = 'A1';
+select public.t_ok((l->>'runs')::int = 2 and (l->>'refresh_runs')::int = 1 and (l->>'first_runs')::int = 1,
+  'X24 the refresher is stored (runs 2, refresh_runs 1, first_runs 1), so the missing A1 data is the filter: ' || l::text)
+from (select public.admin_lesson_stats('maths-refresh-steps') as j) x, jsonb_array_elements(j->'lessons') l where l->>'lesson_v' = '1';
+select public.t_ok(exists (select 1 from (select public.admin_lesson_stats('maths-refresh') as j) x, jsonb_array_elements(j->'runs') r
+    where (r->>'refresh')::boolean and not (r->>'replay')::boolean)
+  and exists (select 1 from (select public.admin_lesson_stats('maths-refreshfull') as j) x, jsonb_array_elements(j->'runs') r
+    where not (r->>'refresh')::boolean and (r->>'replay')::boolean),
+  'X24 run list: a refresher is never marked replay; a full run after a refresher is');
 reset role;

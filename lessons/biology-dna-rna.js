@@ -6,7 +6,7 @@
 //
 // A step: say (Bear's words), optional visual ({ id, frame } from lessons/biology-dna-rna-visuals.js) or img, then one
 // task:
-//   next       a Carry on button (intro's `short` button turns on skipping the optional steps)
+//   next       a Carry on button
 //   choice     tap one option; each has its own hand-written reply (no model call). right marks the expected one.
 //   type       the student types; Bear (Haiku) replies using note
 //   questions  answer boxes, marked on Sonnet using note
@@ -18,7 +18,7 @@
 
   const steps = [
     // ── Opening check: prerequisites only (bio7, bio8), not scored ──
-    { id: "intro", title: "DNA and RNA", part: 1, say: "Today's topic is DNA and RNA: what they're made of, how DNA's two strands pair up, and how RNA differs. DNA and RNA structure comes up on most Higher Level papers, and every later genetics chapter rests on it.\n\nFirst, three quick questions so I know where to start. Nothing's marked, and a guess is fine.", task: { type: "next", label: "Go", short: "I'm short on time" } },
+    { id: "intro", title: "DNA and RNA", part: 1, say: "Today's topic is DNA and RNA: what they're made of, how DNA's two strands pair up, and how RNA differs. DNA and RNA structure comes up on most Higher Level papers, and every later genetics chapter rests on it.\n\nFirst, three quick questions so I know where to start. Nothing's marked, and a guess is fine.", task: { type: "next", label: "Go" } },
     { id: "check-1", title: "Quick check 1 of 3", unscored: true, part: 1, say: "A protein is a polymer: a long chain of smaller units joined together. What is a protein a chain of?", task: { type: "choice", options: [
       { text: "Glucose units", reply: "Glucose units build starch and cellulose, which are carbohydrates. A protein is a chain of amino acids. DNA is built the same way, from its own small units." },
       { text: "Amino acids", right: true, reply: "Yes. A protein is a chain of amino acids. DNA is built the same way, from its own small units." },
@@ -72,8 +72,7 @@
         { text: "False: there's also DNA in mitochondria and chloroplasts", right: true, reply: "Yes. Most DNA is in the nucleus, but not all of it: mitochondria and chloroplasts have a little too." },
         { text: "False: there's also DNA in the ribosomes", reply: "It is false, but not because of ribosomes: they contain RNA and no DNA. The DNA outside the nucleus is in mitochondria and chloroplasts." },
       ] } },
-    // Optional (short on time): never asked 2015-2026, and nothing later uses it (outline: the first cut).
-    { id: "A7", title: "Working out the percentages", part: 1, optional: true, say: "Pairing lets you work out the percentage of each base. In double-stranded DNA, the amount of A equals the amount of T, and the amount of C equals the amount of G, because every A is paired with a T and every C with a G.\n\nSo if 20% of the bases are adenine, 20% are thymine. That leaves 60%, shared equally: 30% cytosine and 30% guanine.\n\nThe same steps every time: take the partner base, subtract both from 100%, then halve what's left.", visual: { id: "dna-V6" },
+    { id: "A7", title: "Working out the percentages", part: 1, say: "Pairing lets you work out the percentage of each base. In double-stranded DNA, the amount of A equals the amount of T, and the amount of C equals the amount of G, because every A is paired with a T and every C with a G.\n\nSo if 20% of the bases are adenine, 20% are thymine. That leaves 60%, shared equally: 30% cytosine and 30% guanine.\n\nThe same steps every time: take the partner base, subtract both from 100%, then halve what's left.", visual: { id: "dna-V6" },
       task: { type: "choice", prompt: "A DNA sample is 30% guanine. What percentage is adenine?", options: [
         { text: "20%", right: true, reply: "Yes. 30% G means 30% C, which is 60% in all. That leaves 40% for A and T: 20% each." },
         { text: "30%", reply: "30% is cytosine, guanine's partner. G and C together are 60%, leaving 40% for A and T: 20% each." },
@@ -82,7 +81,7 @@
 
     // ── Round 1 (marked, invented questions) ──
     { id: "round-1", title: "Marked round 1", part: 1, say: "Your first marked round. Notes closed: answer from what you've just learned.",
-      task: { type: "questions", title: "Round 1", questions: [
+      task: { type: "questions", teaches: [["A1"], ["A4", "A5"], ["A6"]], title: "Round 1", questions: [
         "Name the three parts of a DNA nucleotide, including the name of the sugar, in one line.",
         "Write the strand that pairs with GACCTA, and name the bonds that hold each pair of bases together, in one or two lines.",
         "Name every place DNA is found in a leaf cell, then every place it is found in a bacterium. One line each.",
@@ -97,7 +96,7 @@
         { text: "Adenine", reply: "Adenine is in both DNA and RNA; in RNA it pairs with uracil. Thymine is the one that's never in RNA." },
         { text: "Thymine", right: true, reply: "Yes. RNA has uracil in place of thymine." },
       ] } },
-    { id: "A9", optional: true, title: "Three kinds of RNA", part: 2, say: "What RNA does. DNA stays in the nucleus, and RNA uses its information to make proteins: it's the go-between. RNA is made in the nucleus and works in the cytoplasm.\n\nThere are three kinds. Messenger RNA (mRNA) carries a copy of a gene from the nucleus to a ribosome. Transfer RNA (tRNA) brings amino acids to the ribosome. Ribosomal RNA (rRNA) is part of the ribosome.\n\nSo RNA is found in the nucleus, the cytoplasm and the ribosomes. The gene is in the nucleus, but proteins are made at the ribosome, outside it. mRNA carries a copy of the gene there.", visual: { id: "dna-V8" },
+    { id: "A9", title: "Three kinds of RNA", part: 2, say: "What RNA does. DNA stays in the nucleus, and RNA uses its information to make proteins: it's the go-between. RNA is made in the nucleus and works in the cytoplasm.\n\nThere are three kinds. Messenger RNA (mRNA) carries a copy of a gene from the nucleus to a ribosome. Transfer RNA (tRNA) brings amino acids to the ribosome. Ribosomal RNA (rRNA) is part of the ribosome.\n\nSo RNA is found in the nucleus, the cytoplasm and the ribosomes. The gene is in the nucleus, but proteins are made at the ribosome, outside it. mRNA carries a copy of the gene there.", visual: { id: "dna-V8" },
       task: { type: "choice", prompt: "Which RNA carries a copy of a gene from the nucleus to a ribosome?", options: [
         { text: "tRNA", reply: "tRNA brings amino acids to the ribosome. The copy of the gene travels as mRNA, messenger RNA." },
         { text: "mRNA", right: true, reply: "Yes. Messenger RNA carries the message out to the ribosome." },
@@ -109,7 +108,7 @@
         { text: "Full marks, since T is the nucleotide's letter", reply: "T is the base's letter, but the base is one part of three. The scheme wanted one phosphate, one deoxyribose and one base inside the rectangle, so T alone earns nothing." },
         { text: "Half the marks, for getting the base", reply: "There's no half credit here: the mark needs one phosphate, one deoxyribose and one base inside the rectangle, so the base alone earns nothing." },
       ] } },
-    { id: "A11", optional: true, title: "DNA and RNA compared, for the marks", part: 2, say: "Here are the differences side by side. DNA is very long and stable, and kept for the life of the cell. RNA is shorter and is broken down after use.\n\nThey differ in where they are and what they do too. DNA is mainly in the nucleus and stores the information; RNA is in the nucleus, the cytoplasm and the ribosomes, and uses it to make proteins.\n\nAsked for structural differences (how they're built), give the three that are easy to mark: strands (double or single), sugar (deoxyribose or ribose) and base (thymine or uracil).\n\nThe 2019 Higher Level paper asked: name the sugar present in DNA. Answer: deoxyribose. Then: other than the sugar, give two structural differences between DNA and RNA. Here's the first:\n1. DNA is double-stranded and RNA is single-stranded.", visual: { id: "dna-V7", frame: 2 },
+    { id: "A11", title: "DNA and RNA compared, for the marks", part: 2, say: "Here are the differences side by side. DNA is very long and stable, and kept for the life of the cell. RNA is shorter and is broken down after use.\n\nThey differ in where they are and what they do too. DNA is mainly in the nucleus and stores the information; RNA is in the nucleus, the cytoplasm and the ribosomes, and uses it to make proteins.\n\nAsked for structural differences (how they're built), give the three that are easy to mark: strands (double or single), sugar (deoxyribose or ribose) and base (thymine or uracil).\n\nThe 2019 Higher Level paper asked: name the sugar present in DNA. Answer: deoxyribose. Then: other than the sugar, give two structural differences between DNA and RNA. Here's the first:\n1. DNA is double-stranded and RNA is single-stranded.", visual: { id: "dna-V7", frame: 2 },
       task: { type: "type", prompt: "Other than the sugar and the number of strands, give one structural difference between DNA and RNA, in one line.",
         note: "Half-done 2019 HL Q11(a)(ii), 6 marks, 3 per difference. Bear gave difference 1: DNA is double-stranded, RNA single-stranded. Model for difference 2, as the scheme has it: DNA has thymine and RNA has uracil (one side alone is fine: 'RNA has uracil'). If they give the sugar (deoxyribose against ribose), that's the one the question excluded ('other than the sugar') and it earns nothing: say so. If they give where it's found or what it does, say the question asked for structure. Right: say so in a line. 1 line." } },
 
@@ -118,7 +117,7 @@
 
     // ── Exam: 2020 HL Q4(b)-(f), 15 marks ──
     { id: "exam", title: "A real exam question", part: 2, say: "From the 2020 Higher Level paper, Question 4: the diagram shows part of the structure of DNA. Answer as you would in the exam: no notes, no hints from me until it's marked.", img: IMG_2020,
-      task: { type: "questions", title: "2020 Higher Level, Q4: 15 marks", questions: [
+      task: { type: "questions", teaches: [["A2"], ["A1"], ["A4"], ["A5"], ["A1", "A8", "A11"]], title: "2020 Higher Level, Q4: 15 marks", questions: [
         "(b) Identify molecule G. (3 marks)",
         "(c) The structure labelled J is a sub-unit of DNA. Identify the structure labelled J. (3 marks)",
         "(d) Name the part labelled K. (3 marks)",

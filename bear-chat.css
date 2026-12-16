@@ -696,8 +696,15 @@ html[data-theme="dark"] .bl-vis { --stat-val: #37322a; --stat-val-s: #bfae8c; --
 .ls-go { width: 100%; min-height: 3.2rem; border: 0; border-radius: 14px; background: color-mix(in srgb, var(--accent) 80%, #000); color: #fff; font: inherit; font-size: 1.02rem; font-weight: 700; letter-spacing: 0.01em; box-shadow: 0 4px 0 color-mix(in srgb, var(--accent) 65%, #000); cursor: pointer; transition: transform 0.08s, box-shadow 0.08s; }
 .ls-go:active { transform: translateY(3px); box-shadow: 0 1px 0 color-mix(in srgb, var(--accent) 65%, #000); }
 .ls-go:focus-visible { outline: 2.5px solid var(--ink); outline-offset: 3px; }
-.ls-short { width: 100%; min-height: 2.8rem; margin-top: 0.5rem; border: 1.5px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--ink); font: inherit; font-size: 0.95rem; font-weight: 600; cursor: pointer; }
-.ls-short:focus-visible { outline: 2.5px solid var(--ink); outline-offset: 3px; }
+/* Before a lesson: the whole lesson, or a refresher (questions first). */
+.bl-modes { display: grid; gap: 0.5rem; margin-top: 0.6rem; }
+.bl-mode { display: grid; gap: 0.15rem; width: 100%; min-height: 3.2rem; padding: 0.7rem 0.95rem; text-align: left; border: 1px solid var(--line); border-bottom-width: 3px; border-radius: var(--r-md, 12px); background: var(--panel-2); color: var(--ink); font: inherit; cursor: pointer; transition: transform 120ms, background var(--t, 180ms), border-color var(--t, 180ms); }
+.bl-mode b { font-size: 0.98rem; font-weight: 700; }
+.bl-mode span { font-size: 0.88rem; line-height: 1.35; color: var(--muted, var(--ink)); }
+.bl-mode:hover { background: var(--accent-xlight); border-color: var(--accent-edge); }
+.bl-mode:active { transform: scale(0.98); }
+.bl-mode:focus-visible { outline: 2.5px solid var(--ink); outline-offset: 3px; }
+@media (min-width: 560px) { .bl-modes { grid-template-columns: 1fr 1fr; } }
 .ls-ask { justify-self: center; padding: 0.35rem 0.6rem; border: 0; background: none; color: var(--muted); font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
 .ls-ask:hover { color: var(--ink); }
 .ls-ask:focus-visible { outline: 2px solid var(--ink); }

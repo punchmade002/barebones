@@ -4,7 +4,7 @@
 // Fixed order, so the start of every bundle is the same across lessons and the prompt cache is reused:
 //   1 rules (LESSONS.md sections, cut by heading)  2 the chapter's evidence  3 the template lesson  4 this lesson's material.
 // Flags: --stdout (print, write nothing)  --max-kb N (size cap, default 150)  --topics a,b (subsection ids, non-maths)
-//        --template <lesson-id>  --strict (a missing optional input is an error, not a warning)  --self-test
+//        --template <lesson-id>  --strict (a missing input that is usually allowed is an error, not a warning)  --self-test
 const fs = require("fs"), path = require("path"), vm = require("vm"), assert = require("assert");
 const L = require("./lib_lesson_outline.cjs");
 const { abs, exists, read, readJSON, kb, fail, LIMITS } = L;
@@ -24,8 +24,8 @@ Use these level-2 headings, in this order, with these words at the start of the 
   ## Ids used                          (part 9: skill ids, paper parts, files, each checked to exist)
   ## Content errors and gaps found     (part 10)
   ## Open decisions                    (part 11)
-Under "## The steps", optional "### Part 1: <name>" and "### Part 2: <name>" headings (the \`half\` step ends Part 1). Each step is ONE header line, then its detail:
-  **\`<id>\` <Title>** (<N> min, <kind>, <task type>, [unscored|optional|redo: true|milestone: "half"], [\`<prefix>-V<n>\` f<frame>])
+Under "## The steps", "### Part 1: <name>" and "### Part 2: <name>" headings may be used (the \`half\` step ends Part 1). Each step is ONE header line, then its detail:
+  **\`<id>\` <Title>** (<N> min, <kind>, <task type>, [unscored|redo: true|milestone: "half"], [\`<prefix>-V<n>\` f<frame>])
   - <id>: intro, check-1.., A0 A1.. (a letter per teaching block, B4b for an inserted step), round-1.., half, before, exam, close (LESSONS.md §5). Unique.
   - <kind>: teaching, check, practice, exam or feedback (§6). Teaching must be at least half the minutes. <N> follows §6's rates: 0.5 for a next or choice step, 1 for a type step, 2 for a box of questions; a real exam part is 0.5 a mark (say "at 0.5 a mark").
   - <task type>: one of next, choice, type, questions (written as the word "typed" for type).
@@ -36,15 +36,16 @@ Under "## The steps", optional "### Part 1: <name>" and "### Part 2: <name>" hea
   - Reply: "<text>"  one bullet per wrong choice option (at most ${LIMITS.replyWords} words); a choice has exactly ${LIMITS.options} options
   - Note: "<what Bear is told: aim, model answer, traps>"  (at most about ${LIMITS.noteChars - 160} characters, since the player cuts the note as sent at ${LIMITS.noteChars})
   - Source: <notes block, scheme line, or paper part>
+  - Teaches: 1: A1, A2; 2: B3   (round-N and exam only: per question, in order, the teaching steps whose text teaches what its model answer needs; usually 1-3, at most 4; never intro, check-N, A0, half, before, close, round-N or exam; together the rounds and the exam lead back to every important teaching step, LESSONS.md §23)
   Check steps (check-1..) may be bullets instead: "- **\`check-1\`** (<what it checks>)": the checker counts them as 0.5 minute choice steps, unscored.
   A part from a real paper is written "2025 OL Q6(b), 10 marks"; no question may be worth more than ${LIMITS.marksPerQuestion} marks. The \`exam\` step names the scheme image path, \`exam-images/...\`, which must exist.`;
 
 function rulesFor(mode, md) {
   const R = (n, f, t) => L.rule(md, n, f, t);
   if (mode === "outline") return [
-    R(2, /^\*\*The outline's parts\*\*/, /^\*\*Critique\*\*/), R(4), R(5), R(6), R(7), R(9), R(12), OUTLINE_FORMAT,
+    R(2, /^\*\*The outline's parts\*\*/, /^\*\*Critique\*\*/), R(4), R(5), R(6), R(7), R(9), R(12), R(23), OUTLINE_FORMAT,
   ];
-  return [7, 8, 9, 10, 11, 12, 13].map((n) => R(n));
+  return [7, 8, 9, 10, 11, 12, 13, 23].map((n) => R(n));
 }
 
 // ---- pieces of this lesson's material ----
@@ -184,11 +185,11 @@ function build(id, mode, opts) {
     if (!steps) fail(`${of} has no "## The steps" section`);
     parts.push(`## The agreed outline: its step section\n\n${steps}\n`);
     if (vis) parts.push(`## The agreed outline: its visuals list\n\n${vis}\n`);
-    // The sections the steps lean on: the exam (a step only says See "The exam"), the optional steps, the branches,
+    // The sections the steps lean on: the exam (a step only says See "The exam"), the branches,
     // the fix rule and the misconceptions, plus any section a step names with See "...". Without the exam section the
     // writer guesses the exam question and its marks (found by the Statistics 1 replay, 2026-12-15).
     const named = [...steps.matchAll(/\bSee "([^"]+)"/g)].map((m) => m[1].toLowerCase());
-    const wanted = (h) => /^(The exam|Optional steps|Branches|Fix rule|Misconceptions)\b/i.test(h) || named.some((n) => h.toLowerCase().startsWith(n));
+    const wanted = (h) => /^(The exam|Branches|Fix rule|Misconceptions)\b/i.test(h) || named.some((n) => h.toLowerCase().startsWith(n));
     const seen = new Set();
     for (const h of L.headingsOf(o).filter((x) => x.level === 2 && wanted(x.text) && !/^(The steps|Visuals)\b/i.test(x.text))) {
       if (seen.has(h.text)) continue;
@@ -199,7 +200,7 @@ function build(id, mode, opts) {
     if (!seen.size || ![...seen].some((t) => /^The exam\b/i.test(t))) warn(`${of} has no "## The exam" section: the exam step's facts and marks are not in the bundle`);
     const tf = "tests/lessons.test.cjs", tsrc = read(tf), lim = /const LIMITS = \{[\s\S]*?\n\};/.exec(tsrc), note = /const NOTE_SENT = [\s\S]*?\n {2}\(x\.task\.type[^\n]*;/.exec(tsrc);
     parts.push(mdBlock(`The limits \`${tf}\` enforces`, "```js\n" + (lim ? lim[0] : "(LIMITS block not found)") + "\n" + (note ? note[0] : "") + "\n```"));
-    parts.push(mdBlock("Your output", `Fill \`drafts/lessons/${subject}/_build/${id}/skeleton.js\` (made by \`node scripts/lesson_skeleton.cjs ${id}\`) into \`lessons/${id}.js\`: every string, no step added, removed or renamed. The visuals go in \`lessons/${id}-visuals.js\`. The workflow runs the tests; you have no shell.`));
+    parts.push(mdBlock("Your output", `Fill \`drafts/lessons/${subject}/_build/${id}/skeleton.js\` (made by \`node scripts/lesson_skeleton.cjs ${id}\`) into \`lessons/${id}.js\`: every string, and every empty \`teaches\` list from the outline's Teaches lines (LESSONS.md §23); no step added, removed or renamed. The visuals go in \`lessons/${id}-visuals.js\`. The workflow runs the tests; you have no shell.`));
   }
   const text = parts.join("\n").replace(/\n{3,}/g, "\n\n");
   return { text, warns, subject };
@@ -244,6 +245,8 @@ function selfTest() {
   const at = ["# PART 1: RULES", "# PART 2: CHAPTER EVIDENCE", "# PART 3: TEMPLATE", "# PART 4: THIS LESSON"].map((h) => text.indexOf(h));
   assert.ok(at.every((n, i) => n >= 0 && (i === 0 || n > at[i - 1])), "the four parts come in the fixed order");
   assert.ok(text.includes("stat-grouped-mean"), "the lesson's skill material is in part 4");
+  assert.ok(text.includes("## 23. The refresher") && /Teaches: 1:/.test(text), "the refresher rules and the Teaches line are in the outline bundle");
+  assert.ok(!/\boptional\b/.test(OUTLINE_FORMAT), "no optional steps in the outline format");
   console.log("self-test ok");
 }
 

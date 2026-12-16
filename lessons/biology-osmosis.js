@@ -68,7 +68,7 @@
 
     // ── Round 2 (marked) ──
     { id: "round-2", title: "Marked round 1", part: 1, say: "Your first marked round. Notes closed: answer from what you've just learned.",
-      task: { type: "questions", title: "Round 2", questions: [
+      task: { type: "questions", teaches: [["A1"], ["A3", "A4", "A5"]], title: "Round 2", questions: [
         "Solution X has 30 g of sugar in 100 ml of water. Solution Y has 5 g of sugar in 100 ml of water. How does solution X differ from solution Y? One sentence.",
         "Salted aubergine slices go limp and wet. Finish this answer, giving where the water moved from and to, and what it crossed: \"Water moved out of the aubergine cells by osmosis, from…\"",
       ],
@@ -123,7 +123,7 @@
 
     // ── Round 3 (marked) ──
     { id: "round-3", title: "Marked round 2", part: 2, say: "Second marked round. The first one is new: use the rule.",
-      task: { type: "questions", title: "Round 3", questions: [
+      task: { type: "questions", teaches: [["B2", "B3", "C1"], ["B1b", "B3"]], title: "Round 3", questions: [
         "Too much fertiliser, or salt from gritted roads, can kill hedges and lawns even when the soil is wet. Explain why, in two or three sentences.",
         "Name what you would put plasmolysed plant cells into to make them normal again, and explain why it works, in two sentences.",
       ],
@@ -134,7 +134,7 @@
 
     // ── Exam: 2021 HL Q17(d)(iii)-(iv), 12 marks ──
     { id: "exam", title: "A real exam question", part: 2, say: "From the 2021 Higher Level paper. A scientist used a light microscope to view the same red onion cells in two solutions of different concentrations. Answer as you would in the exam: no notes, no hints from me until it's marked.", img: IMG_2021,
-      task: { type: "questions", title: "2021 Higher Level, Q17(d): 12 marks", questions: [
+      task: { type: "questions", teaches: [["A1", "B0", "B3"], ["A4", "A5", "B3", "B4"]], title: "2021 Higher Level, Q17(d): 12 marks", questions: [
         "(iii) Suggest how solution B differs from solution A. (3 marks)",
         "(iv) Name and describe in detail the process which has occurred to the cells in B. (9 marks)",
       ],

@@ -9,7 +9,7 @@ const { stepBlocks } = require("./lesson_bundle.cjs");
 
 const q = (s) => JSON.stringify(s);
 // Frame steps' fixed titles and button labels (LESSONS.md §5, §12), overridden by the template lesson's own where it has them.
-const FIXED = { intro: { label: "Go", short: "I'm short on time" }, half: { title: "Halfway", label: "Start the second half" }, before: { title: "Habits for the paper", label: "I'm ready" }, exam: { title: "A real exam question" } };
+const FIXED = { intro: { label: "Go" }, half: { title: "Halfway", label: "Start the second half" }, before: { title: "Habits for the paper", label: "I'm ready" }, exam: { title: "A real exam question" } };
 
 // What the template lesson does for a frame step: its title and next-button label, read from its source text.
 function templateFrame(id) {
@@ -18,8 +18,8 @@ function templateFrame(id) {
   if (!t || !L.exists(`lessons/${t.id}.js`)) return out;
   const src = L.read(`lessons/${t.id}.js`);
   for (const b of stepBlocks(src)) {
-    const title = /\btitle: ("(?:[^"\\]|\\.)*")/.exec(b.text), label = /\blabel: ("(?:[^"\\]|\\.)*")/.exec(b.text), short = /\bshort: ("(?:[^"\\]|\\.)*")/.exec(b.text);
-    out.frame[b.id] = { title: title && JSON.parse(title[1]), label: label && JSON.parse(label[1]), short: short && JSON.parse(short[1]) };
+    const title = /\btitle: ("(?:[^"\\]|\\.)*")/.exec(b.text), label = /\blabel: ("(?:[^"\\]|\\.)*")/.exec(b.text);
+    out.frame[b.id] = { title: title && JSON.parse(title[1]), label: label && JSON.parse(label[1]) };
   }
   const pn = /parts: (\{[^}]*\})/.exec(src);
   if (pn) { try { out.partNames = vm.runInNewContext("(" + pn[1] + ")"); } catch (e) { /* ignore */ } }
@@ -54,7 +54,6 @@ function skeleton(id, md, opts = {}) {
     if (/^round-(\d+)$/.test(s.id) && !s.title) t = `Marked round ${s.id.split("-")[1]}`;
     const f = [`id: ${q(s.id)}`, `title: ${q(t)}`];
     if (s.unscored) f.push("unscored: true");
-    if (s.optional) f.push("optional: true");
     if (s.milestone) f.push('milestone: "half"');
     if (s.redo) f.push("redo: true");
     f.push(`part: ${part}`, 'say: ""');
@@ -64,7 +63,7 @@ function skeleton(id, md, opts = {}) {
     const type = s.taskType || "type";
     const todo = s.taskType ? "" : " // TODO: the outline does not say this step's task type; set it";
     if (type === "next") {
-      task = `task: { type: "next", label: ${q(fr.label || "Continue")}${s.id === "intro" && steps.some((x) => x.optional) ? `, short: ${q(fr.short || FIXED.intro.short)}` : ""} }`;
+      task = `task: { type: "next", label: ${q(fr.label || "Continue")} }`;
     } else if (type === "choice") {
       const k = rightPos++ % 3;
       multi = true;
@@ -74,7 +73,10 @@ function skeleton(id, md, opts = {}) {
       const n = s.id === "exam" ? 1 : Math.min(L.LIMITS.questionsPerBox, Number((/(\d+) questions/.exec(s.header + " " + s.block) || [])[1]) || 5);
       multi = true;
       const bt = s.id === "exam" ? "" : `Round ${(/^round-(\d+)$/.exec(s.id) || [])[1] || ""}`.trim();
-      task = `task: { type: "questions", title: ${q(bt)}, questions: [${Array(n).fill('""').join(", ")}],\n        note: "" }`;
+      // teaches (LESSONS.md §23): one list of step ids per question, from the outline's "- Teaches:" line when it has
+      // one for every question, otherwise an empty list per question for the writer to fill.
+      const tl = s.teaches && s.teaches.length === n ? s.teaches : Array(n).fill([]);
+      task = `task: { type: "questions", teaches: [${tl.map((l) => `[${l.map(q).join(", ")}]`).join(", ")}], title: ${q(bt)}, questions: [${Array(n).fill('""').join(", ")}],\n        note: "" }`;
     } else {
       multi = true;
       task = `task: { type: "type", prompt: "",\n        note: "" }`;
@@ -85,6 +87,8 @@ function skeleton(id, md, opts = {}) {
   const head = [
     `// Lesson file skeleton for ${id}, from drafts/lessons/${info.subject}/${id}-outline.md (scripts/lesson_skeleton.cjs). Every step the outline lists is here, with its id,`,
     `// title, part, task type and flags; fill every "" (say, prompt, options' text and reply, questions, note), keep every id, add and remove no step.`,
+    `// Each questions step's teaches (LESSONS.md §23): one list per question of the teaching steps its model answer needs (1-3, at most 4; never intro,`,
+    `// check-N, A0, half, before, close, round-N or exam). Fill every empty [] from the outline's "Teaches:" line.`,
     `// Template: ${tf.template ? `lessons/${tf.template.id}.js${tf.template.crossSubject ? " (another subject's)" : ""}` : "none"}. Registry entry for lessons/index.js (LESSONS.md §16), not written by this script:`,
     `//   ${q(id)}: { subject: ${q(info.subject)}, title: ${q(title)}, chapter: ${q(info.chapter || "")}, minutes: <guess>, files: ["./lessons/${id}-visuals.js?v=1", "./lessons/${id}.js?v=1"], audio: "./lessons/audio/${id}/manifest.js?v=1" },`,
     `// Choice steps: exactly 3 options, one right: true (it sits in a different position in turn; keep no more than half in one place, §9).`,
@@ -126,9 +130,9 @@ const load = (text, id) => { const window = {}; vm.runInContext(text, vm.createC
 function selfTest() {
   const md = [
     "# t", "## The steps", "### Part 1: First part", "",
-    "**`intro`** (0.5 min, teaching, next, short \"I'm short\")", "- **`check-1`** (x)", "- **`check-2`** (y)",
-    "**`A0` Hook** (1 min, teaching, unscored typed, `t-V1` f1)", "**`A1` Pick** (0.5 min, teaching, choice, `t-V2`)", "**`A2` Pick two** (0.5 min, teaching, choice, optional)",
-    "**`round-1` Marked round 1** (2 min, practice, Sonnet; 4 questions)", "**`half`** (0.5 min, `milestone: \"half\"`)",
+    "**`intro`** (0.5 min, teaching, next)", "- **`check-1`** (x)", "- **`check-2`** (y)",
+    "**`A0` Hook** (1 min, teaching, unscored typed, `t-V1` f1)", "**`A1` Pick** (0.5 min, teaching, choice, `t-V2`)", "**`A2` Pick two** (0.5 min, teaching, choice)",
+    "**`round-1` Marked round 1** (2 min, practice, Sonnet; 4 questions)", "- Teaches: 1: A1; 2: A1, A2; 3: `A2`; 4: A1", "**`half`** (0.5 min, `milestone: \"half\"`)",
     "### Part 2: Second part", "**`before` Habits** (0.5 min, teaching, `redo: true`, next)", "**`exam` A real exam question** (5 min, exam, img `t-2025.webp`)", "**`close` Back** (1 min, unscored typed)", "## Visuals", "",
   ].join("\n");
   const tmpl = { template: null, frame: {}, partNames: null };
@@ -136,10 +140,13 @@ function selfTest() {
   const lesson = load(r.text, "maths-selftest-1");
   assert.deepStrictEqual([...lesson.steps.map((s) => s.id)], L.parseOutline(md).steps.map((s) => s.id), "ids match the outline's, in order");
   const by = Object.fromEntries(lesson.steps.map((s) => [s.id, s]));
-  assert.strictEqual(by.intro.task.short, "I'm short on time");
+  assert.strictEqual(by.intro.task.label, "Go");
+  assert.ok(!("short" in by.intro.task) && lesson.steps.every((s) => !("optional" in s)), "no short button, no optional flag (LESSONS.md §23)");
   assert.ok(by["check-1"].unscored && by["check-1"].task.type === "choice" && by["check-1"].task.options.length === 3);
   assert.ok(by.A0.unscored && by.A0.task.type === "type" && by.A0.visual.id === "t-V1" && by.A0.visual.frame === 1);
-  assert.ok(by.A2.optional && by.half.milestone === "half" && by.before.redo);
+  assert.ok(by.half.milestone === "half" && by.before.redo);
+  assert.deepStrictEqual(JSON.parse(JSON.stringify(by["round-1"].task.teaches)), [["A1"], ["A1", "A2"], ["A2"], ["A1"]], "teaches copied from the outline's Teaches line");
+  assert.deepStrictEqual(JSON.parse(JSON.stringify(by.exam.task.teaches)), [[]], "no Teaches line: an empty list per question");
   assert.deepStrictEqual([...lesson.steps.map((s) => s.part)], [1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2], "the half step ends part 1");
   assert.strictEqual(by["round-1"].task.questions.length, 4);
   assert.strictEqual(by.exam.task.questions.length, 1);

@@ -143,10 +143,33 @@ for (const id of ids) {
     a.equal(half.length, 1, "one halfway milestone");
     a.equal(steps[partOf.lastIndexOf(1)].id, half[0].id, "the halfway step ends part 1");
     for (const x of steps.filter((s) => /^check-\d+$/.test(s.id))) a.equal(x.unscored, true, `${x.id}: the opening check is never marked`);
-    // Short on time (bear-chat.js lessonNext): optional steps are skipped once the student taps a next task's `short` button.
-    for (const x of steps.filter((s) => s.optional)) a.ok(!/^(intro|check-\d+|half|before|exam|close)$/.test(x.id) && !x.redo && !x.milestone, `${x.id}: the frame of the lesson is never optional`);
-    for (const x of steps.filter((s) => s.task.short)) a.equal(x.task.type, "next", `${x.id}: only a next task offers the short-on-time button`);
-    if (steps.some((s) => s.optional)) a.ok(steps[0].task.short, "a lesson with optional steps offers 'short on time' on its first step");
+    // Short mode is gone (user, 2026-12-16): no step is optional and no next task offers the button.
+    for (const x of steps) a.ok(!("optional" in x) && !("short" in x.task), `${x.id}: no optional flag or short-on-time button`);
+    done();
+  });
+
+  test(`${id}: refresher links: each marked question names the steps that teach it`, () => {
+    if (isTest) return; // a chapter test is all questions: nothing to refresh
+    const [a, done] = soft();
+    const at = new Map(steps.map((x, i) => [x.id, i]));
+    const frame = /^(intro|check-\d+|A0|half|before|close)$/;
+    const ask = (fs.readFileSync(path.join(__dirname, "..", "bear-chat.js"), "utf8").match(/const REFRESH_ASK = "([^"]+)"/) || [])[1];
+    a.ok(ask, "bear-chat.js still defines REFRESH_ASK");
+    for (const x of steps.filter((s) => s.task.type === "questions")) {
+      const t = x.task.teaches;
+      a.ok(Array.isArray(t) && t.length === x.task.questions.length, `${x.id}: teaches has one list per question`);
+      (t || []).forEach((ids, q) => {
+        a.ok(Array.isArray(ids) && ids.length >= 1 && ids.length <= 4, `${x.id} question ${q + 1}: 1 to 4 teaching steps`);
+        for (const sid of ids || []) {
+          const s = steps[at.get(sid)];
+          a.ok(s && !frame.test(sid) && s.task.type !== "questions" && !s.unscored, `${x.id} question ${q + 1}: ${sid} is a teaching step of this lesson`);
+        }
+        a.ok((ids || []).every((sid, i, all) => i === 0 || at.get(sid) > at.get(all[i - 1])), `${x.id} question ${q + 1}: steps in lesson order`);
+      });
+      // the player can tell which question was missed: Bear's [missed: …] fits in the note, or one question's score says it
+      if (ask) a.ok(x.task.questions.length === 1 || NOTE_SENT(lesson.title, x).length + ask.length <= LIMITS.noteChars,
+        `${x.id}: room in the note for the refresher's [missed: …] request (${NOTE_SENT(lesson.title, x).length} + ${ask.length} > ${LIMITS.noteChars})`);
+    }
     done();
   });
 
@@ -353,4 +376,21 @@ test("the voice script splits stage text the way the player does (LESSONS.md §1
   assert.ok(player.includes("The app moves the lesson on, not you: don't start guided study or set other work.]") && player.includes("note.slice(0, 1200)"),
     "the note wrapper and its 1,200-character cut in bear-chat.js still match NOTE_WRAP and LIMITS.noteChars here");
   assert.ok(player.includes(`maxlength="${LIMITS.answerChars}"`) && player.includes(`e.questions.length <= ${LIMITS.questionsPerBox}`), "the box limits in bear-chat.js still match LIMITS here");
+});
+
+// The refresher's reader of Bear's marking (bear-chat.js missedOf): which questions to teach.
+test("refresher: which questions were missed, from Bear's tag, his numbered lines, or one question's score", () => {
+  const src = fs.readFileSync(path.join(__dirname, "..", "bear-chat.js"), "utf8");
+  const body = src.match(/\n  function missedOf\(tag, reply, n, score\) \{[\s\S]*?\n  \}\n/);
+  assert.ok(body, "bear-chat.js still has missedOf");
+  const missedOf = new Function(`${body[0]}; return missedOf;`)();
+  assert.deepEqual(missedOf(" 2, 4", "", 5, null), [1, 3]);
+  assert.deepEqual(missedOf("none", "", 5, null), []);
+  assert.deepEqual(missedOf(" 2, 9, 2", "", 5, null), [1], "out of range and repeats dropped");
+  const lines = "3/5\n\n1. Right. Numerical continuous.\n2. Wrong. 25 ÷ 5 is 5.\n**3.** Right.\n4. Partly: the value, not how often.\n5. Right.\n\nTotal: 3/5";
+  assert.deepEqual(missedOf(null, lines, 5, { got: 3, of: 5 }), [1, 3]);
+  assert.deepEqual(missedOf(null, "1. Right.\n2. Right.", 3, null), [2], "a question with no line is taught");
+  assert.deepEqual(missedOf(null, "Well done, all of it.", 1, { got: 10, of: 10 }), []);
+  assert.deepEqual(missedOf(null, "Three of four items.", 1, { got: 7, of: 10 }), [0]);
+  assert.equal(missedOf(null, "Some right, some not.", 5, { got: 3, of: 5 }), null, "can't tell: the player teaches the whole round");
 });

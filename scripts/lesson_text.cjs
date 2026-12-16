@@ -8,7 +8,7 @@
 const assert = require("node:assert/strict");
 const { fs, path, DEFAULT_ROOT, fail, loadLesson, frameText, buildDir } = require("./lesson_lib.cjs");
 
-const SKIP = new Set(["id", "title", "part", "type", "src", "visual", "frame", "right", "unscored", "optional"]);
+const SKIP = new Set(["id", "title", "part", "type", "src", "visual", "frame", "right", "unscored", "teaches"]);
 
 // Every string under a value, one line each, labelled by its key path ("task.options[1].reply").
 function strings(v, at, out) {
@@ -26,11 +26,17 @@ function strings(v, at, out) {
 function render({ lesson, visuals }, id) {
   const out = [`# ${id}: ${lesson.title || ""}`.trim(), "", "Plain text of the built lesson, in step order. (RIGHT) marks a choice step's right option.", ""];
   for (const s of lesson.steps || []) {
-    const flags = [s.part && `part ${s.part}`, s.task && s.task.type, s.unscored && "unscored", s.optional && "optional"].filter(Boolean).join(", ");
+    const flags = [s.part && `part ${s.part}`, s.task && s.task.type, s.unscored && "unscored"].filter(Boolean).join(", ");
     out.push(`## ${s.id}: ${s.title || ""} (${flags})`);
     const vis = s.visual || (s.task && s.task.visual);
     if (vis) out.push(`- picture: ${typeof vis === "string" ? vis : JSON.stringify(vis)}`);
     strings(s, "", out);
+    // A marked box's links back to the teaching (LESSONS.md §23), one line per question, for the review.
+    if (s.task && s.task.type === "questions") {
+      const t = s.task.teaches;
+      if (!Array.isArray(t)) out.push("- teaches: (missing)");
+      else (s.task.questions || []).forEach((_, i) => out.push(`- teaches, question ${i + 1}: ${Array.isArray(t[i]) && t[i].length ? t[i].join(", ") : "(none)"}`));
+    }
     out.push("");
   }
   const ids = Object.keys(visuals).filter((k) => JSON.stringify(lesson.steps || []).includes(k));
@@ -53,6 +59,9 @@ function selfTest() {
   assert.match(t, /## x-V1 frame 1\n- printed labels: mean\n- description: A box/);
   assert.ok(!t.includes("other-V1"), "pictures the lesson does not use are left out");
   assert.ok(!t.includes("svg"), "no markup");
+  const box = render({ lesson: { steps: [{ id: "round-1", part: 1, task: { type: "questions", title: "Round 1", questions: ["a", "b"], teaches: [["A1", "A2"], []], note: "n" } }] }, visuals: {} }, "x-1");
+  assert.match(box, /- teaches, question 1: A1, A2\n- teaches, question 2: \(none\)/);
+  assert.ok(!/teaches\[/.test(box), "teaches is printed once per question, not id by id");
   console.log("self-test ok");
 }
 

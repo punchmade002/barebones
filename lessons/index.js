@@ -7,7 +7,7 @@
   const LESSONS = {
     "biology-osmosis": {
       subject: "biology", title: "Osmosis", chapter: "bio25", minutes: 30,
-      files: ["./lessons/biology-osmosis-visuals.js?v=10", "./lessons/biology-osmosis.js?v=14"],
+      files: ["./lessons/biology-osmosis-visuals.js?v=10", "./lessons/biology-osmosis.js?v=15"],
         audio: "./lessons/audio/biology-osmosis/manifest.js?v=2", // Bear's voice trial (scripts/lesson_audio.py); optional
     },
     // A chapter test (LESSONS.md §19): nothing taught, every outcome tested; listed after its chapter's lessons.
@@ -18,12 +18,12 @@
     },
     "biology-dna-rna": {
       subject: "biology", title: "DNA and RNA", chapter: "bio10", minutes: 25,
-      files: ["./lessons/biology-dna-rna-visuals.js?v=2", "./lessons/biology-dna-rna.js?v=7"],
+      files: ["./lessons/biology-dna-rna-visuals.js?v=2", "./lessons/biology-dna-rna.js?v=8"],
       audio: "./lessons/audio/biology-dna-rna/manifest.js?v=4",
     },
     "biology-genetic-code": {
       subject: "biology", title: "Genes and the genetic code", chapter: "bio10", minutes: 30,
-      files: ["./lessons/biology-genetic-code-visuals.js?v=1", "./lessons/biology-genetic-code.js?v=5"],
+      files: ["./lessons/biology-genetic-code-visuals.js?v=1", "./lessons/biology-genetic-code.js?v=6"],
       audio: "./lessons/audio/biology-genetic-code/manifest.js?v=4",
     },
     "biology-bio10-test": {
@@ -33,7 +33,7 @@
     },
     "maths-statistics-1": {
       subject: "maths", title: "Statistics 1: Types of data and averages", chapter: "maths22", minutes: 20, // measured 2026-12-15: one run took 17 min
-      files: ["./lessons/maths-statistics-1-visuals.js?v=4", "./lessons/maths-statistics-1.js?v=6"],
+      files: ["./lessons/maths-statistics-1-visuals.js?v=4", "./lessons/maths-statistics-1.js?v=7"],
       audio: "./lessons/audio/maths-statistics-1/manifest.js?v=3",
     },
   };

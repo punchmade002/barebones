@@ -3,9 +3,8 @@
 // by bear-chat.js. Bear's teaching is fixed text written here; the model only answers what the student types (a "type"
 // step) or marks their boxes ("questions" on Sonnet), told the step's aim, model answer and traps in the step's note.
 //
-// Step ids: A = the outline's B0-B6 (genes, proteins and traits), B = its C0-C9 (the genetic code). Steps marked
-// optional are skipped once the student taps "I'm short on time" on the intro: the brief's least necessary steps,
-// which no later step needs (A7 the simplification, B0 the prediction before why three, B7 counting bases).
+// Step ids: A = the outline's B0-B6 (genes, proteins and traits), B = its C0-C9 (the genetic code). Each marked round
+// and the exam list, per question, the steps that teach it (`teaches`): a refresher re-teaches only those it misses.
 (function () {
   "use strict";
 
@@ -13,7 +12,7 @@
 
   const steps = [
     // ── Opening check: lesson 2a's basics, not scored ──
-    { id: "intro", title: "Genes and the genetic code", part: 1, say: "This lesson follows the DNA and RNA lesson. Today: how a gene decides what a living thing is like, and how a cell reads the genetic code to build a protein. Both come up on the Higher Level paper, and a real exam question is waiting at the end.\n\nIf you're short on time, tap the \"I'm short on time\" button and I'll skip six extra steps that the exam question at the end doesn't need.\n\nFirst, three quick questions on the last lesson so I know where to start. Nothing's marked, and a guess is fine.", task: { type: "next", label: "Go", short: "I'm short on time" } },
+    { id: "intro", title: "Genes and the genetic code", part: 1, say: "This lesson follows the DNA and RNA lesson. Today: how a gene decides what a living thing is like, and how a cell reads the genetic code to build a protein. Both come up on the Higher Level paper, and a real exam question is waiting at the end.\n\nFirst, three quick questions on the last lesson so I know where to start. Nothing's marked, and a guess is fine.", task: { type: "next", label: "Go" } },
     { id: "check-1", title: "Quick check 1 of 3", unscored: true, part: 1, say: "What is one nucleotide made of?", task: { type: "choice", options: [
       { text: "A phosphate, a sugar and a base", right: true, reply: "Yes: a phosphate, a five-carbon sugar and a nitrogenous base. The order of the bases is what carries the code." },
       { text: "Just a base, like A or T", reply: "The base is only one part. A nucleotide is a phosphate, a five-carbon sugar and a base, joined together. The order of the bases is what carries the code." },
@@ -46,7 +45,7 @@
         { text: "Amino-acid sequence, base sequence, function, shape", reply: "The bases come first: they're the code the amino acids are read from. And shape sets function, not the reverse. Base sequence, amino-acid sequence, folded shape, function." },
         { text: "Base sequence, amino-acid sequence, folded shape, function", right: true, reply: "Yes. Each link sets the next one, and that's the order exams want when they ask why a protein's shape matters." },
       ] } },
-    { id: "A3", optional: true, title: "What proteins do", part: 1, say: "Proteins decide traits because they do most of the work in cells and build much of their structure.\n\nFour kinds of job:\n- Enzymes control the reactions that make substances, such as pigments.\n- Structural proteins build the body: keratin in hair and nails, collagen in skin and tendons.\n- Channel and transport proteins move substances, for example across membranes.\n- Hormones such as insulin, and receptors, carry signals between cells.", visual: { id: "code-V3" },
+    { id: "A3", title: "What proteins do", part: 1, say: "Proteins decide traits because they do most of the work in cells and build much of their structure.\n\nFour kinds of job:\n- Enzymes control the reactions that make substances, such as pigments.\n- Structural proteins build the body: keratin in hair and nails, collagen in skin and tendons.\n- Channel and transport proteins move substances, for example across membranes.\n- Hormones such as insulin, and receptors, carry signals between cells.", visual: { id: "code-V3" },
       task: { type: "choice", prompt: "Melanin, the dark pigment in skin, isn't a protein. So how does a gene affect whether melanin is made?", options: [
         { text: "The gene codes for an enzyme that makes melanin", right: true, reply: "Yes. The gene codes for an enzyme, and the enzyme makes the pigment. The next step works through exactly this case." },
         { text: "Melanin is made of the gene's bases", reply: "Melanin isn't made of DNA bases. The gene codes for an enzyme, and the enzyme makes melanin." },
@@ -61,19 +60,19 @@
     { id: "A5", title: "Different versions of a gene", part: 1, say: "Genes come in versions, called alleles, with slightly different base sequences. A different base sequence can give a different amino-acid sequence, a different shape, or no working protein at all. That gives a different version of the trait.\n\nFor example, a changed haemoglobin gene gives sickle-cell haemoglobin, which makes red blood cells sickle-shaped when oxygen is low.\n\nNow cystic fibrosis, in the picture. The CFTR gene codes for the CFTR protein.", visual: { id: "code-V4" },
       task: { type: "type", prompt: "Use the picture to finish these two sentences, in two or three lines: \"The CFTR gene codes for the CFTR protein, which…\" and \"When the CFTR gene is faulty…\"",
         note: "Half-done, from the notes (bio10-s2 questions[1]). Model: the CFTR protein is a channel in cell membranes that lets chloride ions out of cells; a faulty gene gives a channel that doesn't work, so thick, sticky mucus builds up in the lungs and pancreas, causing lung infections and poor digestion. If they say the gene itself is the channel, confront it: the gene codes for the protein, and the protein is the channel. Help ladder only: nudge, hint, one step; never give the whole answer. 2-3 lines." } },
-    { id: "A6", optional: true, title: "Same genes, different cells", part: 1, say: "Every body cell has the same genes. But each cell type uses, or expresses, only some of them.\n\nThe insulin gene is in every cell, but only cells of the pancreas use it to make insulin. Haemoglobin is made only in developing red blood cells. That's gene expression: a cell using a gene to make its protein.", visual: { id: "code-V5" },
+    { id: "A6", title: "Same genes, different cells", part: 1, say: "Every body cell has the same genes. But each cell type uses, or expresses, only some of them.\n\nThe insulin gene is in every cell, but only cells of the pancreas use it to make insulin. Haemoglobin is made only in developing red blood cells. That's gene expression: a cell using a gene to make its protein.", visual: { id: "code-V5" },
       task: { type: "choice", prompt: "Every body cell has the insulin gene. Why is insulin made only in the pancreas?", options: [
         { text: "The other cells lost the gene", reply: "They still have it: every body cell has the same genes. Each cell type uses, or expresses, only some of them, and only pancreas cells express the insulin gene." },
         { text: "Only pancreas cells have a nucleus", reply: "Skin and muscle cells have a nucleus too, with the same genes in it. Each cell type uses, or expresses, only some of its genes." },
         { text: "Each cell type uses only some of its genes", right: true, reply: "Yes. The gene is in every cell, but only pancreas cells express it." },
       ] } },
-    { id: "A7", title: "The chain is a simplification", optional: true, part: 1, say: "One gene, one protein, one trait is a useful model, but real traits are often messier.\n\nMany traits, like height and skin colour, come from several genes acting together. The environment matters too: height depends on diet as well as genes. The phenotype, what the organism is actually like, comes from genes and environment together.\n\nSo don't write that one gene controls one trait as a rule.", visual: { id: "code-V6" },
+    { id: "A7", title: "The chain is a simplification", part: 1, say: "One gene, one protein, one trait is a useful model, but real traits are often messier.\n\nMany traits, like height and skin colour, come from several genes acting together. The environment matters too: height depends on diet as well as genes. The phenotype, what the organism is actually like, comes from genes and environment together.\n\nSo don't write that one gene controls one trait as a rule.", visual: { id: "code-V6" },
       task: { type: "type", prompt: "Identical twins have the same genes but can differ in height. Explain why, and say whether height is controlled by one gene or by several, in two lines.",
         note: "Explain-back, from the notes (bio10-s2 questions[2]). Model: height is controlled by several genes acting together, and the environment (diet) also affects it, so twins with the same genes but different diets can differ in height; the phenotype comes from genes and environment together. If they say one gene controls height, confront it. If they say the twins' genes must differ, confront it: identical twins share the same genes. 2 lines." } },
 
     // ── Round 1 (marked) ──
     { id: "round-1", title: "Marked round 1", part: 1, say: "Your first marked round. Notes closed. The first one is a case you haven't met: use the chain.",
-      task: { type: "questions", title: "Round 1", questions: [
+      task: { type: "questions", teaches: [["A2", "A4"], ["A2"]], title: "Round 1", questions: [
         "Pea plants with two non-working copies of the gene for starch-branching enzyme have wrinkled seeds. The enzyme helps turn sugar into starch in the seed. Explain how the gene controls the seed shape: gene, enzyme, starch, seed. Two or three sentences.",
         "Explain what sets the shape of a protein and why the shape matters, using an enzyme as the example, in two sentences.",
       ],
@@ -81,7 +80,7 @@
     { id: "half", title: "Halfway", part: 1, milestone: "half", say: "That's the first half: how a gene decides a trait. The second half zooms in on the first link, from gene to protein. That's the genetic code, and a real exam question comes at the end.\n\nThe genetic code is Higher Level only. Take a break here if you want; the lesson will be waiting.", task: { type: "next", label: "Start the second half" } },
 
     // ── Teach B: the genetic code (bio10-s3, Higher Level only) ──
-    { id: "B0", title: "Make a prediction", unscored: true, optional: true, part: 2, say: "A prediction first. Each amino acid needs its own pattern of bases. There are only 4 bases, and about 20 kinds of amino acid.", visual: { id: "code-V7", frame: 1 },
+    { id: "B0", title: "Make a prediction", unscored: true, part: 2, say: "A prediction first. Each amino acid needs its own pattern of bases. There are only 4 bases, and about 20 kinds of amino acid.", visual: { id: "code-V7", frame: 1 },
       task: { type: "choice", prompt: "How many bases in a row, at least, give enough patterns for about 20 amino acids?", options: [
         { text: "One", reply: "One base at a time would cover only 4 amino acids, and there are about 20. The next step counts how many you need." },
         { text: "Two", reply: "Not enough: two bases don't give 20 different patterns. The next step counts them." },
@@ -111,10 +110,10 @@
     { id: "B5", title: "Worked example: decoding", part: 2, say: "Here's how to go from DNA to amino acids and anticodons, in five steps. The DNA strand being read is TAC GGA TTT ACT.\n\n1. Pair each base for the mRNA (A to U, T to A, C to G, G to C): AUG CCU AAA UGA.\n2. Split it into codons, from the start codon AUG.\n3. Look up each codon in the table the question gives: methionine, proline, lysine.\n\n4. Stop at UGA: no amino acid.\n5. The anticodons pair with the codons: UAC, GGA, UUU, and none for UGA.\n\nOnly AUG and the three stop codons need learning: the table is always given. And notice the anticodons match the DNA strand being read, with U for T.", visual: { id: "code-V10", frame: 1 },
       task: { type: "type", prompt: "Three answers about the DNA strand TAC GGA TTT ACT each lose a mark. Name the mistake in each, in one line each.\nA: the mRNA is ATG CCT AAA TGA.\nB: the anticodons are UAC, GGA, UUU, ACU.\nC: the codons on the DNA are TAC, GGA, TTT, ACT.",
         note: "Trap-spotting on the worked decoding (DNA strand TAC GGA TTT ACT, mRNA AUG CCU AAA UGA). A: T in the mRNA; mRNA has U, never T. B: ACU is an anticodon for the stop codon UGA; no tRNA has one. C: three bases on DNA are triplets; codons are on mRNA. Say which of the three they got. 3 lines." } },
-    { id: "B6", optional: true, title: "Your turn: a real one", part: 2, say: "Your turn on a real one, from 2022. A gene's bases are ACGTGCTGA, and the question asks for the complementary bases in the mRNA.\n\nI'll start you off. A pairs with U, C with G, G with C. So it begins U G C…", visual: { id: "code-V10", frame: 2 },
+    { id: "B6", title: "Your turn: a real one", part: 2, say: "Your turn on a real one, from 2022. A gene's bases are ACGTGCTGA, and the question asks for the complementary bases in the mRNA.\n\nI'll start you off. A pairs with U, C with G, G with C. So it begins U G C…", visual: { id: "code-V10", frame: 2 },
       task: { type: "type", prompt: "Write the nine mRNA bases that pair with the gene bases ACGTGCTGA. The first three are UGC. One line.",
         note: "Half-done 2022 HL Q13(b)(iii), 3 marks. Model: UGCACGACU. The scheme pays the 3 marks only if every base is right. If there's a T in it, confront it: mRNA has U, never T. If they copied the DNA letters instead of pairing them, show the pairing letter by letter. Help ladder only: nudge, hint, one step; never the whole answer. 1 line." } },
-    { id: "B7", title: "Counting bases", optional: true, part: 2, say: "One more you can work out. Each amino acid needs one codon of three bases.\n\nSo a protein of 100 amino acids needs at least 300 bases of coding mRNA, plus three for the stop codon: 303. Going the other way, 90 coding bases code for 30 amino acids.", visual: { id: "code-V10", frame: 3 },
+    { id: "B7", title: "Counting bases", part: 2, say: "One more you can work out. Each amino acid needs one codon of three bases.\n\nSo a protein of 100 amino acids needs at least 300 bases of coding mRNA, plus three for the stop codon: 303. Going the other way, 90 coding bases code for 30 amino acids.", visual: { id: "code-V10", frame: 3 },
       task: { type: "choice", prompt: "A protein is 50 amino acids long. At least how many mRNA bases code for it, counting the stop codon?", options: [
         { text: "150", reply: "That's the coding bases, 50 × 3. The stop codon adds three more: 153." },
         { text: "53", reply: "Each amino acid needs three bases, not one: 50 × 3 = 150, plus three for the stop codon: 153." },
@@ -132,7 +131,7 @@
 
     // ── Round 2 (marked) ──
     { id: "round-2", title: "Marked round 2", part: 2, say: "Second marked round. Notes closed. Use the five steps on the first one.",
-      task: { type: "questions", title: "Round 2", questions: [
+      task: { type: "questions", teaches: [["B2", "B3", "B4", "B5"], ["B1"]], title: "Round 2", questions: [
         "The DNA strand being read is TAC CCA TTT ATT. Codon table: AUG methionine, GGU glycine, AAA lysine; UAA, UAG and UGA stop. Give the mRNA, the amino acids in order, and the anticodons, one line each.",
         "Explain why the genetic code must be read in groups of three bases, in two sentences.",
       ],
@@ -143,7 +142,7 @@
 
     // ── Exam: 2026 HL Q5(c)-(g), 14 marks ──
     { id: "exam", title: "A real exam question", part: 2, say: "From the 2026 Higher Level paper, on protein synthesis: the stage where mRNA is read. Answer as you would in the exam: no notes, no hints from me until it's marked.", img: IMG_EXAM,
-      task: { type: "questions", title: "2026 Higher Level, Q5: 14 marks", questions: [
+      task: { type: "questions", teaches: [["A2", "B2"], ["B2", "B4"], ["B2"], ["B5"], ["A2"]], title: "2026 Higher Level, Q5: 14 marks", questions: [
         "(c) Name structure A, where this stage occurs in the cell. (3 marks)",
         "(d) The part labelled B is another type of RNA. Name this type of RNA. (3 marks)",
         "(e) Part B attaches to the mRNA at matching three-base sequences (such as GAG or CUG). What name is given to these three-base sequences of mRNA? (3 marks)",

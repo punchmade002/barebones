@@ -92,7 +92,7 @@ returns jsonb language sql as $$
   select jsonb_build_object('run_id', run_id, 'lesson_id', lesson, 'lesson_v', v,
     'started_at', (now() - started)::text,
     'ended_at', case when status = 'open' then null else (now() - interval '1 minute')::text end,
-    'status', status, 'short', false, 'sim', sim, 'device', 'desktop', 'test', test)
+    'status', status, 'refresh', false, 'sim', sim, 'device', 'desktop', 'test', test)
 $$;
 grant execute on function public.t_run(text, text, text, text, boolean, boolean, interval) to authenticated;
 SQL
@@ -110,6 +110,7 @@ psql -o /dev/null <<'SQL'
 \set RS '''55555555-5555-4555-8555-555555555555'''
 \set RT '''66666666-6666-4666-8666-666666666666'''
 \set RX '''77777777-7777-4777-8777-777777777777'''
+\set RR '''12121212-1212-4212-8212-121212121212'''
 
 set role authenticated;
 
@@ -160,16 +161,16 @@ select public.record_lesson_events(jsonb_build_object(
     public.t_step(1, 'check-1', 'choice', 40000, 2000, 'not', 0, 1),
     public.t_step(2, 'A1', 'type', 200000, 3000, 'not', null, 0, 0, 5))));
 
--- 5b. B's run gets a skipped (short-mode) visit after A1: "ended here" must stay on A1.
+-- 5b. B's run gets a skipped visit after A1: "ended here" must stay on A1.
 select public.record_lesson_events(jsonb_build_object(
   'run', public.t_run(:RB, 'open'),
   'steps', jsonb_build_array(public.t_step(3, 'A2', 'next', null, 0, null, null, 0, null, null, 1, true))));
 
--- 5c. Short mode turning on mid-run sticks.
+-- 5c. The refresher flag, once sent, sticks (a later resend without it doesn't turn it off). On its own lesson, so RA stays a full run.
 select public.t_as(:A);
-select public.record_lesson_events(jsonb_build_object('run', public.t_run(:RA, 'done') || '{"short":true}'::jsonb, 'steps', '[]'::jsonb));
-select public.record_lesson_events(jsonb_build_object('run', public.t_run(:RA, 'done'), 'steps', '[]'::jsonb));
-select public.t_ok(short, '5c short turned on mid-run and stays on') from public.lesson_runs where run_id = :RA;
+select public.record_lesson_events(jsonb_build_object('run', public.t_run(:RR, 'done', 'maths-refresh-sticky') || '{"refresh":true}'::jsonb, 'steps', '[]'::jsonb));
+select public.record_lesson_events(jsonb_build_object('run', public.t_run(:RR, 'done', 'maths-refresh-sticky'), 'steps', '[]'::jsonb));
+select public.t_ok(refresh, '5c refresh turned on stays on') from public.lesson_runs where run_id = :RR;
 select public.t_as(:B);
 
 -- 6. C: a run in progress right now (not counted as left), and a test run (never counted).
@@ -208,7 +209,7 @@ from (select public.record_lesson_events(jsonb_build_object(
   'run', public.t_run(:RX, 'stopped', 'biology-osmosis', '14'),
   'steps', (select jsonb_agg(public.t_step(i, 'S' || i, 'next', null, 1000)) from generate_series(0, 69) i))) as r) x;
 select public.record_lesson_events(jsonb_build_object(
-  'run', public.t_run(:RX, 'stopped', 'biology-osmosis', '14') || '{"short":"x","sim":"yes please"}'::jsonb,
+  'run', public.t_run(:RX, 'stopped', 'biology-osmosis', '14') || '{"refresh":"x","sim":"yes please"}'::jsonb,
   'steps', jsonb_build_array(
     public.t_step(100, 'neg', 'type', -5, 18000000, 'wrong', 7, 500, 9, 5),
     public.t_step(101, '<script>', 'next', null, 1),
@@ -225,7 +226,7 @@ from public.lesson_runs where run_id = '99999999-9999-4999-8999-999999999999';
 select public.t_ok(got is null and "of" = 5 and skipped = false and beats is null and shown_at is null, '8 junk got/skipped/beats/old shown_at -> null/false')
 from public.lesson_steps where run_id = :RX and seq = 103;
 select public.t_ok((select count(*) from public.lesson_steps where run_id = :RX and seq in (101, 102, 1000)) = 0, '8 bad step id / kind / seq skipped');
-select public.t_ok(not short and not sim, '8 junk booleans read as false') from public.lesson_runs where run_id = :RX;
+select public.t_ok(not refresh and not sim, '8 junk booleans read as false') from public.lesson_runs where run_id = :RX;
 select public.t_ok(user_id = 'aaaaaaaa-0000-0000-0000-000000000001'::uuid and status = 'done', '4 A''s run still A''s and done')
 from public.lesson_runs where run_id = :RA;
 -- Age B's run so it counts as abandoned (judged by its last activity, not by when the server heard from it).
@@ -301,15 +302,15 @@ select public.t_as(:D);
 create temp table s as select public.admin_lesson_stats('maths-statistics-1') as j;
 -- Students only: RA (done), RB (abandoned), RC (in progress). Not RT (test), RS (sim), RD (admin).
 select public.t_ok((l->>'runs')::int = 3 and (l->>'finished')::int = 1 and (l->>'abandoned')::int = 1
-  and (l->>'in_progress')::int = 1 and (l->>'n_timed')::int = 0 and (l->>'short_n_timed')::int = 1
-  and (l->>'n_users')::int = 3 and (l->>'first_runs')::int = 3 and (l->>'replay_runs')::int = 0,
-  '11 v4 runs 3 (3 students, no replays), finished 1, abandoned 1, in progress 1; RA is short so it is timed as short, not full: ' || l::text)
+  and (l->>'in_progress')::int = 1 and (l->>'n_timed')::int = 1 and (l->>'refresh_n_timed')::int = 0
+  and (l->>'refresh_runs')::int = 0 and (l->>'n_users')::int = 3 and (l->>'first_runs')::int = 3 and (l->>'replay_runs')::int = 0,
+  '11 v4 runs 3 (3 students, no replays), finished 1, abandoned 1, in progress 1; RA is the one timed full run, no refreshers: ' || l::text)
 from s, jsonb_array_elements(j->'lessons') l where l->>'lesson_v' = '4';
 select public.t_ok((l->>'finish_rate')::numeric = 0.5 and (l->>'n_ended')::int = 2, '11 finish_rate 0.5 of 2 ended runs (in-progress left out)')
 from s, jsonb_array_elements(j->'lessons') l where l->>'lesson_v' = '4';
--- RA total active: 60000 + 25000 + 100000 + 35000 = 220000 ms = 3.67 min (RA went short in 5c)
-select public.t_ok((l->>'short_median_min')::numeric = 3.67 and (l->>'short_mean_min')::numeric = 3.67 and l->>'mean_min' is null,
-  '11 short-run minutes = 3.67 (sum of all visits incl. redo); no full-run minutes from it')
+-- RA total active: 60000 + 25000 + 100000 + 35000 = 220000 ms = 3.67 min
+select public.t_ok((l->>'median_min')::numeric = 3.67 and (l->>'mean_min')::numeric = 3.67 and l->>'refresh_mean_min' is null,
+  '11 full-run minutes = 3.67 (sum of all visits incl. redo); no refresher minutes')
 from s, jsonb_array_elements(j->'lessons') l where l->>'lesson_v' = '4';
 select public.t_ok(not exists (select 1 from s, jsonb_array_elements(j->'lessons') l where l->>'lesson_v' = '3'), '11 admin-only version 3 hidden by default');
 select public.t_ok((h->>'admin')::int = 1 and (h->>'sim')::int = 1 and (h->>'students')::int = 3, '11 hidden counts admin 1, sim 1, students 3: ' || h::text)
@@ -371,8 +372,8 @@ select public.admin_exclude_lesson_run('77777777-7777-4777-8777-777777777777', f
 select public.t_as(:A);
 select public.record_lesson_events(p) from jsonb_array_elements(:'payloads'::jsonb) p;
 reset role;
-select public.t_ok(status = 'done' and short and sim and device = 'mobile' and lesson_v = '5' and user_id = 'aaaaaaaa-0000-0000-0000-000000000001'::uuid,
-  '14 real client run: done, short, sim, mobile, v5')
+select public.t_ok(status = 'done' and refresh and sim and device = 'mobile' and lesson_v = '5' and user_id = 'aaaaaaaa-0000-0000-0000-000000000001'::uuid,
+  '14 real client run: done, refresh, sim, mobile, v5')
 from public.lesson_runs where run_id = 'abcdef00-0000-4000-8000-000000000001';
 select public.t_ok((select count(*) from public.lesson_steps where run_id = 'abcdef00-0000-4000-8000-000000000001') = 5
   and (select count(*) from public.lesson_steps where run_id = 'abcdef00-0000-4000-8000-000000000001' and skipped) = 1
@@ -386,9 +387,13 @@ select public.t_ok(got = 3 and "of" = 5 and outcome = 'partly' and asks = 1 and 
 from public.lesson_steps where run_id = 'abcdef00-0000-4000-8000-000000000001' and step_id = 'A1' and attempt = 1;
 set role authenticated;
 select public.t_as(:D);
-select public.t_ok((l->>'runs')::int = 1 and (l->>'finished')::int = 1 and (l->>'short_runs')::int = 1,
-  '14 real client run in stats (simulator switch on), v5: ' || l::text)
+select public.t_ok((l->>'runs')::int = 1 and (l->>'first_runs')::int = 0 and (l->>'finished')::int = 0
+  and (l->>'refresh_runs')::int = 1 and (l->>'refresh_finished')::int = 1 and (l->>'refresh_users')::int = 1,
+  '14 real client run in stats (simulator switch on), v5: a finished refresher, no full first run: ' || l::text)
 from (select public.admin_lesson_stats('maths-statistics-1', false, true) as j) x, jsonb_array_elements(j->'lessons') l where l->>'lesson_v' = '5';
+select public.t_ok(not exists (select 1 from (select public.admin_lesson_stats('maths-statistics-1', false, true) as j) x,
+  jsonb_array_elements(j->'steps') st where st->>'lesson_v' = '5'),
+  '14 real client refresher feeds no step rows');
 reset role;
 
 -- 13. Deleting a user deletes their runs and steps.

@@ -12,12 +12,12 @@ const t = createLessonTracker({
 });
 const adv = (ms) => { for (let left = ms; left > 0; left -= 1000) { clock += Math.min(1000, left); t.markInput(); t.tick(); } };
 (async () => {
-  t.startRun({ lessonId: "maths-statistics-1", lessonV: "5", sim: true });
+  t.startRun({ lessonId: "maths-statistics-1", lessonV: "5", sim: true, refresh: true });
   t.showStep({ stepId: "intro", part: 1, kind: "next" }); t.beat(); t.beat(); adv(40000); t.leaveStep();
   t.showStep({ stepId: "check-1", part: 1, kind: "choice" }); adv(12000); t.pick(2, "right"); adv(3000); t.leaveStep();
   t.showStep({ stepId: "A1", part: 1, kind: "type" }); adv(60000); t.ask(); adv(30000); t.outcome({ outcome: "partly", got: 3, of: 5 }); adv(5000); t.leaveStep();
   t.skipStep({ stepId: "A2", part: 1, kind: "next" });
-  t.showStep({ stepId: "A1", part: 1, kind: "type", attempt: 2 }); adv(20000); t.outcome({ outcome: "right", got: 5, of: 5 }); adv(2000); t.leaveStep({ short: true });
+  t.showStep({ stepId: "A1", part: 1, kind: "type", attempt: 2 }); adv(20000); t.outcome({ outcome: "right", got: 5, of: 5 }); adv(2000); t.leaveStep();
   t.endRun("done");
   for (let i = 0; i < 10; i++) await new Promise((r) => setImmediate(r));
   await t.flush();

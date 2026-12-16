@@ -4,7 +4,8 @@
 //   node scripts/check_lesson_extra.cjs --self-test
 // Checks: (1) arithmetic in working lines ("a + b = c"), (2) no picture prints its own step's answer, (3) step ids
 // match the agreed outline's "## The steps", (4) teaching share recounted at LESSONS.md section 6's rates (guesses),
-// (5) note length headroom (the test enforces the 1,200 limit; this shows how near each note is).
+// (5) note length headroom (the test enforces the 1,200 limit; this shows how near each note is), (6) every marked round's
+// and the exam's `teaches` (LESSONS.md §23): one list per question, 1-4 step ids each, only steps that may be linked.
 // It finds problems; it doesn't approve a lesson. Exit 1 on an error; warnings are printed but don't fail unless --strict.
 const assert = require("node:assert/strict");
 const { fs, path, DEFAULT_ROOT, fail, loadLesson, frameText, parseArgs, subjectOf } = require("./lesson_lib.cjs");
@@ -136,6 +137,34 @@ function share(steps, fixes = 1) {
 const noteSent = (lesson, x) => `[Lesson: ${lesson.title}, step ${x.id}. ${x.task.note} The app moves the lesson on, not you: don't start guided study or set other work.]` +
   (x.task.type === "questions" ? ` [Their answers to your question boxes "${x.task.title}": mark each one.]` : "");
 
+// ---------- 6. teaches (LESSONS.md §23) ----------
+// Steps a question may not link back to: the frame steps, the hook and other questions steps.
+const NO_LINK = /^(intro|check-\d+|A0|half|before|close|round-\d+|exam)$/;
+function teachesCheck(steps) {
+  const errors = [], warns = [], by = new Map(steps.map((x) => [x.id, x])), linked = new Set();
+  const linkable = (x) => !NO_LINK.test(x.id) && x.task?.type !== "questions";
+  const boxes = steps.filter((x) => x.task?.type === "questions");
+  for (const x of boxes) {
+    const t = x.task.teaches, n = (x.task.questions || []).length;
+    if (!Array.isArray(t)) { errors.push(`teaches, ${x.id}: missing (one list of step ids per question, LESSONS.md section 23)`); continue; }
+    if (t.length !== n) errors.push(`teaches, ${x.id}: ${t.length} list(s) for ${n} question(s)`);
+    t.forEach((l, i) => {
+      const where = `teaches, ${x.id} question ${i + 1}`;
+      if (!Array.isArray(l) || !l.length) { errors.push(`${where}: names no step`); return; }
+      if (l.length > 4) errors.push(`${where}: names ${l.length} steps, more than 4`);
+      for (const id of l) {
+        const s = by.get(id);
+        if (!s) errors.push(`${where}: "${id}" is not a step of the lesson`);
+        else if (!linkable(s)) errors.push(`${where}: "${id}" can't be linked (never intro, check-N, A0, half, before, close or a questions step)`);
+        else linked.add(id);
+      }
+    });
+  }
+  const loose = steps.filter((x) => linkable(x) && !linked.has(x.id)).map((x) => x.id);
+  if (boxes.length && loose.length) warns.push(`teaches: no question links back to ${loose.join(", ")}; fine only if those steps aren't important (section 23)`);
+  return { errors, warns, boxes: boxes.length, linked: linked.size };
+}
+
 // ---------- run ----------
 function check({ lesson, visuals, id, outlineMd, fixes = 1 }) {
   const errors = [], warns = [], info = [];
@@ -161,6 +190,12 @@ function check({ lesson, visuals, id, outlineMd, fixes = 1 }) {
   info.push(isTest ? "teaching share: not applicable to a chapter test (section 19)"
     : `teaching share (guesses; step rates only, so an outline that counts real parts by marks will differ; ${fixes} fix): ${s.teaching} of ${s.total} minutes teaching (${s.pct}%), testing ${s.testing}, half/close ${s.other}`);
   if (!isTest && s.pct < 50) errors.push(`teaching is ${s.pct}% of the lesson, under half (section 6)`);
+  if (isTest) info.push("teaches: not applicable to a chapter test (section 19)");
+  else {
+    const t = teachesCheck(lesson.steps);
+    errors.push(...t.errors); warns.push(...t.warns);
+    info.push(`teaches: ${t.boxes} questions step(s), ${t.linked} teaching step(s) linked`);
+  }
   let tight = [];
   for (const x of lesson.steps) if (x.task?.note) { const n = noteSent(lesson, x).length; if (n > 1200) errors.push(`${x.id}: note is ${n} characters as sent (limit 1200)`); else if (n > 1100) tight.push(`${x.id} ${n}`); }
   if (tight.length) warns.push(`note headroom under 100 characters: ${tight.join(", ")}`);
@@ -194,6 +229,22 @@ function selfTest() {
   assert.equal(share(lesson.steps, 0).testing, 5);
   const r = check({ lesson, visuals: {}, id: "x-y", outlineMd: "## The steps\n**`intro`**\n**`A1`**\n**`B1`**" });
   assert.ok(r.errors.some((e) => /arithmetic/.test(e)) && r.errors.some((e) => /"B1" has no step/.test(e)) && r.errors.some((e) => /"exam" is not in the outline/.test(e)), r.errors.join("|"));
+  // teaches
+  const steps = [
+    { id: "intro", task: { type: "next" } }, { id: "A0", unscored: true, task: { type: "type" } }, { id: "A1", task: { type: "choice" } },
+    { id: "A2", task: { type: "type" } }, { id: "B1", task: { type: "choice" } },
+    { id: "round-1", task: { type: "questions", questions: ["a", "b"], teaches: [["A1"], ["A2", "B1"]] } },
+    { id: "exam", task: { type: "questions", questions: ["e"], teaches: [["A1", "B1"]] } }];
+  let tc = teachesCheck(steps);
+  assert.deepEqual([tc.errors, tc.warns], [[], []], "a full, valid teaches passes with no warning");
+  const tb = JSON.parse(JSON.stringify(steps));
+  tb[5].task.teaches = [["A0", "Z9"]]; tb[6].task.teaches = [[]];
+  tc = teachesCheck(tb);
+  assert.ok(tc.errors.some((e) => /round-1: 1 list\(s\) for 2/.test(e)) && tc.errors.some((e) => /"A0" can't be linked/.test(e)) && tc.errors.some((e) => /"Z9" is not a step/.test(e)) && tc.errors.some((e) => /exam question 1: names no step/.test(e)), tc.errors.join("|"));
+  assert.ok(tc.warns.some((w) => /links back to A1, A2, B1/.test(w)), tc.warns.join("|"));
+  delete tb[6].task.teaches; tb[5].task.teaches = [["A1", "A2", "B1", "A1", "A2"], ["round-1"]];
+  tc = teachesCheck(tb);
+  assert.ok(tc.errors.some((e) => /exam: missing/.test(e)) && tc.errors.some((e) => /more than 4/.test(e)) && tc.errors.some((e) => /"round-1" can't be linked/.test(e)), tc.errors.join("|"));
   console.log("self-test ok");
 }
 
@@ -215,4 +266,4 @@ function main() {
   console.log(bad ? `FAIL: ${r.errors.length} error(s), ${r.warns.length} warning(s)` : `ok: 0 errors, ${r.warns.length} warning(s)`);
   process.exit(bad ? 1 : 0);
 }
-if (require.main === module) main(); else module.exports = { arithmetic, leaks, share, outlineIds, check };
+if (require.main === module) main(); else module.exports = { arithmetic, leaks, share, outlineIds, teachesCheck, check };

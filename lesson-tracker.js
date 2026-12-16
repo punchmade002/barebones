@@ -309,7 +309,7 @@
     }
 
     // ── What bear-chat.js calls ──
-    function startRun({ lessonId, lessonV = "", sim = false, short = false }) {
+    function startRun({ lessonId, lessonV = "", sim = false, refresh = false }) {
       if (run) endRun("stopped");
       settle();
       const t = now();
@@ -320,7 +320,7 @@
         started_at: iso(t),
         ended_at: null,
         status: "open",
-        short: Boolean(short),
+        refresh: Boolean(refresh), // the refresher: marked questions first, only missed steps taught
         sim: Boolean(sim),
         device: device() || null,
         test: Boolean(isTest()),
@@ -411,16 +411,15 @@
       saveLive();
     }
 
-    function leaveStep({ short = false } = {}) {
+    function leaveStep() {
       if (!run) return;
       settle();
-      if (short && !run.short) { run.short = true; queue(null); }
       closeVisit();
       saveLive();
       flush();
     }
 
-    // An optional step passed over in short mode.
+    // A step passed over without being shown (no caller since short mode went, 2026-12-16; the server still takes it).
     function skipStep({ stepId, part = null, kind }) {
       if (!run) return;
       const t = now();
@@ -433,11 +432,10 @@
       saveLive();
     }
 
-    function endRun(status, { short = false } = {}) {
+    function endRun(status) {
       if (!run) return;
       settle();
       closeVisit();
-      if (short) run.short = true;
       run = { ...run, status: status === "done" ? "done" : "stopped", ended_at: iso(now()) };
       queue(null);
       const id = run.run_id;

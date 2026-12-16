@@ -17,8 +17,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const WRONG_TYPED = "I don't know";
 
 type Opt = { text: string; right?: boolean; reply?: string };
-type Step = { id: string; title?: string; part?: number; say?: string; unscored?: boolean; redo?: boolean; optional?: boolean; milestone?: string;
-  visual?: { id: string; frame?: number }; img?: unknown; task?: { type: string; prompt?: string; options?: Opt[]; questions?: string[]; note?: string; title?: string; label?: string; short?: string } };
+type Step = { id: string; title?: string; part?: number; say?: string; unscored?: boolean; redo?: boolean; milestone?: string;
+  visual?: { id: string; frame?: number }; img?: unknown; task?: { type: string; prompt?: string; options?: Opt[]; questions?: string[]; note?: string; title?: string; label?: string; teaches?: string[][] } };
 type Row = { n: number; id: string; part?: number; kind: string; taps: number; visual?: string; flags: string[]; give?: string; wrong?: boolean; why?: string; replays?: string[] };
 
 // Bear's taps: stageText in bear-chat.js splits `say` on blank lines; a choice with no prompt moves its closing question out.
@@ -38,7 +38,7 @@ export function plan(steps: Step[]): Row[] {
   let choices = 0, typed = 0;
   const missed: string[] = [];
   steps.forEach((s, i) => {
-    const t = s.task, flags = [s.unscored && "unscored", s.optional && "optional", s.milestone && `milestone:${s.milestone}`, s.redo && "redo", s.img && "img"].filter(Boolean) as string[];
+    const t = s.task, flags = [s.unscored && "unscored", s.milestone && `milestone:${s.milestone}`, s.redo && "redo", s.img && "img"].filter(Boolean) as string[];
     const row: Row = { n: i + 1, id: s.id, part: s.part, kind: t?.type || "say-only", taps: taps(s), visual: s.visual ? `${s.visual.id}#${s.visual.frame || 1}` : undefined, flags };
     if (s.redo) row.replays = [...missed];
     if (t?.type === "choice" && t.options) {
@@ -60,10 +60,25 @@ export function plan(steps: Step[]): Row[] {
       const model = modelOf(t.note), n = t.questions?.length || 0;
       row.give = exam ? `${n} box(es): a one-line weak answer in each (Sonnet should mark low)` : `${n} box(es): ${model || "author: read the note"}`;
       row.why = exam ? "wrong on purpose: exam round" : model ? "model from the note" : "no Model: in the note (author)";
-    } else if (t?.type === "next") row.give = `tap "${t.label || "Continue"}"` + (t.short ? ` (once, tap "${t.short}" instead on a second run to check optional steps are skipped)` : "");
+    } else if (t?.type === "next") row.give = `tap "${t.label || "Continue"}"`;
     rows.push(row);
   });
   return rows;
+}
+
+// The refresher run (LESSONS.md §23): the marked rounds and the exam in lesson order. Miss question 1 of the first
+// round and give weak exam answers; the steps those questions link to (task.teaches) should play, nothing else.
+// Null when some questions step has no teaches: then the player offers no refresher.
+export function refresher(steps: Step[]): string[] | null {
+  const boxes = steps.filter((s) => s.task?.type === "questions");
+  if (!boxes.length || boxes.some((s) => !Array.isArray(s.task?.teaches))) return null;
+  const order = (ids: string[]) => steps.map((s) => s.id).filter((id) => ids.includes(id)).join(", ") || "nothing (no links)";
+  return boxes.map((s, k) => {
+    const t = s.task!.teaches!;
+    if (s.id === "exam") return `${s.id}: weak answers in every box -> then plays ${order(t.flat())}; then the end card`;
+    if (k === 0) return `${s.id}: question 1 wrong, the rest right -> then plays ${order(t[0] || [])}, then moves on`;
+    return `${s.id}: every question right -> no re-teaching, moves on`;
+  });
 }
 
 export function render(id: string, rows: Row[], steps: Step[]): string {
@@ -76,7 +91,11 @@ export function render(id: string, rows: Row[], steps: Step[]): string {
     if (r.give) out.push(`      give: ${r.give}${r.why ? `  -- ${r.why}` : ""}`);
   }
   const wrong = rows.filter((r) => r.wrong).map((r) => r.id);
-  out.push(`Wrong on purpose: ${wrong.join(", ") || "none"}. Then check the end card, and the 'I'm short on time' run if any step is optional (${steps.filter((s) => s.optional).map((s) => s.id).join(", ") || "none"}).`);
+  out.push(`Wrong on purpose: ${wrong.join(", ") || "none"}. Then check the end card.`);
+  const rf = refresher(steps);
+  if (!rf) out.push("Refresher: none (not every questions step has teaches, so Bear should not offer the choice).");
+  else out.push("Refresher run (a second run: pick Refresher on Bear's screen before the stage opens):", ...rf.map((l) => "  " + l),
+    "  never plays: the hook, the checks, half, before, close or any unscored step.");
   return out.join("\n");
 }
 
@@ -98,15 +117,18 @@ function loadSteps(id: string | null, files: string[]): { id: string; steps: Ste
 
 function selfTest() {
   const steps: Step[] = [
-    { id: "intro", part: 1, say: "a\n\nb", task: { type: "next", label: "Go", short: "short" } },
+    { id: "intro", part: 1, say: "a\n\nb", task: { type: "next", label: "Go" } },
     { id: "c1", part: 1, say: "x", task: { type: "choice", prompt: "?", options: [{ text: "A" }, { text: "B", right: true }, { text: "C" }] } },
     { id: "c2", part: 1, say: "x", task: { type: "choice", prompt: "?", options: [{ text: "A", right: true }, { text: "B" }, { text: "C" }] } },
     { id: "t1", part: 1, say: "x", task: { type: "type", prompt: "?", note: "Model: 22. If they say 52, correct." } },
     { id: "t2", part: 1, say: "x", task: { type: "type", prompt: "?", note: "Model: 5" } },
     { id: "before", part: 2, say: "x", redo: true, task: { type: "next" } },
-    { id: "exam", part: 2, say: "x", task: { type: "questions", title: "E", questions: ["q"], note: "Model answers. 3." } },
+    { id: "exam", part: 2, say: "x", task: { type: "questions", title: "E", questions: ["q"], note: "Model answers. 3.", teaches: [["t2", "c1"]] } },
   ];
   const r = plan(steps);
+  const rf = refresher(steps);
+  if (rf?.length !== 1 || !rf[0].includes("plays c1, t2")) throw new Error("self-test failed (refresher): " + JSON.stringify(rf));
+  if (refresher([{ id: "round-1", task: { type: "questions", questions: ["q"] } }]) !== null) throw new Error("self-test failed: no teaches, no refresher");
   if (r[0].taps !== 2 || !r[1].wrong || r[2].wrong || r[3].give !== "22" || !r[4].wrong || r[5].replays?.join() !== "c1" || !r[6].wrong) throw new Error("self-test failed: " + JSON.stringify(r));
   console.log("self-test ok");
 }

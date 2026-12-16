@@ -107,7 +107,7 @@
     launcher.innerHTML = `<span class="bear-launch-sprite" aria-hidden="true"></span><span>Ask Bear</span>`;
     launcher.addEventListener("click", open);
     try {
-      await Promise.all([asset("./bear-chat.css?v=46"), asset("./mascot/bear/bear-mascot.js?v=2")]);
+      await Promise.all([asset("./bear-chat.css?v=47"), asset("./mascot/bear/bear-mascot.js?v=2")]);
     } catch (error) {
       console.warn("Bear chat", error);
       launcher = null;
@@ -211,7 +211,6 @@
       if (act === "full") setFull(!panel.classList.contains("is-full"));
       if (act === "fresh") { gen++; items = []; queued = []; voiceStop(); track("endRun", "stopped"); lesson = null; dropStageBear(); panel.classList.remove("bl-asking"); saveLesson(); save(); render(false); focusIn(); } // nothing old sent into it
       if (act === "lesson-next") lessonNext();
-      if (act === "lesson-short" && lesson) { lesson.short = true; lessonNext(); } // short on time: optional steps are skipped from here on
       if (act === "lesson-beat") lessonBeat();
       if (act === "voice") voiceButton();
       if (act === "unfold") { showLessonChat = true; render(); }
@@ -220,6 +219,8 @@
       if (act === "lesson-stop" && confirm("Stop the lesson? You can start it again from a new chat.")) lessonEnd(false);
       const begin = e.target.closest("[data-lesson-start]");
       if (begin) lessonStart(begin.dataset.lessonStart);
+      const mode = e.target.closest("[data-lesson-mode]");
+      if (mode) lessonStart(mode.dataset.lessonId, mode.dataset.lessonMode);
       const pick = e.target.closest("[data-choice]");
       if (pick) lessonPick(...pick.dataset.choice.split(".").map(Number));
       // In-log buttons are rebuilt by render(), so focus goes back to the box or Escape and Tab get lost.
@@ -377,6 +378,7 @@
     : e?.type === "visual" ? /^[A-Za-z0-9-]{1,40}$/.test(e.id) && Number.isInteger(e.frame)
     : e?.type === "img" ? typeof e.src === "string" && e.src.startsWith("./lessons/img/") && typeof e.alt === "string"
     : e?.type === "choices" ? Array.isArray(e.options) && e.options.length > 0 && e.options.every((o) => typeof o === "string")
+    : e?.type === "lessonmode" ? LESSONS[e.id]?.subject === subject
     : e?.type === "guide" ? typeof e.title === "string" && Array.isArray(e.steps) && e.steps.length > 0 && e.steps.length <= 60 && e.steps.every(okStep)
     : e?.type === "guide_review" && ID.test(e.chapter) && ID.test(e.outcome) && typeof e.title === "string" &&
       Array.isArray(e.points) && e.points.every((x) => typeof x === "string");
@@ -386,6 +388,7 @@
     : e.type === "visual" ? visualHtml(e)
     : e.type === "img" ? `<figure class="bl-img"><img src="${esc(e.src)}" alt="${esc(e.alt)}" loading="lazy">${e.caption ? `<figcaption>${esc(e.caption)}</figcaption>` : ""}</figure>`
     : e.type === "choices" ? choicesHtml(e, at, k)
+    : e.type === "lessonmode" ? modesHtml(e)
     : e.type === "guide" ? `<div class="bear-extra"><p class="bear-extra-title">Guided study: ${esc(e.title)}</p><p class="bear-extra-note">${e.steps.length} steps. I'll take you to each one; press Done to move on.</p></div>`
     : `<p class="bear-extra-note bear-added">Added next: ${esc(e.points.join("; "))}${e.example ? ", then a worked example" : ""}.</p>`).join("");
 
@@ -396,6 +399,7 @@
     : e.type === "choices" ? `\n[Options shown: ${e.options.join(" / ")}]`
     : e.type === "checklist" ? `\n[Checklist shown: ${e.title}\n${e.items.map((t, i) => `${i + 1}. ${t}${(e.done || []).includes(i) ? " (ticked)" : ""}`).join("\n")}]`
     : e.type === "questions" ? `${e.marking ? `\n[Marking shown: ${e.marking}]` : ""}\n[Question boxes shown: ${e.title}\n${e.questions.map((q, i) => `${i + 1}. ${q}`).join("\n")}${e.sent || replied ? "" : "\n(not answered yet)"}]`
+    : e.type === "lessonmode" ? ""
     : e.type === "guide" ? `\n[Guided study started: ${e.title}, ${e.steps.length} steps]`
     : `\n[Review added for ${e.outcome}: ${e.points.join("; ")}]`).join("");
 
@@ -848,7 +852,18 @@
     b.setAttribute("aria-label", voiceBlocked ? "Play Bear's voice" : `Bear's voice: ${name}. Change voice`);
   }
 
-  async function lessonStart(id) {
+  // A refresher needs every marked round and the exam to say which steps teach each question (LESSONS.md, the refresher).
+  function canRefresh(id) {
+    const qs = (window.BEAR_LESSONS?.[id]?.steps || []).filter((x) => x.task?.type === "questions");
+    return LESSONS[id]?.kind !== "test" && qs.length > 0
+      && qs.every((x) => Array.isArray(x.task.teaches) && x.task.teaches.length === x.task.questions.length);
+  }
+  const modesHtml = (e) => `<div class="bear-extra bl-modes">
+      <button type="button" class="bl-mode" data-lesson-mode="full" data-lesson-id="${esc(e.id)}"><b>Full lesson</b><span>Everything from the start${LESSONS[e.id].minutes ? `, about ${Number(LESSONS[e.id].minutes)} minutes` : ""}.</span></button>
+      <button type="button" class="bl-mode" data-lesson-mode="refresh" data-lesson-id="${esc(e.id)}"><b>Refresher</b><span>The marked questions first. I teach only what you miss.</span></button></div>`;
+
+  // mode: "full" or "refresh"; none yet, Bear asks first (in the chat, before the lesson's own screen).
+  async function lessonStart(id, mode) {
     if (!LESSONS[id] || busy) return;
     try { await lessonAssets(id); } catch { lessonFailed = id; return render(false, "The lesson couldn't load."); }
     lessonFailed = "";
@@ -857,12 +872,30 @@
     panel?.classList.remove("bl-asking");
     gen++;
     queued = [];
-    items = [{ role: "user", content: `Start the ${LESSONS[id].title.toLowerCase()} lesson.` }]; // the chat opens on a student turn
+    const title = LESSONS[id].title.toLowerCase();
+    if (!mode && canRefresh(id)) {
+      if (lesson) { track("endRun", "stopped"); voiceStop(); lesson = null; saveLesson(); } // a lesson under way stops here
+      showLessonChat = false;
+      items = [{ role: "user", content: `Start the ${title} lesson.` },
+        { role: "assistant", content: "Before we start: the whole lesson, or a refresher?\n\nPick the refresher if you know some of this already. You go straight to the marked questions, and I teach only the parts you get wrong. Have your copybook and a pen ready either way.", extras: [{ type: "lessonmode", id }] }];
+      save();
+      setFull(false);
+      render();
+      return els.log.querySelector(".bl-mode")?.focus();
+    }
+    const refresh = mode === "refresh" && canRefresh(id);
+    items = [{ role: "user", content: `Start the ${title} ${refresh ? "refresher" : "lesson"}.` }]; // the chat opens on a student turn
     const now = Date.now();
     showLessonChat = false;
     let run = null; // a lesson already under way is closed as stopped first
-    try { run = tracker?.startRun({ lessonId: id, lessonV: window.BarebonesLessonTracker.lessonVersion(id, LESSONS[id].files), sim: simMode }) || null; } catch { /* untracked */ }
+    try { run = tracker?.startRun({ lessonId: id, lessonV: window.BarebonesLessonTracker.lessonVersion(id, LESSONS[id].files), sim: simMode, refresh }) || null; } catch { /* untracked */ }
     lesson = { id, at: 0, wait: "next", startedAt: now, stepAt: now, times: {}, xp: 0, streak: 0, best: 0, right: 0, asked: 0, missed: [], run };
+    if (refresh) { // the marked rounds and the exam, in order; the steps behind a missed question join after its round
+      lesson.mode = "refresh";
+      lesson.queue = window.BEAR_LESSONS[id].steps.flatMap((x, n) => (x.task.type === "questions" ? [n] : []));
+      lesson.qi = 0;
+      lesson.at = lesson.queue[0];
+    }
     seenN = 0; // all of it is new
     setFull(true);
     lessonShow();
@@ -922,17 +955,28 @@
     if (!lesson || busy || lesson.wait !== "next") return;
     if (!lessonStep()) return lessonAssets(lesson.id).then(() => render(), () => render(false, "The lesson couldn't load. Check your connection."));
     const now = Date.now(), x = lessonStep();
-    track("leaveStep", { short: lesson.short });
+    track("leaveStep");
     lesson.times[x.id] = (lesson.times[x.id] || 0) + (now - lesson.stepAt);
     lesson.stepAt = now;
     const steps = lessonData().steps, missed = (lesson.missed || []).map((id) => steps.findIndex((s) => s.id === id)).filter((n) => n >= 0);
+    if (lesson.mode === "refresh") {
+      if (x.task.type === "questions") { // teach what this round missed (all of its steps when the marking can't be read)
+        const miss = lesson.marked?.at === lesson.at && lesson.marked.missed ? lesson.marked.missed : x.task.questions.map((_, i) => i);
+        const ids = new Set(miss.flatMap((i) => x.task.teaches?.[i] || []));
+        lesson.queue.splice(lesson.qi + 1, 0, ...steps.flatMap((s, n) => (ids.has(s.id) && !lesson.queue.includes(n) ? [n] : [])));
+        lesson.marked = null;
+      }
+      lesson.qi++;
+      if (lesson.qi >= lesson.queue.length) return lessonEnd(true);
+      lesson.at = lesson.queue[lesson.qi];
+      return lessonShow();
+    }
     if (lesson.back != null) { // in the redo round
       lesson.redo.shift();
       if (lesson.redo.length) lesson.at = lesson.redo[0];
       else { lesson.at = lesson.back; lesson.back = null; lesson.redo = null; lesson.missed = []; }
     } else {
       let n = lesson.at + 1;
-      while (lesson.short && steps[n]?.optional) track("skipStep", trackStep(steps[n++])); // short on time: optional steps are skipped
       if (steps[n]?.redo && missed.length) { // the ones they missed, once more, before the exam question
         lesson.back = n;
         lesson.redo = missed;
@@ -946,13 +990,14 @@
   // Done: how long it took, overall and per half (time on each step, a break included, is in the console).
   function lessonEnd(done) {
     if (!lesson) return;
-    track("endRun", done ? "done" : "stopped", { short: lesson.short });
+    track("endRun", done ? "done" : "stopped");
     if (done) {
-      const steps = lessonData().steps, mins = (ms) => Math.max(1, Math.round(ms / 60000));
+      const steps = lessonData().steps, mins = (ms) => { const m = Math.max(1, Math.round(ms / 60000)); return `${m} minute${m === 1 ? "" : "s"}`; };
       const part = (p) => steps.filter((x) => x.part === p).reduce((t, x) => t + (lesson.times[x.id] || 0), 0);
       console.table(Object.fromEntries(steps.map((x) => [x.id, { seconds: Math.round((lesson.times[x.id] || 0) / 1000) }])));
       items.push({ role: "mile", kind: "end", next: window.BarebonesLessons?.next?.(lesson.id) || null, ...lessonStats() },
-        { role: "assistant", content: `That's the ${LESSONS[lesson.id]?.kind === "test" ? "test" : "lesson"} done: ${mins(Date.now() - lesson.startedAt)} minutes in all (first half ${mins(part(1))}, second half ${mins(part(2))}).` });
+        { role: "assistant", content: lesson.mode === "refresh" ? `That's the refresher done: ${mins(Date.now() - lesson.startedAt)} in all.`
+          : `That's the ${LESSONS[lesson.id]?.kind === "test" ? "test" : "lesson"} done: ${mins(Date.now() - lesson.startedAt)} in all (first half ${mins(part(1))}, second half ${mins(part(2))}).` });
     } else {
       items.push({ role: "assistant", content: "Lesson stopped." });
     }
@@ -994,7 +1039,8 @@
     }
     const parts = Math.max(...d.steps.map((x) => x.part || 1));
     // In the redo round the bar holds where the lesson left off.
-    const pct = Math.round((lesson.back != null ? lesson.back : lesson.at + (lesson.wait === "next" ? 1 : 0)) / d.steps.length * 100);
+    const pct = lesson.mode === "refresh" ? Math.round((lesson.qi + (lesson.wait === "next" ? 1 : 0)) / lesson.queue.length * 100)
+      : Math.round((lesson.back != null ? lesson.back : lesson.at + (lesson.wait === "next" ? 1 : 0)) / d.steps.length * 100);
     const fill = head.querySelector(".bl-fill"), bar = head.querySelector(".bl-progress");
     if (fill.style.width !== `${pct}%`) { fill.style.width = `${pct}%`; restart(fill, "is-moving"); }
     bar.setAttribute("aria-valuenow", pct);
@@ -1127,7 +1173,7 @@
 
     const part = x.part || 1, partName = d.parts?.[part];
     const head = `<header class="ls-head${inCls(fresh.step)}"><div class="ls-bear" aria-hidden="true"></div><div class="ls-titles">
-      <p class="ls-kicker">${redo ? "Review" : `Part ${part}${partName ? ` · ${esc(partName)}` : ""}`}</p>
+      <p class="ls-kicker">${redo ? "Review" : lesson.mode === "refresh" ? (x.task.type === "questions" ? "Refresher" : "Refresher · what you missed") : `Part ${part}${partName ? ` · ${esc(partName)}` : ""}`}</p>
       <h2 class="ls-title">${esc(x.title || d.title)}</h2></div></header>`;
     const pics = extrasHtml({ extras: (step.extras || []).filter((e) => e.type === "visual" || e.type === "img") }, stepAt);
     const body = (beats.length ? "" : pics ? `<div class="ls-pic${inCls(fresh.step)}">${pics}</div>` : "") + beats.slice(0, shown + 1).map((b, i) => `<div class="ls-beat${i < shown ? " is-read" : ""}${inCls(fresh.step ? i === 0 : fresh.beat && i === shown)}">${paragraphs(b)}</div>${i === 0 && pics ? `<div class="ls-pic${inCls(fresh.step)}">${pics}</div>` : ""}`).join("");
@@ -1155,7 +1201,7 @@
       : error ? `<p class="bear-status is-error">${esc(error)} <button type="button" data-act="retry">Try again</button></p>`
       : stuck ? `<p class="bear-status is-error">Bear didn't get to answer that. <button type="button" data-act="retry">Try again</button></p>` : "";
     const go = !done ? `<button type="button" class="ls-go" data-act="lesson-beat">Continue</button>`
-      : lesson.wait === "next" && !pending && !error ? `<button type="button" class="ls-go${inCls(fresh.fb || (fresh.task && t.type === "next"))}" data-act="lesson-next">${esc(t.label || "Continue")}</button>${t.short && !lesson.short && lesson.back == null ? `<button type="button" class="ls-short" data-act="lesson-short">${esc(t.short)}</button>` : ""}` : "";
+      : lesson.wait === "next" && !pending && !error ? `<button type="button" class="ls-go${inCls(fresh.fb || (fresh.task && t.type === "next"))}" data-act="lesson-next">${esc(t.label || "Continue")}</button>` : "";
     const asking = panel.classList.contains("bl-asking");
     return `<div class="ls">${mileAt >= 0 ? (fresh.step ? `<div class="bl-new">${mileHtml(items[mileAt])}</div>` : mileHtml(items[mileAt])) : ""}${head}<div class="ls-body">${body}</div>${task}${fb}${aside}${status}
       <div class="ls-foot">${go}<button type="button" class="ls-ask" data-act="lesson-ask" aria-expanded="${asking}">${asking ? "Hide the question box" : "Ask Bear a question"}</button></div></div>`;
@@ -1194,6 +1240,24 @@
     voiceStep();
     const smooth = calm() ? "auto" : "smooth";
     (els.log.querySelector(".ls-task.ls-in") || [...els.log.querySelectorAll(".ls-beat")].at(-1))?.scrollIntoView({ block: "nearest", behavior: smooth });
+  }
+
+  const REFRESH_ASK = " Refresher: begin with [missed: 2, 4] (the questions not fully right) or [missed: none].";
+  // Which questions (0-based) a refresher round missed: Bear's [missed: …] tag; else his "2. Wrong" lines; else, for one
+  // question, its score. null when it can't be told, and then the round's steps are all taught.
+  function missedOf(tag, reply, n, score) {
+    if (tag != null) {
+      if (/\bnone\b/i.test(tag)) return [];
+      const qs = (tag.match(/\d+/g) || []).map(Number).filter((q) => q >= 1 && q <= n);
+      if (qs.length) return [...new Set(qs)].map((q) => q - 1);
+    }
+    const said = new Map();
+    for (const [, q, v] of reply.matchAll(/^[\s*_]*(\d{1,2})[.):][\s*_]*(right|correct|partly|partially|wrong|not yet|incorrect)\b/gim)) {
+      if (!said.has(Number(q))) said.set(Number(q), /^(right|correct)$/i.test(v));
+    }
+    if (said.size) return [...Array(n).keys()].filter((i) => said.get(i + 1) !== true);
+    if (n === 1 && score) return score.got === score.of ? [] : [0];
+    return null;
   }
 
   // The biggest got/of in Bear's marking is the total (the parts come first, out of less).
@@ -1243,7 +1307,11 @@
     box.sent = true;
     save();
     saveLesson();
-    send(text, { note: `${g?.note ? `${g.note} ` : ""}[Their answers to your question boxes "${box.title}": mark each one.]`, mark: true }, true); // auto: leaves the chat bar alone
+    let note = `${g?.note ? `${g.note} ` : ""}[Their answers to your question boxes "${box.title}": mark each one.]`;
+    // A refresher round asks which questions to teach. When that won't fit the 1,200 characters, his "2. Wrong" lines
+    // (or, for one question, the score) tell instead.
+    if (box.lesson && lesson?.mode === "refresh" && note.length + REFRESH_ASK.length <= 1200) note += REFRESH_ASK;
+    send(text, { note, mark: true }, true); // auto: leaves the chat bar alone
     els.input.focus(); // the button that had focus is gone
   }
 
@@ -1452,12 +1520,15 @@
       if (mine === gen) {
         // A lesson reply opens with Bear's verdict tag (system-prompt.txt LESSONS): it becomes a badge, and the XP.
         let reply = String(body.reply || ""), verdict = null, score = null;
+        const missTag = reply.match(/\[missed:\s*([^\]]*)\]/i); // a refresher round: which questions to teach
+        if (missTag) reply = reply.replace(missTag[0], "").trim();
         const tag = reply.match(/^\s*\[(right|partly|not yet)\]\s*/i);
         if (tag) { reply = reply.slice(tag[0].length); verdict = { right: "right", partly: "partly", "not yet": "not" }[tag[1].toLowerCase()]; }
         if (lesson?.wait === "answer") {
           if (mark && (score = bestScore(reply))) verdict = score.got / score.of >= 0.9 ? "right" : score.got / score.of >= 0.4 ? "partly" : "not"; // a lost mark is "nearly"
           track("outcome", { outcome: verdict, got: score?.got ?? null, of: score?.of ?? null }); // before an unscored step hides it
           const x = lessonStep();
+          if (mark && lesson.mode === "refresh" && x?.task.type === "questions") lesson.marked = { at: lesson.at, missed: missedOf(missTag?.[1] ?? null, reply, x.task.questions.length, score) };
           if (x?.unscored) verdict = score = null; // "a guess is fine": no badge, and the streak can't break
           reward = { verdict, xp: award(verdict, score ? score.got * (x?.id === "exam" ? 2 : 1) * 2 : x?.task.type === "questions" ? 20 : 15, Boolean(score)) };
         } else verdict = null; // a side question: no badge

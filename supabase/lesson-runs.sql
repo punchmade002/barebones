@@ -14,7 +14,7 @@
 --   {"sent_at": "<the browser's clock when it sent this>",
 --    "runs": [{"run": {"run_id": "<uuid>", "lesson_id": "maths-statistics-1", "lesson_v": "4",
 --            "started_at": "...", "ended_at": null, "status": "open",
---            "short": false, "sim": false, "device": "desktop", "test": false},
+--            "refresh": false, "sim": false, "device": "desktop", "test": false},
 --    "steps": [{"seq": 0, "step_id": "intro", "part": 1, "kind": "next", "attempt": 1,
 --               "skipped": false, "shown_at": "...", "active_ms_to_answer": null,
 --               "active_ms_after": 41000, "wall_ms": 45000, "beats": 3,
@@ -42,7 +42,7 @@ create table if not exists public.lesson_runs (
   started_at timestamptz not null,
   ended_at timestamptz,
   status text not null default 'open' check (status in ('open', 'stopped', 'done')),
-  short boolean not null default false,
+  refresh boolean not null default false,   -- a refresher run: marked rounds and exam, then only the steps behind missed questions
   sim boolean not null default false,
   device text check (device is null or device in ('mobile', 'tablet', 'desktop')),
   test boolean not null default false,
@@ -365,10 +365,10 @@ begin
       end if;
       insert into public.lesson_runs as r
         (run_id, user_id, lesson_id, lesson_v, started_at, ended_at, status,
-         short, sim, device, test, is_admin)
+         refresh, sim, device, test, is_admin)
       values
         (v_run_id, v_uid, v_lesson, v_ver, v_started, v_ended, v_status,
-         public.lesson_bool(v_run->>'short'),
+         public.lesson_bool(v_run->>'refresh'),
          public.lesson_bool(v_run->>'sim'),
          v_device,
          public.lesson_bool(v_run->>'test'),
@@ -384,7 +384,7 @@ begin
     end if;
 
     -- Resends are harmless: the furthest status wins (done > stopped > open),
-    -- the latest end time is kept, short / test / sim only ever turn on.
+    -- the latest end time is kept, refresh / test / sim only ever turn on.
     update public.lesson_runs r set
       status = case
         when array_position(array['open', 'stopped', 'done'], v_status)
@@ -394,7 +394,7 @@ begin
         when v_ended is null then r.ended_at
         when r.ended_at is null then v_ended
         else greatest(r.ended_at, v_ended) end,
-      short = r.short or public.lesson_bool(v_run->>'short'),
+      refresh = r.refresh or public.lesson_bool(v_run->>'refresh'),
       test = r.test or public.lesson_bool(v_run->>'test'),
       sim = r.sim or public.lesson_bool(v_run->>'sim'),
       is_admin = r.is_admin or v_admin,
@@ -541,24 +541,42 @@ $$;
 
 -- ── Reading (admins only) ───────────────────────────────────────────────
 
--- One JSON object. Every count in "lessons" and "steps" is on each student's
--- FIRST run of the lesson (of that version; on the pooled row, of any
--- version), so a student who replays a lesson counts once and their faster,
--- better-informed replay doesn't pull the times and first-try rates. Replays
--- are counted on their own (replay_runs, replay_*).
+-- One JSON object. There are two kinds of run: a full lesson, and a
+-- refresher (the student picks it on a screen before the lesson: it plays only
+-- the marked rounds and the exam, then re-teaches only the steps behind the
+-- questions they missed). A refresher sees a small part of the lesson, picked
+-- by what the student got wrong, so it is kept apart from everything else.
+--
+-- Full-lesson counts are on each student's FIRST run of the lesson (of that
+-- version; on the pooled row, of any version), and only when that run is a
+-- full one. "First" means first of either kind: a student whose first run was
+-- a refresher has already seen the questions, so their later full runs are
+-- replays. A student who replays counts once, so their faster, better-informed
+-- replay doesn't pull the times and first-try rates. Full replays are counted
+-- on their own (replay_runs, replay_*).
 --   lessons: per lesson and version (lesson_v = null on the "all versions" row):
---            runs (every run), replay_runs, n_users, first_runs; of first runs:
+--            runs (every run, both kinds), n_users (every student, both
+--            kinds), replay_runs (full runs that aren't the student's first
+--            run), first_runs (first runs that are full); of those:
 --            finished, stopped, abandoned, in_progress, n_ended, finish_rate,
---            n_no_steps (ended with no step stored), short_runs, n_incomplete
---            (finished but a visit is missing or the active time is longer
---            than the run, so not timed). Minutes are on each student's FIRST
---            TIMED run (complete, finished, full) instead, so stopping once and
---            finishing in a later run still counts: n_timed, mean/median/p25/
---            p75 active, median/mean wall, and mean_min split into reading,
---            answering and feedback (mean_read/answer/feedback_min); the same
---            for short-mode runs (short_*); later timed full runs by the same
---            student (replay_n_timed, replay_median_min).
---   steps:   per lesson, version and step: first attempts of first runs.
+--            n_no_steps (ended with no step stored), n_incomplete (finished
+--            but a visit is missing or the active time is longer than the run,
+--            so not timed). Full minutes are on each student's FIRST TIMED run
+--            (complete and finished) of either kind, used only when it is a
+--            full run, so stopping once and finishing in a later run still
+--            counts, and a full run after a finished refresher doesn't:
+--            n_timed, mean/median/p25/p75 active, median/mean wall, and
+--            mean_min split into reading, answering and feedback
+--            (mean_read/answer/feedback_min); later timed full runs by the
+--            same student (replay_n_timed, replay_median_min).
+--            Refreshers on their own: refresh_runs (every refresher),
+--            refresh_users (students who took one), refresh_finished, and
+--            minutes from each student's FIRST TIMED REFRESHER, whatever full
+--            runs came before it (a refresher is often revision after the
+--            full lesson): refresh_n_timed, refresh_mean/median/p25/p75_min.
+--   steps:   per lesson, version and step: first attempts of first runs that
+--            are full. A refresher never feeds a step (not its right rate,
+--            times, or "left here" counts).
 --            Time to answer from every answered visit, split into reading
 --            before the question comes up (median_read_s) and time on the
 --            question itself (n/mean/median_question_s); time after answering
@@ -572,7 +590,8 @@ $$;
 --            redo round.
 --   hidden:  per lesson, runs the admin / simulator switches are hiding
 --   runs:    each lesson's 300 most recent runs in scope, excluded ones too
---            (so they can be put back), with a short user handle (user_ref)
+--            (so they can be put back), with a 10-character user handle
+--            (user_ref) and whether each is a refresher (refresh)
 -- Test runs, excluded runs and excluded accounts are never counted. An open
 -- run counts as in progress until its last activity (the end of its latest
 -- step visit) is an hour old, then as abandoned.
@@ -623,7 +642,7 @@ begin
   -- Every run, with its per-run flags worked out once.
   allx as (
     select r.run_id, r.user_id, r.lesson_id, r.lesson_v, r.started_at, r.ended_at, r.status,
-      r.short, r.sim, r.device, r.is_admin, r.excluded,
+      r.refresh, r.sim, r.device, r.is_admin, r.excluded,
       t.visits, t.max_seq, t.last_seq, t.active_ms, t.wall_ms, t.read_ms, t.answer_ms, t.feedback_ms,
       left(md5(r.user_id::text), 10) as user_ref,
       exists (select 1 from public.lesson_excluded_users u where u.user_id = r.user_id) as user_excluded,
@@ -648,12 +667,17 @@ begin
       row_number() over (partition by x.user_id, x.lesson_id, x.lesson_v order by x.started_at, x.run_id) = 1 as first_v,
       row_number() over (partition by x.user_id, x.lesson_id order by x.started_at, x.run_id) = 1 as first_all,
       -- each student's first timed run: a student who stopped once and came back later (a new run, as a lesson isn't
-      -- restored across tabs) is timed on the run they finished. Short or full, it's their first: a full run after a
-      -- finished short one is a replay (they've seen the lesson).
+      -- restored across tabs) is timed on the run they finished. Refresher or full, it's their first: a full run after
+      -- a finished refresher is a replay (they've seen the questions).
       row_number() over (partition by x.user_id, x.lesson_id, x.lesson_v, (x.state = 'finished' and x.complete and x.plausible)
         order by x.started_at, x.run_id) = 1 as first_timed_v,
       row_number() over (partition by x.user_id, x.lesson_id, (x.state = 'finished' and x.complete and x.plausible)
-        order by x.started_at, x.run_id) = 1 as first_timed_all
+        order by x.started_at, x.run_id) = 1 as first_timed_all,
+      -- each student's first timed refresher, whatever came before it (often revision after the full lesson)
+      row_number() over (partition by x.user_id, x.lesson_id, x.lesson_v, x.refresh, (x.state = 'finished' and x.complete and x.plausible)
+        order by x.started_at, x.run_id) = 1 as first_timed_kind_v,
+      row_number() over (partition by x.user_id, x.lesson_id, x.refresh, (x.state = 'finished' and x.complete and x.plausible)
+        order by x.started_at, x.run_id) = 1 as first_timed_kind_all
     from allx x
     where not x.excluded and not x.user_excluded
       and (include_admin or not x.is_admin)
@@ -664,7 +688,8 @@ begin
     select s.*, g.pooled,
       case when g.pooled then null else s.lesson_v end as lv,
       case when g.pooled then s.first_all else s.first_v end as is_first,
-      s.timed and case when g.pooled then s.first_timed_all else s.first_timed_v end as is_ft
+      s.timed and case when g.pooled then s.first_timed_all else s.first_timed_v end as is_ft,
+      s.refresh and s.timed and case when g.pooled then s.first_timed_kind_all else s.first_timed_kind_v end as is_rft
     from scoped s
     cross join (values (false), (true)) as g(pooled)
   ),
@@ -673,58 +698,66 @@ begin
       r.lesson_id,
       r.lv as lesson_v,
       count(*) as runs,
-      count(*) filter (where not r.is_first) as replay_runs,
+      count(*) filter (where not r.is_first and not r.refresh) as replay_runs,
       count(distinct r.user_id) as n_users,
-      count(*) filter (where r.is_first) as first_runs,
-      count(*) filter (where r.is_first and r.state = 'finished') as finished,
-      count(*) filter (where r.is_first and r.state = 'stopped') as stopped,
-      count(*) filter (where r.is_first and r.state = 'abandoned') as abandoned,
-      count(*) filter (where r.is_first and r.state = 'in_progress') as in_progress,
-      count(*) filter (where r.is_first and r.state <> 'in_progress') as n_ended,
-      round(count(*) filter (where r.is_first and r.state = 'finished')::numeric
-        / nullif(count(*) filter (where r.is_first and r.state <> 'in_progress'), 0), 3) as finish_rate,
-      count(*) filter (where r.is_first and r.state <> 'in_progress' and r.visits is null) as n_no_steps,
-      count(*) filter (where r.is_first and r.short) as short_runs,
-      count(*) filter (where r.is_first and r.state = 'finished' and not r.timed) as n_incomplete,
-      -- full runs (no optional step skipped)
-      count(*) filter (where r.is_ft and not r.short) as n_timed,
-      round(avg(r.active_ms) filter (where r.is_ft and not r.short) / 60000.0, 2) as mean_min,
+      -- full runs that are the student's first run of either kind
+      count(*) filter (where r.is_first and not r.refresh) as first_runs,
+      count(*) filter (where r.is_first and not r.refresh and r.state = 'finished') as finished,
+      count(*) filter (where r.is_first and not r.refresh and r.state = 'stopped') as stopped,
+      count(*) filter (where r.is_first and not r.refresh and r.state = 'abandoned') as abandoned,
+      count(*) filter (where r.is_first and not r.refresh and r.state = 'in_progress') as in_progress,
+      count(*) filter (where r.is_first and not r.refresh and r.state <> 'in_progress') as n_ended,
+      round(count(*) filter (where r.is_first and not r.refresh and r.state = 'finished')::numeric
+        / nullif(count(*) filter (where r.is_first and not r.refresh and r.state <> 'in_progress'), 0), 3) as finish_rate,
+      count(*) filter (where r.is_first and not r.refresh and r.state <> 'in_progress' and r.visits is null) as n_no_steps,
+      count(*) filter (where r.is_first and not r.refresh and r.state = 'finished' and not r.timed) as n_incomplete,
+      -- full runs that are the student's first timed run of either kind
+      count(*) filter (where r.is_ft and not r.refresh) as n_timed,
+      round(avg(r.active_ms) filter (where r.is_ft and not r.refresh) / 60000.0, 2) as mean_min,
       round((percentile_cont(0.5) within group (order by r.active_ms)
-        filter (where r.is_ft and not r.short))::numeric / 60000.0, 2) as median_min,
+        filter (where r.is_ft and not r.refresh))::numeric / 60000.0, 2) as median_min,
       round((percentile_cont(0.25) within group (order by r.active_ms)
-        filter (where r.is_ft and not r.short))::numeric / 60000.0, 2) as p25_min,
+        filter (where r.is_ft and not r.refresh))::numeric / 60000.0, 2) as p25_min,
       round((percentile_cont(0.75) within group (order by r.active_ms)
-        filter (where r.is_ft and not r.short))::numeric / 60000.0, 2) as p75_min,
-      round(avg(r.wall_ms) filter (where r.is_ft and not r.short) / 60000.0, 2) as mean_wall_min,
+        filter (where r.is_ft and not r.refresh))::numeric / 60000.0, 2) as p75_min,
+      round(avg(r.wall_ms) filter (where r.is_ft and not r.refresh) / 60000.0, 2) as mean_wall_min,
       round((percentile_cont(0.5) within group (order by r.wall_ms)
-        filter (where r.is_ft and not r.short))::numeric / 60000.0, 2) as median_wall_min,
+        filter (where r.is_ft and not r.refresh))::numeric / 60000.0, 2) as median_wall_min,
       -- mean_min split three ways (means, so the three add up to it)
-      round(avg(r.read_ms) filter (where r.is_ft and not r.short) / 60000.0, 2) as mean_read_min,
-      round(avg(r.answer_ms) filter (where r.is_ft and not r.short) / 60000.0, 2) as mean_answer_min,
-      round(avg(r.feedback_ms) filter (where r.is_ft and not r.short) / 60000.0, 2) as mean_feedback_min,
-      -- short-mode runs (optional steps skipped)
-      count(*) filter (where r.is_ft and r.short) as short_n_timed,
-      round(avg(r.active_ms) filter (where r.is_ft and r.short) / 60000.0, 2) as short_mean_min,
-      round((percentile_cont(0.5) within group (order by r.active_ms)
-        filter (where r.is_ft and r.short))::numeric / 60000.0, 2) as short_median_min,
+      round(avg(r.read_ms) filter (where r.is_ft and not r.refresh) / 60000.0, 2) as mean_read_min,
+      round(avg(r.answer_ms) filter (where r.is_ft and not r.refresh) / 60000.0, 2) as mean_answer_min,
+      round(avg(r.feedback_ms) filter (where r.is_ft and not r.refresh) / 60000.0, 2) as mean_feedback_min,
       -- later timed full runs by the same student (replays)
-      count(*) filter (where r.timed and not r.is_ft and not r.short) as replay_n_timed,
+      count(*) filter (where r.timed and not r.is_ft and not r.refresh) as replay_n_timed,
       round((percentile_cont(0.5) within group (order by r.active_ms)
-        filter (where r.timed and not r.is_ft and not r.short))::numeric / 60000.0, 2) as replay_median_min,
+        filter (where r.timed and not r.is_ft and not r.refresh))::numeric / 60000.0, 2) as replay_median_min,
+      -- refreshers: every one, and minutes from each student's first timed refresher
+      count(*) filter (where r.refresh) as refresh_runs,
+      count(distinct r.user_id) filter (where r.refresh) as refresh_users,
+      count(*) filter (where r.refresh and r.state = 'finished') as refresh_finished,
+      count(*) filter (where r.is_rft) as refresh_n_timed,
+      round(avg(r.active_ms) filter (where r.is_rft) / 60000.0, 2) as refresh_mean_min,
+      round((percentile_cont(0.5) within group (order by r.active_ms)
+        filter (where r.is_rft))::numeric / 60000.0, 2) as refresh_median_min,
+      round((percentile_cont(0.25) within group (order by r.active_ms)
+        filter (where r.is_rft))::numeric / 60000.0, 2) as refresh_p25_min,
+      round((percentile_cont(0.75) within group (order by r.active_ms)
+        filter (where r.is_rft))::numeric / 60000.0, 2) as refresh_p75_min,
       min(r.started_at) as first_run,
       max(r.started_at) as last_run
     from rx r
     group by r.lesson_id, r.lv, r.pooled
   ),
-  -- Step visits of first runs. A visit is closed (its times are final) unless
-  -- it's the last one stored for a run that hasn't ended: that one may be the
-  -- copy the browser sends of the step still on screen.
+  -- Step visits of first runs that are full (a refresher never feeds a step). A
+  -- visit is closed (its times are final) unless it's the last one stored for a
+  -- run that hasn't ended: that one may be the copy the browser sends of the
+  -- step still on screen.
   visits as (
     select s.*, r.lesson_id, r.lv, r.pooled, r.user_id, r.state,
       (s.seq < r.max_seq or s.skipped or r.status in ('done', 'stopped')) as closed
     from public.lesson_steps s
     join rx r on r.run_id = s.run_id
-    where r.is_first
+    where r.is_first and not r.refresh
   ),
   -- The first visit to each step in each run (redo-round visits left out).
   first_visits as (
@@ -801,7 +834,7 @@ begin
     ) p
     group by lesson_id, lv, pooled, step_id
   ),
-  -- First runs that ended (stopped, or abandoned) and the visit they were last on.
+  -- Full first runs that ended (stopped, or abandoned) and the visit they were last on.
   lefts as (
     select r.lesson_id, r.lv, s.step_id,
       count(*) as n_left,
@@ -809,7 +842,7 @@ begin
       count(*) filter (where s.attempt > 1) as n_left_redo
     from rx r
     join public.lesson_steps s on s.run_id = r.run_id and s.seq = r.last_seq
-    where r.is_first and r.state in ('stopped', 'abandoned')
+    where r.is_first and not r.refresh and r.state in ('stopped', 'abandoned')
     group by r.lesson_id, r.lv, r.pooled, s.step_id
   ),
   redo as (
@@ -832,9 +865,9 @@ begin
   ),
   recent as (
     select x.run_id, x.lesson_id, x.lesson_v, x.started_at, x.ended_at, x.status, x.state,
-      x.short, x.sim, x.device, x.is_admin, x.excluded, x.user_ref, x.user_excluded,
+      x.refresh, x.sim, x.device, x.is_admin, x.excluded, x.user_ref, x.user_excluded,
       x.complete, x.plausible,
-      case when sc.run_id is null then null else not sc.first_v end as replay,
+      case when sc.run_id is null then null else not sc.first_v and not x.refresh end as replay,
       round(x.active_ms / 60000.0, 2) as active_min,
       round(x.wall_ms / 60000.0, 2) as wall_min,
       coalesce(x.visits, 0) as visits,

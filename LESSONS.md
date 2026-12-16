@@ -33,7 +33,7 @@ Run it with `deno test -A tests/lessons.test.cjs`.
   needs to have a lot of time and thought behind it." Design before code.
 - Bear leads it. Bear's teaching is fixed text, written and checked here. The model only answers what the
   student types, and marks their boxes.
-- **A chapter is a numbered series, then a chapter test** (user, 2026-12-14: "break them up into prob 1, 2, 3 etc,
+- **A chapter is a numbered series, then two chapter tests** (user, 2026-12-14: "break them up into prob 1, 2, 3 etc,
   each covering a few different topics, then create a revision package for the end as well, where nothing is
   taught but everything is tested. This should become standard practice"):
   - The chapter's lessons are numbered and titled by the series, basic first: "Probability 1: Outcomes and
@@ -41,13 +41,14 @@ Run it with `deno test -A tests/lessons.test.cjs`.
   - Each lesson covers a few related topics (skills, or the chapter's learning outcomes), so a student can tell
     them apart. Osmosis gained step A4b on diffusion and active transport (the rest of bio25.1), which exams ask
     students to distinguish.
-  - Every chapter ends with a premade **chapter test**: nothing taught, everything tested (§19).
+  - Every chapter ends with two premade **chapter tests**, a basic test and a master test (working names; user,
+    2026-12-16). Nothing is taught in either (§19).
 - It leaves practical and investigation outcomes alone (bio25.3, rate of osmosis, has no lesson). Where a topic
   touches coursework, Bear says once that he can't help with the student's own Investigation, and the note carries
   the coursework guard.
 - It is mostly teaching. Checks serve the teaching: they come after each idea, they don't replace it. The user
   rejected osmosis v1 (about 7 of 35 minutes teaching): "just asking questions won't teach anyone anything".
-  The chapter test is the one exception, by design: it comes after the teaching and teaches nothing (§19).
+  The chapter tests are the one exception, by design: they come after the teaching and teach nothing (§19).
 - It is as visual as is helpful: each new idea gets the picture that teaches it best (§13).
 - **Out of scope:**
   - Maths now gets Bear-led series like every subject (user, 2026-12-14). The older maths skill lessons
@@ -67,7 +68,7 @@ were launched at once, the user stopped it: "you're jumping the gun". Taking day
 | 3. Build | `lessons/<id>.js`, `lessons/<id>-visuals.js`, `drafts/lessons/<subject>/<id>-visuals-preview.html` (copy osmosis's preview and change its one `<script src>`) | |
 | 4. Fact-check and critique | A log at the end of the outline: what each critic found and what changed | |
 | 5. Play-through | §17's checks, then the user plays it | The user's changes, then sign-off |
-| 6. Chapter test | After the chapter's last lesson is signed off: `drafts/lessons/<subject>/<chapter>-test-outline.md`, then the build, checks and play-through as above (§19) | The user agrees the outline, then signs it off |
+| 6. Chapter tests | After the chapter's last lesson is signed off: two tests, the basic test and the master test (§19). Each gets an outline in `drafts/lessons/<subject>/`, then the build, checks and play-through as above. Their file names wait on their names (§19, open) | The user agrees each outline, then signs each test off |
 
 Osmosis's drafts keep their older names (`02-outline*.md`, `visuals-preview.html`).
 
@@ -86,10 +87,12 @@ Osmosis's drafts keep their older names (`02-outline*.md`, `visuals-preview.html
 1. The decisions carried over, and what changed from the last version, with the reason for each change.
 2. An honest time table, with teaching and testing minutes (§6).
 3. The visuals list.
-4. The numbered steps, each with its minutes, purpose and check.
+4. The numbered steps, each with its minutes, purpose and check. Each marked round and the exam has a `Teaches:`
+   line (§23).
 5. **The 15-minute and 5-minute versions**, each with its teaching and testing minutes. Each must work on its own,
    and the 5-minute one must still be genuinely valuable: one idea taught with its visual, and one question that
-   checks transfer, not copying. They are "not built" until the player can run a chosen length (§14).
+   checks transfer, not copying. They are not built. The short option a student sees is now the refresher (§23), not
+   a chosen length (user, 2026-12-16), so these versions feed nothing planned for now (§18).
 6. The fix rule by mistake kind (art. 16).
 7. The misconceptions, each with its source and refutation.
 8. Any analogy not in the notes, listed for the user (§4).
@@ -107,7 +110,7 @@ Osmosis's drafts keep their older names (`02-outline*.md`, `visuals-preview.html
 
 Fix what they find, then the novice walks through again. Every critic recounts the teaching share.
 
-**Fact-check** (stage 4), covering the short versions too. Two checks:
+**Fact-check** (stage 4), covering the 15- and 5-minute versions too. Two checks:
 1. Every say, reply, model answer and diagram label against the `content/<subject>/` notes.
 2. Every mark allocation and quoted scheme wording against the scheme images, `exam-images/<subject>/<year>/*-ms-*`.
 
@@ -120,7 +123,7 @@ sign-off.
 the old candidate files, such as `drafts/lessons/maths/01-candidates.md`, are kept for their evidence.)
 - **Basic first.** Order the chapter's topics by what each needs: prerequisites before the topics that use them,
   then by level (Junior Cycle, then Ordinary, then Higher). Lesson 1 is the most basic concepts of the chapter.
-  Exam marks don't decide the order; they decide each lesson's ending and how much its chapter test asks.
+  Exam marks don't decide the order; they decide each lesson's ending and how much its chapter tests ask.
 - **A few topics a lesson.** Usually two to four, grouped so the student meets the ones they must tell apart
   together. Aim for about 25-30 minutes at §6's rates. A single topic is a lesson only when it is big enough.
 - **Every topic exactly once.** Every skill (maths) or learning outcome of the chapter is in exactly one lesson,
@@ -171,12 +174,12 @@ reviewer asks for an extra worked or half-done step, leave it out and list it fo
 | `A0` | The hook: a concrete everyday puzzle (limp celery goes crisp in water; salted cucumber goes limp), said plainly: what happens, why it's surprising, and what this lesson will explain | unscored typed step: a direct prediction about the outcome, with the choices named ("into the celery or out of it?"; **Ask directly**, §7). Bear reads what they wrote and doesn't teach yet. |
 | `A1`… | Teach A: one model, one new idea per step (art. 8), a check after most | The model is the notes' own, kept all the way through. Never two models of one idea. |
 | from `A5` on, through B and C | **The fade (art. 9):** worked example, then half-done, then the exam done alone | See below |
-| `round-1` | First marked round | questions on Sonnet (§10) |
+| `round-1` | First marked round | questions on Sonnet (§10), with `teaches` (§23) |
 | `half` | Halfway | `milestone: "half"`, label "Start the second half", ends part 1 |
 | `B0`…, `C1`… | Teach B, Teach C: the same pattern; misconceptions confronted by name (art. 16, 18) | |
-| `round-2` | Second marked round | questions on Sonnet |
+| `round-2` | Second marked round | questions on Sonnet, with `teaches` (§23) |
 | `before` | Habits for the paper | `redo: true`: missed taps come back just before this |
-| `exam` | A real past exam question (§12) | questions on Sonnet. No notes or hints. |
+| `exam` | A real past exam question (§12) | questions on Sonnet, with `teaches` (§23). No notes or hints. |
 | `close` | Back to the hook with a fresh case. "A quick re-check in a few days will make it stick." (art. 6) | unscored typed step |
 
 **The fade, as osmosis does it:**
@@ -226,8 +229,10 @@ different organism, landform or river, a different paper's picture.
   end message reports "first half" and "second half".
 - Every series lesson ends on a real exam question on its own topics, where the bank has one. A lesson whose
   topics have no past-paper part (some Junior Cycle basics) ends on a question written to the scheme's style, and
-  the outline says so. Shorter versions aren't built yet (§14).
+  the outline says so. The short option is the refresher (§23); the outline's 15- and 5-minute versions aren't
+  built (§14).
 - Osmosis is about 30 minutes in the registry, DNA and RNA 25, the genetic code 30 (guesses, by the rates above). Target length per subject is open (§18).
+- A lesson's `minutes` in the registry are the full lesson's, never the refresher's (user, 2026-12-16).
 
 ## 7. Writing for the stage
 
@@ -321,14 +326,16 @@ it with no `BEAR_LESSONS` set.
 | `unscored` | no badge, no XP, can't break the streak, never replayed: the opening check, the hook, early predictions, the close |
 | `milestone` | `"half"`: the halfway card |
 | `redo` | on `before`: missed taps replay before this step |
-| `optional` | skipped once the student says they're short on time (user, 2026-12-14). Mark the least necessary teaching steps: never asked on a past paper, and nothing later needs them. Never on `intro`, `check-N`, `half`, `before`, `exam` or `close`. The outline reports the minutes with and without them. |
+
+There is no `optional` flag and no skipping. The "I'm short on time" button and its `optional` steps were removed
+(user, 2026-12-16); the refresher (§23) replaced them.
 
 | Task | Fields | What happens |
 |---|---|---|
-| `next` | `label` (default "Continue"), `short` (optional: a second button, e.g. "I'm short on time", that turns on skipping; required on `intro` when any step is optional) | a button |
+| `next` | `label` (default "Continue") | a button |
 | `choice` | `prompt`, `options: [{ text, reply, right }]` | tap one; its hand-written reply shows. No model call. |
 | `type` | `prompt`, `note` | the student types; Bear replies on Haiku using the note, tagged [right]/[partly]/[not yet] |
-| `questions` | `title`, `questions` (an array of plain strings), `note` | answer boxes marked on Sonnet using the note |
+| `questions` | `title`, `questions` (an array of plain strings), `note`, `teaches` | answer boxes marked on Sonnet using the note. `teaches` (§23) is one list of step ids per question, in question order: the teaching steps whose text teaches what that question's model answer needs, e.g. `teaches: [["A1"], ["B2", "B3"]]`. Required on every marked round and the exam (not in a chapter test). |
 
 ## 9. Choice steps
 
@@ -497,17 +504,21 @@ classes there use `--bl-*` variables with dark-theme versions, and each colour h
 
 ## 14. Gates, branches and short versions
 
-The player runs a lesson straight through: no gates, no branches, no easier fallback exam, no 15- or 5-minute
-versions. What is signed off is what plays.
+The full lesson runs straight through: no gates, no branches, no easier fallback exam, no skipped steps. What is
+signed off is what plays.
+
+**Built: the refresher (§23).** Before the lesson, Bear offers the full lesson or a refresher. It is the one short
+option a student sees (user, 2026-12-16). It replaces the "I'm short on time" button and its `optional` steps, which
+are removed, and the idea of choosing a 15- or 5-minute version.
 
 **Decided but not built:**
 - skipping steps the opening check shows they know;
 - the weak-prerequisite branch (osmosis outline decision 4: fix diffusion on the spot, then pass and take the
   easier ending, or fail and switch the session to diffusion);
-- the gate after the marked rounds;
-- choosing a 15- or 5-minute version.
+- the gate after the marked rounds.
 
-Outlines still write these (§2), marked "not built". Building them is open (§18).
+Outlines still write these (§2), marked "not built". Building them is open (§18). Outlines also still write the 15-
+and 5-minute versions (§2 part 5), which are not built and no longer feed a choice.
 
 ## 15. Rewards and cost
 
@@ -540,7 +551,7 @@ Outlines still write these (§2), marked "not built". Building them is open (§1
 3. **Who sees it.** Lessons show only to admins, or locally with `?bear=sim`.
 4. **How students reach it.**
    - The subject page has one Lesson tile per lesson, in registry order (app.js `withLessonTile`), so register a
-    series in its order, with the chapter test last.
+    series in its order, with the chapter tests last.
   - A lesson's end card offers the next lesson of its chapter (`next()` in `lessons/index.js`).
    - Every lesson of the subject gets a "Lesson: <title>" starter in an empty Bear chat.
    - A study-plan session on its chapter offers it.
@@ -565,7 +576,10 @@ Outlines still write these (§2), marked "not built". Building them is open (§1
    - both marked rounds;
    - a missed tap coming back in the redo round;
    - the exam;
-   - the end card.
+   - the end card;
+   - a refresher run (§23): pick Refresher on Bear's screen, get one question of a round wrong and check its linked
+     steps play, then the next round; get the exam less than full marks and check its linked steps play. Check the
+     hook, checks, `half`, `before` and `close` don't play.
 4. **Look at it:** phone width, light and dark. Click with real taps: a script's `.click()` doesn't count as a tap,
    so the voice won't start.
 5. **Report:** teaching and testing minutes (guesses until timed), the number of Sonnet markings, and anything not
@@ -578,7 +592,8 @@ Outlines still write these (§2), marked "not built". Building them is open (§1
   Is 3 the standard now, or 5?
 - **Length:**
   - Is about 30 minutes in two parts the standard, or does it differ by subject?
-  - Should the player let a student pick the 15- or 5-minute version, and how?
+  - The refresher (§23) is now the short option (user, 2026-12-16). Should outlines keep writing the 15- and
+    5-minute versions (§2 part 5), or drop them?
   - Should the parts be near even, or should each fit one sitting (osmosis's outline option (b) runs them on
     separate days)?
 - **Gates and branches** (§14): build them, or keep lessons linear?
@@ -595,8 +610,12 @@ Outlines still write these (§2), marked "not built". Building them is open (§1
   - Check-1 and check-3's right replies don't open "Yes.", and B5b's gives no reason (§9).
   - The A4, B1b, B3 and explain-back notes have no length cue (§10).
 - **Several lessons per subject:** settled. One tile per lesson, in series order (§16).
-- **The chapter test** (§19): offered only after the chapter's lessons, or open to anyone at any time? Do Ordinary
-  Level students skip its Higher Level questions?
+- **The two chapter tests** (§19; two per chapter is decided, user 2026-12-16). Still open:
+  - their names ("basic test" and "master test" are working names);
+  - which level the two built tests become (`lessons/biology-bio25-test.js`, `biology-bio10-test.js`);
+  - whether a student may take them before the lessons, and whether passing marks lessons done or points at weak
+    lessons;
+  - whether Ordinary Level students take the master test.
 - **Bear's voice:** on or muted by default? With it on, screen-reader users hear two voices.
 - **Does the shape differ by subject?** The next subject's example lesson should answer this. For languages it does
   (§22).
@@ -612,47 +631,69 @@ Outlines still write these (§2), marked "not built". Building them is open (§1
   - 12 marks per question (a Biology estimate; measure it on real answers);
   - rounds numbered from `round-1` (a naming fix).
 
-## 19. The chapter test
+## 19. The chapter tests
 
-Every chapter has one, after its last lesson (user, 2026-12-14: "a revision package for the end as well, where
-nothing is taught but everything is tested … every chapter should have a premade understanding test as well as
-lessons to teach it"). Built 2026-12-14 for bio25 and bio10 (`lessons/biology-bio25-test.js`, `biology-bio10-test.js`;
-build log `drafts/lessons/biology/chapter-tests-log.md`). Those two were made on the user's direct request without a
-separate outline stage; later ones follow stage 6 (§2).
+Every chapter has two, after its last lesson: a **basic test** and a **master test** (user, 2026-12-16; the names
+are working names, to be decided by the user, §18). One chapter test each was the rule before (user, 2026-12-14:
+"a revision package for the end as well, where nothing is taught but everything is tested … every chapter should
+have a premade understanding test as well as lessons to teach it"). Built 2026-12-14, under that rule, for bio25 and
+bio10 (`lessons/biology-bio25-test.js`, `biology-bio10-test.js`; build log
+`drafts/lessons/biology/chapter-tests-log.md`). Which of the two tests each becomes is open (§18). Those two were
+made on the user's direct request without a separate outline stage; later ones follow stage 6 (§2).
 
+**What each test is for:**
+- **The basic test** asks the easiest material of the chapter: does the student have a low-level understanding?
+  The definitions, the core idea of each topic, the simplest calculation, the first part of a typical exam question.
+- **The master test** asks the hardest questions that could come up on the exam about the chapter, at master
+  level: multi-step working, explain and evaluate questions, questions that join topics, the scheme's lost-mark
+  traps.
+
+**Rules for both:**
 - **Nothing taught.** No hook, no teaching steps, no worked or half-done examples, no fix or redo steps. Bear opens
   in two lines: what it covers, how long it takes, and that it's marked. Then questions only.
-- **Everything tested.** Every skill or learning outcome of the chapter is tested at least once, and each question
-  carries the ids it tests (`skills: [...]` or `outcomes: [...]`), so the checker can prove full coverage. Topics
-  with more exam marks get two or three questions.
+- **What "everything tested" means now** (chosen 2026-12-16, for the user to confirm):
+  - **Basic test: every lesson's basics.** Every lesson of the chapter, and every skill or learning outcome in it,
+    gets at least one question on its basics. Practicals are left out, as in the lessons (§1).
+  - **Master test: the chapter's hardest exam demands.** Every lesson gets at least one question, at the hardest
+    level the exam has asked or could ask on it. Topics with more exam marks get two or three questions. A topic the
+    exam only ever asks simply needn't be in it: the basic test has it.
+  - Each question carries the ids it tests (`skills: [...]` or `outcomes: [...]`), so the checker can prove the
+    coverage.
 - **Understanding, not recall of the lessons.** New numbers, new cases and new contexts, never a lesson's own
   question or example again (as with the opening checks, §5). Include the chapter's misconceptions as wrong options
-  and the scheme's lost-mark traps.
-- **Mixed, not in lesson order** (LEARNING.md art. 11, "Mix once you have the pieces"): the student must spot which idea a question
-  needs. Ends on a real exam question that joins two or more of the chapter's topics.
+  and the scheme's lost-mark traps. The two tests don't share a question either.
+- **Mixed, not in lesson order** (LEARNING.md art. 11, "Mix once you have the pieces"): the student must spot which
+  idea a question needs.
+- **The ending is a real exam question.** The master test ends on one that joins two or more of the chapter's
+  topics. The basic test ends on a short, straightforward real exam part on the chapter's basics, where the bank has
+  one (chosen 2026-12-16, for the user to confirm).
 - **After each answer:** right or wrong, the correct answer in one line, and the lesson that teaches it ("This is
   Probability 3."). No re-teaching. The end card shows the score per lesson and links each weak one.
 - **Cost.** Mostly choice steps and short typed answers (Haiku). Sonnet marks the exam ending and at most one other
-  box. Report the Sonnet markings.
-- **Length:** §6's rates, about 15-25 minutes for most chapters. All of it counts as testing; report 0 teaching
-  minutes and say it's by design.
+  box, per test. Report the Sonnet markings.
+- **Length:** §6's rates, about 15-25 minutes each for most chapters (a guess). All of it counts as testing; report
+  0 teaching minutes and say it's by design.
 - **Every rule in §7 applies**, Ask directly above all: a test question has no lesson around it, so it must stand
   completely alone.
+- **No `teaches`, and no refresher.** A test's questions name lessons (`lessons: [...]`), not steps (§23).
 - **Shape in the file:** `intro` (next), the questions, `half` (next, the halfway milestone), more questions, then
   `exam`. No other next steps. Every question step carries `lessons: [ids that teach it]` and
   `outcomes: [subsection ids it tests]`. Wrong choice replies end "This is in <lesson title>."; typed notes say to
   give the correct answer in one line and name the lesson.
-- **Registry:** `LESSONS["<subject>-<chapter>-test"] = { kind: "test", title: "<Series>: chapter test", … }`,
-  registered after the chapter's lessons, so the last lesson's end card offers it ("Next: <title>"). Tiles and
-  starters drop the "Lesson:" prefix for it; a study-plan session never offers it in place of a lesson.
+- **Registry:** `kind: "test"`, registered after the chapter's lessons, the basic test first (chosen 2026-12-16), so
+  the last lesson's end card offers it ("Next: <title>"). Tiles and starters drop the "Lesson:" prefix for a test; a
+  study-plan session never offers one in place of a lesson. Ids and titles wait on the names: until then the
+  tooling (`lessons/index.js`, `scripts/next_lesson.cjs`, `tests/lessons.test.cjs`, `bear-chat.js`) knows one test
+  per chapter, `<subject>-<chapter>-test`, titled "<Series>: chapter test".
 - **End card:** "Test complete!", then each lesson's score (marks per step: right 1, partly 0.5; the exam counts as
   one step), with "Go over this lesson" under 4 in 5 (bear-chat.js `byLesson`).
 - **Checked by** `tests/lessons.test.cjs` ("nothing taught, everything tested"): no teaching steps, every non-practical
   subsection tested, each lesson at least twice, no lesson question repeated word for word, mixed order, the exam
-  not used in the chapter's lessons, at most two Sonnet boxes, wrong replies naming the lesson.
+  not used in the chapter's lessons, at most two Sonnet boxes, wrong replies naming the lesson. Those checks were
+  written for the one test per chapter. They fit the basic test; the master test's coverage check changes when the
+  two are built.
 - **"Everything" is checked per subsection only.** Finer points (a key term, a Crunch point) can go untested:
   bio25's guard cells, and bio10's gene expression and base-percentage sums, are not asked.
-
 
 ## 20. Building cost (what an agent spends making a lesson)
 
@@ -682,7 +723,7 @@ never override §2's gates, §17's checks, teaching first (§6) or plain languag
 
 **Budget:** to be set from plan % measured on the first lessons built this way.
 - Until then, these API-priced targets are for comparing runs only, and they are guesses: $3 a lesson, $1 a chapter
-  test, $2 a chapter's series plan and evidence file.
+  test (each of the two), $2 a chapter's series plan and evidence file.
 - If a lesson goes well over them twice in a row, stop and tell the user.
 
 **The procedures:**
@@ -697,7 +738,7 @@ never override §2's gates, §17's checks, teaching first (§6) or plain languag
    an image. The one exception is the exam's scheme image for §17.2. The exam step only needs the image's file path.
 4. **Models, by the user's split:**
    - Opus writes the series plan and the outline, and edits to them, and nothing else.
-   - Sonnet writes the lesson file, the visuals and the chapter test, and fixes them.
+   - Sonnet writes the lesson file, the visuals and the chapter tests, and fixes them.
    - Haiku does the evidence, the reviews and the fact checks.
    - A script does everything countable.
    - Using Sonnet for anything that isn't writing (a review, say) is the user's call.
@@ -747,7 +788,7 @@ which have no `content/` notes.
 | PE | 13 | 61 | 31 |
 | Physics | 26 | 66 | 33 |
 | Maths | 26 | 361 skills | 139 |
-| **Total** | **238** | | **about 595, plus 238 chapter tests** |
+| **Total** | **238** | | **about 595, plus 476 chapter tests (two per chapter)** |
 
 **Building it:** to be measured. The figure is the plan % per lesson from the first builds under §20, × 595 lessons,
 plus the chapter tests and series plans. Log each build's plan % before and after in `drafts/lessons/cost-log.csv`
@@ -799,3 +840,49 @@ first French lesson outline (stage 2) is the example that tests it. The language
   use the SEC's own pictures.
 - **Teaching share (§6) depends on context, as the fade does.** Guided speaking or writing (Bear models it first,
   hints are there, or it's half-done) counts as teaching. Unaided or marked speaking or writing counts as testing.
+
+## 23. The refresher
+
+Decided by the user, 2026-12-16. It replaces the "I'm short on time" button and its `optional` steps, which are
+removed (§8, §14).
+
+**The choice.**
+- Before a lesson starts, Bear asks on his own screen whether the student wants the full lesson or a refresher. It
+  is a message in the chat, before the lesson's full-screen stage, not part of the `intro` step.
+- The choice appears only for a lesson whose `questions` steps all have `teaches`. Never for a chapter test.
+
+**What a refresher plays.**
+- The lesson's marked rounds and its exam, in lesson order, starting with the first round.
+- Bear marks each round. For every question not fully right, the player then plays the teaching steps linked to
+  that question, then moves on to the next round.
+- After the exam, if it isn't full marks, the player plays the linked steps of the exam questions.
+- Not played: unscored steps, the hook, the checks, the halfway milestone, the habits step (`before`) and the close.
+
+**How the player knows what was missed.**
+- In a refresher, the player adds a line to the marking note telling Bear to start his reply with `[missed: 1, 3]`
+  (the numbers of the questions not fully right) or `[missed: none]`. The player strips the tag before the student
+  sees the reply.
+- Authors never write that line or the tag in a note: the player adds it. It may count against the 1,200 characters
+  of §11; that is settled with the player.
+- If the tag is missing, the player reads Bear's "1. Right / 2. Wrong" lines. If it can't read those either, it
+  re-teaches all the round's linked steps.
+
+**Writing `teaches`** (every lesson from now on).
+- Every `questions` step (each marked round and the exam) has `task.teaches`: one list of step ids per question, in
+  question order (§8).
+- Each list names the teaching steps whose text teaches what that question's model answer needs. Usually 1-3, at
+  most 4.
+- Any step may be named except `intro`, `check-N`, `A0`, `half`, `before`, `close` and other `questions` steps
+  (`round-N`, `exam`).
+- Together, the rounds and the exam give every important teaching step a question that leads back to it. A part of
+  the lesson that no round tests is reached only through the exam's links, so the exam's lists must name it.
+- The outline gives each round and the exam a `- Teaches:` line ("1: A1, A2; 2: B3"), so the build copies it.
+- Re-check `teaches` whenever a question, a model answer or a step id changes.
+- `scripts/check_lesson_extra.cjs` fails a lesson whose `teaches` is missing, the wrong length, empty for a
+  question, longer than 4, or names a step that doesn't exist or can't be named. It warns about teaching steps no
+  question links to: whether each matters is a judgement.
+
+**Tracking and minutes.**
+- Refresher runs are tracked as refresh runs. They are kept out of the step stats and out of the full lesson's
+  minutes, and get minutes of their own.
+- A lesson's `minutes` in the registry are the full lesson's (§6).
