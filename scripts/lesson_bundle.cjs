@@ -36,7 +36,7 @@ Under "## The steps", "### Part 1: <name>" and "### Part 2: <name>" headings may
   - Reply: "<text>"  one bullet per wrong choice option (at most ${LIMITS.replyWords} words); a choice has exactly ${LIMITS.options} options
   - Note: "<what Bear is told: aim, model answer, traps>"  (at most about ${LIMITS.noteChars - 160} characters, since the player cuts the note as sent at ${LIMITS.noteChars})
   - Source: <notes block, scheme line, or paper part>
-  - Teaches: 1: A1, A2; 2: B3   (round-N and exam only: per question, in order, the teaching steps whose text teaches what its model answer needs; usually 1-3, at most 4; never intro, check-N, A0, half, before, close, round-N or exam; together the rounds and the exam lead back to every important teaching step, LESSONS.md §23)
+  - Teaches: 1: A1, A2; 2: B3   (round-N and exam only: per question, in order, the teaching steps whose text teaches what its model answer needs; usually 1-3, at most 4; in lesson order; never intro, check-N, A0, half, before, close, round-N, exam or an unscored step; together the rounds and the exam lead back to every important teaching step, LESSONS.md §23)
   Check steps (check-1..) may be bullets instead: "- **\`check-1\`** (<what it checks>)": the checker counts them as 0.5 minute choice steps, unscored.
   A part from a real paper is written "2025 OL Q6(b), 10 marks"; no question may be worth more than ${LIMITS.marksPerQuestion} marks. The \`exam\` step names the scheme image path, \`exam-images/...\`, which must exist.`;
 

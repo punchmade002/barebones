@@ -138,11 +138,15 @@ const noteSent = (lesson, x) => `[Lesson: ${lesson.title}, step ${x.id}. ${x.tas
   (x.task.type === "questions" ? ` [Their answers to your question boxes "${x.task.title}": mark each one.]` : "");
 
 // ---------- 6. teaches (LESSONS.md §23) ----------
-// Steps a question may not link back to: the frame steps, the hook and other questions steps.
+// Steps a question may not link back to: the frame steps, the hook, other questions steps and unscored steps (a
+// refresher never plays them). The player adds REFRESH_ASK (bear-chat.js) to a refresher's marking note when it fits.
 const NO_LINK = /^(intro|check-\d+|A0|half|before|close|round-\d+|exam)$/;
-function teachesCheck(steps) {
-  const errors = [], warns = [], by = new Map(steps.map((x) => [x.id, x])), linked = new Set();
-  const linkable = (x) => !NO_LINK.test(x.id) && x.task?.type !== "questions";
+function refreshAsk(root = DEFAULT_ROOT) {
+  try { return (fs.readFileSync(path.join(root, "bear-chat.js"), "utf8").match(/const REFRESH_ASK = "([^"]+)"/) || [])[1] || null; } catch { return null; }
+}
+function teachesCheck(steps, { title = "", ask = null } = {}) {
+  const errors = [], warns = [], by = new Map(steps.map((x) => [x.id, x])), at = new Map(steps.map((x, i) => [x.id, i])), linked = new Set();
+  const linkable = (x) => !NO_LINK.test(x.id) && x.task?.type !== "questions" && !x.unscored;
   const boxes = steps.filter((x) => x.task?.type === "questions");
   for (const x of boxes) {
     const t = x.task.teaches, n = (x.task.questions || []).length;
@@ -155,10 +159,15 @@ function teachesCheck(steps) {
       for (const id of l) {
         const s = by.get(id);
         if (!s) errors.push(`${where}: "${id}" is not a step of the lesson`);
-        else if (!linkable(s)) errors.push(`${where}: "${id}" can't be linked (never intro, check-N, A0, half, before, close or a questions step)`);
+        else if (!linkable(s)) errors.push(`${where}: "${id}" can't be linked (never intro, check-N, A0, half, before, close, a questions step or an unscored step)`);
         else linked.add(id);
       }
+      if (l.every((id) => at.has(id)) && !l.every((id, k) => k === 0 || at.get(id) > at.get(l[k - 1]))) errors.push(`${where}: steps not in lesson order`);
     });
+    if (ask && n > 1 && x.task.note) {
+      const len = noteSent({ title }, x).length + ask.length;
+      if (len > 1200) errors.push(`teaches, ${x.id}: no room in the note for the refresher's [missed: ...] line (${len} characters with it, limit 1200)`);
+    }
   }
   const loose = steps.filter((x) => linkable(x) && !linked.has(x.id)).map((x) => x.id);
   if (boxes.length && loose.length) warns.push(`teaches: no question links back to ${loose.join(", ")}; fine only if those steps aren't important (section 23)`);
@@ -192,7 +201,7 @@ function check({ lesson, visuals, id, outlineMd, fixes = 1 }) {
   if (!isTest && s.pct < 50) errors.push(`teaching is ${s.pct}% of the lesson, under half (section 6)`);
   if (isTest) info.push("teaches: not applicable to a chapter test (section 19)");
   else {
-    const t = teachesCheck(lesson.steps);
+    const t = teachesCheck(lesson.steps, { title: lesson.title, ask: refreshAsk() });
     errors.push(...t.errors); warns.push(...t.warns);
     info.push(`teaches: ${t.boxes} questions step(s), ${t.linked} teaching step(s) linked`);
   }
@@ -238,10 +247,12 @@ function selfTest() {
   let tc = teachesCheck(steps);
   assert.deepEqual([tc.errors, tc.warns], [[], []], "a full, valid teaches passes with no warning");
   const tb = JSON.parse(JSON.stringify(steps));
-  tb[5].task.teaches = [["A0", "Z9"]]; tb[6].task.teaches = [[]];
+  tb[5].task.teaches = [["A0", "Z9"]]; tb[6].task.teaches = [["B1", "A1"]];
   tc = teachesCheck(tb);
-  assert.ok(tc.errors.some((e) => /round-1: 1 list\(s\) for 2/.test(e)) && tc.errors.some((e) => /"A0" can't be linked/.test(e)) && tc.errors.some((e) => /"Z9" is not a step/.test(e)) && tc.errors.some((e) => /exam question 1: names no step/.test(e)), tc.errors.join("|"));
-  assert.ok(tc.warns.some((w) => /links back to A1, A2, B1/.test(w)), tc.warns.join("|"));
+  assert.ok(tc.errors.some((e) => /round-1: 1 list\(s\) for 2/.test(e)) && tc.errors.some((e) => /"A0" can't be linked/.test(e)) && tc.errors.some((e) => /"Z9" is not a step/.test(e)) && tc.errors.some((e) => /exam question 1: steps not in lesson order/.test(e)), tc.errors.join("|"));
+  assert.ok(tc.warns.some((w) => /links back to A2;/.test(w)), tc.warns.join("|"));
+  tc = teachesCheck([{ id: "A1", unscored: true, task: { type: "choice" } }, { id: "round-1", task: { type: "questions", questions: ["a", "b"], teaches: [["A1"], []], note: "x".repeat(1150) } }], { title: "T", ask: "y".repeat(90) });
+  assert.ok(tc.errors.some((e) => /"A1" can't be linked/.test(e)) && tc.errors.some((e) => /question 2: names no step/.test(e)) && tc.errors.some((e) => /no room in the note/.test(e)), tc.errors.join("|"));
   delete tb[6].task.teaches; tb[5].task.teaches = [["A1", "A2", "B1", "A1", "A2"], ["round-1"]];
   tc = teachesCheck(tb);
   assert.ok(tc.errors.some((e) => /exam: missing/.test(e)) && tc.errors.some((e) => /more than 4/.test(e)) && tc.errors.some((e) => /"round-1" can't be linked/.test(e)), tc.errors.join("|"));

@@ -108,7 +108,8 @@ Plan % is the real cost; dollars only compare runs ("How to measure" below).
 | 15 | Voice | script | the signed-off lesson | `uv run --with ptts python scripts/lesson_audio.py <id> Imogen` | 0 | none |
 | 16 | Measure | script + main chat | `get_usage`, the run directories | `lesson_cost.py --log <id> <run dirs>`: an "after" line in `cost-log.csv` with plan % before and after, API-priced $, and turns and peak context per agent. A cost line goes at the end of `<id>-log.md`. | 0 | none |
 
-The chapter test (§2 stage 6) uses the same pattern:
+The chapter tests (§2 stage 6; two per chapter, a basic test and a master test, LESSONS.md §19) use the same
+pattern, each:
 - Opus writes its outline from the chapter's evidence and a script-built list of every lesson's questions (so none is
   repeated).
 - Sonnet builds it from a skeleton.
@@ -415,7 +416,7 @@ columns are measured from the agents' transcripts.
 
 **What the replay found wrong in the process (all fixed the same day):**
 1. The build bundle left out the outline's "The exam" section, so the writer guessed the exam question and its marks.
-   `lesson_bundle.cjs --build` now includes the exam, optional steps, branches, fix rule and misconceptions.
+   `lesson_bundle.cjs --build` now includes the exam, branches, fix rule and misconceptions.
 2. `drafts/lessons/REVIEW_CHECKLIST.md` was named in the checker's brief but did not exist. It does now.
 3. Nothing extracted a lesson's words for the review. `scripts/lesson_text.cjs` does, with each picture's labels.
 4. The review now gets the exam's marking-scheme image automatically (the bank id in the outline's "The exam").

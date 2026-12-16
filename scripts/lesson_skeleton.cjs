@@ -87,8 +87,8 @@ function skeleton(id, md, opts = {}) {
   const head = [
     `// Lesson file skeleton for ${id}, from drafts/lessons/${info.subject}/${id}-outline.md (scripts/lesson_skeleton.cjs). Every step the outline lists is here, with its id,`,
     `// title, part, task type and flags; fill every "" (say, prompt, options' text and reply, questions, note), keep every id, add and remove no step.`,
-    `// Each questions step's teaches (LESSONS.md §23): one list per question of the teaching steps its model answer needs (1-3, at most 4; never intro,`,
-    `// check-N, A0, half, before, close, round-N or exam). Fill every empty [] from the outline's "Teaches:" line.`,
+    `// Each questions step's teaches (LESSONS.md §23): one list per question of the teaching steps its model answer needs (1-3, at most 4, in lesson order; never intro,`,
+    `// check-N, A0, half, before, close, round-N, exam or an unscored step). Fill every empty [] from the outline's "Teaches:" line.`,
     `// Template: ${tf.template ? `lessons/${tf.template.id}.js${tf.template.crossSubject ? " (another subject's)" : ""}` : "none"}. Registry entry for lessons/index.js (LESSONS.md §16), not written by this script:`,
     `//   ${q(id)}: { subject: ${q(info.subject)}, title: ${q(title)}, chapter: ${q(info.chapter || "")}, minutes: <guess>, files: ["./lessons/${id}-visuals.js?v=1", "./lessons/${id}.js?v=1"], audio: "./lessons/audio/${id}/manifest.js?v=1" },`,
     `// Choice steps: exactly 3 options, one right: true (it sits in a different position in turn; keep no more than half in one place, §9).`,

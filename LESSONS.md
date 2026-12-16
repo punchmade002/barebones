@@ -862,24 +862,26 @@ removed (§8, §14).
 - In a refresher, the player adds a line to the marking note telling Bear to start his reply with `[missed: 1, 3]`
   (the numbers of the questions not fully right) or `[missed: none]`. The player strips the tag before the student
   sees the reply.
-- Authors never write that line or the tag in a note: the player adds it. It may count against the 1,200 characters
-  of §11; that is settled with the player.
-- If the tag is missing, the player reads Bear's "1. Right / 2. Wrong" lines. If it can't read those either, it
-  re-teaches all the round's linked steps.
+- Authors never write that line or the tag in a note: the player adds it (`REFRESH_ASK` in `bear-chat.js`, about 90
+  characters). It counts against §11's 1,200 characters, and the player leaves it out when it won't fit. So a box
+  of two or more questions leaves that much room in its note; `tests/lessons.test.cjs` checks it.
+- If the tag is missing, the player reads Bear's "1. Right / 2. Wrong" lines (for a one-question box, its score).
+  If it can't read those either, it re-teaches all the round's linked steps.
 
 **Writing `teaches`** (every lesson from now on).
 - Every `questions` step (each marked round and the exam) has `task.teaches`: one list of step ids per question, in
   question order (§8).
-- Each list names the teaching steps whose text teaches what that question's model answer needs. Usually 1-3, at
-  most 4.
-- Any step may be named except `intro`, `check-N`, `A0`, `half`, `before`, `close` and other `questions` steps
-  (`round-N`, `exam`).
+- Each list names the teaching steps whose text teaches what that question's model answer needs, in lesson order.
+  Usually 1-3, at most 4.
+- Any step may be named except `intro`, `check-N`, `A0`, `half`, `before`, `close`, other `questions` steps
+  (`round-N`, `exam`) and unscored steps, which a refresher never plays.
 - Together, the rounds and the exam give every important teaching step a question that leads back to it. A part of
   the lesson that no round tests is reached only through the exam's links, so the exam's lists must name it.
 - The outline gives each round and the exam a `- Teaches:` line ("1: A1, A2; 2: B3"), so the build copies it.
 - Re-check `teaches` whenever a question, a model answer or a step id changes.
 - `scripts/check_lesson_extra.cjs` fails a lesson whose `teaches` is missing, the wrong length, empty for a
-  question, longer than 4, or names a step that doesn't exist or can't be named. It warns about teaching steps no
+  question, longer than 4, out of lesson order, or names a step that doesn't exist or can't be named, or whose note
+  leaves no room for the player's line. It warns about teaching steps no
   question links to: whether each matters is a judgement.
 
 **Tracking and minutes.**

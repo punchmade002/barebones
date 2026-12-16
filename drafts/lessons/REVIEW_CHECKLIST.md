@@ -8,7 +8,6 @@ Report findings only; do not approve or reject.
 **Who a finding goes to.** `"to": "writer"` only when the fix changes words or a picture inside one step and keeps what
 the agreed outline decided. `"to": "user"` for anything else, and the writer never acts on it:
 - adding, removing, merging, moving or reordering a step, or changing a step's task type or ending;
-- anything about an optional step being in or out of the lesson;
 - a request for more scaffolding or more hints;
 - a change to which exam question the lesson ends with.
 
@@ -39,3 +38,10 @@ Walk through step by step, saying what a student who has never met the topic bel
 13. Is every line plain and every question direct (§7)? Quote any line that is not.
 14. Does any picture print the answer to its own step's question (§13)?
 15. Does each note to Bear stand alone (§10)?
+
+## Links back to the teaching (lens "learning scientist"; not for a chapter test)
+16. Does every marked round and the exam list, for each question, the teaching steps whose text teaches what that
+    question's model answer needs (LESSONS.md §23)? Name any question whose list misses the step that teaches its
+    answer, or names a step that doesn't. (The script checks the lengths and ids, not the fit.)
+17. Do the rounds and the exam together lead back to every important teaching step? Name any important step no
+    question links to.
