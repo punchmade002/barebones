@@ -682,12 +682,80 @@
       input.focus({ preventScroll: true });
     }
 
+    // ---------------------------------------------------------------- answer judge (supabase/functions/treehouse-judge)
+    // Every typed answer goes to the judge: answers not on the list are checked by a model (and the verdict kept for
+    // everyone), and a right answer's tier comes from how many players gave it today. If the judge can't be reached,
+    // or can't judge, the list decides as before. Off on the live site until the function is deployed; on locally,
+    // where ?judge=off turns it off and ?judge=live uses the deployed one.
+    var JUDGE_LIVE = false;   // true once treehouse-judge is deployed and supabase/treehouse-judge.sql is applied
+    var JUDGE_LOCAL = 'http://127.0.0.1:8789';
+    var AUTH_CFG = window.BAREBONES_AUTH_CONFIG || {};
+    var judgeParam = new URLSearchParams(location.search).get('judge');
+    var onLocalhost = ['localhost', '127.0.0.1'].indexOf(location.hostname) >= 0;
+    var deployedJudge = AUTH_CFG.supabaseUrl ? AUTH_CFG.supabaseUrl + '/functions/v1/treehouse-judge' : null;
+    var JUDGE_URL = judgeParam === 'off' ? null
+      : onLocalhost ? (judgeParam === 'live' ? deployedJudge : JUDGE_LOCAL)
+      : JUDGE_LIVE ? deployedJudge : null;
+    var JUDGE_WAIT = 7000;    // ms before giving up and scoring from the list
+    // A random id per device, so each player's answer counts once in the crowd tally (guests play too).
+    function playerId() {
+      var k = 'bb-treehouse-player', id = null;
+      try { id = localStorage.getItem(k); } catch (e) {}
+      if (!/^[a-z0-9-]{8,40}$/.test(id || '')) {
+        id = 'p-' + Math.random().toString(36).slice(2, 10) + '-' + Date.now().toString(36);
+        try { localStorage.setItem(k, id); } catch (e) {}
+      }
+      return id;
+    }
+    // m: the list's own match, if any. An exact one is sent as seed (no model needed); a typo snap as near, because
+    // the answer may be a different real thing one letter away (Manet, not Monet).
+    function askJudge(q, text, m) {
+      if (!JUDGE_URL || !window.fetch) return Promise.resolve(null);
+      var body = { day: state.day, q: q.q, answer: text, player: playerId() };
+      if (m && !m.typo) body.seed = q.a[m.idx][0];
+      else if (m) body.near = q.a[m.idx][0];
+      var ctl = window.AbortController ? new AbortController() : null;
+      var timer = setTimeout(function () { if (ctl) ctl.abort(); }, JUDGE_WAIT);
+      return fetch(JUDGE_URL, {
+        method: 'POST', body: JSON.stringify(body), signal: ctl ? ctl.signal : undefined,
+        headers: { 'Content-Type': 'application/json', apikey: AUTH_CFG.supabasePublishableKey || '' }
+      }).then(function (res) { return res.ok ? res.json() : null; })
+        .then(function (j) { clearTimeout(timer); return j && !j.fallback && typeof j.valid === 'boolean' ? j : null; },
+              function () { clearTimeout(timer); return null; });
+    }
+    function showChecking() {
+      var input = document.getElementById('ans'), send = document.getElementById('send'), secs = document.getElementById('clocks');
+      if (input) input.disabled = true;
+      if (send) { send.disabled = true; send.textContent = 'Checking…'; }
+      if (secs) secs.textContent = 'Clock stopped while we check';
+    }
+
     // text null = the clock ran out: skipped, no points either way
+    var checking = false;
     function submit(text) {
+      if (checking) return;
       clearInterval(clock);
-      var q = QS[state.answers.length], before = total();
-      var r = text === null ? { idx: -1, typo: false, tier: 0, pts: 0 } : G.score(q, text);
-      state.answers.push({ input: text || '', idx: r.idx, typo: r.typo, tier: r.tier, pts: r.pts, skipped: text === null || undefined });
+      var q = QS[state.answers.length];
+      if (text === null) return record(q, null, { idx: -1, typo: false, tier: 0, pts: 0 });
+      var listed = G.score(q, text);
+      if (!JUDGE_URL) return record(q, text, listed);
+      checking = true; showChecking();
+      askJudge(q, text, listed.idx >= 0 ? listed : null).then(function (j) {
+        checking = false;
+        if (!j) return record(q, text, listed);   // couldn't judge: the list decides, as before
+        if (!j.valid) return record(q, text, { idx: -1, typo: false, tier: 0, pts: G.TIER_POINTS[0], judged: true });
+        var idx = -1;
+        q.a.forEach(function (x, k) { if (x[0] === j.name) idx = k; });
+        var tier = Math.max(1, Math.min(4, j.tier | 0));
+        record(q, text, { idx: idx, typo: G.keyFor(q, j.name) !== G.keyFor(q, text), tier: tier, pts: G.TIER_POINTS[tier],
+          name: j.name, players: j.players, same: j.same, judged: true });
+      });
+    }
+
+    function record(q, text, r) {
+      var before = total();
+      state.answers.push({ input: text || '', idx: r.idx, typo: r.typo, tier: r.tier, pts: r.pts, skipped: text === null || undefined,
+        name: r.name, players: r.players, same: r.same, judged: r.judged });
       if (state.answers.length === QS.length) {
         state.done = true;
         try {
@@ -703,16 +771,20 @@
 
     function renderResult() {
       var i = state.answers.length - 1, q = QS[i], a = state.answers[i];
-      var rarer = q.a.filter(function (x, k) { return k !== a.idx && x[1] > a.tier; })
+      var named = a.name || (a.idx >= 0 ? q.a[a.idx][0] : '');
+      var rarer = q.a.filter(function (x, k) { return k !== a.idx && x[0] !== named && x[1] > a.tier; })
         .sort(function (x, y) { return y[1] - x[1]; }).slice(0, 3).map(function (x) { return x[0]; });
+      // Once enough people have played, say how many gave the same answer (the tier already reflects it).
+      var crowd = a.judged && a.tier > 0 && a.players >= 10
+        ? ' ' + (a.same ? Math.max(1, Math.round(100 * a.same / a.players)) + '% of players today said that too.' : 'Nobody else today has said that.') : '';
       var last = i === QS.length - 1;
       var change = totalAfter(i + 1) - totalAfter(i);   // a wrong answer on the ground costs nothing
       panel.innerHTML = eyebrow('Question ' + (i + 1) + ' of ' + QS.length) +
         '<p class="question" style="font-size:26px;margin:12px 0 0">' + esc(q.q) + '</p>' +
-        '<p class="verdict" style="color:' + TIER_COLOURS[a.tier] + '">' + (a.skipped ? 'Time\'s up' : G.TIER_NAMES[a.tier]) + '<small>' + (change < 0 ? '−' + -change : '+' + change) + '</small></p>' +
-        '<p class="said">' + (a.skipped ? 'No answer in ' + SECONDS + ' seconds, so this one\'s skipped.' : a.idx < 0
-          ? 'You said “' + esc(a.input) + '”. That one isn\'t on our list.' + (change < 0 ? ' He slips down a little.' : '')
-          : 'You said “' + esc(a.input) + '”' + (a.typo ? ', counted as <b>' + esc(q.a[a.idx][0]) + '</b>. ' + CHEERS[a.tier] : '. ' + CHEERS[a.tier])) + '</p>' +
+        '<p class="verdict" style="color:' + TIER_COLOURS[a.tier] + '">' + (a.skipped ? 'Time\'s up' : a.judged && !a.tier ? 'Doesn\'t count' : G.TIER_NAMES[a.tier]) + '<small>' + (change < 0 ? '−' + -change : '+' + change) + '</small></p>' +
+        '<p class="said">' + (a.skipped ? 'No answer in ' + SECONDS + ' seconds, so this one\'s skipped.' : !a.tier
+          ? 'You said “' + esc(a.input) + '”. ' + (a.judged ? 'That one doesn\'t count.' : 'That one isn\'t on our list.') + (change < 0 ? ' He slips down a little.' : '')
+          : 'You said “' + esc(a.input) + '”' + (a.typo ? ', counted as <b>' + esc(named) + '</b>. ' : '. ') + CHEERS[a.tier] + crowd) + '</p>' +
         (rarer.length ? '<p class="rarer"><b>' + (a.tier ? 'Rarer picks' : 'Answers that count') + '</b>' + rarer.map(esc).join(' · ') + '</p>' : '<p class="rarer"><b>Top pick</b>Nothing on the list is rarer than that.</p>') +
         '<button class="go" id="next" type="button">' + (last ? 'See how high you got' : 'Next question') + '</button>';
       var next = document.getElementById('next');
