@@ -1,0 +1,582 @@
+{
+ "chapters": [
+  {
+   "chapter": "phy3",
+   "title": "Scalars, vectors and resultants",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Vectors 1: Scalars, vectors and adding along a line",
+     "sections": [
+      "phy3-s1#0",
+      "phy3-s1#1",
+      "phy3-s1#2",
+      "phy3-s1#3",
+      "phy3-s1#4"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 12,
+      "rounds": 2,
+      "examMarks": 10
+     },
+     "minutes": 27,
+     "teachMinutes": 16.5,
+     "ending": "Higher/Ordinary Section B vector question, resultant of two forces or velocities at right angles (bank has 5 phy3 questions, e.g. 2015 HL Q5; part to be picked)"
+    },
+    {
+     "n": 2,
+     "title": "Vectors 2: Components and the resultant at any angle (HL)",
+     "sections": [
+      "phy3-s1#5",
+      "phy3-s1#6",
+      "phy3-s1#7",
+      "phy3-s1#8"
+     ],
+     "level": "HL",
+     "steps": {
+      "teach": 12,
+      "rounds": 2,
+      "examMarks": 12
+     },
+     "minutes": 28,
+     "teachMinutes": 16.5,
+     "ending": "2022 HL Q14 or 2023 Deferred HL Q6: resolve and find the resultant by components (part to be picked)"
+    },
+    {
+     "n": 3,
+     "title": "Vectors 3: River and boat, forces at an angle, inclined planes (HL)",
+     "sections": [
+      "phy3-s1#9",
+      "phy3-s1#10",
+      "phy3-s1#11",
+      "phy3-s1#12"
+     ],
+     "level": "HL",
+     "steps": {
+      "teach": 11,
+      "rounds": 2,
+      "examMarks": 12
+     },
+     "minutes": 27.5,
+     "teachMinutes": 16,
+     "ending": "2022 Deferred HL Q7 or 2026 HL Q14: inclined plane / combined velocities part (part to be picked)"
+    }
+   ],
+   "leftOut": [
+    {
+     "section": "phy3-s1#13",
+     "why": "Mandatory experiment (verifying the law of addition of vectors) and its secondary-data variant: practical, left out per LESSONS.md §1"
+    },
+    {
+     "section": "phy3-s1#14",
+     "why": "Mandatory experiment (verifying the law of addition of vectors) and its secondary-data variant: practical, left out per LESSONS.md §1"
+    },
+    {
+     "section": "phy3-s1#15",
+     "why": "Mandatory experiment (verifying the law of addition of vectors) and its secondary-data variant: practical, left out per LESSONS.md §1"
+    }
+   ]
+  },
+  {
+   "chapter": "phy7",
+   "title": "Hooke's law, work, energy and power, conservation of energy",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Energy 1: Stretching, compressing and Hooke's law",
+     "sections": [
+      "phy7-s1#0",
+      "phy7-s1#1",
+      "phy7-s1#2",
+      "phy7-s1#3",
+      "phy7-s1#4"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 12,
+      "rounds": 2,
+      "examMarks": 9
+     },
+     "minutes": 26.5,
+     "teachMinutes": 16.5,
+     "ending": "2016 HL Q6 or 2017 HL Q6, Hooke's law / spring constant part (part to be picked)"
+    },
+    {
+     "n": 2,
+     "title": "Energy 2: Hooke's law problems and reading someone else's data",
+     "sections": [
+      "phy7-s1#11",
+      "phy7-s1#12",
+      "phy7-s1#13"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 10,
+      "rounds": 2,
+      "examMarks": 12
+     },
+     "minutes": 26.5,
+     "teachMinutes": 15,
+     "ending": "2016 HL Q6 / 2017 HL Q6 graph or calculation part (part to be picked, different from lesson 1)"
+    },
+    {
+     "n": 3,
+     "title": "Energy 3: Work, kinetic energy and stopping distance",
+     "sections": [
+      "phy7-s2#0",
+      "phy7-s2#1",
+      "phy7-s2#2",
+      "phy7-s2#3",
+      "phy7-s2#4",
+      "phy7-s2#5"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 13,
+      "rounds": 2,
+      "examMarks": 10
+     },
+     "minutes": 28,
+     "teachMinutes": 17.5,
+     "ending": "2015 OL Q6 or 2017 OL Q6, work and kinetic energy part (part to be picked)"
+    },
+    {
+     "n": 4,
+     "title": "Energy 4: Gravitational potential energy, power and modelling",
+     "sections": [
+      "phy7-s2#6",
+      "phy7-s2#7",
+      "phy7-s2#8"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 10,
+      "rounds": 2,
+      "examMarks": 10
+     },
+     "minutes": 25.5,
+     "teachMinutes": 15,
+     "ending": "2019 OL Q12 or 2020 OL Q11, GPE / power calculation (part to be picked)"
+    },
+    {
+     "n": 5,
+     "title": "Energy 5: Elastic potential energy, E_P = 1/2 ks^2 (HL)",
+     "sections": [
+      "phy7-s2#9",
+      "phy7-s2#10",
+      "phy7-s2#11"
+     ],
+     "level": "HL",
+     "steps": {
+      "teach": 9,
+      "rounds": 2,
+      "examMarks": 10
+     },
+     "minutes": 25,
+     "teachMinutes": 14.5,
+     "ending": "2027 Sample 1 HL Q4 (separate from the 2027 evidence; flag format) or a 2016 HL Q5 part"
+    },
+    {
+     "n": 6,
+     "title": "Energy 6: Conservation of energy, with and without friction",
+     "sections": [
+      "phy7-s3#0",
+      "phy7-s3#1",
+      "phy7-s3#2",
+      "phy7-s3#3"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 11,
+      "rounds": 2,
+      "examMarks": 10
+     },
+     "minutes": 26.5,
+     "teachMinutes": 16,
+     "ending": "Ordinary/Higher Section B energy conversion question, e.g. falling object or pendulum (no 'conservation of energy' text hit; to be picked)"
+    },
+    {
+     "n": 7,
+     "title": "Energy 7: Applying conservation: rides, power stations, standard problems",
+     "sections": [
+      "phy7-s3#4",
+      "phy7-s3#5",
+      "phy7-s3#12",
+      "phy7-s3#13"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 13,
+      "rounds": 2,
+      "examMarks": 12
+     },
+     "minutes": 29,
+     "teachMinutes": 17.5,
+     "ending": "Section B problem using conservation with friction (part to be picked)"
+    },
+    {
+     "n": 8,
+     "title": "Energy 8: Springs and energy, testing the principle, real-life reasoning (mixed HL)",
+     "sections": [
+      "phy7-s3#14",
+      "phy7-s3#11",
+      "phy7-s3#15"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 9,
+      "rounds": 2,
+      "examMarks": 10
+     },
+     "minutes": 25,
+     "teachMinutes": 14.5,
+     "ending": "2027 Sample 1 HL Q4 or a spring + energy HL part (part to be picked)"
+    }
+   ],
+   "leftOut": [
+    {
+     "section": "phy7-s1#5",
+     "why": "Mandatory experiment (Hooke's law) aim, apparatus, method, results or errors: practical, left out per LESSONS.md §1"
+    },
+    {
+     "section": "phy7-s1#6",
+     "why": "Mandatory experiment (Hooke's law) aim, apparatus, method, results or errors: practical, left out per LESSONS.md §1"
+    },
+    {
+     "section": "phy7-s1#7",
+     "why": "Mandatory experiment (Hooke's law) aim, apparatus, method, results or errors: practical, left out per LESSONS.md §1"
+    },
+    {
+     "section": "phy7-s1#8",
+     "why": "Mandatory experiment (Hooke's law) aim, apparatus, method, results or errors: practical, left out per LESSONS.md §1"
+    },
+    {
+     "section": "phy7-s1#9",
+     "why": "Mandatory experiment (Hooke's law) aim, apparatus, method, results or errors: practical, left out per LESSONS.md §1"
+    },
+    {
+     "section": "phy7-s1#10",
+     "why": "Mandatory experiment (Hooke's law) aim, apparatus, method, results or errors: practical, left out per LESSONS.md §1"
+    },
+    {
+     "section": "phy7-s3#6",
+     "why": "Mandatory experiment (conservation of energy) aim, apparatus, method, results or errors: practical, left out per LESSONS.md §1"
+    },
+    {
+     "section": "phy7-s3#7",
+     "why": "Mandatory experiment (conservation of energy) aim, apparatus, method, results or errors: practical, left out per LESSONS.md §1"
+    },
+    {
+     "section": "phy7-s3#8",
+     "why": "Mandatory experiment (conservation of energy) aim, apparatus, method, results or errors: practical, left out per LESSONS.md §1"
+    },
+    {
+     "section": "phy7-s3#9",
+     "why": "Mandatory experiment (conservation of energy) aim, apparatus, method, results or errors: practical, left out per LESSONS.md §1"
+    },
+    {
+     "section": "phy7-s3#10",
+     "why": "Mandatory experiment (conservation of energy) aim, apparatus, method, results or errors: practical, left out per LESSONS.md §1"
+    }
+   ]
+  },
+  {
+   "chapter": "phy1",
+   "title": "Working like a physicist (science skills, units, models)",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Skills 1: How science works and changes",
+     "sections": [
+      "phy1-s1#0",
+      "phy1-s1#1",
+      "phy1-s1#2",
+      "phy1-s1#3"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 10,
+      "rounds": 2,
+      "examMarks": 8
+     },
+     "minutes": 24.5,
+     "teachMinutes": 15,
+     "ending": "Written-style question on how a model changed with evidence; bank has only 3 phy1 questions, to be picked"
+    },
+    {
+     "n": 2,
+     "title": "Skills 2: Researching and evaluating sources, evidence and bias",
+     "sections": [
+      "phy1-s1#4",
+      "phy1-s1#5",
+      "phy1-s1#6",
+      "phy1-s1#7",
+      "phy1-s1#8"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 11,
+      "rounds": 2,
+      "examMarks": 8
+     },
+     "minutes": 25.5,
+     "teachMinutes": 16,
+     "ending": "Written: evaluate a media claim (written to scheme style if no past part)"
+    },
+    {
+     "n": 3,
+     "title": "Skills 3: Science in society, and questions and predictions",
+     "sections": [
+      "phy1-s1#9",
+      "phy1-s1#10",
+      "phy1-s2#0",
+      "phy1-s2#1"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 10,
+      "rounds": 2,
+      "examMarks": 8
+     },
+     "minutes": 24.5,
+     "teachMinutes": 15,
+     "ending": "Written: contribution/ethics of science, or hypothesis question (to be picked)"
+    },
+    {
+     "n": 4,
+     "title": "Skills 4: Variables, fair tests and designing an investigation",
+     "sections": [
+      "phy1-s2#2",
+      "phy1-s2#3",
+      "phy1-s2#4"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 10,
+      "rounds": 2,
+      "examMarks": 10
+     },
+     "minutes": 25.5,
+     "teachMinutes": 15,
+     "ending": "Section A/B experiment-design part (to be picked)"
+    },
+    {
+     "n": 5,
+     "title": "Skills 5: Safety, data sources and comparing strategies",
+     "sections": [
+      "phy1-s2#5",
+      "phy1-s2#6",
+      "phy1-s2#7",
+      "phy1-s2#8"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 10,
+      "rounds": 2,
+      "examMarks": 8
+     },
+     "minutes": 24.5,
+     "teachMinutes": 15,
+     "ending": "Written to scheme style (JC-level, probably no bank part)"
+    },
+    {
+     "n": 6,
+     "title": "Skills 6: Measurement and uncertainty",
+     "sections": [
+      "phy1-s3#0",
+      "phy1-s3#1",
+      "phy1-s3#2"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 10,
+      "rounds": 2,
+      "examMarks": 10
+     },
+     "minutes": 25.5,
+     "teachMinutes": 15,
+     "ending": "Percentage uncertainty / half-range calculation, Section A style (to be picked)"
+    },
+    {
+     "n": 7,
+     "title": "Skills 7: Random and systematic error, and quality of data",
+     "sections": [
+      "phy1-s3#3",
+      "phy1-s3#4",
+      "phy1-s3#5"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 10,
+      "rounds": 2,
+      "examMarks": 8
+     },
+     "minutes": 24.5,
+     "teachMinutes": 15,
+     "ending": "Section A: identify error source in an experiment (to be picked)"
+    },
+    {
+     "n": 8,
+     "title": "Skills 8: Recording data and drawing graphs",
+     "sections": [
+      "phy1-s3#6",
+      "phy1-s3#7",
+      "phy1-s3#8"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 10,
+      "rounds": 2,
+      "examMarks": 10
+     },
+     "minutes": 25.5,
+     "teachMinutes": 15,
+     "ending": "Section A/B: plot graph, line of best fit (to be picked)"
+    },
+    {
+     "n": 9,
+     "title": "Skills 9: Reading graphs and drawing conclusions",
+     "sections": [
+      "phy1-s3#9",
+      "phy1-s3#10",
+      "phy1-s3#11",
+      "phy1-s3#12"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 12,
+      "rounds": 2,
+      "examMarks": 10
+     },
+     "minutes": 27,
+     "teachMinutes": 16.5,
+     "ending": "Gradient from graph and straight-line rearrangement part (to be picked)"
+    },
+    {
+     "n": 10,
+     "title": "Skills 10: SI units, prefixes and conversions",
+     "sections": [
+      "phy1-s4#0",
+      "phy1-s4#1",
+      "phy1-s4#2",
+      "phy1-s4#3"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 12,
+      "rounds": 2,
+      "examMarks": 6
+     },
+     "minutes": 25,
+     "teachMinutes": 16.5,
+     "ending": "Written to scheme style (units/conversions are usually folded into calculations)"
+    },
+    {
+     "n": 11,
+     "title": "Skills 11: Significant figures and unit analysis",
+     "sections": [
+      "phy1-s4#4",
+      "phy1-s4#5",
+      "phy1-s4#6"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 11,
+      "rounds": 2,
+      "examMarks": 6
+     },
+     "minutes": 24.5,
+     "teachMinutes": 16,
+     "ending": "Written to scheme style"
+    },
+    {
+     "n": 12,
+     "title": "Skills 12: Estimates and checking an answer is reasonable",
+     "sections": [
+      "phy1-s4#7",
+      "phy1-s4#8"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 8,
+      "rounds": 2,
+      "examMarks": 6
+     },
+     "minutes": 22,
+     "teachMinutes": 13.5,
+     "ending": "Written to scheme style"
+    },
+    {
+     "n": 13,
+     "title": "Skills 13: Models in physics",
+     "sections": [
+      "phy1-s5#0",
+      "phy1-s5#1",
+      "phy1-s5#2",
+      "phy1-s5#3",
+      "phy1-s5#4"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 12,
+      "rounds": 2,
+      "examMarks": 6
+     },
+     "minutes": 25,
+     "teachMinutes": 16.5,
+     "ending": "Written to scheme style; model question from 2027 sample if present"
+    },
+    {
+     "n": 14,
+     "title": "Skills 14: Verifying and revising a model",
+     "sections": [
+      "phy1-s5#5",
+      "phy1-s5#6",
+      "phy1-s5#7",
+      "phy1-s5#8"
+     ],
+     "level": "OL/HL",
+     "steps": {
+      "teach": 10,
+      "rounds": 2,
+      "examMarks": 8
+     },
+     "minutes": 24.5,
+     "teachMinutes": 15,
+     "ending": "Written to scheme style"
+    }
+   ],
+   "leftOut": [
+    {
+     "section": "phy1-s6#0",
+     "why": "Physics in Practice Investigation (coursework): left out per LESSONS.md §1; Bear says once he can't help with the student's own Investigation"
+    },
+    {
+     "section": "phy1-s6#1",
+     "why": "Physics in Practice Investigation (coursework): left out per LESSONS.md §1; Bear says once he can't help with the student's own Investigation"
+    },
+    {
+     "section": "phy1-s6#2",
+     "why": "Physics in Practice Investigation (coursework): left out per LESSONS.md §1; Bear says once he can't help with the student's own Investigation"
+    },
+    {
+     "section": "phy1-s6#3",
+     "why": "Physics in Practice Investigation (coursework): left out per LESSONS.md §1; Bear says once he can't help with the student's own Investigation"
+    },
+    {
+     "section": "phy1-s6#4",
+     "why": "Physics in Practice Investigation (coursework): left out per LESSONS.md §1; Bear says once he can't help with the student's own Investigation"
+    },
+    {
+     "section": "phy1-s6#5",
+     "why": "Physics in Practice Investigation (coursework): left out per LESSONS.md §1; Bear says once he can't help with the student's own Investigation"
+    },
+    {
+     "section": "phy1-s6#6",
+     "why": "Physics in Practice Investigation (coursework): left out per LESSONS.md §1; Bear says once he can't help with the student's own Investigation"
+    }
+   ]
+  }
+ ]
+}
