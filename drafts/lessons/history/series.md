@@ -39,20 +39,11 @@ parts are 8 marks, outside the 5-or-10 rule, so none is used as an ending.
 
 Nothing. History has no practicals.
 
-## Open decisions for you
+## Decisions (user, 2026-12-17; the plan was agreed with these)
 
-1. **Endings for the 11 lessons without a documents question** (1, 2, 4, 5, 6, 8-13). The bank's documents
-   questions cover only s3 (2022), s5 (2010, 2023) and s10 (2011), and the s5 ones are all on the 1974 strike, so
-   lesson 6 has none either. No past-paper part fits these lessons under the new rules. Shortest honest options:
-   (a) end on the marked rounds, with no exam part; (b) a short document question Bear writes in the Q1 1(a)-(d)
-   style (4 x 5 marks, a short extract from the notes), labelled "practice, not a past paper". I suggest (b), since it
-   trains the one format the exam asks on this chapter. Not proposed: using a Coleraine or Sunningdale source-skill
-   part (for example 2022 HL 3(a)) in another lesson, as its documents are off-topic there.
-2. **Split lessons.** s2, s5, s6 and s7 are each split in two (marked `continues`). Lessons 2 (7 sections) and 11 (7)
-   are on the thin side. If you prefer s7 whole (15 sections, the longest at 3,335 words), the chapter is 13 lessons.
-3. **Lessons 1, 5 and 14 run to 13 sections**, above the 10 pace. Each is one subsection that reads as a whole; split
-   any of them and the chapter grows to 15-17 lessons.
-4. **Coleraine before the end of s2.** Lesson 3 sits between the two halves of s2, a change from the notes' order.
-   Say if you want s2 kept together (Coleraine would become lesson 4).
-5. **Level.** All three endings are Higher 5-mark parts; Ordinary's comprehension parts are 8 marks. Should Ordinary
-   students get the same ending, or the OL 10-mark 2(a)/3(a) parts?
+1. **Endings for the 11 lessons without a documents question** (1, 2, 4, 5, 6, 8-13): a short documents question Bear
+   writes in the Q1 1(a)-(d) style (4 x 5 marks, a short extract from the notes), labelled "practice, not a past paper".
+2. **Split lessons:** the four split subsections (s2, s5, s6, s7) stay split as planned: 14 lessons.
+3. **Long lessons:** lessons 1, 5 and 14 stay whole at 13 sections.
+4. **Order:** Coleraine stays lesson 3, between the two halves of s2.
+5. **Level:** Ordinary Level gets the same Higher 5-mark ending.
