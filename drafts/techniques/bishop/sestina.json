@@ -1,0 +1,382 @@
+{
+  "poet": "bishop",
+  "poem": "Sestina",
+  "positions": "words",
+  "whole": [
+    {
+      "technique": "Form: the sestina",
+      "note": "A sestina has six-line stanzas where the same six words end the lines in a changing order, followed by a three-line closing stanza that uses all six again. Here the words are house, grandmother, child, stove, almanac and tears. The strict pattern is like the grandmother's attempt to keep everything under control, while the circling words keep bringing back what she is trying to hide."
+    },
+    {
+      "technique": "Tone",
+      "note": "The language is quiet, simple and almost like a children's story, but the subject is grief that nobody speaks about. The speaker never says why the grandmother is crying, so the sadness comes through in the objects and the small actions."
+    },
+    {
+      "technique": "Two viewpoints",
+      "note": "The poem moves between the grandmother, who knows something sad, and the child, who does not understand. The child's drawings and the grandmother's tears seem to meet in the final lines, where the two are brought together without a word of explanation."
+    }
+  ],
+  "notes": [
+    {
+      "technique": "Pathetic fallacy",
+      "group": "imagery",
+      "note": "The weather matches the mood: rain falls outside while someone cries inside. Autumn is also a time of fading, which suits the sadness in the room.",
+      "at": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "Dusk is coming. The fading light suggests the end of the day and also the feeling of someone growing old, and it makes the kitchen feel cosy and sad at once.",
+      "at": [
+        [
+          2,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The word \"tears\" returns again and again because it is one of the sestina's fixed words. It turns up in a kettle, a teacup, a drawing and the garden, so the grandmother's hidden grief seems to be in everything.",
+      "at": [
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          7,
+          5,
+          5
+        ],
+        [
+          14,
+          6,
+          6
+        ],
+        [
+          22,
+          7,
+          7
+        ],
+        [
+          29,
+          7,
+          7
+        ],
+        [
+          33,
+          6,
+          6
+        ],
+        [
+          37,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Contrast",
+      "group": "structure",
+      "note": "She laughs and reads jokes while trying not to cry. The cheerful actions against the sad reason behind them show how hard she is working to protect the child.",
+      "at": [
+        [
+          5,
+          0,
+          5
+        ],
+        [
+          6,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "The word \"equinoctial\" links her crying to the autumn equinox, the time of year famous for stormy weather. The big, formal word turns a private sorrow into something like a natural event.",
+      "at": [
+        [
+          7,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Symbolism",
+      "group": "imagery",
+      "note": "The almanac, a book that predicts the seasons and weather, stands for fate and the passing of time. It seems to know in advance what will happen, and the grandmother lives by it.",
+      "at": [
+        [
+          9,
+          2,
+          5
+        ],
+        [
+          18,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Personification",
+      "group": "figurative",
+      "note": "The kettle is given a voice and sings, as in a cosy home. It adds to the warmth of the room, and later the objects speak for themselves.",
+      "at": [
+        [
+          11,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Enjambment",
+      "group": "structure",
+      "note": "Two sentences run on over the gaps between stanzas. The way they flow past the break gives the sense that the evening and the sadness carry on without stopping.",
+      "at": [
+        [
+          12,
+          5,
+          8
+        ],
+        [
+          13,
+          0,
+          4
+        ],
+        [
+          18,
+          0,
+          4
+        ],
+        [
+          19,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "The drops of water on the kettle are called tears. The child sees them as just a funny sight, while the reader sees the grandmother's secret sadness in them.",
+      "at": [
+        [
+          14,
+          2,
+          6
+        ]
+      ]
+    },
+    {
+      "technique": "Personification",
+      "group": "figurative",
+      "note": "The drops and the rain are both said to dance, so the inside and outside of the house echo each other. The child's lively imagination makes the sad scene look playful.",
+      "at": [
+        [
+          15,
+          0,
+          7
+        ],
+        [
+          16,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Simile",
+      "group": "figurative",
+      "note": "The almanac is compared to a bird, hovering as if it is watching the people below. It makes the book feel alive and a little threatening, like fate.",
+      "at": [
+        [
+          19,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The word is repeated for the almanac hanging over both the child and the grandmother. It stresses that fate hangs over them equally.",
+      "at": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          21,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "The tea becomes her tears. It is a calm way of showing that her grief is mixed into the ordinary things she does every day.",
+      "at": [
+        [
+          22,
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "technique": "Understatement",
+      "group": "structure",
+      "note": "She blames the cold house for her shivering. We guess she is really cold with sorrow, but she says only something small and ordinary.",
+      "at": [
+        [
+          23,
+          0,
+          7
+        ],
+        [
+          24,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "technique": "Personification",
+      "group": "figurative",
+      "note": "The stove and the almanac speak, as if they were wise old people. Their words sound like fate, saying nothing can be changed and that some things are simply known.",
+      "at": [
+        [
+          25,
+          0,
+          7
+        ],
+        [
+          26,
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "A child's stiff, simple drawing of a house. The rigid shape hints at a home that cannot show its feelings.",
+      "at": [
+        [
+          27,
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "technique": "Simile",
+      "group": "figurative",
+      "note": "The man in the drawing has buttons that look like tears. Without knowing it, the child has put the grandmother's sadness into the picture.",
+      "at": [
+        [
+          29,
+          5,
+          7
+        ]
+      ]
+    },
+    {
+      "technique": "Contrast",
+      "group": "structure",
+      "note": "The child is proud and happy, the grandmother heartbroken. The difference shows how little the child understands.",
+      "at": [
+        [
+          30,
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "technique": "Turning point",
+      "group": "structure",
+      "note": "The word \"secretly\" marks a shift to something hidden from the child. After this line the poem becomes more dreamlike.",
+      "at": [
+        [
+          31,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "Little moons fall like tears out of the almanac. This is a strange, dreamlike image, and it is hard to say exactly what the moons are, but it joins the almanac, the tears and the child's garden.",
+      "at": [
+        [
+          33,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "The almanac, which tells farmers when to plant, now says that tears should be planted. Grief becomes something that is sown, which suggests it might grow into something.",
+      "at": [
+        [
+          37,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Envoi",
+      "group": "structure",
+      "note": "The three closing lines bring all six end words together, two to a line. The grandmother and the child both go back to what they were doing, and the pattern is complete.",
+      "at": [
+        [
+          37,
+          4,
+          6
+        ],
+        [
+          38,
+          0,
+          2
+        ],
+        [
+          39,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "\"Inscrutable\" means impossible to understand. The child draws one more house that cannot be read, which leaves the poem with a feeling of mystery and unspoken sadness.",
+      "at": [
+        [
+          39,
+          5,
+          6
+        ]
+      ]
+    }
+  ]
+}
