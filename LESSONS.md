@@ -127,6 +127,8 @@ the old candidate files, such as `drafts/lessons/maths/01-candidates.md`, are ke
   Exam marks don't decide the order; they decide each lesson's ending and how much its chapter tests ask.
 - **A few topics a lesson.** Usually two to four, grouped so the student meets the ones they must tell apart
   together. Aim for about 25-30 minutes at §6's rates. A single topic is a lesson only when it is big enough.
+- **Pace: about 10 notes sections a lesson** (each `h` block in the subsection notes), the pace of the built
+  lessons: about 1.4 teaching steps a section (user, 2026-12-17). Not slower, not faster; §21 counts on it.
 - **Every topic exactly once.** Every skill (maths) or learning outcome of the chapter is in exactly one lesson,
   except practicals (§1), which are listed as left out. One exception is being tried, not yet agreed: a skill too big
   for one lesson is started in one and carried on in the next, which lists it under `continues` in series.json; the
@@ -803,7 +805,7 @@ three chapters each, small to large; every notes section placed once, checked by
 - Built lessons (measured): 43 teaching steps for 30 sections, about 1.4 steps a section, about 10 sections a lesson.
 - The samples (planned, minutes guessed): History 47 lessons, 0.87 steps a section; Home Economics 19, 1.5; Physics
   25, 2.8 (it counted each section as needing worked examples and practice, so its lessons hold half as much).
-- At 10 sections a lesson, the ten notes subjects come to about 1,140 lessons (about 880 at 13, 1,510 at 7.6). With
+- The user kept the built pace (2026-12-17, §3). At 10 sections a lesson, the ten notes subjects come to about 1,140 lessons (about 880 at 13, 1,510 at 7.6). With
   maths, about 1,250-1,280. This replaces the subsection and word guesses above, which were 1.5-3× too low.
 
 Plus two chapter tests per chapter: 530. Not counted: English, Irish, French, Spanish, Art, Construction Studies
