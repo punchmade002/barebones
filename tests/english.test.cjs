@@ -123,3 +123,41 @@ test("key moments: every public-domain studied text has 10+, each with a referen
     }
   }
 });
+
+test("a photo's OCR text is repaired line by line against the fingerprints, and page furniture dropped", async () => {
+  const poet = "yeats", title = "The Wild Swans at Coole";
+  const official = poems[poet][title].text.split("\n").filter((l) => l.trim());
+  const norm = (l) => l.replace(/[’‘]/g, "'").split(/[^A-Za-z0-9']+/).map((w) => w.replace(/^'+|'+$/g, "")).filter(Boolean).map((w) => w.toLowerCase());
+  const hash = async (l) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`${poet}|${title}|${norm(l).join(" ")}`)))]
+    .slice(0, 8).map((b) => b.toString(16).padStart(2, "0")).join("");
+  // Pretend this public-domain poem is in copyright: fingerprints only, as english-lines.js stores them
+  context.ENGLISH_LINES = { [poet]: { [title]: { lines: await Promise.all(official.map((l) => (norm(l).length < 3 ? null : hash(l)))) } } };
+  const ocr = [
+    "Yeats wrote this poem at Coole Park in 1916.",    // the anthology's introduction
+    "W. B. YEATS", "The Wild Swans at Coole", "",
+    "The trees are in their autumn beauty,", "The woodland paths are dry,",
+    "Under the October twilight tbe water",            // h read as b
+    "Mirrors astill sky;",                             // a space lost
+    "Upon the brimming water among the stones    5",   // the book's line number
+    "Are nine and fifty swans.", "",
+    "The nineteenth Autumn has come upon me", "Since I first made my count;",
+    "1 saw, before I had well finished,", "All suddenly mount",   // I read as 1
+    "And scatter wheeling in great broken", "rings",   // wrapped by the book
+    "Upon their clam orous wings.",                    // a space added
+    "Thc first tirne on this shore,",                  // two slips: left for the student
+    "42",
+  ].join("\n");
+  const r = await English.repairLines(poet, title, ocr);
+  const lines = r.text.split("\n");
+  assert.equal(lines[0], official[0], "introduction, title and poet's name dropped");
+  assert.ok(lines.includes("Under the October twilight the water"));
+  assert.ok(lines.includes("Mirrors a still sky;"));
+  assert.ok(lines.includes("Upon the brimming water among the stones"));
+  assert.ok(lines.includes("And scatter wheeling in great broken rings"));
+  assert.ok(lines.includes("Upon their clamorous wings."));
+  assert.ok(!lines.includes("42"), "page number dropped");
+  assert.ok(lines.includes("I saw, before I had well finished,"));
+  assert.equal(r.fixed, 6);
+  assert.equal(r.total - r.exact, 1, "only the two-slip line is left to fix");
+  delete context.ENGLISH_LINES;
+});

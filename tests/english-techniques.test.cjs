@@ -23,3 +23,29 @@ test("english-techniques.js matches its sources and stores no poem text", () => 
   }
   assert.ok(!fs.readFileSync(path.join(__dirname, "..", "english-techniques.js"), "utf8").includes("phrase"));
 });
+
+test("--resolve checks lines against fingerprints, refuses quoting, and keeps only positions", () => {
+  const { resolve, fingerprint, LINES } = require("../scripts/english_techniques.cjs");
+  const os = require("node:os");
+  const poet = "zz-test-poet", poem = "A Test Poem";
+  const lines = ["The grey heron waits beside the weir", "and the water talks to itself all night"];
+  LINES[poet] = { [poem]: { lines: lines.map((l) => fingerprint(poet, poem, l)) } };
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "techniques-"));
+  const out = path.join(__dirname, "..", "drafts", "techniques", poet);
+  const work = (over) => { const f = path.join(dir, "w.json"); fs.writeFileSync(f, JSON.stringify({ poet, poem, lines: { 1: lines[0], 2: lines[1] }, whole: [],
+    notes: [{ technique: "Personification", group: "figurative", at: [[2, "water talks"]], note: "The river is given a voice, so the night feels alive." }], ...over })); return f; };
+  try {
+    assert.throws(() => resolve(work({ lines: { 1: lines[0], 2: "and the water walks to itself all night" } })), /don't match the official text: 2/);
+    assert.throws(() => resolve(work({ notes: [{ technique: "Imagery", group: "imagery", at: [[1, "grey heron"]], note: "The grey heron waits beside it." }] })), /quotes the poem/);
+    const f = work();
+    resolve(f);
+    assert.ok(!fs.existsSync(f), "working file deleted");
+    const src = fs.readFileSync(path.join(out, "a-test-poem.json"), "utf8");
+    assert.deepStrictEqual(JSON.parse(src).notes[0].at, [[2, 2, 3]]);
+    assert.ok(!src.includes("heron") && !src.includes("talks"), "no poem text kept");
+  } finally {
+    fs.rmSync(out, { recursive: true, force: true });
+    fs.rmSync(dir, { recursive: true, force: true });
+    delete LINES[poet];
+  }
+});

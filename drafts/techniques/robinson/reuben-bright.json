@@ -1,0 +1,35 @@
+{
+  "poet": "robinson",
+  "poem": "Reuben Bright",
+  "whole": [
+    { "technique": "Form and rhyme", "note": "A sonnet of fourteen lines. The first eight rhyme ABBAABBA and the last six rhyme ABABCC. The neat, tight shape contrasts with the raw grief it describes." },
+    { "technique": "Structure", "note": "The first part defends Reuben and shows his grief while his wife is dying. After the turn in line 9, the second part shows what he does once she has died. The poem ends on one sudden act." },
+    { "technique": "Tone", "note": "The speaker is calm, plain and sympathetic. He never says how deep the grief goes, and lets Reuben's actions show it." }
+  ],
+  "notes": [
+    { "technique": "Direct address", "group": "structure", "at": [[3, "I would not have you think"]],
+      "note": "The speaker talks straight to the reader. He is defending Reuben against the idea that a butcher must be cold or cruel." },
+    { "technique": "Contrast", "group": "structure", "at": [[1, "Because he was a butcher"], [4, "Was any more a brute than you or I;"]],
+      "note": "People expect a butcher to be hard and brutal. The poem sets that idea up, then goes on to show Reuben as a gentle man who feels things as deeply as anyone." },
+    { "technique": "Simile", "group": "figurative", "at": [[7, "like a great baby"]],
+      "note": "A big, strong man cries like a baby. The comparison shows he is helpless with grief, and that there is nothing to be ashamed of in it." },
+    { "technique": "Alliteration", "group": "sound", "at": [[6, "shook with grief"]],
+      "note": "The repeated sh sound in this line sounds like his shaking and gasping. Together with the plain words it makes his fear feel real." },
+    { "technique": "Repetition", "group": "structure", "at": [[8, "cry"]],
+      "note": "\"Cry\" is repeated, and the line ends on it. His sorrow is so open that it spreads to everyone around him, and it is the poem's proof that he is not a brute." },
+    { "technique": "Enjambment", "group": "structure", "at": [[1, "and thereby"], [2, "Did earn an honest living"]],
+      "note": "The sentence runs from the first line into the second, and a bracket interrupts it. This gives the opening a natural, chatty speaking voice." },
+    { "technique": "Volta", "group": "structure", "at": [[9, "And after she was dead"]],
+      "note": "The poem moves on in time, from her dying to after her death. Both the mood and the focus change as the focus moves from Reuben's feelings to what he does." },
+    { "technique": "Listing", "group": "structure", "at": [[10, "The singers and the sexton and the rest"]],
+      "note": "The repeated \"and\" lists the funeral costs in a dull, practical way. It shows Reuben going through the motions numbly after the death." },
+    { "technique": "Enjambment", "group": "structure", "at": [[11, "He packed a lot of things"], [12, "Most mournfully away"]],
+      "note": "The sentence flows over the line breaks, as he packs slowly and carefully. \"Mournfully\" is the one word that states his grief directly." },
+    { "technique": "Symbolism", "group": "imagery", "at": [[12, "an old chest"], [13, "chopped-up cedar boughs"]],
+      "note": "He puts away her things in a chest, with cedar, which keeps clothes safe. It is a quiet act of love, preserving what remains of her." },
+    { "technique": "Symbolism", "group": "imagery", "at": [[14, "tore down the slaughter-house."]],
+      "note": "He destroys the place where he made his living. It suggests that her death has changed how he sees his work and his life. Ending on a harsh, short action shows his grief more than any speech could." },
+    { "technique": "Closing couplet", "group": "structure", "at": [[13, "chopped-up cedar boughs"], [14, "tore down the slaughter-house."]],
+      "note": "The last two lines rhyme in a couplet, which makes the final act land with a thud. The poem ends on the image of the slaughter-house torn down, and does not explain it." }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "poet": "yeats",
+  "poem": "The Lake Isle of Innisfree",
+  "whole": [
+    { "technique": "Form and rhyme", "note": "Three four-line stanzas, each rhyming ABAB, with three long lines followed by a shorter last line. The steady rhyme and gentle rhythm feel calm and dreamy, like the peaceful place he imagines." },
+    { "technique": "Tone", "note": "The tone is longing and quiet determination. The first two stanzas picture an escape, and the last reveals he is stuck in a grey city, so the dream is also a sad one." }
+  ],
+  "notes": [
+    { "technique": "Repetition", "group": "structure", "at": [[1, "I will arise and go now,"], [9, "I will arise and go now,"]],
+      "note": "The same promise opens the first and last stanzas, like a refrain. It shows how strongly he wants to leave, and the repeat suggests he keeps saying it without actually going." },
+    { "technique": "Imagery", "group": "imagery", "at": [[2, "small cabin build there,"], [3, "Nine bean rows"]],
+      "note": "He imagines a simple life: a hand-built cabin, a few rows of beans and a beehive. The small, exact details make the dream feel real and show he wants a plain life close to nature." },
+    { "technique": "Alliteration", "group": "sound", "at": [[4, "bee-loud glade"]],
+      "note": "The b sounds, and the invented word \"bee-loud\", let you hear the buzzing of the bees. It makes the quiet place feel alive with gentle sound." },
+    { "technique": "Personification", "group": "figurative", "at": [[5, "peace comes dropping slow,"], [6, "Dropping from the veils of the morning"]],
+      "note": "Peace is described as something that falls slowly, like dew or rain from the morning mist. The repeated word and slow rhythm make the peace feel gradual and gentle." },
+    { "technique": "Imagery", "group": "imagery", "at": [[7, "midnight's all a glimmer,"], [7, "noon a purple glow,"], [8, "linnet's wings."]],
+      "note": "Light and colour fill every part of the day, from the glimmer of midnight to the purple noon and the wings of birds at evening. The place seems magical and full of beauty at all times." },
+    { "technique": "Assonance", "group": "sound", "at": [[7, "glimmer"], [7, "glow,"]],
+      "note": "The soft, flowing sounds in these lines create a soothing, musical mood. The sound matches the peace he is describing." },
+    { "technique": "Aural imagery", "group": "sound", "at": [[10, "lake water lapping"], [10, "low sounds"]],
+      "note": "The l sounds copy the soft slap of water on the shore. He keeps hearing it, which shows how deeply the place has taken hold of him." },
+    { "technique": "Contrast", "group": "structure", "at": [[11, "While I stand on the roadway,"], [11, "pavements gray,"]],
+      "note": "The poem turns from the dream to the real world. Hard grey pavements and a road are the opposite of the lake and bee-loud glade, and they show why he is so unhappy." },
+    { "technique": "Metaphor", "group": "figurative", "at": [[12, "deep heart's core."]],
+      "note": "The sound of the water is heard in the very centre of his being, not just with his ears. It shows that the longing is deep and permanent, not a passing mood." }
+  ]
+}

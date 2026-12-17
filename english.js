@@ -25,13 +25,12 @@
   // poet|poem|the line's words), so a line the student types or pastes can be confirmed word for word without
   // the app holding the poem. Lines under 3 words have no fingerprint: they'd be easy to guess back.
   const lineSet = (srcId, title) => window.ENGLISH_LINES?.[srcId]?.[title];
+  const rawHash = async (key) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(key)))]
+    .slice(0, 8).map((b) => b.toString(16).padStart(2, "0")).join("");
   const hashes = new Map();
   async function lineHash(srcId, title, line) {
     const key = `${srcId}|${title}|${words(line).join(" ")}`;
-    if (!hashes.has(key)) {
-      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(key));
-      hashes.set(key, [...new Uint8Array(buf)].slice(0, 8).map((b) => b.toString(16).padStart(2, "0")).join(""));
-    }
+    if (!hashes.has(key)) hashes.set(key, await rawHash(key));
     return hashes.get(key);
   }
   // For each line: the official line number it matches, 0 if it matches none, null if it can't be checked
@@ -39,6 +38,85 @@
     const set = lineSet(srcId, title)?.lines;
     return Promise.all(lines.map(async (l) => (!set || words(l).length < 3 ? null : set.indexOf(await lineHash(srcId, title, l)) + 1)));
   }
+
+  // ── Photo scan ──────────────────────────────
+  // The student photographs the poem in their own anthology. Tesseract.js reads it on the device (the photo
+  // isn't uploaded), then every line is checked against the fingerprints, and OCR slips are repaired: a line
+  // that doesn't match is retried without the line numbers books print in the margin, joined to the next line
+  // (where the book wrapped it), and with each one-character change to one of its words. A change is kept only
+  // if the line then matches an official line exactly, so a repair can't invent text the student doesn't have.
+  const OCR_CHARS = "abcdefghijklmnopqrstuvwxyz0123456789'";
+  function* edits(w) {
+    for (let i = 0; i <= w.length; i++) {
+      if (i < w.length) yield w.slice(0, i) + w.slice(i + 1);
+      // A space splits two words the OCR ran together
+      for (const c of i && i < w.length ? OCR_CHARS + " " : OCR_CHARS) yield w.slice(0, i) + c + w.slice(i);
+      if (i < w.length) for (const c of OCR_CHARS) if (c !== w[i]) yield w.slice(0, i) + c + w.slice(i + 1);
+    }
+  }
+  // Each word of a line with where it sits, so a repaired word goes back in with the line's own punctuation
+  const spans = (line) => [...line.matchAll(/[A-Za-z0-9'’‘]+/g)].map((m) => {
+    const lead = m[0].match(/^['’‘]*/)[0].length, w = m[0].slice(lead).replace(/['’‘]+$/, "");
+    return { at: m.index + lead, len: w.length, w: w.replace(/[’‘]/g, "'").toLowerCase() };
+  }).filter((x) => x.len);
+  // The one-word fix that makes the line match an official one, or null
+  async function repairLine(prefix, line, set) {
+    const sp = spans(line), ws = sp.map((x) => x.w);
+    const ok = async (v) => set.has(await rawHash(prefix + v.filter(Boolean).join(" ")));
+    for (let k = 0; k < ws.length; k++) {
+      const tries = [...new Set(edits(ws[k]))].map((e) => ({ e, to: k, v: [...ws.slice(0, k), e, ...ws.slice(k + 1)] }));
+      // ...or a space the OCR added inside a word
+      if (k + 1 < ws.length) tries.push({ e: ws[k] + ws[k + 1], to: k + 1, v: [...ws.slice(0, k), ws[k] + ws[k + 1], ...ws.slice(k + 2)] });
+      const hit = tries[(await Promise.all(tries.map((t) => ok(t.v)))).indexOf(true)];
+      if (!hit) continue;
+      // Capital if the misread word had one, if it's "I", or if a digit stood at the start of the line (1 for I)
+      const cap = /^[A-Z]/.test(line[sp[k].at]) || hit.e === "i" || (k === 0 && /^\d/.test(line[sp[k].at]));
+      const word = cap && hit.e ? hit.e[0].toUpperCase() + hit.e.slice(1) : hit.e;
+      return line.slice(0, sp[k].at) + word + line.slice(sp[hit.to].at + sp[hit.to].len);
+    }
+    return null;
+  }
+  // OCR text → the student's copy, repaired line by line, with page furniture (title, poet, page numbers) dropped
+  async function repairLines(srcId, title, raw) {
+    const all = String(raw).replace(/\r/g, "").split("\n").map((l) => l.replace(/\s+$/, ""));
+    const official = lineSet(srcId, title)?.lines;
+    const prefix = `${srcId}|${title}|`, set = new Set((official || []).filter(Boolean));
+    const ok = async (l) => set.has(await rawHash(prefix + words(l).join(" ")));
+    const furniture = new Set([title, poet(srcId)?.name].filter(Boolean).map((x) => words(x).join(" ")));
+    const out = [];
+    let fixed = 0;
+    for (let i = 0; i < all.length; i++) {
+      const l = all[i], n = words(l).length;
+      if (!official || !n) { out.push({ l, hit: false }); continue; }
+      if (n >= 3 && await ok(l)) { out.push({ l, hit: true }); continue; }
+      if (!/[A-Za-z]{2}/.test(l) || furniture.has(words(l.replace(/\d+/g, "")).join(" "))) continue;
+      if (n < 3) { out.push({ l, hit: false }); continue; }
+      const bare = l.replace(/^(\s*)\d{1,3}\s+/, "$1").replace(/\s+\d{1,3}$/, "");
+      let hit = bare !== l && await ok(bare) ? bare : null;
+      const next = all[i + 1]?.trim();
+      if (!hit && next && await ok(`${bare} ${next}`)) { hit = `${bare} ${next}`; i++; }
+      // A leading "1" may be the book's line number or a misread "I", so the repair tries the line both ways
+      hit ??= await repairLine(prefix, bare, set) ?? (bare !== l ? await repairLine(prefix, l, set) : null);
+      if (hit) fixed++;
+      out.push({ l: hit ?? l, hit: Boolean(hit) });
+    }
+    // Text before the first matched line or after the last (an introduction, a footnote) isn't the poem: keep only
+    // as many lines there as the poem has left before or after that line, so an unrepaired first or last line stays
+    const at = async (l) => official.indexOf(await rawHash(prefix + words(l).join(" "))) + 1;
+    const hits = [];
+    for (const [k, x] of out.entries()) if (x.hit) hits.push([k, await at(x.l)]);
+    let kept = out;
+    if (hits.length) {
+      const [[fk, fi], [lk, li]] = [hits[0], hits[hits.length - 1]];
+      const room = (from, step, n) => { const keep = new Set(); for (let k = from; k >= 0 && k < out.length && n > 0; k += step) { keep.add(k); if (out[k].l.trim()) n--; } return keep; };
+      const before = room(fk - 1, -1, fi - 1), after = room(lk + 1, 1, official.length - li);
+      kept = out.filter((x, k) => (k >= fk && k <= lk) || before.has(k) || after.has(k));
+    }
+    const checkable = kept.filter((x) => words(x.l).length >= 3);
+    return { text: kept.map((x) => x.l).join("\n").replace(/^\n+|\s+$/g, ""), lines: kept.filter((x) => x.l.trim()).length,
+      total: official ? checkable.length : 0, exact: checkable.filter((x) => x.hit).length, fixed };
+  }
+
   function nearlySame(a, b) {
     if (a === b) return true;
     // Donne's old spellings: doubled letters and a final e (sunne / sun, goe / go, deare / dear)
@@ -287,8 +365,13 @@
       </header>`;
     if (!poem && (!own || ui.editingCopy)) return `${head}
       <form class="own-card-form" onsubmit="English.saveCopy(event)">
+        <div class="eng-scan">
+          <button type="button" class="button-primary" onclick="this.nextElementSibling.click()">Scan it from a photo</button>
+          <input type="file" accept="image/*" multiple hidden onchange="English.scan(this)" />
+          <p class="field-hint eng-scan-status" aria-live="polite">Photograph the poem in your anthology, flat and in good light, one photo per page. It's read on this device and the photo isn't uploaded.</p>
+        </div>
         <label class="own-card-field">Your copy of the poem
-          <textarea name="text" class="feedback-textarea eng-copy" rows="14" data-autofocus placeholder="Paste or type the poem, one line per line">${esc(own || "")}</textarea>
+          <textarea name="text" class="feedback-textarea eng-copy" rows="14" placeholder="Or paste or type the poem, one line per line">${esc(own || "")}</textarea>
         </label>
         <p class="field-hint">Saved to your account only.${set?.lines ? " Each line is checked against the official text." : ""}</p>
         <div class="study-controls">
@@ -538,8 +621,60 @@
     ui.practice = { queue: [...shuffle(qs.filter((q) => !learned[q.id])), ...shuffle(qs.filter((q) => learned[q.id]))], at: 0, right: 0, result: null };
   }
 
+  // Tesseract.js (on-device OCR), loaded the first time a student scans a photo; its progress goes to ocrSay
+  let ocr = null, ocrSay = () => {};
+  function loadOcr() {
+    ocr ??= new Promise((resolve, reject) => {
+      const el = document.createElement("script");
+      el.src = "https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/tesseract.min.js";
+      el.onload = () => resolve(window.Tesseract.createWorker("eng", 1, {
+        logger: (m) => m.status === "recognizing text" && ocrSay(Math.round(m.progress * 100)),
+      }));
+      el.onerror = reject;
+      document.head.append(el);
+    }).catch((e) => { ocr = null; throw e; });
+    return ocr;
+  }
+  // Phone photos are 12 megapixels or more; a page of text reads as well at 2000px and several times faster
+  async function shrink(file) {
+    const img = await createImageBitmap(file, { imageOrientation: "from-image" });
+    const k = Math.min(1, 2000 / Math.max(img.width, img.height));
+    const c = Object.assign(document.createElement("canvas"), { width: Math.round(img.width * k), height: Math.round(img.height * k) });
+    c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+    return c;
+  }
+
   window.English = {
-    SECTIONS, html, checkQuote, matchLines,
+    SECTIONS, html, checkQuote, matchLines, repairLines,
+    async scan(input) {
+      const files = [...input.files], form = input.closest("form");
+      input.value = "";
+      if (!files.length || !form) return;
+      const status = form.querySelector(".eng-scan-status"), say = (t, cls = "") => { status.textContent = t; status.className = `field-hint eng-scan-status ${cls}`; };
+      const button = form.querySelector(".eng-scan button");
+      button.disabled = true;
+      try {
+        say("Getting the text reader ready (first time only)…");
+        const worker = await loadOcr();
+        let raw = "";
+        for (const [n, f] of files.entries()) {
+          const of = files.length > 1 ? ` photo ${n + 1} of ${files.length}` : " your photo";
+          ocrSay = (pct) => say(`Reading${of}… ${pct}%`);
+          say(`Reading${of}…`);
+          raw += `${(await worker.recognize(await shrink(f))).data.text}\n`;
+        }
+        say("Checking each line against the official text…");
+        const r = await repairLines(ui.source, ui.reading, raw);
+        if (!r.lines) return say("Couldn't find any text in that photo. Try again flat on, in good light.", "is-off");
+        form.text.value = r.text;
+        say(r.total
+          ? `Read ${r.lines} lines: ${r.exact} of ${r.total} match the official text word for word${r.fixed ? ` (${r.fixed} fixed automatically)` : ""}. ${r.exact < r.total ? "Check the rest against your book, then save." : "Save it to start."}`
+          : `Read ${r.lines} lines. Check them against your book, then save.`, r.total && r.exact === r.total ? "is-right" : "");
+      } catch (e) {
+        console.error(e);
+        say("Couldn't read that photo. Check you're online the first time, then try again flat on, in good light.", "is-off");
+      } finally { button.disabled = false; ocrSay = () => {}; }
+    },
     pick(id) { ui.editing = subjectSection === "course"; const m = mine(); m.single = m.single === id ? "" : id; m.comparative = m.comparative.filter((c) => c !== m.single); save(); },
     toggle(key, id) { ui.editing = subjectSection === "course"; const m = mine(); m[key] = m[key].includes(id) ? m[key].filter((x) => x !== id) : [...m[key], id]; save(); },
     p1type(t) { ui.p1type = t; redraw(); },

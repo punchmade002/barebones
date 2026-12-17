@@ -1,33 +1,38 @@
 // Builds english-techniques.js: the technique map for each poem, as positions and our own notes only.
 //
-//     node scripts/english_techniques.cjs
+//     node scripts/english_techniques.cjs                    rebuild english-techniques.js from drafts/techniques/
+//     node scripts/english_techniques.cjs --check <file>     check one source file, writing nothing
+//     node scripts/english_techniques.cjs --resolve <file>   turn a working file for a poem in copyright into a
+//                                                            positions-only source, then delete the working file
 //
-// Sources are drafts/techniques/<poet>/<poem>.json, where each note marks its words by phrase:
-// "at": [[line, "phrase"], ...], line counted from 1 over non-blank lines. This script finds each phrase
-// in the poem and stores only [line, firstWord, lastWord] (word indices from 0, split on whitespace, the
-// same split english.js uses to draw the poem). No poem text goes into the output, so the same file
-// works for poems still in copyright: the app places the highlights on the student's own pasted copy,
-// on lines whose fingerprint matches the official text.
+// Sources are drafts/techniques/<poet>/<poem-slug>.json. A note marks its words with "at": a list of
+//   [line, "phrase"]     public-domain poems: the phrase is found in the line of english-poems.js, or
+//   [line, first, last]  poems in copyright: word indices only, so no poem text is kept in the repo.
+// Lines count non-blank lines from 1; words count from 0, split on whitespace (as english.js draws the poem).
 //
-// Poem text comes from english-poems.js (public domain), or for a poem in copyright from a private copy
-// at $POEM_TEXTS/<poet>/<poem>.txt kept outside the repo. Fails if any phrase isn't found.
+// A poem in copyright is written in a working file kept outside the repo, with the anchored lines as read from
+// the licensed copy: { poet, poem, lines: { "12": "the line" }, whole, notes: [{ ..., at: [[12, "phrase"]] }] }.
+// --resolve checks every line against its fingerprint in english-lines.js (so a misread line can't misplace a
+// highlight), locates the phrases, refuses notes that quote four or more words of the poem in a row, writes the
+// positions-only source and deletes the working file.
 const fs = require("node:fs");
 const path = require("node:path");
+const crypto = require("node:crypto");
 
 const ROOT = path.join(__dirname, "..");
 const SRC = path.join(ROOT, "drafts", "techniques");
+const GROUPS = new Set(["imagery", "sound", "figurative", "structure"]);
 global.window = {};
 require(path.join(ROOT, "english-poems.js"));
+require(path.join(ROOT, "english-lines.js"));
+// Kept here, not read off window later, so a caller that replaces window (the tests do) can't empty them
+const POEMS = window.ENGLISH_POEMS, LINES = window.ENGLISH_LINES;
 
 const norm = (w) => w.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9']/g, "");
-
-function poemLines(poet, poem) {
-  const pd = window.ENGLISH_POEMS[poet]?.[poem]?.text;
-  const own = process.env.POEM_TEXTS && path.join(process.env.POEM_TEXTS, poet, `${poem}.txt`);
-  const text = pd ?? (own && fs.existsSync(own) ? fs.readFileSync(own, "utf8") : null);
-  if (!text) throw new Error(`No text for ${poet} / ${poem}: not public domain and no private copy`);
-  return text.split("\n").filter((l) => l.trim()).map((l) => l.trim().split(/\s+/));
-}
+// The same word split and hash as english.js's line fingerprints
+const fpWords = (s) => String(s).replace(/[’‘]/g, "'").split(/[^A-Za-z0-9']+/).map((w) => w.replace(/^'+|'+$/g, "")).filter(Boolean).map((w) => w.toLowerCase());
+const fingerprint = (poet, poem, line) => crypto.createHash("sha256").update(`${poet}|${poem}|${fpWords(line).join(" ")}`).digest("hex").slice(0, 16);
+const slug = (title) => title.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 // Index of the phrase's first and last word in the line, matching words without case or punctuation
 function locate(lineWords, phrase) {
@@ -39,33 +44,98 @@ function locate(lineWords, phrase) {
   return null;
 }
 
+function checkNote(where, n) {
+  if (!n.technique || !n.note || !GROUPS.has(n.group)) throw new Error(`${where}: every note needs a technique, a note and a group (${[...GROUPS].join(", ")})`);
+  if (!Array.isArray(n.at) || !n.at.length) throw new Error(`${where}: "${n.technique}" has no "at"`);
+}
+
+// One source file → { whole, notes } with numeric positions
+function compile(file, src) {
+  const pd = POEMS[src.poet]?.[src.poem]?.text;
+  const lines = pd?.split("\n").filter((l) => l.trim()).map((l) => l.trim().split(/\s+/));
+  const count = lines?.length ?? LINES[src.poet]?.[src.poem]?.lines?.length;
+  if (!count) throw new Error(`${file}: ${src.poet} / ${src.poem} is neither in english-poems.js nor english-lines.js`);
+  const notes = src.notes.map((n) => {
+    checkNote(file, n);
+    return {
+      technique: n.technique, group: n.group, note: n.note,
+      at: n.at.map((a) => {
+        if (typeof a[1] === "number") {
+          if (!(a[0] >= 1 && a[0] <= count && Number.isInteger(a[1]) && Number.isInteger(a[2]) && a[1] >= 0 && a[1] <= a[2])) throw new Error(`${file}: bad position ${JSON.stringify(a)}`);
+          if (lines && a[2] >= lines[a[0] - 1].length) throw new Error(`${file}: position ${JSON.stringify(a)} runs past its line`);
+          return a.slice(0, 3);
+        }
+        if (!lines) throw new Error(`${file}: "${a[1]}" is a phrase, but ${src.poem} is in copyright, so only positions may be stored (use --resolve)`);
+        const hit = lines[a[0] - 1] && locate(lines[a[0] - 1], a[1]);
+        if (!hit) throw new Error(`${file}: "${a[1]}" not found in line ${a[0]}`);
+        return [a[0], ...hit];
+      }),
+    };
+  });
+  return { whole: src.whole || [], notes };
+}
+
 function build() {
   const out = {};
   const files = fs.existsSync(SRC) ? fs.readdirSync(SRC, { recursive: true }).filter((f) => f.endsWith(".json")) : [];
   for (const f of files.sort()) {
     const src = JSON.parse(fs.readFileSync(path.join(SRC, f), "utf8"));
-    const lines = poemLines(src.poet, src.poem);
-    const notes = src.notes.map((n) => ({
-      technique: n.technique, group: n.group, note: n.note,
-      at: n.at.map(([line, phrase]) => {
-        const hit = lines[line - 1] && locate(lines[line - 1], phrase);
-        if (!hit) throw new Error(`${f}: "${phrase}" not found in line ${line}`);
-        return [line, ...hit];
-      }),
-    }));
-    (out[src.poet] ??= {})[src.poem] = { whole: src.whole || [], notes };
+    (out[src.poet] ??= {})[src.poem] = compile(f, src);
   }
   return out;
 }
 
-if (require.main === module) {
-  const data = build();
-  const n = Object.values(data).reduce((a, p) => a + Object.keys(p).length, 0);
-  fs.writeFileSync(path.join(ROOT, "english-techniques.js"),
-    "// Generated by scripts/english_techniques.cjs from drafts/techniques/. Positions and our own notes only, no poem text.\n" +
-    "// at: [line, firstWord, lastWord]; line counts non-blank lines from 1, words count from 0 (split on whitespace).\n" +
-    `window.ENGLISH_TECHNIQUES = ${JSON.stringify(data, null, 1)};\n`);
-  console.log(`Wrote english-techniques.js: ${n} poem${n === 1 ? "" : "s"}`);
+function resolve(file) {
+  const w = JSON.parse(fs.readFileSync(file, "utf8"));
+  if (path.resolve(file).startsWith(ROOT + path.sep)) throw new Error("Keep the working file outside the repo: it holds lines of a poem in copyright");
+  const fp = LINES[w.poet]?.[w.poem]?.lines;
+  if (!fp) throw new Error(`${w.poet} / ${w.poem} has no line fingerprints, so its lines can't be checked`);
+  const bad = Object.entries(w.lines).filter(([n, l]) => fp[n - 1] && fp[n - 1] !== fingerprint(w.poet, w.poem, l)).map(([n]) => n);
+  const missing = Object.keys(w.lines).filter((n) => n < 1 || n > fp.length);
+  if (bad.length || missing.length) throw new Error(`Lines don't match the official text: ${[...bad, ...missing].join(", ")}. Check them against the licensed copy.`);
+  // Notes are our own words: a run of four or more of the poem's words would be quoting it
+  const runs = new Set();
+  for (const l of Object.values(w.lines)) { const ws = fpWords(l); for (let i = 0; i + 4 <= ws.length; i++) runs.add(ws.slice(i, i + 4).join(" ")); }
+  for (const n of [...w.notes, ...(w.whole || [])]) {
+    const ws = fpWords(n.note);
+    for (let i = 0; i + 4 <= ws.length; i++) if (runs.has(ws.slice(i, i + 4).join(" "))) throw new Error(`"${n.technique}" quotes the poem ("${ws.slice(i, i + 4).join(" ")}…"): say it in your own words`);
+  }
+  const notes = w.notes.map((n) => {
+    checkNote(file, n);
+    return { technique: n.technique, group: n.group, note: n.note, at: n.at.map(([line, phrase]) => {
+      const text = w.lines[line];
+      if (!text) throw new Error(`"${phrase}": line ${line} isn't in "lines"`);
+      const hit = locate(text.trim().split(/\s+/), phrase);
+      if (!hit) throw new Error(`"${phrase}" not found in line ${line}`);
+      return [line, ...hit];
+    }) };
+  });
+  const out = path.join(SRC, w.poet, `${slug(w.poem)}.json`);
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.writeFileSync(out, `${JSON.stringify({ poet: w.poet, poem: w.poem, whole: w.whole || [], notes }, null, 2)}\n`);
+  fs.rmSync(file);
+  return out;
 }
 
-module.exports = { build, locate };
+if (require.main === module) {
+  const [flag, file] = process.argv.slice(2);
+  try {
+    if (flag === "--check") {
+      const src = JSON.parse(fs.readFileSync(file, "utf8"));
+      const { notes } = compile(path.basename(file), src);
+      console.log(`OK: ${src.poem}, ${notes.length} notes`);
+    } else if (flag === "--resolve") {
+      console.log(`Wrote ${path.relative(ROOT, resolve(file))} (positions only) and deleted the working file`);
+    } else {
+      const data = build();
+      const n = Object.values(data).reduce((a, p) => a + Object.keys(p).length, 0);
+      fs.writeFileSync(path.join(ROOT, "english-techniques.js"),
+        "// Generated by scripts/english_techniques.cjs from drafts/techniques/. Positions and our own notes only, no poem text.\n" +
+        "// at: [line, firstWord, lastWord]; line counts non-blank lines from 1, words count from 0 (split on whitespace).\n" +
+        `window.ENGLISH_TECHNIQUES = ${JSON.stringify(data, null, 1)};\n`);
+      console.log(`Wrote english-techniques.js: ${n} poem${n === 1 ? "" : "s"}`);
+    }
+  } catch (e) { console.error(e.message); process.exit(1); }
+}
+
+module.exports = { build, locate, resolve, fingerprint, LINES };

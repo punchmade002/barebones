@@ -1009,6 +1009,12 @@ body:not([data-subject]) .auth-close { display: none; }
 .eng-line-mark.is-exact { color: var(--success); }
 .eng-line-mark.is-off { color: var(--danger); }
 .eng-draft-check { margin: -0.25rem 0 0; min-height: 1.2em; }
+.eng-scan { display: grid; gap: 0.4rem; justify-items: start; padding: 0.8rem 0.9rem; border: 1.5px dashed var(--line); border-radius: var(--r-sm); }
+.eng-scan button { width: auto; }
+.eng-scan input[type="file"] { display: none; } /* the button opens it; a global input rule beats [hidden] */
+.eng-scan-status { margin: 0; }
+.eng-scan-status.is-right { color: var(--success); }
+.eng-scan-status.is-off { color: var(--danger); }
 /* Technique map: highlighter strokes by group, like an annotated anthology; the open phrase fills in */
 .eng .tech-imagery { --hl: #d99a00; }
 .eng .tech-sound { --hl: #13958a; }
