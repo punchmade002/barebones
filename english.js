@@ -351,14 +351,11 @@
     const poem = poemText(src.id, ui.reading), set = lineSet(src.id, ui.reading);
     const own = !poem && mine().texts?.[copyKey()];
     const tech = techFor(src.id, ui.reading);
-    const note = poem ? esc(poem.source) : set?.url
-      ? `Still in copyright, so it isn't stored here. ${esc(set.site)} has it free to read.`
-      : "Still in copyright, and there's no free legal copy online. Use your anthology.";
+    const note = poem ? esc(poem.source) : "Still in copyright, so it isn't stored here. Use your anthology.";
     const head = `
       <header class="eng-quotes-head">
         <div><h2>${esc(ui.reading)}</h2><p class="field-hint">${note}</p></div>
         <div class="eng-actions">
-          ${!poem && set?.url ? `<button type="button" class="button-secondary" onclick="English.openPoem()">Read it on ${esc(set.site)}</button>` : ""}
           ${tech && (poem || own) ? `<button type="button" class="${ui.tech ? "button-secondary" : "button-primary"}" onclick="English.techMode(${!ui.tech})">${ui.tech ? "Pick quotes" : "Techniques"}</button>` : ""}
           <button type="button" class="button-secondary" onclick="English.read(-1)">Back</button>
         </div>
@@ -697,11 +694,6 @@
       ui.reading = sources().find((x) => x.id === ui.source)?.poems?.[i] || ""; ui.sel = null; ui.editingCopy = false; ui.techAt = null;
       redraw(); window.scrollTo?.(0, 0);
       if (ui.reading && !poemText(ui.source, ui.reading)) English.recheck();
-    },
-    // Opens the licensed copy beside the app (that site doesn't allow being shown inside another page)
-    openPoem() {
-      const url = lineSet(ui.source, ui.reading)?.url, w = 520;
-      if (url) window.open(url, "barebones-poem", window.innerWidth > 900 ? `popup,noopener,width=${w},height=${screen.availHeight},left=${screen.availWidth - w},top=0` : "noopener");
     },
     editCopy(on) { ui.editingCopy = on; redraw(); },
     techMode(on) { ui.tech = on; ui.techAt = null; ui.sel = null; redraw(); },

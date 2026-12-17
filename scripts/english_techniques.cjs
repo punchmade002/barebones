@@ -106,8 +106,6 @@ function readWorking(file) {
 
 // { poet, poem, copies: [{ url, lines: ["line", ...] }, ...] }: any two copies from different sites whose every
 // line has the same words become the official text. Lines under 3 words get no fingerprint (as in english-lines.js).
-// The app links students only to a lawful copy: give "link": { url, site } when one of the copies is the poet's
-// estate or publisher; otherwise the poem stays unlinked, so students are never sent to an unlicensed page.
 function fingerprints(file) {
   if (path.resolve(file).startsWith(ROOT + path.sep)) throw new Error("Keep the working file outside the repo: it holds a poem in copyright");
   const w = JSON.parse(fs.readFileSync(file, "utf8"));
@@ -146,7 +144,7 @@ function fingerprints(file) {
     all[w.poet] ||= {};
     const old = all[w.poet][w.poem] || {};
     if (old.lines && old.lines.join() !== lines.join()) throw new Error(`${w.poem} already has different fingerprints: not overwriting them`);
-    all[w.poet][w.poem] = { ...old, ...(w.link?.url && w.link?.site ? { url: w.link.url, site: w.link.site } : {}), lines };
+    all[w.poet][w.poem] = { ...old, lines };
     fs.writeFileSync(target, `${src.split("window.ENGLISH_LINES")[0]}window.ENGLISH_LINES = ${JSON.stringify(all)};\n`);
     Object.assign(LINES, all);
   } finally { fs.rmdirSync(lock); }

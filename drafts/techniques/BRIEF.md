@@ -70,8 +70,7 @@ Their text must never be written inside `~/barebones`. Work in the scratch folde
      (allpoetry, poemhunter, etc.) and school notes. Skip analysis pages that only quote parts.
    - Write `{ "poet", "poem", "copies": [{ "url", "lines": ["every line, in order", ...] }, { ... }] }` in your
      scratch folder: every non-blank line of the whole poem, copied exactly, no title, author or credits. Add a third
-     copy if two disagree. If one copy is on the poet's estate or publisher site, also add
-     `"link": { "url": "...", "site": "the X Trust" }` so students are pointed to it; never for other sites.
+     copy if two disagree.
    - Run `node scripts/english_techniques.cjs --fingerprint <file>`. It accepts the poem only when two copies from
      different sites have the same words on every line, records the fingerprints and deletes the file. If it reports
      differing lines, re-copy those from both pages; if the copies really differ (an edition difference), find a
