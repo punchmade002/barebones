@@ -38,6 +38,7 @@ const ICONS = {
   exam: '<path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/>',
   course: '<path d="M4 6h16M4 12h10M4 18h7"/><path d="M15 17l2 2 4-4"/>',
   quotes: '<path d="M4 11h5v7H4zM4 11c0-3 1.5-5 4-6M14 11h5v7h-5zM14 11c0-3 1.5-5 4-6"/>',
+  poetry: '<path d="M20 4c-7 1-12 6-13 13l-3 3M7 17c4 0 8-3 9-7M10 14l4-4"/>',
   questions: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5h.01"/>',
   papers: '<path d="M8 3h8l4 4v12a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M16 3v4h4M4 7v13a1 1 0 0 0 1 1h10M10.5 11h6M10.5 14.5h6"/>',
 };
@@ -50,10 +51,10 @@ function iconHtml(name) {
 // scripts/subject-pages.cjs runs this file at build time to write each subject page's tiles
 // and placeholders into its HTML, so they show before the app's scripts have loaded.
 const SECTION_LABELS = { guide: "Paper guide", aac: "AAC guide", flashcards: "Flashcards", notes: "Notes", tests: "Tests", exam: "Exam papers", papers: "Exam papers", crunch: "Crunch Mode",
-  course: "Your course", quotes: "Quotes", questions: "Past questions" };
+  course: "Your course", quotes: "Quotes", poetry: "Poetry", questions: "Past questions" };
 // English is a personalised course (english.js): the student picks their texts and poets, then learns quotes
-// and works through the Paper 2 questions on them.
-const ENGLISH_SECTIONS = ["course", "quotes", "questions"];
+// (texts in Quotes, poems in Poetry) and works through the Paper 2 questions on them.
+const ENGLISH_SECTIONS = ["course", "quotes", "poetry", "questions"];
 // Subjects that so far have only their whole past papers (exam-papers.js); each joins the app once
 // scripts/build_exam_papers.py has built its archive. They have paper and AAC guides but no study tools yet.
 const PAPERS_ONLY_SUBJECTS = {

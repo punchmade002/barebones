@@ -1,4 +1,5 @@
-// English sections on /app/english/: Your course (picker, then key moments), Quotes (learner) and Past questions.
+// English sections on /app/english/: Your course (picker, then key moments), Quotes (learner for the texts),
+// Poetry (the same learner for the poets, with the poems to read) and Past questions.
 // Loaded with the English subject pack (subject-packs.js) after english-course.js and english-bank.js.
 // Draws into app.js's section panel and uses its globals (els, subjectSection, getCurrentUser, persist, escapeHtml).
 (function () {
@@ -143,7 +144,7 @@
         <p class="field-hint">Paper 2 Section II, 70 marks. Pick the three your class studies (not your single text). Modes: ${esc(COURSE.modes[lvl].join(", "))}.</p>
         ${warn}${groups}
         <p class="eng-next">${ui.picking
-          ? `<a class="button-primary" href="${location.pathname}#quotes" onclick="English.donePicking()">Learn quotes</a> <a class="button-secondary" href="${location.pathname}#questions" onclick="English.donePicking()">Past questions</a>`
+          ? `<a class="button-primary" href="${location.pathname}#quotes" onclick="English.donePicking()">Learn quotes</a> <a class="button-secondary" href="${location.pathname}#poetry" onclick="English.donePicking()">Poetry</a> <a class="button-secondary" href="${location.pathname}#questions" onclick="English.donePicking()">Past questions</a>`
           : `<button type="button" class="button-primary" onclick="English.editing(false)"${picked() ? "" : " disabled"}>Done</button>`}</p>
       </div>`;
   }
@@ -156,8 +157,9 @@
     const list = sources(), lvl = level();
     const row = (label, items) => (items.length ? `<div><dt>${label}</dt><dd>${items.map(esc).join(", ")}</dd></div>` : "");
     const by = (kind) => list.filter((s) => s.kind === kind).map((s) => s.title);
-    const q = list.map(quoteProgress).reduce((a, p) => ({ done: a.done + p.done, target: a.target + p.target }), { done: 0, target: 0 });
-    const texts = list.filter((s) => s.kind !== "Poet");
+    const texts = list.filter((s) => s.kind !== "Poet"), poets = list.filter((s) => s.kind === "Poet");
+    const progress = (l) => l.map(quoteProgress).reduce((a, p) => ({ done: a.done + p.done, target: a.target + p.target }), { done: 0, target: 0 });
+    const q = progress(texts), qp = progress(poets);
     const nMoments = texts.reduce((n, s) => n + (window.ENGLISH_MOMENTS?.[s.id]?.length || 0), 0);
     return `
       <div class="section-card eng eng-course">
@@ -168,7 +170,9 @@
         <dl class="eng-summary">${row("Single text", by("Single text"))}${row("Poets", by("Poet"))}${row("Comparative", by("Comparative"))}</dl>
         <div class="eng-options">
           <a class="eng-option" href="${location.pathname}#quotes"><strong>Learn quotes</strong>
-            <span>${q.done} of ${q.target} recommended quotes learned</span></a>
+            <span>${texts.length ? `${q.done} of ${q.target} recommended quotes learned` : "Pick a single or comparative text first"}</span></a>
+          <a class="eng-option" href="${location.pathname}#poetry"><strong>Poetry</strong>
+            <span>${poets.length ? `${qp.done} of ${qp.target} recommended poetry quotes learned` : "Pick your poets first"}</span></a>
           <button type="button" class="eng-option" onclick="English.courseView('moments')"${texts.length ? "" : " disabled"}><strong>Learn key moments</strong>
             <span>${texts.length ? `${nMoments} turning points in your texts, with chapter references` : "Pick a single or comparative text first"}</span></button>
         </div>
@@ -176,16 +180,18 @@
   }
 
   // ── Quotes ──────────────────────────────────
-  function quotesHtml() {
-    const list = sources();
-    if (!list.length || ui.picking) return emptyHtml("Pick your texts and poets, and their quotes show up here.");
+  // Quotes holds the texts and Poetry the poets: the same learner, split so each has its own section
+  function quotesHtml(section) {
+    const poetry = section === "poetry";
+    const list = sources().filter((s) => Boolean(s.poems) === poetry);
+    if (!list.length || ui.picking) return emptyHtml(poetry ? "Pick your poets, and their poems and quotes show up here." : "Pick your texts, and their quotes show up here.");
     if (ui.source !== "overview" && !list.some((s) => s.id === ui.source)) ui.source = "overview";
     const src = list.find((s) => s.id === ui.source);
     // The wrapper keeps the panel grid from squashing the scrolling tab bar to nothing
-    const tabs = `<div><div class="exam-views eng-tabs" role="tablist" aria-label="Quote sources">${[{ id: "overview", title: "Overview" }, ...list].map((s) => `
+    const tabs = `<div><div class="exam-views eng-tabs" role="tablist" aria-label="${poetry ? "Poets" : "Quote sources"}">${[{ id: "overview", title: "Overview" }, ...list].map((s) => `
       <button type="button" role="tab" class="exam-view ${s.id === ui.source ? "active" : ""}" aria-selected="${s.id === ui.source}" onclick="English.source('${s.id}')">${esc(s.title)}</button>`).join("")}</div></div>`;
     let body;
-    if (!src) body = overviewHtml(list);
+    if (!src) body = overviewHtml(list, poetry);
     else if (ui.practice) body = practiceHtml(src);
     else if (ui.adding) body = addFormHtml(src);
     else if (ui.reading) body = poemHtml(src);
@@ -201,7 +207,7 @@
     const ready = src.poems.filter((t) => qs.filter((q) => q.work === t && learned[q.id]).length >= TARGET.poem).length;
     return { done, target: src.poems.length * TARGET.poem, note: `${ready} of ${src.poems.length} poems have ${TARGET.poem}+ learned` };
   }
-  function overviewHtml(list) {
+  function overviewHtml(list, poetry) {
     const rows = list.map((src) => {
       const { done, target, note } = quoteProgress(src);
       const pct = Math.min(100, Math.round((done / target) * 100));
@@ -213,8 +219,9 @@
         </button></li>`;
     }).join("");
     return `
-      <header class="eng-quotes-head"><div><h2>Your quotes</h2>
-        <p class="field-hint">Learn ${TARGET["Single text"]} quotes for your single text, ${TARGET.Comparative} for each comparative text, and ${TARGET.poem} for each poem (${TARGET.poemIdeal} is ideal).</p></div>
+      <header class="eng-quotes-head"><div><h2>${poetry ? "Your poets" : "Your quotes"}</h2>
+        <p class="field-hint">${poetry ? `Learn ${TARGET.poem} quotes for each poem (${TARGET.poemIdeal} is ideal).`
+          : `Learn ${TARGET["Single text"]} quotes for your single text and ${TARGET.Comparative} for each comparative text.`}</p></div>
         <div class="eng-actions"><button type="button" class="button-secondary" onclick="English.editing(true); location.hash = 'course'">Edit studied texts</button></div>
       </header>
       <ul class="eng-ov">${rows}</ul>`;
@@ -465,9 +472,9 @@
   const emptyHtml = (msg) => { ui.picking = true; return courseHtml(msg); };
 
   // ── Actions (called from inline handlers) ───
-  const SECTIONS = new Set(["course", "quotes", "questions"]);
+  const SECTIONS = new Set(["course", "quotes", "poetry", "questions"]);
   function html(section) {
-    return section === "course" ? courseSection() : section === "quotes" ? quotesHtml() : questionsHtml();
+    return section === "course" ? courseSection() : section === "quotes" || section === "poetry" ? quotesHtml(section) : questionsHtml();
   }
   function startPractice() {
     const learned = mine().learned;
