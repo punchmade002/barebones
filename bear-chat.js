@@ -1242,14 +1242,15 @@
     (els.log.querySelector(".ls-task.ls-in") || [...els.log.querySelectorAll(".ls-beat")].at(-1))?.scrollIntoView({ block: "nearest", behavior: smooth });
   }
 
-  const REFRESH_ASK = " Refresher: begin with [missed: 2, 4] (the questions not fully right) or [missed: none].";
+  const REFRESH_ASK = " Refresher: begin with [missed: 1, 3] (boxes not fully right, counted from 1, not part labels) or [missed: none].";
   // Which questions (0-based) a refresher round missed: Bear's [missed: …] tag; else his "2. Wrong" lines; else, for one
   // question, its score. null when it can't be told, and then the round's steps are all taught.
   function missedOf(tag, reply, n, score) {
     if (tag != null) {
       if (/\bnone\b/i.test(tag)) return [];
-      const qs = (tag.match(/\d+/g) || []).map(Number).filter((q) => q >= 1 && q <= n);
-      if (qs.length) return [...new Set(qs)].map((q) => q - 1);
+      const qs = (tag.match(/\d+/g) || []).map(Number);
+      // A number past the last box means he counted part labels, e.g. (iv) as 4: read his lines instead.
+      if (qs.length && qs.every((q) => q >= 1 && q <= n)) return [...new Set(qs)].map((q) => q - 1);
     }
     const said = new Map();
     for (const [, q, v] of reply.matchAll(/^[\s*_]*(\d{1,2})[.):][\s*_]*(right|correct|partly|partially|wrong|not yet|incorrect)\b/gim)) {
@@ -1259,6 +1260,13 @@
     if (n === 1 && score) return score.got === score.of ? [] : [0];
     if (n === 1 && said.size) return [...said.values()].every(Boolean) ? [] : [0];
     if (said.size) return [...Array(n).keys()].filter((i) => said.get(i + 1) !== true);
+    // Exam parts he labels (iii), (iv) or (c), (d): one per box, in order, each with a mark or a verdict.
+    const parts = new Map();
+    for (const [, label, rest] of reply.matchAll(/^[\s*_]*\(([a-h]|[ivx]{1,4})\)[\s*_]*(.{0,80})/gim)) {
+      const m = rest.match(/(\d+)\s*\/\s*(\d+)/), v = rest.match(/\b(right|correct|partly|partially|wrong|not yet|incorrect)\b/i);
+      if (!parts.has(label.toLowerCase()) && (m || v)) parts.set(label.toLowerCase(), m ? Number(m[1]) === Number(m[2]) : /^(right|correct)$/i.test(v[1]));
+    }
+    if (parts.size === n) return [...parts.values()].flatMap((ok, i) => (ok ? [] : [i]));
     return null;
   }
 

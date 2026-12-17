@@ -863,7 +863,7 @@ removed (§8, §14).
 - In a refresher, the player adds a line to the marking note telling Bear to start his reply with `[missed: 1, 3]`
   (the numbers of the questions not fully right) or `[missed: none]`. The player strips the tag before the student
   sees the reply.
-- Authors never write that line or the tag in a note: the player adds it (`REFRESH_ASK` in `bear-chat.js`, about 90
+- Authors never write that line or the tag in a note: the player adds it (`REFRESH_ASK` in `bear-chat.js`, about 115
   characters). It counts against §11's 1,200 characters, and the player leaves it out when it won't fit. So a box
   of two or more questions leaves that much room in its note; `tests/lessons.test.cjs` checks it.
 - If the tag is missing, the player reads Bear's "1. Right / 2. Wrong" lines, in his reply or in the marking of a

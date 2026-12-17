@@ -395,5 +395,9 @@ test("refresher: which questions were missed, from Bear's tag, his numbered line
   assert.deepEqual(missedOf(null, "1. Right.\n2. Wrong.", 1, { got: 7, of: 10 }), [0], "one question: numbered lines are mark points");
   assert.deepEqual(missedOf(null, "1. Right.\n2. Wrong.", 1, null), [0]);
   assert.deepEqual(missedOf(null, "1. Right.\n2. Right.", 1, null), []);
+  assert.deepEqual(missedOf(" 4", "(iii) 3/3. Right wording.\n\n(iv) 0/9. The process is osmosis.", 2, { got: 3, of: 12 }), [1], "part label (iv) sent as 4: read the labelled lines");
+  assert.deepEqual(missedOf(null, "(c) Ribosome: 3/3.\n(d) 0/3. tRNA.\n(e) Codons: 3/3.\n(f) 0/3.\n(g) 2/2.", 5, { got: 8, of: 14 }), [1, 3]);
+  assert.deepEqual(missedOf(null, "(a) Right.\n(b) Not yet: wrong level.", 2, null), [1]);
+  assert.equal(missedOf(null, "(a) 3/3.", 2, null), null, "a part with no line: can't tell");
   assert.equal(missedOf(null, "Some right, some not.", 5, { got: 3, of: 5 }), null, "can't tell: the player teaches the whole round");
 });
