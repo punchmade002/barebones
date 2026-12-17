@@ -31,7 +31,10 @@ test("english-techniques.js matches its sources and stores no poem text", () => 
       for (const a of n.at) assert.ok(a.length === 3 && a.every(Number.isInteger) && a[1] <= a[2], "positions only");
     }
   }
-  assert.ok(!fs.readFileSync(path.join(__dirname, "..", "english-techniques.js"), "utf8").includes("phrase"));
+  // Only our own notes and numbers go out: no field that could carry the poem's words
+  for (const p of Object.values(built).flatMap((x) => Object.values(x))) {
+    for (const n of p.notes) assert.deepStrictEqual(Object.keys(n).sort(), ["at", "group", "note", "technique"]);
+  }
 });
 
 test("--resolve checks lines against fingerprints, refuses quoting, and keeps only positions", () => {

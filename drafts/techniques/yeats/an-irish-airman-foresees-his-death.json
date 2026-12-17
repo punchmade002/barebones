@@ -2,38 +2,201 @@
   "poet": "yeats",
   "poem": "An Irish Airman Foresees his Death",
   "whole": [
-    { "technique": "Form and rhyme", "note": "One sixteen-line stanza in rhyming alternate lines (ABAB), with short, even lines. The tight, balanced shape suits a speaker who has thought everything through and decided calmly." },
-    { "technique": "Tone", "note": "The tone is calm, detached and certain. The airman speaks without anger, fear or patriotism, which makes his decision feel all the more startling." },
-    { "technique": "Structure", "note": "The poem moves from what he does not feel (hatred, love, duty), to what actually drives him (delight), to a final weighing of his life against his death. Everything builds towards the last line." }
+    {
+      "technique": "Form and rhyme",
+      "note": "One sixteen-line stanza in rhyming alternate lines (ABAB), with short, even lines. The tight, balanced shape suits a speaker who has thought everything through and decided calmly."
+    },
+    {
+      "technique": "Tone",
+      "note": "The tone is calm, detached and certain. The airman speaks without anger, fear or patriotism, which makes his decision feel all the more startling."
+    },
+    {
+      "technique": "Structure",
+      "note": "The poem moves from what he does not feel (hatred, love, duty), to what actually drives him (delight), to a final weighing of his life against his death. Everything builds towards the last line."
+    }
   ],
   "notes": [
-    { "technique": "Direct statement", "group": "structure", "at": [[1, "I know that I shall meet my fate"]],
-      "note": "The poem opens with a plain, certain statement that he will die. There is no fear in it, which sets the calm tone." },
-    { "technique": "Imagery", "group": "imagery", "at": [[2, "Somewhere among the clouds above;"]],
-      "note": "His death is placed up in the sky, in the clouds. The vague \"somewhere\" shows he does not know where or how, only that it is coming." },
-    { "technique": "Parallelism", "group": "structure", "at": [[3, "Those that I fight I do not hate"], [4, "Those that I guard I do not love;"]],
-      "note": "The two lines are built the same way, so they balance perfectly, like a pair of scales. He denies both hatred and love, which rejects the usual reasons for going to war." },
-    { "technique": "Repetition", "group": "structure", "at": [[3, "Those that I fight"], [4, "Those that I guard"]],
-      "note": "The matching openings stress how evenly he treats friend and enemy. He feels nothing for either side." },
-    { "technique": "Symbolism", "group": "imagery", "at": [[5, "Kiltartan Cross,"], [6, "Kiltartan's poor,"]],
-      "note": "Kiltartan is a real place in County Galway, near Lady Gregory's home at Coole. His small local world is his whole country, which shows he is not fighting for the British Empire or for Ireland as a nation." },
-    { "technique": "Contrast", "group": "structure", "at": [[7, "No likely end could bring them loss"], [8, "Or leave them happier than before."]],
-      "note": "His death will not harm his neighbours and his survival will not help them. The war makes no difference to the poor people he comes from, so there is no good reason for him to be fighting." },
-    { "technique": "Repetition", "group": "structure", "at": [[9, "Nor law, nor duty"], [10, "Nor public man, nor angry crowds,"]],
-      "note": "The repeated \"nor\" piles up everything that did not send him to war: law, duty, politicians and crowds. Clearing these away leaves room for his real motive." },
-    { "technique": "Oxymoron", "group": "figurative", "at": [[11, "lonely impulse of delight"]],
-      "note": "\"Lonely\" and \"delight\" pull in different directions. The joy he feels is private and cannot be shared, which fits a man flying alone." },
-    { "technique": "Alliteration", "group": "sound", "at": [[11, "lonely impulse"]],
-      "note": "The repeated l sound at the start of the words slows the line down and give it a gentle, private feeling." },
-    { "technique": "Imagery", "group": "imagery", "at": [[12, "tumult in the clouds;"]],
-      "note": "The air battle is called a tumult, meaning noise and confusion. It contrasts with the calm, thoughtful way he decided to join it." },
-    { "technique": "Contrast", "group": "structure", "at": [[13, "I balanced all, brought all to mind,"]],
-      "note": "He did not act on impulse alone. The idea of weighing and balancing runs through the poem, and shows a careful, thinking mind." },
-    { "technique": "Repetition", "group": "structure", "at": [[14, "waste of breath"], [15, "A waste of breath"]],
-      "note": "The phrase is repeated and reversed across two lines, so the future and the past are both called worthless. This mirrors the balance he describes and makes his ordinary life seem empty." },
-    { "technique": "Enjambment", "group": "structure", "at": [[15, "the years behind"], [16, "In balance with this life, this death."]],
-      "note": "The sentence runs over into the last line, which carries the weight of his whole decision. The final \"this life, this death\" sets the two side by side as equal, in a moment of perfect balance." },
-    { "technique": "Caesura", "group": "structure", "at": [[16, "this life, this death."]],
-      "note": "The pause in the middle of the line splits life and death into two balanced parts. It leaves the poem on a note of certainty and calm acceptance." }
+    {
+      "technique": "Direct statement",
+      "group": "structure",
+      "at": [
+        [
+          1,
+          "I know that I shall meet my fate"
+        ]
+      ],
+      "note": "The poem opens with a plain, certain statement that he will die. There is no fear in it, which sets the calm tone."
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "at": [
+        [
+          2,
+          "Somewhere among the clouds above;"
+        ]
+      ],
+      "note": "His death is placed up in the sky, in the clouds. The vague \"somewhere\" shows he does not know where or how, only that it is coming."
+    },
+    {
+      "technique": "Parallelism",
+      "group": "structure",
+      "at": [
+        [
+          3,
+          "Those that I fight I do not hate"
+        ],
+        [
+          4,
+          "Those that I guard I do not love;"
+        ]
+      ],
+      "note": "The two lines are built the same way, so they balance perfectly, like a pair of scales. He denies both hatred and love, which rejects the usual reasons for going to war."
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "at": [
+        [
+          3,
+          "Those that I fight"
+        ],
+        [
+          4,
+          "Those that I guard"
+        ]
+      ],
+      "note": "The matching openings stress how evenly he treats friend and enemy. He feels nothing for either side."
+    },
+    {
+      "technique": "Symbolism",
+      "group": "imagery",
+      "at": [
+        [
+          5,
+          "Kiltartan Cross,"
+        ],
+        [
+          6,
+          "Kiltartan's poor,"
+        ]
+      ],
+      "note": "Kiltartan is a real place in County Galway, near Lady Gregory's home at Coole. His small local world is his whole country, which shows he is not fighting for the British Empire or for Ireland as a nation."
+    },
+    {
+      "technique": "Contrast",
+      "group": "structure",
+      "at": [
+        [
+          7,
+          "No likely end could bring them loss"
+        ],
+        [
+          8,
+          "Or leave them happier than before."
+        ]
+      ],
+      "note": "His death will not harm his neighbours and his survival will not help them. The war makes no difference to the poor people he comes from, so there is no good reason for him to be fighting."
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "at": [
+        [
+          9,
+          "Nor law, nor duty"
+        ],
+        [
+          10,
+          "Nor public man, nor angry crowds,"
+        ]
+      ],
+      "note": "The repeated \"nor\" piles up everything that did not send him to war: law, duty, politicians and crowds. Clearing these away leaves room for his real motive."
+    },
+    {
+      "technique": "Oxymoron",
+      "group": "figurative",
+      "at": [
+        [
+          11,
+          "lonely impulse of delight"
+        ]
+      ],
+      "note": "\"Lonely\" and \"delight\" pull in different directions. The joy he feels is private and cannot be shared, which fits a man flying alone."
+    },
+    {
+      "technique": "Consonance",
+      "group": "sound",
+      "at": [
+        [
+          11,
+          "lonely impulse of delight"
+        ]
+      ],
+      "note": "A soft l sound comes back through the line, which slows it down and gives it a gentle, private feeling."
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "at": [
+        [
+          12,
+          "tumult in the clouds;"
+        ]
+      ],
+      "note": "The air battle is called a tumult, meaning noise and confusion. It contrasts with the calm, thoughtful way he decided to join it."
+    },
+    {
+      "technique": "Contrast",
+      "group": "structure",
+      "at": [
+        [
+          13,
+          "I balanced all, brought all to mind,"
+        ]
+      ],
+      "note": "He did not act on impulse alone. The idea of weighing and balancing runs through the poem, and shows a careful, thinking mind."
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "at": [
+        [
+          14,
+          "waste of breath"
+        ],
+        [
+          15,
+          "A waste of breath"
+        ]
+      ],
+      "note": "The phrase is repeated and reversed across two lines, so the future and the past are both called worthless. This mirrors the balance he describes and makes his ordinary life seem empty."
+    },
+    {
+      "technique": "Enjambment",
+      "group": "structure",
+      "at": [
+        [
+          15,
+          "the years behind"
+        ],
+        [
+          16,
+          "In balance with this life, this death."
+        ]
+      ],
+      "note": "The sentence runs over into the last line, which carries the weight of his whole decision. The final \"this life, this death\" sets the two side by side as equal, in a moment of perfect balance."
+    },
+    {
+      "technique": "Caesura",
+      "group": "structure",
+      "at": [
+        [
+          16,
+          "this life, this death."
+        ]
+      ],
+      "note": "The pause in the middle of the line splits life and death into two balanced parts. It leaves the poem on a note of certainty and calm acceptance."
+    }
   ]
 }

@@ -2,40 +2,177 @@
   "poet": "shakespeare",
   "poem": "Sonnet XVIII: Shall I Compare Thee",
   "whole": [
-    { "technique": "Form and rhyme", "note": "A Shakespearean sonnet: three four-line sections rhyming ABAB CDCD EFEF, then a rhyming couplet. Each section develops one idea, and the couplet sums it all up." },
-    { "technique": "Structure", "note": "The first eight lines list what is wrong with summer. The turn at line 9 says the loved one will never fade. The couplet then gives the reason: the poem itself will keep them alive." },
-    { "technique": "Tone", "note": "The speaker is confident and affectionate, and almost boastful about the power of his own poem." }
+    {
+      "technique": "Form and rhyme",
+      "note": "A Shakespearean sonnet: three four-line sections rhyming ABAB CDCD EFEF, then a rhyming couplet. Each section develops one idea, and the couplet sums it all up."
+    },
+    {
+      "technique": "Structure",
+      "note": "The first eight lines list what is wrong with summer. The turn at line 9 says the loved one will never fade. The couplet then gives the reason: the poem itself will keep them alive."
+    },
+    {
+      "technique": "Tone",
+      "note": "The speaker is confident and affectionate, and almost boastful about the power of his own poem."
+    }
   ],
   "notes": [
-    { "technique": "Rhetorical question", "group": "structure", "at": [[1, "Shall I compare thee to a summer's day?"]],
-      "note": "The poem begins with a question that the speaker answers straight away. It sets up the comparison, then shows that the loved one is better." },
-    { "technique": "Metaphor", "group": "figurative", "at": [[1, "a summer's day"]],
-      "note": "Summer's day is the usual picture of beauty and warmth. The speaker picks it so he can show that his loved one is better still." },
-    { "technique": "Direct address", "group": "structure", "at": [[2, "Thou art more lovely"]],
-      "note": "He speaks straight to the loved one. \"Lovely\" is about beauty, and \"temperate\" means gentle and balanced, never too hot or too cold." },
-    { "technique": "Imagery", "group": "imagery", "at": [[3, "Rough winds do shake"]],
-      "note": "Rough winds shake the delicate buds of May. This shows how easily the best of summer can be damaged, unlike his loved one's beauty." },
-    { "technique": "Alliteration", "group": "sound", "at": [[3, "darling buds of May"]],
-      "note": "The soft sounds of the d and b repeat, and gently set a tender mood." },
-    { "technique": "Metaphor", "group": "figurative", "at": [[4, "summer's lease"]],
-      "note": "Summer is described like a rented house with a time limit on it. It reminds us that summer is short, and always ends." },
-    { "technique": "Metaphor", "group": "figurative", "at": [[5, "the eye of heaven"]],
-      "note": "The sun is called the eye of heaven. It looks down on the world, and sometimes burns too hot." },
-    { "technique": "Personification", "group": "figurative", "at": [[6, "his gold complexion dimm'd"]],
-      "note": "The sun is given a face and skin, and its golden colour is dimmed by clouds. It shows that even the brightest thing in the sky has faults." },
-    { "technique": "Repetition", "group": "structure", "at": [[7, "every fair from fair"]],
-      "note": "\"Fair\" is used twice in one phrase. Every beautiful thing loses its beauty sooner or later, and this line states that fact." },
-    { "technique": "Volta", "group": "structure", "at": [[9, "But thy eternal summer"]],
-      "note": "\"But\" is the turning point. Up to here summer was imperfect and short; now the loved one's summer will never end." },
-    { "technique": "Metaphor", "group": "figurative", "at": [[9, "thy eternal summer"]],
-      "note": "The loved one's beauty is a summer that never ends. This turns the opening comparison around, so that the person beats the season." },
-    { "technique": "Personification", "group": "figurative", "at": [[11, "death brag"]],
-      "note": "Death is pictured as a boastful person who cannot say he owns the loved one. Giving Death a human fault takes away some of his power." },
-    { "technique": "Metaphor", "group": "figurative", "at": [[12, "eternal lines"]],
-      "note": "The \"lines\" are the lines of the poem itself. The loved one grows into the poem and lives on in it, past time and death." },
-    { "technique": "Repetition", "group": "structure", "at": [[13, "So long as"], [14, "So long lives this"]],
-      "note": "\"So long\" is repeated in the final couplet. It builds to the last promise: as long as anyone is alive to read, the poem and the loved one live on." },
-    { "technique": "Closing couplet", "group": "structure", "at": [[14, "this gives life to thee"]],
-      "note": "\"This\" means the poem. The speaker boasts that his poem gives life to the loved one, so poetry beats time. The line is balanced and ends the sonnet neatly." }
+    {
+      "technique": "Rhetorical question",
+      "group": "structure",
+      "at": [
+        [
+          1,
+          "Shall I compare thee to a summer's day?"
+        ]
+      ],
+      "note": "The poem begins with a question that the speaker answers straight away. It sets up the comparison, then shows that the loved one is better."
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "at": [
+        [
+          1,
+          "a summer's day"
+        ]
+      ],
+      "note": "Summer's day is the usual picture of beauty and warmth. The speaker picks it so he can show that his loved one is better still."
+    },
+    {
+      "technique": "Direct address",
+      "group": "structure",
+      "at": [
+        [
+          2,
+          "Thou art more lovely"
+        ]
+      ],
+      "note": "He speaks straight to the loved one. \"Lovely\" is about beauty, and \"temperate\" means gentle and balanced, never too hot or too cold."
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "at": [
+        [
+          3,
+          "Rough winds do shake"
+        ]
+      ],
+      "note": "Rough winds shake the delicate buds of May. This shows how easily the best of summer can be damaged, unlike his loved one's beauty."
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "at": [
+        [
+          4,
+          "summer's lease"
+        ]
+      ],
+      "note": "Summer is described like a rented house with a time limit on it. It reminds us that summer is short, and always ends."
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "at": [
+        [
+          5,
+          "the eye of heaven"
+        ]
+      ],
+      "note": "The sun is called the eye of heaven. It looks down on the world, and sometimes burns too hot."
+    },
+    {
+      "technique": "Personification",
+      "group": "figurative",
+      "at": [
+        [
+          6,
+          "his gold complexion dimm'd"
+        ]
+      ],
+      "note": "The sun is given a face and skin, and its golden colour is dimmed by clouds. It shows that even the brightest thing in the sky has faults."
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "at": [
+        [
+          7,
+          "every fair from fair"
+        ]
+      ],
+      "note": "\"Fair\" is used twice in one phrase. Every beautiful thing loses its beauty sooner or later, and this line states that fact."
+    },
+    {
+      "technique": "Volta",
+      "group": "structure",
+      "at": [
+        [
+          9,
+          "But thy eternal summer"
+        ]
+      ],
+      "note": "\"But\" is the turning point. Up to here summer was imperfect and short; now the loved one's summer will never end."
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "at": [
+        [
+          9,
+          "thy eternal summer"
+        ]
+      ],
+      "note": "The loved one's beauty is a summer that never ends. This turns the opening comparison around, so that the person beats the season."
+    },
+    {
+      "technique": "Personification",
+      "group": "figurative",
+      "at": [
+        [
+          11,
+          "death brag"
+        ]
+      ],
+      "note": "Death is pictured as a boastful person who cannot say he owns the loved one. Giving Death a human fault takes away some of his power."
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "at": [
+        [
+          12,
+          "eternal lines"
+        ]
+      ],
+      "note": "The \"lines\" are the lines of the poem itself. The loved one grows into the poem and lives on in it, past time and death."
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "at": [
+        [
+          13,
+          "So long as"
+        ],
+        [
+          14,
+          "So long lives this"
+        ]
+      ],
+      "note": "\"So long\" is repeated in the final couplet. It builds to the last promise: as long as anyone is alive to read, the poem and the loved one live on."
+    },
+    {
+      "technique": "Closing couplet",
+      "group": "structure",
+      "at": [
+        [
+          14,
+          "this gives life to thee"
+        ]
+      ],
+      "note": "\"This\" means the poem. The speaker boasts that his poem gives life to the loved one, so poetry beats time. The line is balanced and ends the sonnet neatly."
+    }
   ]
 }
