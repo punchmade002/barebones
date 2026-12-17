@@ -88,3 +88,6 @@ revoke all on function public.treehouse_take_call(date, text, integer, integer) 
 revoke all on function public.treehouse_record(date, text, text, text) from public, anon, authenticated;
 grant execute on function public.treehouse_take_call(date, text, integer, integer) to service_role;
 grant execute on function public.treehouse_record(date, text, text, text) to service_role;
+
+-- Make the API see the new tables and functions straight away.
+notify pgrst, 'reload schema';

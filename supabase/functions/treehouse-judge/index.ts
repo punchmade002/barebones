@@ -15,13 +15,15 @@
 //     deno run --allow-net --allow-read --allow-env supabase/functions/treehouse-judge/index.ts
 
 import { judge, type Model, type Question, SCHEMA, type Store, type Verdict, memoryStore } from "./judge.ts";
+// Imported, not read from disk: the deploy bundles imports but leaves other files behind.
+import bank from "./questions.json" with { type: "json" };
 
 const MODEL = "claude-haiku-5-5";
 const PER_PLAYER = 80; // model calls a day: 13 subjects × 5 questions, with room for retries
 const PER_DAY = 20_000; // new answers judged a day, at most about $3 (measured $0.00015 a call on Haiku 5.5)
 const env = (name: string) => Deno.env.get(name) || "";
 const anthropicKey = () => env("treehouse-marker") || env("TREEHOUSE_MARKER") || env("ANTHROPIC_API_KEY");
-const questions: Record<string, Question> = JSON.parse(await Deno.readTextFile(new URL("./questions.json", import.meta.url)));
+const questions = bank as unknown as Record<string, Question>;
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
