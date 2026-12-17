@@ -6,8 +6,17 @@ const path = require("node:path");
 const { build, locate } = require("../scripts/english_techniques.cjs");
 
 test("locate finds a phrase ignoring case and punctuation", () => {
-  assert.deepStrictEqual(locate(["The", "bell-beat", "of", "their", "wings"], "Bell-beat of"), [1, 2]);
-  assert.strictEqual(locate(["The", "trees"], "the leaves"), null);
+  assert.deepStrictEqual(locate("The bell-beat of their wings", "Bell-beat of"), [1, 3], "a hyphenated word is two words");
+  assert.deepStrictEqual(locate("I felt a Funeral, in my Brain – and", "Brain and"), [6, 7], "a dash is not a word");
+  assert.strictEqual(locate("The trees", "the leaves"), null);
+});
+
+test("old chunk-counted positions convert to word counts", () => {
+  const { chunksToWords } = require("../scripts/english_techniques.cjs");
+  assert.deepStrictEqual(chunksToWords("I felt a Funeral, in my Brain – and", [1, 4, 6]), [1, 4, 6]);
+  assert.deepStrictEqual(chunksToWords("Brain – and Mourners", [1, 2, 3]), [1, 1, 2], "words after a lone dash move back one");
+  assert.deepStrictEqual(chunksToWords("The bell-beat of their wings", [1, 1, 2]), [1, 1, 3], "a hyphenated chunk is two words");
+  assert.throws(() => chunksToWords("Brain – and", [1, 1, 1]), /no words/);
 });
 
 test("english-techniques.js matches its sources and stores no poem text", () => {

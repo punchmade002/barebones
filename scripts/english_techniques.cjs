@@ -4,11 +4,16 @@
 //     node scripts/english_techniques.cjs --check <file>     check one source file, writing nothing
 //     node scripts/english_techniques.cjs --resolve <file>   turn a working file for a poem in copyright into a
 //                                                            positions-only source, then delete the working file
+//     node scripts/english_techniques.cjs --convert <file>   one-off: move an old source counted in whitespace
+//                                                            chunks to word counts, from a working file of its lines
 //
 // Sources are drafts/techniques/<poet>/<poem-slug>.json. A note marks its words with "at": a list of
 //   [line, "phrase"]     public-domain poems: the phrase is found in the line of english-poems.js, or
-//   [line, first, last]  poems in copyright: word indices only, so no poem text is kept in the repo.
-// Lines count non-blank lines from 1; words count from 0, split on whitespace (as english.js draws the poem).
+//   [line, first, last]  poems in copyright: word indices only, so no poem text is kept in the repo; the source
+//                        says "positions": "words".
+// Lines count non-blank lines from 1. Words count from 0 and are split exactly as the line fingerprints split them
+// (letters, digits and apostrophes; dashes and other punctuation aren't words), so a student's copy that spaces a
+// dash differently, or that OCR read with different punctuation, still puts each highlight on the right words.
 //
 // A poem in copyright is written in a working file kept outside the repo, with the anchored lines as read from
 // the licensed copy: { poet, poem, lines: { "12": "the line" }, whole, notes: [{ ..., at: [[12, "phrase"]] }] }.
@@ -28,17 +33,15 @@ require(path.join(ROOT, "english-lines.js"));
 // Kept here, not read off window later, so a caller that replaces window (the tests do) can't empty them
 const POEMS = window.ENGLISH_POEMS, LINES = window.ENGLISH_LINES;
 
-// Quote marks around a word ("‘My") aren't part of it, as in english.js's word split
-const norm = (w) => w.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9']/g, "").replace(/^'+|'+$/g, "");
 // The same word split and hash as english.js's line fingerprints
 const fpWords = (s) => String(s).replace(/[’‘]/g, "'").split(/[^A-Za-z0-9']+/).map((w) => w.replace(/^'+|'+$/g, "")).filter(Boolean).map((w) => w.toLowerCase());
 const fingerprint = (poet, poem, line) => crypto.createHash("sha256").update(`${poet}|${poem}|${fpWords(line).join(" ")}`).digest("hex").slice(0, 16);
 const slug = (title) => title.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 // Index of the phrase's first and last word in the line, matching words without case or punctuation
-function locate(lineWords, phrase) {
-  const want = phrase.trim().split(/\s+/).map(norm);
-  const have = lineWords.map(norm);
+function locate(line, phrase) {
+  const want = fpWords(phrase), have = fpWords(line);
+  if (!want.length) return null;
   for (let s = 0; s + want.length <= have.length; s++) {
     if (want.every((w, k) => have[s + k] === w)) return [s, s + want.length - 1];
   }
@@ -53,7 +56,7 @@ function checkNote(where, n) {
 // One source file → { whole, notes } with numeric positions
 function compile(file, src) {
   const pd = POEMS[src.poet]?.[src.poem]?.text;
-  const lines = pd?.split("\n").filter((l) => l.trim()).map((l) => l.trim().split(/\s+/));
+  const lines = pd?.split("\n").filter((l) => l.trim());
   const count = lines?.length ?? LINES[src.poet]?.[src.poem]?.lines?.length;
   if (!count) throw new Error(`${file}: ${src.poet} / ${src.poem} is neither in english-poems.js nor english-lines.js`);
   const notes = src.notes.map((n) => {
@@ -62,8 +65,9 @@ function compile(file, src) {
       technique: n.technique, group: n.group, note: n.note,
       at: n.at.map((a) => {
         if (typeof a[1] === "number") {
+          if (src.positions !== "words") throw new Error(`${file}: numeric positions need "positions": "words" (an old whitespace-counted source? use --convert)`);
           if (!(a[0] >= 1 && a[0] <= count && Number.isInteger(a[1]) && Number.isInteger(a[2]) && a[1] >= 0 && a[1] <= a[2])) throw new Error(`${file}: bad position ${JSON.stringify(a)}`);
-          if (lines && a[2] >= lines[a[0] - 1].length) throw new Error(`${file}: position ${JSON.stringify(a)} runs past its line`);
+          if (lines && a[2] >= fpWords(lines[a[0] - 1]).length) throw new Error(`${file}: position ${JSON.stringify(a)} runs past its line`);
           return a.slice(0, 3);
         }
         if (!lines) throw new Error(`${file}: "${a[1]}" is a phrase, but ${src.poem} is in copyright, so only positions may be stored (use --resolve)`);
@@ -86,7 +90,8 @@ function build() {
   return out;
 }
 
-function resolve(file) {
+// A working file: outside the repo, and every line it gives matches the official fingerprint
+function readWorking(file) {
   const w = JSON.parse(fs.readFileSync(file, "utf8"));
   if (path.resolve(file).startsWith(ROOT + path.sep)) throw new Error("Keep the working file outside the repo: it holds lines of a poem in copyright");
   const fp = LINES[w.poet]?.[w.poem]?.lines;
@@ -94,6 +99,11 @@ function resolve(file) {
   const bad = Object.entries(w.lines).filter(([n, l]) => fp[n - 1] && fp[n - 1] !== fingerprint(w.poet, w.poem, l)).map(([n]) => n);
   const missing = Object.keys(w.lines).filter((n) => n < 1 || n > fp.length);
   if (bad.length || missing.length) throw new Error(`Lines don't match the official text: ${[...bad, ...missing].join(", ")}. Check them against the licensed copy.`);
+  return w;
+}
+
+function resolve(file) {
+  const w = readWorking(file);
   // Notes are our own words: a run of four or more of the poem's words would be quoting it
   const runs = new Set();
   for (const l of Object.values(w.lines)) { const ws = fpWords(l); for (let i = 0; i + 4 <= ws.length; i++) runs.add(ws.slice(i, i + 4).join(" ")); }
@@ -106,16 +116,42 @@ function resolve(file) {
     return { technique: n.technique, group: n.group, note: n.note, at: n.at.map(([line, phrase]) => {
       const text = w.lines[line];
       if (!text) throw new Error(`"${phrase}": line ${line} isn't in "lines"`);
-      const hit = locate(text.trim().split(/\s+/), phrase);
+      const hit = locate(text, phrase);
       if (!hit) throw new Error(`"${phrase}" not found in line ${line}`);
       return [line, ...hit];
     }) };
   });
   const out = path.join(SRC, w.poet, `${slug(w.poem)}.json`);
   fs.mkdirSync(path.dirname(out), { recursive: true });
-  fs.writeFileSync(out, `${JSON.stringify({ poet: w.poet, poem: w.poem, whole: w.whole || [], notes }, null, 2)}\n`);
+  fs.writeFileSync(out, `${JSON.stringify({ poet: w.poet, poem: w.poem, positions: "words", whole: w.whole || [], notes }, null, 2)}\n`);
   fs.rmSync(file);
   return out;
+}
+
+// [line, firstChunk, lastChunk] counted in whitespace chunks → the same span counted in words
+function chunksToWords(text, [line, a, b]) {
+  const sizes = text.trim().split(/\s+/).map((c) => fpWords(c).length);
+  const start = (k) => sizes.slice(0, k).reduce((x, y) => x + y, 0);
+  if (b >= sizes.length) throw new Error(`line ${line}: chunk ${b} is past the end of the line`);
+  const span = [line, start(a), start(b) + sizes[b] - 1];
+  if (span[2] < span[1]) throw new Error(`line ${line}: chunks ${a}-${b} hold no words`);
+  return span;
+}
+
+function convert(file) {
+  const w = readWorking(file);
+  const out = path.join(SRC, w.poet, `${slug(w.poem)}.json`);
+  const src = JSON.parse(fs.readFileSync(out, "utf8"));
+  if (src.positions === "words") throw new Error(`${path.relative(ROOT, out)} is already counted in words`);
+  for (const n of src.notes) n.at = n.at.map((a) => {
+    if (!w.lines[a[0]]) throw new Error(`line ${a[0]} isn't in the working file`);
+    return chunksToWords(w.lines[a[0]], a);
+  });
+  fs.writeFileSync(out, `${JSON.stringify({ poet: src.poet, poem: src.poem, positions: "words", whole: src.whole, notes: src.notes }, null, 2)}\n`);
+  // For the person converting to check each highlight still sits on words that fit its note (printed, never stored)
+  const shown = src.notes.map((n) => `${n.technique} | ${n.at.map(([l, a, b]) => `${l}: ${fpWords(w.lines[l]).slice(a, b + 1).join(" ")}`).join(" / ")}`);
+  fs.rmSync(file);
+  return { out, shown };
 }
 
 if (require.main === module) {
@@ -125,6 +161,9 @@ if (require.main === module) {
       const src = JSON.parse(fs.readFileSync(file, "utf8"));
       const { notes } = compile(path.basename(file), src);
       console.log(`OK: ${src.poem}, ${notes.length} notes`);
+    } else if (flag === "--convert") {
+      const { out, shown } = convert(file);
+      console.log(`Converted ${path.relative(ROOT, out)} to word counts and deleted the working file. Highlights now cover:\n${shown.join("\n")}`);
     } else if (flag === "--resolve") {
       console.log(`Wrote ${path.relative(ROOT, resolve(file))} (positions only) and deleted the working file`);
     } else {
@@ -132,11 +171,11 @@ if (require.main === module) {
       const n = Object.values(data).reduce((a, p) => a + Object.keys(p).length, 0);
       fs.writeFileSync(path.join(ROOT, "english-techniques.js"),
         "// Generated by scripts/english_techniques.cjs from drafts/techniques/. Positions and our own notes only, no poem text.\n" +
-        "// at: [line, firstWord, lastWord]; line counts non-blank lines from 1, words count from 0 (split on whitespace).\n" +
+        "// at: [line, firstWord, lastWord]; line counts non-blank lines from 1, words count from 0 (split as the line fingerprints split them).\n" +
         `window.ENGLISH_TECHNIQUES = ${JSON.stringify(data, null, 1)};\n`);
       console.log(`Wrote english-techniques.js: ${n} poem${n === 1 ? "" : "s"}`);
     }
   } catch (e) { console.error(e.message); process.exit(1); }
 }
 
-module.exports = { build, locate, resolve, fingerprint, LINES };
+module.exports = { build, locate, resolve, convert, chunksToWords, fingerprint, LINES };

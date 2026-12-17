@@ -420,25 +420,33 @@
     const official = lines.map((l, i) => (!l.trim() ? 0 : isPd ? ++n : m[i] || 0));
     const placed = new Set(official.filter(Boolean));
     const notes = data.notes.filter((x) => !ui.techGroup || x.group === ui.techGroup);
-    const covers = (x, L, w) => x.at.some(([l, a, b]) => l === L && w >= a && w <= b);
-    const at = ui.techAt, open = at ? notes.filter((x) => covers(x, official[at.i], at.w)) : [];
+    // Positions count words as the fingerprints do, so each whitespace chunk of the line maps to a word range:
+    // a dash or other punctuation on its own holds none, a hyphenated word holds two
+    const ranges = (l) => { let c = 0; return l.trim().split(/\s+/).map((t) => { const n = words(t).length; c += n; return [c - n, c - 1]; }); };
+    const coverer = (L, rs) => function covers(x, k) {
+      const [s, e] = rs[k];
+      // A chunk with no words (a lone dash) is inside a phrase when the chunks on both sides are
+      if (e < s) return k > 0 && k < rs.length - 1 && covers(x, k - 1) && covers(x, k + 1);
+      return x.at.some(([l, a, b]) => l === L && s <= b && e >= a);
+    };
+    const at = ui.techAt, open = at ? notes.filter((x) => coverer(official[at.i], ranges(lines[at.i]))(x, at.w)) : [];
     const count = (g) => data.notes.filter((x) => x.group === g).length;
     const chips = `<div class="exam-type-chips eng-tech-groups">${chip(!ui.techGroup, "English.techGroup('')", "All", String(data.notes.length))}${Object.entries(GROUPS)
       .filter(([g]) => count(g)).map(([g, label]) => chip(ui.techGroup === g, `English.techGroup('${g}')`, label, String(count(g))).replace("exam-type-chip", `exam-type-chip tech-${g}`)).join("")}</div>`;
     const body = lines.map((l, i) => {
       if (!l.trim()) return `<span class="eng-stanza-break"></span>`;
-      const L = official[i], ws = l.trim().split(/\s+/);
-      const words = ws.map((w, k) => {
-        const on = L ? notes.filter((x) => covers(x, L, k)) : [];
+      const L = official[i], ws = l.trim().split(/\s+/), covers = coverer(L, ranges(l));
+      const chunks = ws.map((w, k) => {
+        const on = L ? notes.filter((x) => covers(x, k)) : [];
         const last = k === ws.length - 1;
         if (!on.length) return esc(w) + (last ? "" : " ");
         // The space goes inside the highlight when the next word is part of the same phrase, so it reads as one stroke
-        const joined = !last && on.some((x) => covers(x, L, k + 1));
+        const joined = !last && on.some((x) => covers(x, k + 1));
         return `<button type="button" class="eng-word eng-tech tech-${esc(on[0].group)}${on.length > 1 ? " is-multi" : ""}" title="${esc(on.map((x) => x.technique).join(" + "))}" aria-pressed="${on.some((x) => open.includes(x))}" onclick="English.techAt(${i},${k})">${esc(w)}${joined ? " " : ""}</button>${joined || last ? "" : " "}`;
       }).join("");
       const cards = at?.i === i && open.length
         ? `<div class="eng-tech-cards" aria-live="polite">${open.map(techCard).join("")}<button type="button" class="own-card-action is-quiet" onclick="English.techAt(-1)">Close</button></div>` : "";
-      return `<div class="eng-line"><span class="eng-indent">${l.match(/^\s*/)[0]}</span>${words}${mark(i)}</div>${cards}`;
+      return `<div class="eng-line"><span class="eng-indent">${l.match(/^\s*/)[0]}</span>${chunks}${mark(i)}</div>${cards}`;
     }).join("");
     const unplaced = isPd ? [] : notes.filter((x) => !x.at.some(([l]) => placed.has(l)));
     return `

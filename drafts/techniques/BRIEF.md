@@ -21,7 +21,8 @@ Model file: `drafts/techniques/yeats/the-wild-swans-at-coole.json`. Read it firs
 ```
 
 `at` anchors: `[line, "phrase"]`. Line = non-blank lines counted from 1. The phrase is the exact words of that
-line (case and punctuation ignored), the shortest span that shows the technique. One line per anchor: a technique
+line (case and punctuation ignored, and dashes aren't words, so leave them out), the shortest span that shows the
+technique. One line per anchor: a technique
 spanning lines gets one anchor per line. A device repeated through the poem can be one note with several anchors.
 
 Print a poem with its line numbers:
@@ -69,4 +70,6 @@ Their text must never be written inside `~/barebones`. Work in the scratch folde
 3. Run `node scripts/english_techniques.cjs --resolve <working file>`. It checks each line against the official
    fingerprint, refuses any note that quotes 4+ words of the poem in a row, writes a positions-only source into
    `drafts/techniques/` and deletes the working file. Fix and rerun until it succeeds.
-4. Never paste the poem's text into your final report.
+4. When you've finished, delete everything you wrote in the scratch folder (notes, helper scripts, any copy of the
+   text). The only thing left behind should be the positions-only sources in `drafts/techniques/`.
+5. Never paste the poem's text into your final report.
