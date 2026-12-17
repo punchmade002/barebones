@@ -6,7 +6,8 @@
 // judges questions in the bank, for today or yesterday, and caps model calls per player and per day.
 //
 // Deploy:  supabase functions deploy treehouse-judge --no-verify-jwt
-//          supabase secrets set ANTHROPIC_API_KEY=...   (SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are provided)
+//          Anthropic key: the project secret named treehouse-marker (set 2026-12-17 in the dashboard), else ANTHROPIC_API_KEY.
+//          SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are provided by Supabase.
 // Needs supabase/treehouse-judge.sql applied first.
 //
 // Local run, verdicts kept in memory (no Supabase needed):
@@ -19,6 +20,7 @@ const MODEL = "claude-haiku-5-5";
 const PER_PLAYER = 80; // model calls a day: 13 subjects × 5 questions, with room for retries
 const PER_DAY = 20_000; // new answers judged a day, at most about $3 (measured $0.00015 a call on Haiku 5.5)
 const env = (name: string) => Deno.env.get(name) || "";
+const anthropicKey = () => env("treehouse-marker") || env("TREEHOUSE_MARKER") || env("ANTHROPIC_API_KEY");
 const questions: Record<string, Question> = JSON.parse(await Deno.readTextFile(new URL("./questions.json", import.meta.url)));
 
 const CORS = {
@@ -73,7 +75,7 @@ const callModel: Model = async (system, user) => {
     // Pinned host: never a base URL from the environment.
     const res = await fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",
-      headers: { "x-api-key": env("ANTHROPIC_API_KEY"), "anthropic-version": "2023-06-01", "content-type": "application/json" },
+      headers: { "x-api-key": anthropicKey(), "anthropic-version": "2023-06-01", "content-type": "application/json" },
       body: JSON.stringify({
         model: MODEL,
         max_tokens: 2000,
