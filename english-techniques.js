@@ -1022,6 +1022,417 @@ window.ENGLISH_TECHNIQUES = {
     }
    ]
   },
+  "First Death in Nova Scotia": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Five stanzas of ten short lines each, with a simple, nursery-rhyme feel. There is no strict rhyme scheme, but a few sounds chime, such as lake and cake, which adds to the childlike music of the poem."
+    },
+    {
+     "technique": "Voice",
+     "note": "The speaker is a small child at her cousin's funeral, and the poem uses her words and her way of seeing. She never uses the word \"dead\"; she explains what she sees through toys, stories and cake, which makes the grief more moving."
+    },
+    {
+     "technique": "Structure and tone",
+     "note": "The poem moves from the room and the stuffed bird, to the child's visit to the coffin, to her explanation of why Arthur looks white, and ends with a fantasy about the royal portraits. The tone is innocent and calm throughout, and the final question has no answer."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated word makes the room feel icy and sets a mood of stillness and death. Cold comes back when the loon is described, linking the bird and the boy.",
+     "at": [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       18,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Understatement",
+     "group": "structure",
+     "note": "The child says only that her mother laid Arthur out. Death is never named, so the reader has to understand what the child cannot.",
+     "at": [
+      [
+       2,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "The pictures of British royalty were common in Canadian homes at the time. They watch over the room, and in the last stanza they come to life in the child's imagination.",
+     "at": [
+      [
+       4,
+       0,
+       3
+      ],
+      [
+       5,
+       0,
+       2
+      ],
+      [
+       6,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "The dead bird, preserved and displayed, stands next to the dead boy. They are both still, white and silent, so the loon seems to be a kind of double for Arthur.",
+     "at": [
+      [
+       8,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "Words are repeated and names doubled, as in a child's chatter. The cousin and his father share a name, which makes the family feel close and slightly confusing.",
+     "at": [
+      [
+       9,
+       0,
+       2
+      ],
+      [
+       10,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Understatement",
+     "group": "structure",
+     "note": "The shooting is stated flatly, with no feeling. The child sees it as a simple fact, and this makes it more shocking for the adult reader.",
+     "at": [
+      [
+       11,
+       0,
+       3
+      ],
+      [
+       12,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The loon is spoken of as if it chose to stay silent. The words are a child's way of saying that the bird is dead, and there is a little dark humour in them.",
+     "at": [
+      [
+       13,
+       0,
+       4
+      ],
+      [
+       14,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The child turns the table's pale marble top into a frozen lake where the bird lives. It shows how she makes a strange room understandable through imagination.",
+     "at": [
+      [
+       15,
+       1,
+       4
+      ],
+      [
+       16,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Colour imagery",
+     "group": "imagery",
+     "note": "White runs through the poem: the loon, the lake, the coffin, and Arthur himself. It stands for cold, stillness and the emptiness of death.",
+     "at": [
+      [
+       17,
+       3,
+       5
+      ],
+      [
+       32,
+       2,
+       3
+      ],
+      [
+       40,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Colour imagery",
+     "group": "imagery",
+     "note": "Red is the only bright colour among the white. It appears in the eyes of the loon, the touch of paint on Arthur and the royal robes, and it stands for life and warmth.",
+     "at": [
+      [
+       19,
+       3,
+       4
+      ],
+      [
+       29,
+       2,
+       3
+      ],
+      [
+       38,
+       0,
+       3
+      ],
+      [
+       42,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Tone",
+     "group": "structure",
+     "note": "The phrase sounds formal and grown-up in a child's mouth. It shows that the child finds the bird's glassy eyes beautiful, even though it is dead.",
+     "at": [
+      [
+       20,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The mother's repeated word is gentle but firm. It shows her trying to bring her child close to what is happening.",
+     "at": [
+      [
+       21,
+       0,
+       0
+      ],
+      [
+       22,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Perspective",
+     "group": "structure",
+     "note": "The child is lifted and handed the flower, with no choice. This shows that she is small and powerless in a grown-up event she does not understand.",
+     "at": [
+      [
+       24,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "The flower is small and pure, like the dead child. It is first put into his hand by the speaker and then returns as the picture of him in the last stanza.",
+     "at": [
+      [
+       25,
+       0,
+       4
+      ],
+      [
+       48,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The child sees the small white coffin as a cake with icing. It is a childlike comparison that makes the scene both tender and unsettling.",
+     "at": [
+      [
+       28,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "\"Eyed\" echoes the red eyes in the same line, so the loon seems to be watching the coffin. The comic sound makes the bird feel alive and strange.",
+     "at": [
+      [
+       29,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Short sentence",
+     "group": "structure",
+     "note": "A plain, simple sentence in a child's language. It states the sad fact without comment and starts the stanza on a quiet note.",
+     "at": [
+      [
+       31,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "Arthur is compared to an unfinished doll. It is how a child would think about him, and the comparison makes his death seem like something left half-done.",
+     "at": [
+      [
+       32,
+       4,
+       6
+      ],
+      [
+       33,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "Jack Frost is a folk figure who is said to paint frost on windows. The child uses him to explain why Arthur is white, and the story turns death into an unfinished painting.",
+     "at": [
+      [
+       34,
+       0,
+       6
+      ],
+      [
+       37,
+       0,
+       6
+      ],
+      [
+       39,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "The brackets point to a well-known Canadian patriotic song about the maple, and maple leaves turn red in autumn. It places the poem in Canada and gives the idea of painting a real source.",
+     "at": [
+      [
+       36,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "\"Forever\" appears first as part of a song title and then as the child's way of saying death is permanent. The comma slows the line so the word sounds final.",
+     "at": [
+      [
+       36,
+       3,
+       3
+      ],
+      [
+       40,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The royal figures are warm and richly dressed, unlike the cold room and the pale boy. The child imagines a warm place for him to go.",
+     "at": [
+      [
+       42,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The royal portraits come alive in the child's mind and welcome Arthur as a page boy. It is the child's gentle way of imagining where he could be.",
+     "at": [
+      [
+       45,
+       0,
+       4
+      ],
+      [
+       46,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "The poem ends with a question that has no answer. The child's practical reasons are that his eyes are shut and the roads are blocked, and they reveal that she understands he cannot move, even if she does not say he is dead.",
+     "at": [
+      [
+       47,
+       0,
+       4
+      ],
+      [
+       49,
+       0,
+       6
+      ],
+      [
+       50,
+       1,
+       5
+      ]
+     ]
+    }
+   ]
+  },
   "In the Waiting Room": {
    "whole": [
     {
@@ -1696,6 +2107,1007 @@ window.ENGLISH_TECHNIQUES = {
     }
    ]
   },
+  "Questions of Travel": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "A long free-verse poem of 67 lines with no fixed stanzas, mostly unrhymed, in a loose, talking voice. In the closing quotation a few line ends echo each other, such as the pairs come and home, or society and free, so the poem tightens as it reaches its question."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem moves in three parts. The first describes the landscape, the second asks whether travelling is foolish, and the third lists the small, odd things that the speaker is glad to have seen. It ends with a notebook entry that asks the question again."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is curious, humorous and unsure. The speaker is charmed by what she sees but also suspicious of her own wish to travel, and she never settles the question."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "Nobody could count too many waterfalls, so the line is a joke about overload. It sets the tone: the landscape is so full of wonders that it becomes almost silly.",
+     "at": [
+      [
+       1,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "\"Too\" is repeated, which makes the place feel crowded, rushed and overdone from the very start.",
+     "at": [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       2,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The repeated s sounds are gentle and drawn out. They copy the slow, silent spilling of cloud over the mountain edge.",
+     "at": [
+      [
+       4,
+       7,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The long wet streaks on the mountains are compared to the marks left by tears, as if the mountains were crying. It makes the landscape sad and human.",
+     "at": [
+      [
+       6,
+       5,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Oxymoron",
+     "group": "figurative",
+     "note": "An age is a very long time, and quick means fast. Together they give the sense of a place where nature moves on a huge scale, and the joking voice makes it sound casual.",
+     "at": [
+      [
+       8,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The doubled word suggests endless movement. It also puts the poem's theme of travel on the page in the middle of the landscape description.",
+     "at": [
+      [
+       10,
+       7,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The mountains are compared to the upturned bodies of wrecked boats. It turns a beautiful landscape into a picture of disaster.",
+     "at": [
+      [
+       11,
+       3,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The mountains look as though they have been under the sea. These slimy, crusted words make the image feel real and a bit unpleasant.",
+     "at": [
+      [
+       12,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imperative",
+     "group": "structure",
+     "note": "The poem switches from describing the view to telling the reader what to do. It is the first sign of the speaker's doubts, and from here on the poem is mostly questions.",
+     "at": [
+      [
+       13,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "A run of questions with no answers shows that the speaker is truly unsure. Each one challenges the idea of travelling for pleasure.",
+     "at": [
+      [
+       14,
+       0,
+       9
+      ],
+      [
+       15,
+       0,
+       4
+      ],
+      [
+       16,
+       0,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The foreign country is compared to a theatre and the travellers to an audience. It makes the speaker feel like an onlooker who has no part in what she sees.",
+     "at": [
+      [
+       16,
+       5,
+       9
+      ],
+      [
+       17,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The two words come from the same root, so \"strange\" is echoed within a few words. It stresses how unfamiliar everything is.",
+     "at": [
+      [
+       16,
+       6,
+       6
+      ],
+      [
+       17,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "The speaker calls the urge to travel childish. She suggests that people rush around the world while they are alive, as if time is running out.",
+     "at": [
+      [
+       18,
+       0,
+       10
+      ],
+      [
+       19,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A small, bright detail that a traveller might hunt for. Listing the sights like this makes travel sound like collecting.",
+     "at": [
+      [
+       21,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same word is used twice, because the tourists stare at things they cannot understand. The repeated word is also a gentle joke at their expense.",
+     "at": [
+      [
+       22,
+       4,
+       6
+      ],
+      [
+       23,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "The speaker sounds like a tourist brochure. The doubled word shows she is half-mocking the idea that every view will be wonderful.",
+     "at": [
+      [
+       25,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "The question plays on a familiar saying about having something both ways. She wonders if it is greedy to want a dream and the real thing as well.",
+     "at": [
+      [
+       26,
+       0,
+       5
+      ],
+      [
+       27,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "A sunset is treated like a piece of cloth that can be folded and kept, and it is still warm like fresh laundry. It is a playful picture of a traveller collecting beautiful sights.",
+     "at": [
+      [
+       29,
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "\"But\" changes the direction of the poem. After all the doubts, she starts listing what she is glad to have seen, so travel is defended.",
+     "at": [
+      [
+       30,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same pattern starts one item after another, like a list of things she would hate to have missed. The pile-up builds her case, and it also shows how small and odd the treasured things are.",
+     "at": [
+      [
+       31,
+       0,
+       3
+      ],
+      [
+       33,
+       0,
+       3
+      ],
+      [
+       35,
+       0,
+       3
+      ],
+      [
+       42,
+       0,
+       5
+      ],
+      [
+       47,
+       1,
+       6
+      ],
+      [
+       53,
+       0,
+       3
+      ],
+      [
+       55,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "The trees are so beautiful that they seem to overdo it. The speaker's joke turns the landscape into a show-off.",
+     "at": [
+      [
+       32,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The trees are given human gestures, as if they are performing for the passing traveller.",
+     "at": [
+      [
+       33,
+       5,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The trees are compared to actors who perform without words, dressed in pink. It continues the idea of the world as a theatre.",
+     "at": [
+      [
+       34,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Aural imagery",
+     "group": "sound",
+     "note": "We are asked to hear a very plain sound made by ordinary shoes. The speaker treats it as music, and it shows she values small, humble things.",
+     "at": [
+      [
+       36,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "\"Wooden\" runs through the poem and links the clogs, the music and the cages. It builds a picture of simple, handmade things.",
+     "at": [
+      [
+       36,
+       4,
+       5
+      ],
+      [
+       37,
+       2,
+       3
+      ],
+      [
+       50,
+       3,
+       4
+      ],
+      [
+       52,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "The k sounds copy the noise of clogs on a hard floor. The words make us hear the scene.",
+     "at": [
+      [
+       38,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "In brackets, the speaker imagines a place that is strict and neat. The comparison shows that the untidy, careless sound here is what she values.",
+     "at": [
+      [
+       40,
+       0,
+       8
+      ],
+      [
+       41,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Juxtaposition",
+     "group": "structure",
+     "note": "A broken petrol pump is placed next to a grand church built of bamboo. The mix of the dull and the splendid is exactly what she finds delightful.",
+     "at": [
+      [
+       44,
+       2,
+       6
+      ],
+      [
+       45,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The exact numbers make the church feel real and observed, as if she is describing it from memory.",
+     "at": [
+      [
+       46,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Diction",
+     "group": "structure",
+     "note": "The squashed spelling of the first word makes it sound blurred. The words show that her thinking is vague and unfinished, and she admits it.",
+     "at": [
+      [
+       48,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The w sounds are soft and quick, like the strokes of a knife shaving wood.",
+     "at": [
+      [
+       52,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The cages are described as fantasies carved out of wood. It treats them as small works of art, not just objects.",
+     "at": [
+      [
+       52,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The thin bars of a cage are compared to handwriting that can be read for history. It is an unusual idea that history can be found in a humble object.",
+     "at": [
+      [
+       54,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The long noisy rain is compared to a speech that goes on and on. It makes the weather funny and a little tiring.",
+     "at": [
+      [
+       56,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "The joke continues, stretching the rain into hours of speech-making. The grand words suit the comparison with politicians.",
+     "at": [
+      [
+       57,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The rain stops and the quiet feels precious, like gold. The contrast with the long noise before makes the silence stand out, and it is the moment the traveller begins to write.",
+     "at": [
+      [
+       58,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "The notebook entry asks whether travelling is really a failure of imagination. Her words \"imagination\" and \"imagined\" are almost the same, and the question has no answer.",
+     "at": [
+      [
+       60,
+       0,
+       8
+      ],
+      [
+       61,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "Pascal is the French thinker who wrote that people are unhappy because they cannot sit quietly alone in a room. She wonders if he was wrong, which is the doubt in her own travelling.",
+     "at": [
+      [
+       62,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "List",
+     "group": "structure",
+     "note": "The list shrinks from huge to small and ends with society. It shows the many things people are supposed to choose between.",
+     "at": [
+      [
+       64,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "A choice that is not free is no real choice. She suggests that where we live is decided for us more than we like to think.",
+     "at": [
+      [
+       65,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Caesura",
+     "group": "structure",
+     "note": "The dots and the sudden \"No\" show her interrupting herself. We hear her thinking out loud and changing her mind.",
+     "at": [
+      [
+       66,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "The poem ends on a question with no answer. The word \"home\" has become uncertain, so the poem leaves it open.",
+     "at": [
+      [
+       67,
+       0,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  "Sestina": {
+   "whole": [
+    {
+     "technique": "Form: the sestina",
+     "note": "A sestina has six-line stanzas where the same six words end the lines in a changing order, followed by a three-line closing stanza that uses all six again. Here the words are house, grandmother, child, stove, almanac and tears. The strict pattern is like the grandmother's attempt to keep everything under control, while the circling words keep bringing back what she is trying to hide."
+    },
+    {
+     "technique": "Tone",
+     "note": "The language is quiet, simple and almost like a children's story, but the subject is grief that nobody speaks about. The speaker never says why the grandmother is crying, so the sadness comes through in the objects and the small actions."
+    },
+    {
+     "technique": "Two viewpoints",
+     "note": "The poem moves between the grandmother, who knows something sad, and the child, who does not understand. The child's drawings and the grandmother's tears seem to meet in the final lines, where the two are brought together without a word of explanation."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Pathetic fallacy",
+     "group": "imagery",
+     "note": "The weather matches the mood: rain falls outside while someone cries inside. Autumn is also a time of fading, which suits the sadness in the room.",
+     "at": [
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Dusk is coming. The fading light suggests the end of the day and also the feeling of someone growing old, and it makes the kitchen feel cosy and sad at once.",
+     "at": [
+      [
+       2,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The word \"tears\" returns again and again because it is one of the sestina's fixed words. It turns up in a kettle, a teacup, a drawing and the garden, so the grandmother's hidden grief seems to be in everything.",
+     "at": [
+      [
+       6,
+       6,
+       6
+      ],
+      [
+       7,
+       5,
+       5
+      ],
+      [
+       14,
+       6,
+       6
+      ],
+      [
+       22,
+       7,
+       7
+      ],
+      [
+       29,
+       7,
+       7
+      ],
+      [
+       33,
+       6,
+       6
+      ],
+      [
+       37,
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "She laughs and reads jokes while trying not to cry. The cheerful actions against the sad reason behind them show how hard she is working to protect the child.",
+     "at": [
+      [
+       5,
+       0,
+       5
+      ],
+      [
+       6,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The word \"equinoctial\" links her crying to the autumn equinox, the time of year famous for stormy weather. The big, formal word turns a private sorrow into something like a natural event.",
+     "at": [
+      [
+       7,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "The almanac, a book that predicts the seasons and weather, stands for fate and the passing of time. It seems to know in advance what will happen, and the grandmother lives by it.",
+     "at": [
+      [
+       9,
+       2,
+       5
+      ],
+      [
+       18,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The kettle is given a voice and sings, as in a cosy home. It adds to the warmth of the room, and later the objects speak for themselves.",
+     "at": [
+      [
+       11,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "Two sentences run on over the gaps between stanzas. The way they flow past the break gives the sense that the evening and the sadness carry on without stopping.",
+     "at": [
+      [
+       12,
+       5,
+       8
+      ],
+      [
+       13,
+       0,
+       4
+      ],
+      [
+       18,
+       0,
+       4
+      ],
+      [
+       19,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The drops of water on the kettle are called tears. The child sees them as just a funny sight, while the reader sees the grandmother's secret sadness in them.",
+     "at": [
+      [
+       14,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The drops and the rain are both said to dance, so the inside and outside of the house echo each other. The child's lively imagination makes the sad scene look playful.",
+     "at": [
+      [
+       15,
+       0,
+       7
+      ],
+      [
+       16,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The almanac is compared to a bird, hovering as if it is watching the people below. It makes the book feel alive and a little threatening, like fate.",
+     "at": [
+      [
+       19,
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The word is repeated for the almanac hanging over both the child and the grandmother. It stresses that fate hangs over them equally.",
+     "at": [
+      [
+       20,
+       0,
+       0
+      ],
+      [
+       21,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The tea becomes her tears. It is a calm way of showing that her grief is mixed into the ordinary things she does every day.",
+     "at": [
+      [
+       22,
+       2,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Understatement",
+     "group": "structure",
+     "note": "She blames the cold house for her shivering. We guess she is really cold with sorrow, but she says only something small and ordinary.",
+     "at": [
+      [
+       23,
+       0,
+       7
+      ],
+      [
+       24,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The stove and the almanac speak, as if they were wise old people. Their words sound like fate, saying nothing can be changed and that some things are simply known.",
+     "at": [
+      [
+       25,
+       0,
+       7
+      ],
+      [
+       26,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A child's stiff, simple drawing of a house. The rigid shape hints at a home that cannot show its feelings.",
+     "at": [
+      [
+       27,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The man in the drawing has buttons that look like tears. Without knowing it, the child has put the grandmother's sadness into the picture.",
+     "at": [
+      [
+       29,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The child is proud and happy, the grandmother heartbroken. The difference shows how little the child understands.",
+     "at": [
+      [
+       30,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The word \"secretly\" marks a shift to something hidden from the child. After this line the poem becomes more dreamlike.",
+     "at": [
+      [
+       31,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Little moons fall like tears out of the almanac. This is a strange, dreamlike image, and it is hard to say exactly what the moons are, but it joins the almanac, the tears and the child's garden.",
+     "at": [
+      [
+       33,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The almanac, which tells farmers when to plant, now says that tears should be planted. Grief becomes something that is sown, which suggests it might grow into something.",
+     "at": [
+      [
+       37,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Envoi",
+     "group": "structure",
+     "note": "The three closing lines bring all six end words together, two to a line. The grandmother and the child both go back to what they were doing, and the pattern is complete.",
+     "at": [
+      [
+       37,
+       4,
+       6
+      ],
+      [
+       38,
+       0,
+       2
+      ],
+      [
+       39,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "\"Inscrutable\" means impossible to understand. The child draws one more house that cannot be read, which leaves the poem with a feeling of mystery and unspoken sadness.",
+     "at": [
+      [
+       39,
+       5,
+       6
+      ]
+     ]
+    }
+   ]
+  },
   "The Armadillo": {
    "whole": [
     {
@@ -2045,6 +3457,397 @@ window.ENGLISH_TECHNIQUES = {
        21,
        0,
        2
+      ]
+     ]
+    }
+   ]
+  },
+  "The Bight": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "One block of 36 lines in free verse: no regular rhyme scheme and lines of very different lengths. The loose, chatty shape suits a speaker who is just looking around a harbour and noting what she sees."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem works like a list. It moves from the water to the dredge, the birds, the sponge boats and the shark tails, then the wrecked boats, and each new sight is described with a fresh comparison. The final lines pull it together by calling the whole scene untidy."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is calm, observant and gently funny. The scene is shabby and half-broken, but the speaker never sounds upset by it, and the ending accepts the mess with a smile."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Setting",
+     "group": "imagery",
+     "note": "The poem starts in the middle of a thought, as if the speaker is talking to someone beside her. Low tide strips the harbour bare, so everything that follows is seen in an exposed, unflattering light.",
+     "at": [
+      [
+       1,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The ground is described as ribs, like the skeleton of a huge animal laid open. It gives the bay a feeling of decay and bareness, and \"crumbling\" adds to it.",
+     "at": [
+      [
+       2,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "\"Dry\" is repeated, which stresses how strange it is to see a harbour with no water in it. It comes back later in the poem when the dredge's sound is called dry too.",
+     "at": [
+      [
+       3,
+       1,
+       7
+      ],
+      [
+       10,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "Matches are thin, brittle and ready to catch fire. The comparison makes the wooden posts feel fragile and dangerous at the same time.",
+     "at": [
+      [
+       3,
+       7,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "We expect water to soak into things, and to make them wet. Here it does the opposite, which makes the whole bay feel odd and unnatural, as if the normal rules are turned upside down.",
+     "at": [
+      [
+       4,
+       0,
+       4
+      ],
+      [
+       5,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Colour imagery",
+     "group": "imagery",
+     "note": "The pale colour of the water is compared to a gas flame turned down low. It is a precise, everyday image, and it prepares for the idea of the water as gas in the next lines.",
+     "at": [
+      [
+       6,
+       0,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "Baudelaire is a French poet known for writing about the senses blending into one another. The speaker jokes that only someone like him could make sense of this odd place.",
+     "at": [
+      [
+       7,
+       7,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Synaesthesia",
+     "group": "imagery",
+     "note": "One sense is described in terms of another: water is smelled as gas, and then heard as music. It gives the harbour an eerie, dreamlike quality.",
+     "at": [
+      [
+       7,
+       2,
+       6
+      ],
+      [
+       8,
+       3,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The dredge is treated as a musician playing a percussion instrument, so its mechanical clanking becomes music. It carries on the musical idea from the line before.",
+     "at": [
+      [
+       10,
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Oxymoron",
+     "group": "figurative",
+     "note": "Something cannot be perfect and off the beat at once. The two words together suggest a rhythm that is wrong in exactly the right way, which fits the quirky scene.",
+     "at": [
+      [
+       10,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Short sentence",
+     "group": "structure",
+     "note": "A short, blunt statement stops the flow and states the odd fact of the birds' size. The flat, factual voice makes what follows more comic.",
+     "at": [
+      [
+       11,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The pelicans dive heavily and hit the water like tools being swung. The comparison is funny, and it makes their efforts look clumsy rather than graceful.",
+     "at": [
+      [
+       13,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Personal voice",
+     "group": "structure",
+     "note": "The speaker steps in with her own opinion. It sounds like real chat, and it makes the poem feel like one person's honest view rather than a fixed description.",
+     "at": [
+      [
+       13,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The pelicans leave as if nudging each other with their elbows after a joke. Giving them human behaviour adds to the gentle humour.",
+     "at": [
+      [
+       15,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "After the heavy, crashing pelicans, the second kind of bird rises lightly on air currents that cannot be felt. The poem shows two very different ways of being a bird.",
+     "at": [
+      [
+       16,
+       7,
+       7
+      ],
+      [
+       17,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "Two quick comparisons show the birds' tails opening and tightening. They are sharp, ordinary images, and they make the birds' movement easy to picture.",
+     "at": [
+      [
+       18,
+       4,
+       5
+      ],
+      [
+       19,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The repeated t sound gives the line a tight, trembling feel that matches the tail feathers stretched to breaking point.",
+     "at": [
+      [
+       19,
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The sponge boats are compared to dogs that come back eagerly with what they have fetched. It makes the scene friendly and a little comic.",
+     "at": [
+      [
+       21,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "\"Frowsy\" usually describes a person who looks untidy and unkempt. Using it for boats gives them a shabby, lived-in character.",
+     "at": [
+      [
+       20,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The shark tails shine like the blades of small ploughs. The comparison turns a grim sight, tails hung out to dry, into something almost pretty.",
+     "at": [
+      [
+       25,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "After the poetic comparison, the line gives a plain, practical reason for the tails. The sudden dip into everyday business is humorous and keeps the poem grounded.",
+     "at": [
+      [
+       27,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The boats are damaged and abandoned after the storm. This picture of wreckage adds to the sense of a place that is worn out and left behind.",
+     "at": [
+      [
+       29,
+       4,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The wrecked boats are compared to letters that were opened roughly and never replied to. It is the poem's most emotional image and suggests messages from the past that have been left unanswered.",
+     "at": [
+      [
+       31,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The harbour itself is now described as covered in old letters, so the comparison from the line before becomes the point of the sentence. The mess of the bay is read as a pile of unanswered messages.",
+     "at": [
+      [
+       32,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Pun",
+     "group": "figurative",
+     "note": "\"Correspondences\" means letters, but it also means links between things. That second meaning echoes the earlier mention of Baudelaire, so the word holds both ideas at once.",
+     "at": [
+      [
+       32,
+       6,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "The repeated word imitates the sound of the dredge, and the full stops make it sound like a machine working steadily. It brings us out of description and into the sound of the harbour.",
+     "at": [
+      [
+       33,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The dredge is treated like an animal with a mouth that scoops up mud. It makes the machine seem alive and hungry.",
+     "at": [
+      [
+       34,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "The ending joins two feelings that seem not to fit. The harbour is shabby and dreadful, but it is also lively and happy, and the speaker accepts both.",
+     "at": [
+      [
+       36,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Closing lines",
+     "group": "structure",
+     "note": "The word \"continues\" tells us life goes on in this ruined place. It sums up the poem: things are untidy and falling apart, but the work carries on.",
+     "at": [
+      [
+       35,
+       0,
+       4
       ]
      ]
     }
@@ -2586,6 +4389,293 @@ window.ENGLISH_TECHNIQUES = {
        7,
        1,
        3
+      ]
+     ]
+    }
+   ]
+  },
+  "The Prodigal": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Two stanzas of 14 lines each, so each one is the length of a sonnet. The end sounds only half-rhyme and the rhythm is loose, so the shape feels controlled but not neat, like the speaker's life on the farm."
+    },
+    {
+     "technique": "Allusion",
+     "note": "The poem retells the Bible story of the Prodigal Son, who wastes his money, ends up feeding pigs and finally goes home. Bishop leaves out the family and the feast and gives only the low point and the slow decision to return."
+    },
+    {
+     "technique": "Structure and tone",
+     "note": "The first stanza shows his days of filth and secret drinking, and the second shows his evenings, when he gets close to a moment of clarity. The voice stays calm, factual and observing throughout, so the ending is quiet rather than dramatic."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The poem opens with a smell, not a place or a person. The long, heavy words make it feel huge and unavoidable, which sets up how completely he is surrounded by the farm.",
+     "at": [
+      [
+       1,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The smell is described like a large animal, with breath and hair, pressing up against him. It shows how close and overwhelming it is, so that he cannot judge his own situation.",
+     "at": [
+      [
+       2,
+       3,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A gentle, clean word is used for something disgusting. The odd mix makes us look closely at the sty and shows how used to it he has become.",
+     "at": [
+      [
+       4,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The repeated l sound makes the word soft and delicate, as if describing a child's eyelashes. That gentleness sits oddly against the filthy setting.",
+     "at": [
+      [
+       5,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The pigs are given human attitudes: they look smug and untroubled while he is the one in disgrace. They seem to judge him, which shows how low he has fallen.",
+     "at": [
+      [
+       5,
+       2,
+       3
+      ],
+      [
+       6,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "This detail is shocking and brutal. It shows that the animals around him are violent and unfeeling, so the place has no kindness in it.",
+     "at": [
+      [
+       7,
+       2,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Caesura",
+     "group": "structure",
+     "note": "The commas slow the line and make us pause on \"sickening\". He is disgusted, yet he still does a small, gentle thing, which tells us he is lonely and has little else.",
+     "at": [
+      [
+       8,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Parenthesis",
+     "group": "structure",
+     "note": "The brackets make this sound like a whispered aside. The detail shows his drinking is secret, and the speaker's quiet tone does not judge him.",
+     "at": [
+      [
+       10,
+       0,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "For a moment the dawn makes the dirty yard look glossy and beautiful. The word \"glazed\" gives it a shiny finish, like paint or pottery.",
+     "at": [
+      [
+       11,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The red reflection makes the puddles look like they are on fire. The word \"seemed\" hints that this comfort is only an appearance, not something he can rely on.",
+     "at": [
+      [
+       12,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "\"Exile\" turns the farm into a place he has been sent away to, like the far country in the Bible story. It also suggests that he feels he belongs somewhere else.",
+     "at": [
+      [
+       14,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The star is made into a messenger that gives him a warning. It hints that something outside him is calling him towards home, and the sentence begins on \"But\", which turns the poem from daytime to evening.",
+     "at": [
+      [
+       15,
+       2,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The hay is piled so high above the animals that it looks like a cloud. This soft picture also leads into the sky images that follow.",
+     "at": [
+      [
+       18,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The pitchforks catching the lantern light are compared to small flashes of lightning. A tool for farm work is turned into something bright and a little frightening.",
+     "at": [
+      [
+       19,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The f sounds link the words together in a quick, sharp way, a bit like the flicker of the light.",
+     "at": [
+      [
+       19,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The animals, huddled together, are compared to the animals in Noah's Ark. They seem safe and in company, which points up how alone he is.",
+     "at": [
+      [
+       20,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The pigs look harmless here, almost like sleeping children. The mood has softened compared to the stare in the first stanza.",
+     "at": [
+      [
+       21,
+       0,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The lantern, carried away, is compared to a setting sun. The light is leaving him, which suggests that the time for deciding is passing.",
+     "at": [
+      [
+       22,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "An aureole is a halo. The lantern's light on the mud moves along like a holy glow, giving a dirty scene a religious feeling.",
+     "at": [
+      [
+       23,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The bats' flight is unsteady, a little like someone who has been drinking. It may suggest that he sees his own unsteadiness in them.",
+     "at": [
+      [
+       25,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Sudden realisations are described as something that can touch him physically. They come over him like a shiver, and he cannot control them.",
+     "at": [
+      [
+       26,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Understatement",
+     "group": "structure",
+     "note": "The poem ends on a plain, flat sentence with no celebration. The words \"a long time\" in the line before show how hard it was, and the quiet ending suggests that deciding to go home is a small, painful step.",
+     "at": [
+      [
+       28,
+       0,
+       8
       ]
      ]
     }
@@ -3502,6 +5592,186 @@ window.ENGLISH_TECHNIQUES = {
       [
        12,
        1,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  "I could bring You Jewels – had I a mind to": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Three four-line stanzas of very short lines, with Dickinson's dashes and capital letters. The rhyme is mostly slant or missing, but the last stanza has a clear rhyme between swing and bring, which gives the ending a neat, final click."
+    },
+    {
+     "technique": "Structure",
+     "note": "The first stanza lists the expensive gifts she could bring, the second rejects them for a small blaze, and the third praises that blaze. The turn comes with the word \"But\" in the sixth line, and the whole poem is built around that choice."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is playful, confident and teasing. The speaker acts as if she could easily buy luxury but has chosen something better, so she sounds both generous and a little cheeky."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same opening starts two lines and returns in a changed form at the end. The repeated offer sounds like a speech, and the last question brings the poem back to where it began.",
+     "at": [
+      [
+       1,
+       0,
+       4
+      ],
+      [
+       3,
+       0,
+       4
+      ],
+      [
+       12,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Dashes",
+     "group": "structure",
+     "note": "The dashes break the line into small pieces, so her voice seems to pause and smile. She says politely that the person already has plenty of jewels.",
+     "at": [
+      [
+       2,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "These are far-off, exotic places and goods in the West Indies and Mexico. They are lush and expensive, so they set up the big contrast with the plain little thing in the meadow.",
+     "at": [
+      [
+       3,
+       4,
+       7
+      ],
+      [
+       4,
+       0,
+       0
+      ],
+      [
+       5,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "\"But\" turns the poem from the long list of possible gifts to the one real thing she values. The change from rich foreign names to a plain, homely word makes it stand out.",
+     "at": [
+      [
+       6,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "She never says what the blaze is. It could be a bright flower or a small creature, and calling it a blaze makes it seem to burn with colour.",
+     "at": [
+      [
+       6,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The blaze is given a private life, as if it shines for itself and not for an audience. This makes it humble and sincere, unlike showy jewels.",
+     "at": [
+      [
+       7,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "\"Those\" refers to the jewels and imports, and the second use says plainly that she prefers the blaze. The repeated word sounds slightly dismissive.",
+     "at": [
+      [
+       2,
+       4,
+       5
+      ],
+      [
+       8,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The blaze is called a fellow, so it becomes a character that she admires. Calling it \"his\" in the next line gives it more life.",
+     "at": [
+      [
+       9,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The blaze is named with jewel words, so she gives it the same value as the gems she turned down. The hint is that the ordinary world already holds precious things.",
+     "at": [
+      [
+       9,
+       4,
+       5
+      ],
+      [
+       10,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "The name seems to be of a Spanish governor in the West Indies, which links back to the Caribbean places in the first stanza. Dower means a gift of wealth, so even a fortune like that would not match the blaze. The exact meaning of this line is debated.",
+     "at": [
+      [
+       11,
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "The poem ends with a question that expects the answer no. It makes the speaker's confidence sound playful, because she is sure nothing could improve on the blaze.",
+     "at": [
+      [
+       12,
+       0,
        3
       ]
      ]
@@ -7081,6 +9351,256 @@ window.ENGLISH_TECHNIQUES = {
    ]
   }
  },
+ "duffy": {
+  "Valentine": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "The poem is in free verse with no rhyme scheme and lines of very different lengths. It sounds like someone speaking honestly, not performing, which suits a poem that rejects clichés."
+    },
+    {
+     "technique": "Extended metaphor",
+     "note": "The whole poem is built on one idea: the onion stands for real love. Duffy keeps adding to it, so each new detail about the onion says something about love."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is blunt, intimate and a little dark. The speaker is tender but refuses to flatter, and the poem ends on a warning rather than a promise."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Rejection of cliché",
+     "group": "imagery",
+     "note": "The poem opens by listing what the speaker is not giving. Roses and satin hearts are the usual signs of Valentine's Day, so the speaker is announcing that this love will be different and more honest.",
+     "at": [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       1,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "A second list of cheap, ready-made gifts. Repeating the rejection shows how strongly the speaker wants to avoid anything fake or trivial.",
+     "at": [
+      [
+       12,
+       2,
+       3
+      ],
+      [
+       12,
+       6,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same plain sentence starts stanza 2 and stanza 5. The repeated line works like a refrain and makes the odd gift sound firm and sincere, as if there is no arguing with it.",
+     "at": [
+      [
+       2,
+       0,
+       4
+      ],
+      [
+       13,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The round, pale onion becomes a moon, which is something romantic and mysterious. The brown wrapping is ordinary, so beauty is hidden inside something plain.",
+     "at": [
+      [
+       3,
+       2,
+       3
+      ],
+      [
+       3,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "Peeling layers off the onion is compared to undressing, which links the gift to intimacy. The word \"careful\" suggests that real love is revealed slowly and gently.",
+     "at": [
+      [
+       5,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The onion makes you cry just as a lover can. The speaker is honest that love brings pain as well as joy, which is not what a Valentine's card usually says.",
+     "at": [
+      [
+       7,
+       2,
+       5
+      ],
+      [
+       8,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Through tears, your reflection wobbles like a blurred photograph. The picture shows how sorrow distorts how you see yourself.",
+     "at": [
+      [
+       9,
+       3,
+       4
+      ],
+      [
+       10,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Direct statement",
+     "group": "structure",
+     "note": "A short line standing alone, set apart in its own stanza. The speaker steps out of the image to say plainly what she is doing, and honesty becomes the main theme.",
+     "at": [
+      [
+       11,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Short sentence",
+     "group": "structure",
+     "note": "Brief commands that sound like someone pressing the gift into a hand. They make the poem feel direct and urgent, with a hint of insistence.",
+     "at": [
+      [
+       6,
+       0,
+       0
+      ],
+      [
+       18,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The onion's sharp smell and sting are described as a kiss. It is a strong, even painful one, so love here is passionate and not sweet.",
+     "at": [
+      [
+       14,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Ambiguity",
+     "group": "figurative",
+     "note": "The two adjectives could describe love, or a possessive partner. The hint of possessiveness sits next to loyalty, so even the praise has an edge.",
+     "at": [
+      [
+       15,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated words slow the pace and make the promise sound careful and conditional. The commitment lasts only as long as they do, which is honest, not romantic.",
+     "at": [
+      [
+       16,
+       0,
+       2
+      ],
+      [
+       17,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "The loops of the onion become a wedding band, linking the gift to marriage. Platinum is a precious, lasting metal, so the image offers commitment. It is only \"if you like\", so the speaker leaves the choice open.",
+     "at": [
+      [
+       19,
+       1,
+       2
+      ],
+      [
+       19,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "One-word line",
+     "group": "structure",
+     "note": "A single word on its own line is a shock, and it is the poem's turning point. After the gentle offers, the speaker warns that love can be dangerous and damaging.",
+     "at": [
+      [
+       21,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated word shows the smell sticking and refusing to go away. The poem ends on this lingering effect, which suggests love and its pain stay with you after it is over. The final image of the knife adds a threatening edge.",
+     "at": [
+      [
+       22,
+       3,
+       6
+      ],
+      [
+       23,
+       0,
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ },
  "joseph": {
   "My Father’s Kites": {
    "whole": [
@@ -7433,6 +9953,2999 @@ window.ENGLISH_TECHNIQUES = {
        30,
        1,
        7
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "kavanagh": {
+  "A Christmas Childhood": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "The first sixteen lines are four neat quatrains rhyming ABAB, though some rhymes are loose. From line 17 the poem drops into short, unrhymed lines that sound like a child's plain speech, and it only rhymes again in the last lines."
+    },
+    {
+     "technique": "Structure",
+     "note": "The first part is the adult looking back, thinking of childhood as a lost garden. The second part is the memory itself, a single Christmas morning when he was six. The poem ends with his father and mother doing what they did at the start."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is wondering, nostalgic and warm. The child's excitement and the poet's grown-up reflection are blended, and ordinary farm life is made sacred by religious images."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Colour imagery",
+     "group": "imagery",
+     "note": "The poem opens with a plain, bright picture of frost on a farm. It sets the cold, clear world of a winter morning where small things are marvellous.",
+     "at": [
+      [
+       1,
+       7,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The line repeats 'how wonderful' with an exclamation mark, as a child would. It tells us right away that the poem is about wonder.",
+     "at": [
+      [
+       2,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Children listen to a fence post and hear music. An ordinary object is made magical by a child's imagination, which is the idea of the whole poem.",
+     "at": [
+      [
+       3,
+       5,
+       9
+      ],
+      [
+       4,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Light between the haystacks is seen as a gap in the wall of Heaven, as if heaven were a house. Heaven seems to be as close as the farm.",
+     "at": [
+      [
+       6,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Frost makes the apples glint in the winter light. The image is bright and sharp, and it prepares for the story of Eve in the next line.",
+     "at": [
+      [
+       7,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Apostrophe",
+     "group": "figurative",
+     "note": "The poet speaks straight to Eve from the Bible. The apple tree makes him think of Eden, so childhood becomes a lost paradise, and he says the temptation was the whole world.",
+     "at": [
+      [
+       8,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Knowledge is shown as a fruit growing in earth, with death inside it like a seed. Growing up means gaining knowledge, and also learning about death and losing innocence.",
+     "at": [
+      [
+       9,
+       3,
+       7
+      ],
+      [
+       10,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Childhood is a garden, a place of carefree joy, like Eden. 'Gay' here means happy and light-hearted.",
+     "at": [
+      [
+       11,
+       6,
+       6
+      ],
+      [
+       12,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Short sentence",
+     "group": "structure",
+     "note": "The word 'Again' stands alone as a short sentence and rhymes with the line before. It sounds like a sigh, a wish to go back that cannot come true.",
+     "at": [
+      [
+       12,
+       4,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "These are the smallest, most ordinary sights in the country. The poet says that when he was a child, even these seemed special.",
+     "at": [
+      [
+       13,
+       1,
+       3
+      ],
+      [
+       14,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Transfigured means changed into something shining and holy, as Jesus was in the Bible. Common things take on a glowing face, and the beauty is one the world has not spoiled.",
+     "at": [
+      [
+       15,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The line about the father playing the melodion appears at the start of the memory and again at the end. The poem comes full circle, and the repeat shows how fixed that image is in his memory.",
+     "at": [
+      [
+       17,
+       1,
+       2
+      ],
+      [
+       49,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The stars in the sky dance to the father's music. The child feels that the whole universe joins in the small farm scene.",
+     "at": [
+      [
+       20,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The melodion is heard calling across the bogs like a voice. Music travels over the wild landscape to the neighbours named in the next line.",
+     "at": [
+      [
+       21,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Place names",
+     "group": "imagery",
+     "note": "Local family names tie the Christmas scene to real neighbours. The poem is about a small community, not a made-up fairytale.",
+     "at": [
+      [
+       22,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Child's voice",
+     "group": "structure",
+     "note": "Plain, simple wording gives the excited voice of a boy waking up. The sense that something strange has happened sets up the Christmas feeling.",
+     "at": [
+      [
+       23,
+       2,
+       8
+      ],
+      [
+       24,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The m sounds are soft and rhythmic, like the milk in the pail. Milking is called music, which links to the music of the melodion.",
+     "at": [
+      [
+       26,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The mother's lamp is the Christmas star, and the frost is the cold of Bethlehem. The cow-house is made into the stable of the Nativity, which makes his own family holy.",
+     "at": [
+      [
+       27,
+       4,
+       8
+      ],
+      [
+       28,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "These sharp words let us hear the cold morning: a bird's harsh cry and ice breaking underfoot. The sounds make the scene real.",
+     "at": [
+      [
+       29,
+       3,
+       3
+      ],
+      [
+       31,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "We hear only the feet of people on their way to Mass. It tells us that the morning is a religious one and that the whole community is on the move.",
+     "at": [
+      [
+       30,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The thin ice is compared to a Communion wafer. It links the cold road to the Mass the people are walking to.",
+     "at": [
+      [
+       31,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Internal rhyme",
+     "group": "sound",
+     "note": "The two words share the same ending sound, so the line turns smoothly. The word 'wistfully' gives a gentle, longing mood to the music.",
+     "at": [
+      [
+       32,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Self-reference",
+     "group": "structure",
+     "note": "The adult poet looks back at himself as a child poet. The phrase shows he felt like a poet even at six, someone who noticed and treasured small things.",
+     "at": [
+      [
+       33,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The frost and light are silver and glittering. 'Winking' makes the dawn seem to be playing with him.",
+     "at": [
+      [
+       35,
+       0,
+       1
+      ],
+      [
+       36,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The two names begin with the same sounds. They tie a faraway constellation to a local farmer's hill, so the big sky and the small farm feel like one world.",
+     "at": [
+      [
+       37,
+       0,
+       0
+      ],
+      [
+       38,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Three bushes on the horizon are imagined as the three kings riding to Bethlehem. The boy's imagination turns his own countryside into the Christmas story.",
+     "at": [
+      [
+       39,
+       3,
+       7
+      ],
+      [
+       40,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The old man says the melodion can be made to talk. It shows the father's skill and again gives the instrument a human voice.",
+     "at": [
+      [
+       42,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The small, exact details show a shy, proud boy. Hiding and tightening his belt suggest he is both pleased and embarrassed by praise of his father.",
+     "at": [
+      [
+       43,
+       2,
+       6
+      ],
+      [
+       44,
+       3,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated word and the k sounds make the cuts sound sharp. He marks his age in notches cut into wood by the door, which is a child's way of recording time.",
+     "at": [
+      [
+       45,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metonymy",
+     "group": "figurative",
+     "note": "He measures his age in Christmases instead of years. It shows how important Christmas was in the year of a child.",
+     "at": [
+      [
+       48,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "After many unrhymed lines, the poem finishes with a rhyme. It closes the poem like a settled ending, and the last word is soft and homely.",
+     "at": [
+      [
+       50,
+       4,
+       4
+      ],
+      [
+       52,
+       4,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The boy's prayer is like a white flower pinned on Mary's blouse. White suggests purity, and the everyday word 'blouse' makes Mary seem like a real woman. The sacred and the ordinary are joined.",
+     "at": [
+      [
+       51,
+       4,
+       9
+      ],
+      [
+       52,
+       2,
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  "Advent": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Twenty-eight lines, the length of two sonnets, with loose rhyme rather than a fixed pattern. Rhymes come in clusters, so the sound chimes where the poem wants to stress something."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem begins by rejecting too much experience and sophistication, then promises that wonder will return. The second half looks past Christmas and ends on a single small image of Christ's coming."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone starts weary and penitent, then grows hopeful and warm. The speaker talks to his lover as an equal, which makes the religious message feel personal and gentle."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The t sounds tap through the phrase and make it sound like a list of things done. Testing and tasting stand for knowledge and pleasure, which he says there has been too much of.",
+     "at": [
+      [
+       1,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Direct address",
+     "group": "structure",
+     "note": "The poem is spoken to the speaker's lover and keeps coming back to the two of them together. It makes the renewal something two people share, and keeps the tone close and tender.",
+     "at": [
+      [
+       1,
+       7,
+       7
+      ],
+      [
+       13,
+       0,
+       2
+      ],
+      [
+       22,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Wonder is imagined as light entering through a gap. If the gap is too wide there is too much, and nothing special comes in, which is why the speaker wants to narrow his experience.",
+     "at": [
+      [
+       2,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "Advent is the season of waiting before Christmas, and the room is dark and bare. The setting stands for the plain, simple life he wants to choose.",
+     "at": [
+      [
+       3,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The food is plain and bitter, with nothing sweet. It shows the penance he is willing to accept.",
+     "at": [
+      [
+       4,
+       2,
+       4
+      ],
+      [
+       4,
+       7,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "Going without is said to bring back a luxury. By giving up comforts, the speaker thinks he will win back a richer way of seeing, like a child's.",
+     "at": [
+      [
+       5,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "Stolen knowledge recalls Adam and Eve taking the forbidden fruit in the Bible. The speaker feels that adult knowledge was taken wrongly and has not made him happy.",
+     "at": [
+      [
+       7,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "Stale things seem new when seen as a child sees them. The idea is that the freshness is in how we look, not in the things themselves.",
+     "at": [
+      [
+       8,
+       2,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "An ordinary, dark Ulster hill is a source of wonder. This echoes the black hills of Kavanagh's other poems and shows how the common landscape holds amazement.",
+     "at": [
+      [
+       10,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "An old man's boring talk is said to hold prophetic astonishment. Something dull turns out to be full of meaning, which fits the poem's belief in the ordinary.",
+     "at": [
+      [
+       11,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A list of humble farm details shows where wonder will be found. They are not special places, but they are the ones the speaker loves.",
+     "at": [
+      [
+       13,
+       5,
+       6
+      ],
+      [
+       14,
+       2,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "The old farmyard is said to be the place where Time itself starts. The capital T and grand claim make the humble place feel like the beginning of everything.",
+     "at": [
+      [
+       14,
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "This neat rhyme closes the second stanza with a click. It makes the idea of a new beginning feel settled and complete.",
+     "at": [
+      [
+       13,
+       10,
+       10
+      ],
+      [
+       14,
+       10,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "Four lines in a row end in a matching sound. The chiming gives the verse an excited, building rhythm, and the churning and lurching words are everyday and earthy.",
+     "at": [
+      [
+       15,
+       9,
+       9
+      ],
+      [
+       16,
+       8,
+       8
+      ],
+      [
+       17,
+       9,
+       9
+      ],
+      [
+       18,
+       9,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "A familiar phrase is said to catch fire. The image shows that ordinary words can suddenly glow with meaning once we hear them freshly.",
+     "at": [
+      [
+       16,
+       6,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The soft sound of butter being churned is heard as people murmuring in a gentle argument. It is a small, homely sound made to seem full of life.",
+     "at": [
+      [
+       17,
+       5,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The men are ordinary workers doing plain jobs. Calling them decent shows that the speaker respects humble labour and finds goodness in it.",
+     "at": [
+      [
+       20,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Life is described as pouring out a rich supply, as if from a jug. The word 'ordinary' is the surprise: the plenty is in everyday things.",
+     "at": [
+      [
+       21,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "The speaker invites his lover to agree. The wealth he means is not money but wonder, which echoes the luxury of the earlier stanza.",
+     "at": [
+      [
+       22,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "'Dreeping' is a local word for dripping. The wet hedges are plain, yet the poet calls their strangeness heart-breaking, which shows the wonder he finds in common sights.",
+     "at": [
+      [
+       24,
+       7,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Ordinary speech is said to carry God's breath, as in the Bible when God gives life. The poet suggests the divine is present in everyday talk and we should not pick it apart.",
+     "at": [
+      [
+       25,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Pleasure, knowledge and a busy mind are called earthly wages, like coins made from clay. The speaker throws them away because he thinks they are not worth the price.",
+     "at": [
+      [
+       26,
+       8,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "The poem ends on a full rhyme, which makes the last two lines sound like a quiet closing chord.",
+     "at": [
+      [
+       27,
+       6,
+       6
+      ],
+      [
+       28,
+       6,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "A flower in the cold of January is small and unexpected. Christ is imagined arriving in just this quiet way, so the poem ends with a gentle image of hope.",
+     "at": [
+      [
+       28,
+       1,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "Canal Bank Walk": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "A sonnet rhyming ABAB CDCD EFEF GG, with a rhyming couplet at the end. It is built from three sentences: lines 1-4, lines 5-8 and a long final one over lines 9-14. This lets the poem build up speed, from calm thanks to an overflowing prayer."
+    },
+    {
+     "technique": "Religious language",
+     "note": "Words such as redemption, will of God, Word, pray and soul make the walk feel like a spiritual experience. The poet finds grace in the ordinary things around him, not in a church."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is joyful and grateful, with an almost prayer-like longing. The poet is not just describing the canal but asking nature to renew him."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The soft l sounds run through the phrase and make it sound gentle. It makes the banks seem full of kindness, as if love itself were growing there.",
+     "at": [
+      [
+       1,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Colour imagery",
+     "group": "imagery",
+     "note": "Green is the colour of growth and new life, and it runs through the poem. The calm canal is where the speaker's recovery begins.",
+     "at": [
+      [
+       1,
+       6,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The water is described as pouring out redemption, which is a religious word for being saved. The canal heals him like grace, and the verb makes the saving feel generous and flowing.",
+     "at": [
+      [
+       2,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "To wallow is to roll about in something with pleasure, as an animal does in mud. He wants to enjoy the ordinary and everyday, which usually seems dull, so the line turns it into a joy.",
+     "at": [
+      [
+       3,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same word appears twice, in two tenses, joined by 'again'. The line turns back on itself to show the wish to become as fresh and growing as he was as a child.",
+     "at": [
+      [
+       4,
+       0,
+       0
+      ],
+      [
+       4,
+       7,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The breeze is treated like a person who joins a couple as an unwanted third person. The joke is gentle and the line break splits the phrase to add comic timing.",
+     "at": [
+      [
+       5,
+       5,
+       8
+      ],
+      [
+       6,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "The bird building a nest is linked to the Word with a capital letter, which in the Bible stands for God. Creation and new life are shown to be sacred, and the poet's own words may be part of this.",
+     "at": [
+      [
+       7,
+       7,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Aural imagery",
+     "group": "imagery",
+     "note": "The word 'beat' gives the sense of a pulse or rhythm of wings. 'Delirious' means wildly happy, so the bird's activity seems full of uncontrolled joy.",
+     "at": [
+      [
+       8,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Apostrophe",
+     "group": "figurative",
+     "note": "He speaks directly to the world as if it were a person. 'Unworn' makes it sound as fresh as a new garment, which links to the dress image at the end.",
+     "at": [
+      [
+       9,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Internal rhyme",
+     "group": "sound",
+     "note": "The poet blends two words, 'capture' and 'rapture', and rhymes them. The invented word shows how strongly he wants to be taken over by nature.",
+     "at": [
+      [
+       9,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Nature is a web he wants to be caught in, made of grass and the voices of the world. Being caught is usually bad, but here it is what he longs for.",
+     "at": [
+      [
+       9,
+       7,
+       9
+      ],
+      [
+       10,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "His senses are like a wide-open mouth, hungry to be fed. The image links to the bird and nest, and it shows how starved he feels.",
+     "at": [
+      [
+       11,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Prayer is imagined as speech that spills over, like water over a bank. It links back to the canal and shows that the poet wants to pour out words freely.",
+     "at": [
+      [
+       12,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Extended metaphor",
+     "group": "figurative",
+     "note": "The soul is imagined as a person who needs fresh clothes, woven from nature. It picks up the web and the unworn world, and it says that a soul should be honoured, not shabby.",
+     "at": [
+      [
+       13,
+       9,
+       11
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "Solid, visible colours are set beside ideas that can't be proved. The poet says that both are real food for the soul, so faith and poetry matter as much as what can be measured.",
+     "at": [
+      [
+       14,
+       1,
+       4
+      ],
+      [
+       14,
+       6,
+       10
+      ]
+     ]
+    }
+   ]
+  },
+  "Epic": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Fourteen lines like a sonnet, but with only loose, patchy rhyme, such as the pair of line endings in lines 10 and 12, and a rough, speaking rhythm. The almost-sonnet suits a poem that is half serious and half joking."
+    },
+    {
+     "technique": "Structure",
+     "note": "Lines 1 to 8 describe the field quarrel in grand terms. Lines 9 to 12 ask whether it matters compared with world events, and the last two lines give Homer's answer. Everything builds towards the closing statement."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is mock-heroic at first, using war language for a squabble over a scrap of rock. It then becomes quietly serious as the poet claims that a local quarrel can be as important as any great event."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "The opening sounds as if the speaker has lived at the centre of history. The rest of the poem shows he means a few fields in Monaghan, and the gap is the joke.",
+     "at": [
+      [
+       1,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A rood is a quarter of an acre, so this is a tiny, rocky plot. Its smallness makes the fight over it seem absurd, and also moving.",
+     "at": [
+      [
+       3,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "This is a war term for the empty ground between two armies. Using it for a small field turns a farm quarrel into a battle.",
+     "at": [
+      [
+       3,
+       7,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The farmers are pictured as armed soldiers, carrying pitchforks instead of swords. It is both funny and true, because the quarrel is serious to them.",
+     "at": [
+      [
+       4,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Direct speech",
+     "group": "structure",
+     "note": "The angry shout is given as it was said, which makes the row feel real and close. It also contrasts with the grand idea of an epic.",
+     "at": [
+      [
+       5,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "McCabe is pictured bare-chested and ready to fight, like an ancient warrior or a boxer. The image fits the mock-heroic comparison.",
+     "at": [
+      [
+       6,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The cold, hard colour and material suggest weapons and hardness. The meaning of the line is tangled, but the image adds to the military tone.",
+     "at": [
+      [
+       7,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Pun",
+     "group": "figurative",
+     "note": "A 'march' is an old word for a boundary, and soldiers also march. The line works both ways, so a field boundary is also a battle line.",
+     "at": [
+      [
+       8,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "This points to the 1938 Munich Agreement, when European leaders tried to settle the crisis in Europe. Calling it a 'bother' is a deliberate understatement that makes world events seem small.",
+     "at": [
+      [
+       9,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "The question is split across two lines. It sets the local row against the Munich crisis and makes the poet doubt his own world.",
+     "at": [
+      [
+       9,
+       8,
+       8
+      ],
+      [
+       10,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Place names",
+     "group": "imagery",
+     "note": "These are local names with no fame outside the area. The poet says he nearly lost his belief in them, which shows how small they seem next to world events.",
+     "at": [
+      [
+       11,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "Homer is the ancient Greek poet who wrote the Iliad. His ghost appears like a visitor and whispers advice, giving the poet an authority to trust.",
+     "at": [
+      [
+       12,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "The Iliad is the great epic about the Trojan War. Homer says he made it from a local fight, so a small quarrel can become great poetry, which is the poem's message.",
+     "at": [
+      [
+       13,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The sentence runs over the line break, and the humble words 'A local row' land at the start of the next line. The delay builds a small surprise.",
+     "at": [
+      [
+       13,
+       6,
+       7
+      ],
+      [
+       14,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Aphorism",
+     "group": "structure",
+     "note": "The poem ends on a short, firm saying. Gods, and by extension poets, decide what matters, so Kavanagh claims the right to make his own small fields important.",
+     "at": [
+      [
+       14,
+       3,
+       7
+      ]
+     ]
+    }
+   ]
+  },
+  "from The Great Hunger Section I": {
+   "whole": [
+    {
+     "technique": "Form and voice",
+     "note": "Section I is long, unrhymed free verse with lines of very different lengths, close to speech. A narrator watches Maguire and comments, but Maguire's own spoken words also appear, so the poem moves between a lyrical voice and a rough farmer's voice."
+    },
+    {
+     "technique": "Structure",
+     "note": "The section opens in the present with the narrator watching potato-gatherers and asking what their lives mean. It then tells Maguire's story, how he feared love and stayed tied to his land and mother. It ends by asking Imagination to look back over his years."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone mixes pity, anger and dark humour. The narrator mocks Maguire's self-deception but never stops sympathising with him, and he pushes the reader to see that a wasted life is a real tragedy."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "This echoes the Bible's claim that the Word became flesh, but with clay in place of God. In the Bible the first man was made of clay, so Maguire's world is one of earth and flesh, with no spirit or hope.",
+     "at": [
+      [
+       1,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The men are compared to scarecrows that have been given machine movements. They seem stiff, mindless and not fully alive, which is how the narrator sees their lives.",
+     "at": [
+      [
+       2,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "The narrator keeps asking questions that nobody answers. They draw the reader into watching with him and make us ask whether such a life has any meaning.",
+     "at": [
+      [
+       4,
+       6,
+       11
+      ],
+      [
+       8,
+       3,
+       5
+      ],
+      [
+       9,
+       1,
+       6
+      ],
+      [
+       40,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The men are bent double over their work, as if reading a book of death. Backbreaking labour and death are linked, so their lives seem to point only towards the grave.",
+     "at": [
+      [
+       5,
+       5,
+       6
+      ],
+      [
+       6,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "'Gabble' sounds like harsh, empty chatter. The scavenging crows are an ugly, noisy contrast to the missing life in the men.",
+     "at": [
+      [
+       6,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The gulls are shown as scraps of old paper blown about by the wind. The unglamorous comparison makes the landscape seem tired and drab.",
+     "at": [
+      [
+       7,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Clay and clods appear again and again. The men are made of the same wet earth they work, as if they have sunk into it.",
+     "at": [
+      [
+       8,
+       8,
+       9
+      ],
+      [
+       15,
+       7,
+       10
+      ],
+      [
+       54,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The 'queen' seems to stand for love or a woman who stayed untouched for too long. Unfulfilled desire is a main theme, and the line makes Maguire's celibacy a loss.",
+     "at": [
+      [
+       11,
+       4,
+       5
+      ],
+      [
+       12,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Summer stands for youth and chances for love. Saying it was yesterday shows how fast the years vanished, and it is followed at once by autumn images.",
+     "at": [
+      [
+       12,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "This recalls a lively Halloween custom of hanging apples as a game. It reminds us of a social, playful world that Maguire did not join.",
+     "at": [
+      [
+       13,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Life is turned into a play watched from the audience. The narrator says they are waiting for the end of a tragedy, which tells us what to expect for Maguire.",
+     "at": [
+      [
+       14,
+       6,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "A soul that moves passively is compared to a heavy bag of clay. It has no will or energy and is just carried downhill by the shape of the ground.",
+     "at": [
+      [
+       15,
+       5,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The word means narrowing: the path gets tighter as the plough and spade block it. Maguire's life is shown as a road that gets narrower and narrower.",
+     "at": [
+      [
+       17,
+       8,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A dog and a horse are described in slow, still pictures. The scene feels worn out and idle, with no human warmth or joy.",
+     "at": [
+      [
+       18,
+       1,
+       6
+      ],
+      [
+       19,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The month is a musician, and a loose wire fence is its instrument. The grand word 'symphony' is set against a slack wire, so the music is faint and sad.",
+     "at": [
+      [
+       21,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "The candle on an altar suggests faith or a youthful spark that once burned for him. It is now flameless, so what was bright in him has gone out.",
+     "at": [
+      [
+       23,
+       6,
+       12
+      ],
+      [
+       24,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same phrase is used twice, first for the crop rows and then for the days. It makes time feel slippery and unnoticed, like the years passing without a change.",
+     "at": [
+      [
+       24,
+       2,
+       4
+      ],
+      [
+       24,
+       7,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Marriage and the world's demands are imagined as a halter and a net. Maguire thinks he has escaped them, but the narrator makes it clear he is trapped by other things.",
+     "at": [
+      [
+       25,
+       11,
+       12
+      ],
+      [
+       28,
+       7,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "Maguire thinks he is cleverer than others and laughs over a drink. The narrator exposes this as self-deception, because he is lying to his own soul. The irony deepens when he later cries out that he should have been wiser.",
+     "at": [
+      [
+       26,
+       3,
+       6
+      ],
+      [
+       29,
+       8,
+       9
+      ],
+      [
+       30,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "April is the season of new life, yet Maguire sees children as a nuisance. The bright spring field sharpens the sadness of a man turning away from life.",
+     "at": [
+      [
+       31,
+       6,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The hard p sounds jab like needles. They carry the idea that his unsatisfied desire is a physical pain, and the word 'pricks' has a double meaning.",
+     "at": [
+      [
+       34,
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The crows mock him like rude people. Even the birds seem to laugh at his life.",
+     "at": [
+      [
+       36,
+       7,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The birds he chases away are also the years, flying off. As he waves away birds, his life is slipping from him.",
+     "at": [
+      [
+       38,
+       8,
+       11
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "The narrator and the reader share knowledge Maguire lacks. He thinks he is hunting for a potato, but the poem suggests he is searching for love or meaning.",
+     "at": [
+      [
+       41,
+       6,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The soil is compared to hair that cannot feel. It hints at a human touch that Maguire never had, since he is touching only earth.",
+     "at": [
+      [
+       42,
+       8,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Direct speech",
+     "group": "structure",
+     "note": "Maguire's own words are rough, practical and full of local dialect and cursing. They make him real and contrast with the poetic narrator, showing how his talk is all about farm chores.",
+     "at": [
+      [
+       43,
+       0,
+       3
+      ],
+      [
+       47,
+       0,
+       1
+      ],
+      [
+       51,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Place names",
+     "group": "imagery",
+     "note": "Real local names ground the poem in Monaghan. Maguire's tragedy happens in a specific place, which is why it feels so true.",
+     "at": [
+      [
+       46,
+       3,
+       3
+      ],
+      [
+       85,
+       4,
+       4
+      ],
+      [
+       87,
+       5,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "His dream shifts like wind blown by clouds. His hopes are unsteady and change direction with no firm purpose.",
+     "at": [
+      [
+       55,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Marrying the land instead of a woman is the central idea of the section. His mother praised it, which is why he is left with fields and no wife.",
+     "at": [
+      [
+       57,
+       6,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The narrator speaks urgently to the reader, as if pointing at Maguire on the hill. The repeated command makes us look closely and share the pity.",
+     "at": [
+      [
+       58,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "His spirit is a damp sack hanging limply. It has no strength, and the image shows how heavy and shapeless it is.",
+     "at": [
+      [
+       59,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "Two plough blades laid crossways make the shape of a cross over a grave. His burial will be marked with a farm tool, which ties his life and death to the land.",
+     "at": [
+      [
+       61,
+       10,
+       11
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "As a young man he was as wary as a rat sniffing at food it does not know. The comparison shows his mistrust of love and women.",
+     "at": [
+      [
+       62,
+       2,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Girls' laughter and screams are heard as the cries of young female horses on heat. He sees women in animal terms, which shows his fear and ignorance of real relationships.",
+     "at": [
+      [
+       64,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Young brambles look harmless but grow into hooks and thorns. Love is seen the same way, so Maguire read the innocence of the young as a trap.",
+     "at": [
+      [
+       66,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The cry is repeated for emphasis. The land is shown as a grip that holds him and there is no escape, which is the central tragedy.",
+     "at": [
+      [
+       67,
+       5,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same regret is repeated like a refrain. It stands against his earlier boast, and now that the years have gone, the wisdom comes too late.",
+     "at": [
+      [
+       72,
+       2,
+       6
+      ],
+      [
+       74,
+       9,
+       13
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "His sigh is compared to a dry breeze moving through thistles. It is soft, dry and sad, and fits the colour of the autumn field.",
+     "at": [
+      [
+       73,
+       6,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "A falling leaf moves like a startled bird. It is a small, quick picture that matches Maguire's shock when he realises what he has lost.",
+     "at": [
+      [
+       76,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "His heart speaks as if it were a person who accuses his mother of lying. He is finally admitting that her advice made him miss out on love.",
+     "at": [
+      [
+       78,
+       6,
+       12
+      ]
+     ]
+    },
+    {
+     "technique": "Direct statement",
+     "group": "structure",
+     "note": "The narrator says that life itself is holy, even its ugliest desires. It is a plain statement of compassion that refuses to judge Maguire for his urges.",
+     "at": [
+      [
+       79,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The horse nibbles clover as if tasting passion. A farm animal has the pleasure that Maguire is missing, and the word 'late' hints that for him it is too late.",
+     "at": [
+      [
+       82,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "Morality is compared to boulders holding down a thorny bush in a gap. Those who try to break through are scratched and hurt, so the poem shows how rules stop people from reaching love and damage those who try.",
+     "at": [
+      [
+       83,
+       6,
+       10
+      ],
+      [
+       84,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The closing landscape is full of autumn colours and wet, worn things. The word 'poignant' says it directly: the light is touching and sad.",
+     "at": [
+      [
+       85,
+       10,
+       12
+      ],
+      [
+       87,
+       1,
+       3
+      ],
+      [
+       88,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Apostrophe",
+     "group": "figurative",
+     "note": "The narrator speaks to Imagination as if it were a companion. He invites it to see beyond the surface and understand Maguire's inner life.",
+     "at": [
+      [
+       89,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The house is hard, cold and rusty, like the life inside it. It stands for the closed, joyless world Maguire has made.",
+     "at": [
+      [
+       89,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The peasant's life is pictured as writing done by the clumsy left hand. It is awkward and unskilled but still a record, and the narrator wants to read it.",
+     "at": [
+      [
+       91,
+       6,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "The poem ends by asking October to be quiet and lists the sounds of the farm. These words let us hear the noise of the farmyard as it falls silent, so the story can begin.",
+     "at": [
+      [
+       92,
+       4,
+       11
+      ]
+     ]
+    }
+   ]
+  },
+  "Inniskeen Road: July Evening": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "A sonnet of fourteen lines rhyming ABAB CDCD EFEF GG, so it ends on a rhyming couplet. The tidy form is a bit of a joke, because a neat, formal poem is used to describe an empty country road."
+    },
+    {
+     "technique": "Volta",
+     "note": "The first eight lines describe the road and the couples heading for the dance. At line 9 the poet turns to himself and says what he feels. The change from watching others to speaking about his own loneliness is the heart of the poem."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is wry and self-mocking. Kavanagh jokes about being king of the road, but the humour covers a real loneliness at being left out."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The poem opens with young people cycling past in groups. Their company sets up the contrast with the poet, who is alone and not going to the dance.",
+     "at": [
+      [
+       1,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Courting is described as a secret language of hints, winks and nudges that the young people all understand. The poet is outside that code, which makes him feel his loneliness.",
+     "at": [
+      [
+       3,
+       3,
+       7
+      ],
+      [
+       4,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The exact time marks a sudden drop from busy to empty. The bicycles have gone and the road is silent, so the mood changes from lively to still.",
+     "at": [
+      [
+       5,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Not even a shadow falls on the road, so there is no sign of a single person. The emptiness is made to feel complete.",
+     "at": [
+      [
+       6,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The word 'not' is left hanging at the end of the line before the sentence runs on. The delay makes the nothing that follows feel even bigger.",
+     "at": [
+      [
+       7,
+       5,
+       8
+      ],
+      [
+       8,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Aural imagery",
+     "group": "imagery",
+     "note": "The only sound he can imagine is a footstep tapping on the road, and even that is missing. The silence is felt more because he listens for a noise that does not come.",
+     "at": [
+      [
+       8,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Volta",
+     "group": "structure",
+     "note": "The poem turns here from the empty road to what the poet feels. The hated thing, as the next lines make clear, is being alone.",
+     "at": [
+      [
+       9,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "Poets and writers talk seriously about the value of quiet and being alone. The word 'solemn' gently mocks them, since in practice the poet finds solitude a burden.",
+     "at": [
+      [
+       10,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "Selkirk was a Scottish sailor left alone on a remote island for years. Comparing himself to a castaway turns the poet's evening on a quiet road into a small, comic version of the same loneliness.",
+     "at": [
+      [
+       11,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "With no one else around, he is everything at once. The 'and... and' list piles up grand titles in a playful way, so the line sounds boastful and sad together.",
+     "at": [
+      [
+       12,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The road becomes a kingdom and the poet its ruler. His subjects are only banks and stones, so the grand title shows how little company he really has.",
+     "at": [
+      [
+       13,
+       2,
+       5
+      ],
+      [
+       14,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Closing couplet",
+     "group": "structure",
+     "note": "The poem ends on a joke that is not really a joke. The everyday word 'blooming' brings the mock-grand king back down to earth and leaves a gentle ache.",
+     "at": [
+      [
+       13,
+       6,
+       8
+      ],
+      [
+       14,
+       5,
+       7
+      ]
+     ]
+    }
+   ]
+  },
+  "Lines Written on a Seat on the Grand Canal": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Fourteen lines, so it looks like a sonnet, but the rhymes are loose half-rhymes with a few full ones, such as the pair that ends lines 9 and 12. The relaxed sound matches the easy, drifting mood of a day by the canal."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem is a request to be remembered, and it frames itself with the same plea in the first and last lines. In between, the poet fills in what he wants the place to be: water, silence, poetry and ordinary life passing by."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is playful, gentle and sincere together. Kavanagh jokes with big words, but he really does want a simple memorial in a place he loves."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same request returns like a refrain, first asking for a place, then for a way, then for a simple memorial. It frames the poem and gives it the feel of a prayer.",
+     "at": [
+      [
+       1,
+       1,
+       2
+      ],
+      [
+       4,
+       0,
+       1
+      ],
+      [
+       13,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Apostrophe",
+     "group": "figurative",
+     "note": "The opening 'O' sounds like a call or prayer to an unnamed listener. It makes the poem feel like a solemn wish, which the relaxed tone then softens.",
+     "at": [
+      [
+       1,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "He asks for canal water, a quiet, ordinary kind. The unusual word 'stilly' sounds like stillness itself and sets the calm mood.",
+     "at": [
+      [
+       2,
+       0,
+       2
+      ],
+      [
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Colour imagery",
+     "group": "imagery",
+     "note": "The affectionate, informal 'greeny' paints the water in the green of summer. Saying summer has a heart makes the season feel alive.",
+     "at": [
+      [
+       3,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Direct address",
+     "group": "structure",
+     "note": "He turns to the reader as a friend or fellow person. The warm, casual word draws us in as if we are sitting on the seat beside him.",
+     "at": [
+      [
+       3,
+       6,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "A tiny lock on a quiet canal is described as if it were Niagara Falls. The invented word is a joke, but it also shows how big small things seem to him.",
+     "at": [
+      [
+       5,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "Silence is not usually tremendous, which means huge and awe-inspiring. The roar of the water makes the surrounding quiet feel enormous.",
+     "at": [
+      [
+       6,
+       8,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "Parnassus was the mountain of the Muses in Greek myth, the home of poetry. The grassy banks of a Dublin canal are named as a place of inspiration, which raises the ordinary to something grand.",
+     "at": [
+      [
+       8,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "The poet claims that anyone who comes here will start speaking poetry. It is a playful exaggeration that shows how magical the place feels.",
+     "at": [
+      [
+       7,
+       3,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The swan is shown as polite and apologetic, bowing its head as if it were passing through a crowd. The humour makes the scene gentle and the swan seem human.",
+     "at": [
+      [
+       9,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The arches of the bridges become eyes and the light looks through them. The whole scene seems alive and aware.",
+     "at": [
+      [
+       10,
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Direct address",
+     "group": "structure",
+     "note": "The poet points something out to the reader as it happens. It adds a feeling of surprise and the present moment.",
+     "at": [
+      [
+       11,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "An ordinary barge from a real town is said to bring stories from far places. Everyday objects are turned into legend, which is a theme throughout Kavanagh's poetry.",
+     "at": [
+      [
+       11,
+       2,
+       7
+      ],
+      [
+       12,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "He refuses a grand heroic tomb and asks only for a plain seat that anyone can use. The invented compound word 'hero-courageous' pokes gentle fun at grand monuments.",
+     "at": [
+      [
+       13,
+       4,
+       6
+      ],
+      [
+       14,
+       1,
+       5
+      ]
+     ]
+    }
+   ]
+  },
+  "On Raglan Road": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Four stanzas of four long lines, each rhyming in couplets, with extra rhymes inside the lines. The lilting rhythm sounds like a song, and it fits an old Irish air whose title is echoed in line 4."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem moves through a story in order: the first meeting and the warning signs, the courtship and the gifts, and then loss. At line 13 it jumps to the present, where he sees her walking away."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is rueful and bittersweet. The speaker admits his mistake without bitterness and finds a gentle, half-joking music in his own heartbreak."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Setting",
+     "group": "imagery",
+     "note": "The poem opens in autumn and moves into November, as the year fades. The seasons suggest that the love is already heading towards its end, and the real Dublin street names make the story feel true.",
+     "at": [
+      [
+       1,
+       5,
+       6
+      ],
+      [
+       5,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Her hair is a trap woven to catch him. The 'hair' and 'snare' sounds chime inside the line, and the image makes her seem both beautiful and dangerous.",
+     "at": [
+      [
+       2,
+       2,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Foreshadowing",
+     "group": "structure",
+     "note": "From the very first meeting he senses he will regret this. The poem tells us the ending early, so the whole story is soaked in regret.",
+     "at": [
+      [
+       2,
+       10,
+       13
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "He knew the risk and went ahead anyway. The 'enchanted way' makes the love seem like a spell he could not resist.",
+     "at": [
+      [
+       3,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "He imagines grief as a leaf that will drop and blow away. The autumn image shows him bravely accepting that the love might end, and the words 'grief' and 'leaf' echo each other inside the line.",
+     "at": [
+      [
+       4,
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "Dawn is named in the first stanza and again in the last line. At the start it suggests a hopeful beginning, but by the end it is the point at which the angel loses his wings, so the same image has turned sad.",
+     "at": [
+      [
+       4,
+       11,
+       14
+      ],
+      [
+       16,
+       12,
+       14
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Love is shown as a walk along a cliff edge over a deep drop. The word 'tripped' is playful and light, but the ravine warns of how far the speaker might fall.",
+     "at": [
+      [
+       5,
+       6,
+       10
+      ],
+      [
+       6,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The hard p sounds make the phrase stand out. It is the one place in this stanza where the poet speaks seriously about what love is worth.",
+     "at": [
+      [
+       6,
+       11,
+       12
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "This refers to a nursery rhyme about a queen who bakes tarts. The woman is cast as a queen busy with her own affairs, and the childish rhyme gives the line a light, teasing tone.",
+     "at": [
+      [
+       7,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Idiom",
+     "group": "figurative",
+     "note": "The saying is to make hay while the sun shines, meaning to take your chance. He failed to do that, and the farming idiom keeps the poem rooted in a countryman's speech.",
+     "at": [
+      [
+       7,
+       9,
+       11
+      ]
+     ]
+    },
+    {
+     "technique": "Internal rhyme",
+     "group": "sound",
+     "note": "The echoing words make the line sound like a playful, sing-song excuse. Beneath the lightness is a plain, painful confession that he loved too much.",
+     "at": [
+      [
+       8,
+       3,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "He gave her ideas, art and poems rather than ordinary presents. This shows that he loved her as a poet and wanted to share his inner life.",
+     "at": [
+      [
+       9,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Four art forms are named in turn: music, sculpture, poetry and painting. The list shows how much of his world he opened to her, and the 'sound' and 'stone' pair shares an s.",
+     "at": [
+      [
+       10,
+       8,
+       12
+      ],
+      [
+       11,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Internal rhyme",
+     "group": "sound",
+     "note": "The matching sounds of 'tint' and 'stint' link the art he offered to his generosity. He held nothing back.",
+     "at": [
+      [
+       11,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "Her dark hair is like clouds drifting over spring fields. It is a soft, beautiful picture, and it returns to the hair of line 2 which first caught him.",
+     "at": [
+      [
+       12,
+       8,
+       15
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Old memories are imagined as ghosts that gather in a quiet street. The street is a place where the past lingers, and it sets up the sad, present-tense scene.",
+     "at": [
+      [
+       13,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The sentence runs on across the line break, mirroring the way she hurries off. The moment of loss lands with the word 'Away', placed right at the start of the next line.",
+     "at": [
+      [
+       13,
+       11,
+       12
+      ],
+      [
+       14,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Clay suggests an ordinary human made of earth, as in the Bible's story of the first man. He admits he should have wooed her as a person, not as an ideal.",
+     "at": [
+      [
+       15,
+       9,
+       12
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The poet casts himself as an angel, a higher spirit, who loses his wings by falling for earthly clay. The closing image says that lofty love is bound to end in a fall.",
+     "at": [
+      [
+       16,
+       2,
+       5
+      ]
+     ]
+    }
+   ]
+  },
+  "Shancoduff": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Sixteen lines in three stanzas of five, five and six, with no regular rhyme or rhythm. The loose, talking shape suits a plain farmer's voice. The one clear rhyme comes near the end and gives the final question extra force."
+    },
+    {
+     "technique": "Tone",
+     "note": "The poem starts proud and playful, as the poet boasts about his poor little hills, then turns hurt when he hears the cattle-drovers pity him. The mix of humour and sadness is what makes it honest."
+    },
+    {
+     "technique": "Theme",
+     "note": "The poet loves his rough, bare land and sees grandeur in it, but the outside world values only money. This is the clash between a poet's way of seeing and a farmer's, which runs through Kavanagh's work."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Colour imagery",
+     "group": "imagery",
+     "note": "The hills are black, dark and bare, and the poet calls them his own. The word 'my' shows both ownership and affection, and it comes back in every stanza.",
+     "at": [
+      [
+       1,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The hills are given eyes and feelings. They face away from the sun and are content, which makes them seem like stubborn, contented neighbours.",
+     "at": [
+      [
+       2,
+       1,
+       3
+      ],
+      [
+       4,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "In the Bible Lot's wife looked back at the burning city and was turned to salt. The hills never look back or out, so they stay safe, and the joke is that being incurious is what keeps them happy.",
+     "at": [
+      [
+       3,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Place names",
+     "group": "imagery",
+     "note": "Real local names root the poem in one small corner of Monaghan. They show that this land matters to the poet, even though it means nothing to outsiders.",
+     "at": [
+      [
+       5,
+       3,
+       4
+      ],
+      [
+       10,
+       5,
+       8
+      ],
+      [
+       12,
+       7,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Patches of weak March light are treated as small silver coins, and the hills keep them like a miser. The poor land is turned into a place of hidden riches.",
+     "at": [
+      [
+       6,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The sun hunts through the hills like someone going through pockets for coins. The picture is funny and also hints that there is little to find.",
+     "at": [
+      [
+       7,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "Small, bare hills are given the names of the grandest mountains in Europe. The boast is playful but also shows how big the land feels to the man who works it.",
+     "at": [
+      [
+       8,
+       2,
+       3
+      ],
+      [
+       8,
+       7,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Anti-climax",
+     "group": "structure",
+     "note": "After the heroic talk of the Matterhorn, the real climb is carrying hay to calves. The drop from grand to humble is funny, and 'perishing' means freezing, so it shows the hard side of farm life.",
+     "at": [
+      [
+       9,
+       2,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The winds handle the hills like hands stroking, and the tufts of rushes become beards. The sleety wind is harsh, but the tender verb shows the poet's affection for the place.",
+     "at": [
+      [
+       11,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Direct speech",
+     "group": "structure",
+     "note": "The drovers speak in local dialect, which makes them sound real. They judge the land only by what it can earn, so their words are the outside, practical view of the hills.",
+     "at": [
+      [
+       13,
+       4,
+       8
+      ],
+      [
+       15,
+       2,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Even the wild birds are said to have given up on the place. This makes the hills sound barren and lonely, which is how the drovers see them.",
+     "at": [
+      [
+       14,
+       2,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "The poem's only clear rhyme links being abandoned with being shaken. The echo closes the poem like a small blow, so the hurt lingers.",
+     "at": [
+      [
+       14,
+       8,
+       8
+      ],
+      [
+       16,
+       8,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "The poet ends by asking a question he already knows the answer to. The proud boaster admits that being called poor hurts, and this tone shift is what the poem has been building towards.",
+     "at": [
+      [
+       16,
+       3,
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  "The Hospital": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "A sonnet in the Italian pattern: an eight-line octave rhyming ABBA ABBA, then a six-line sestet. The strict form gives order to a subject as unglamorous as a hospital ward."
+    },
+    {
+     "technique": "Volta",
+     "note": "The octave remembers the ward and says that love can reach even the plainest place. At line 9 the sestet turns to explain what this means: love lets us see ordinary things and the poet's job is to name them."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is relaxed, funny and plain-spoken but also quietly moved. Kavanagh refuses to sound sentimental, and the humour makes the final claim about love more believable."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "We expect 'fell in love' to be about a person. Here it is about a bare hospital ward, and the surprise is the poem's whole point: love can attach itself to the plainest things.",
+     "at": [
+      [
+       1,
+       4,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A flat list of dull, hard details shows how bare the ward is. Nothing here is beautiful, which is why loving it is so surprising.",
+     "at": [
+      [
+       2,
+       4,
+       8
+      ],
+      [
+       3,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "He jokes that an art lover would be miserable in such an ugly place. The aside shows he knows the ward is ugly and loves it anyway.",
+     "at": [
+      [
+       3,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Colloquial detail",
+     "group": "imagery",
+     "note": "The snoring neighbour is a comic, down-to-earth detail that no romantic poem would include. It keeps the tone honest and shows that love does not need a perfect setting.",
+     "at": [
+      [
+       4,
+       4,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "Love is a woman who decides what she will admit and whose warmth can reach anywhere. Even dull, everyday things count as much as anything else.",
+     "at": [
+      [
+       5,
+       4,
+       6
+      ],
+      [
+       6,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "Big, grand words are used for a small, gravelled patch of ground. Love makes the yard seem endlessly exciting, and the exaggeration is meant half as a joke and half as a truth.",
+     "at": [
+      [
+       8,
+       2,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Volta",
+     "group": "structure",
+     "note": "The poem moves from memory to explanation. The poet states plainly what the experience taught him, and the rest of the poem gives examples.",
+     "at": [
+      [
+       9,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "These are small, unglamorous things: a bridge, a damaged gate and a seat out of the wind. The poet picks them out as places he loved, which shows what love makes us notice.",
+     "at": [
+      [
+       9,
+       8,
+       9
+      ],
+      [
+       10,
+       1,
+       5
+      ],
+      [
+       11,
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Naming things is described as an act of love, like a promise made to them. It says that a poet's job is to give attention to what others pass by.",
+     "at": [
+      [
+       12,
+       5,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "The two rhyming words sound comic and almost clumsy, which suits a poem that wants to avoid fancy talk. 'Claptrap' means empty nonsense, so the poet rejects it with a rhyme that sounds like a thump.",
+     "at": [
+      [
+       11,
+       11,
+       11
+      ],
+      [
+       13,
+       7,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imperative",
+     "group": "structure",
+     "note": "The poem ends with a command. 'Snatch' is quick and grabbing, and it shows that the poet must catch fleeting moments of love before they disappear.",
+     "at": [
+      [
+       14,
+       0,
+       3
       ]
      ]
     }
@@ -7983,6 +13496,4904 @@ window.ENGLISH_TECHNIQUES = {
      ]
     }
    ]
+  },
+  "After the Titanic": {
+   "whole": [
+    {
+     "technique": "Dramatic monologue",
+     "note": "The poem is spoken by a survivor of the Titanic, usually read as J. Bruce Ismay, the ship's owner, who was blamed for escaping in a lifeboat. Mahon lets him speak in his own defence, so we hear his self-pity and guilt, and we judge him for ourselves."
+    },
+    {
+     "technique": "Form",
+     "note": "One unbroken block of free verse with no rhyme. The sentences run on past the line endings, so the speech feels breathless, like a confession that cannot be stopped once it starts."
+    },
+    {
+     "technique": "Tone",
+     "note": "It begins defensive and self-justifying. It moves through numb isolation to raw anguish, and it ends in a short, bare plea."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Direct speech",
+     "group": "structure",
+     "note": "The poem opens on what others say about him, so he is answering an accusation before he has said anything himself. He spends the whole poem on the defensive.",
+     "at": [
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Direct address",
+     "group": "structure",
+     "note": "He speaks straight to the listener and insists on being believed. The forced, pleading tone makes us wonder how honest he is being.",
+     "at": [
+      [
+       2,
+       6,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "He claims to have suffered as much as any hero. This is ironic, because he lived while others died. Ending the line on 'any' and starting the next with 'Hero' puts the word on its own, as if daring us to doubt it.",
+     "at": [
+      [
+       3,
+       0,
+       7
+      ],
+      [
+       4,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Fear and shock freeze him like the freezing water. The cold image links his inner state to the scene, and it comes back later in his cold, lonely life.",
+     "at": [
+      [
+       5,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "The word makes the sound of the great ship going down. The deep rumble shows how overwhelming the noise was.",
+     "at": [
+      [
+       6,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A list of ordinary objects, from nurseries and drawing rooms to ship machinery, spills past one after another. Ordinary life and luxury are shown being dragged under, and the items hint at the families and wealth lost with the ship.",
+     "at": [
+      [
+       7,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The hard p and b sounds burst from the mouth like blasts and crashes. You can hear the noise of the wreck.",
+     "at": [
+      [
+       7,
+       0,
+       1
+      ],
+      [
+       8,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The lively music of the period is torn to pieces. Fun and disaster collide, and the picture of music ripped apart sums up how suddenly the ship's world was destroyed.",
+     "at": [
+      [
+       8,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Tone shift",
+     "group": "structure",
+     "note": "The poem moves from the night of the sinking to the speaker's life today. After the noise, the poem goes quiet and lonely.",
+     "at": [
+      [
+       8,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Setting",
+     "group": "imagery",
+     "note": "He lives alone, hidden, and still facing the sea that took the ship. His home is a kind of exile and a prison, and he cannot get away from what he did.",
+     "at": [
+      [
+       9,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The sea keeps washing ashore the belongings of the dead. Toys suggest the children who drowned and hatboxes suggest the rich passengers, so the past arrives at his door every day.",
+     "at": [
+      [
+       10,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The tide acts like a visitor who calls and leaves gifts. It is a quiet reminder, and the nature around him never lets him forget.",
+     "at": [
+      [
+       10,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Internal rhyme",
+     "group": "sound",
+     "note": "The sweet rhyme of showers and flowers is a gentle, springlike sound. It makes his lack of feeling for the seasons seem even sadder.",
+     "at": [
+      [
+       11,
+       5,
+       5
+      ],
+      [
+       12,
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The spring and summer months are full of beauty and growth, but they leave him cold. Nothing from the living world can reach him any more.",
+     "at": [
+      [
+       12,
+       0,
+       3
+      ],
+      [
+       12,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The soft l sounds slow the line down. They give the long summer evening a peaceful feeling that he cannot share.",
+     "at": [
+      [
+       13,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Perspective",
+     "group": "structure",
+     "note": "He describes himself in the third person, through the gardener's words to strangers. As with the opening, he sees himself the way other people see him, and this keeps his guilt at a distance.",
+     "at": [
+      [
+       14,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The drug is a blunt, matter-of-fact detail. He is trying to numb himself, and the poem shows how little it helps.",
+     "at": [
+      [
+       16,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "He is not drowning for real. The guilt brings the sinking back over and over, so the disaster is not finished for him.",
+     "at": [
+      [
+       17,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The victims come back as faint faces in the dark. He says he never understood them, which suggests the distance between rich and poor on the ship and his failure to see them as people.",
+     "at": [
+      [
+       17,
+       6,
+       6
+      ],
+      [
+       18,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "His soul screams, which echoes the screams of the drowning. The starlight is a calm, lovely setting for the horror and reminds us of the clear night on which the ship sank.",
+     "at": [
+      [
+       18,
+       5,
+       7
+      ],
+      [
+       19,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "A broken heart sinks like a stone, just as the ship sank. The heavy, falling word shows the weight of guilt that drags him down for good.",
+     "at": [
+      [
+       20,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Direct address",
+     "group": "structure",
+     "note": "After twenty lines of 'I', the poem ends on a short plea to other people. He wants to be counted among the mourners and the dead. Whether it is real remorse or one more way of excusing himself is left open.",
+     "at": [
+      [
+       21,
+       0,
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  "Antarctica": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "A villanelle: nineteen lines in five three-line stanzas and a final four-line stanza, built on just two rhymes and two refrains that keep returning. The tight, circling pattern suits a man walking out into endless white, and each repeat changes meaning a little."
+    },
+    {
+     "technique": "Context",
+     "note": "The poem imagines the last walk of Captain Oates, who left Scott's polar tent in 1912 to die so that his companions could go on. The opening line is the words he is famous for."
+    },
+    {
+     "technique": "Tone",
+     "note": "Calm, dry and understated, with a quiet black humour. The poem treats his death as both absurd and noble, and it never becomes sentimental."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Understatement",
+     "group": "structure",
+     "note": "He calls walking out to die a short trip outdoors. The polite, casual wording hides what he really means, and that gap makes it moving and a little funny.",
+     "at": [
+      [
+       1,
+       0,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "The others nod and act as if they do not understand. They know what he means but say nothing, out of politeness and respect. The polite silence makes the moment sadder.",
+     "at": [
+      [
+       2,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "The two opposites are set side by side, as if each is hidden inside the other. A man's absurd, understated gesture is also a great act of nobility. This idea is the centre of the whole poem.",
+     "at": [
+      [
+       3,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The first refrain of the villanelle returns four times. It starts as his own words, becomes a report by the narrator, and finally goes back to a direct quote, so the same polite sentence slowly takes on the weight of death.",
+     "at": [
+      [
+       1,
+       2,
+       9
+      ],
+      [
+       6,
+       2,
+       9
+      ],
+      [
+       12,
+       2,
+       9
+      ],
+      [
+       18,
+       2,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The second refrain keeps pairing the silly with the grand. Each return follows different events, so we judge the same idea by new evidence: the climb, the cold, the sacrifice. The poem ends on it.",
+     "at": [
+      [
+       3,
+       4,
+       7
+      ],
+      [
+       9,
+       4,
+       7
+      ],
+      [
+       15,
+       4,
+       7
+      ],
+      [
+       19,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The hard g sounds drive the line forward. He is pushing his own failing body on like an animal, and the sound is rough and forceful.",
+     "at": [
+      [
+       5,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "His body is already so weak that he is more a ghost than a man. He has to drive this ghost into the storm, which makes his death feel close and his determination huge.",
+     "at": [
+      [
+       5,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The snow howls like an animal, which makes the weather feel alive and hostile. He is not just walking into cold but into something fierce.",
+     "at": [
+      [
+       5,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The tent grows smaller as he walks away, which shows distance and his growing isolation. The frost-crusted surface is a hard, brittle detail that makes the cold feel real.",
+     "at": [
+      [
+       7,
+       0,
+       2
+      ],
+      [
+       7,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "One physical sensation takes over from another as his body shuts down. Pain gives way to dizziness, so the poem makes the slide toward death something we can feel.",
+     "at": [
+      [
+       8,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "The narrator steps back and asks us directly whether this was a crime, then answers with a flat 'No'. The question makes the reader judge the act, and the blunt answer shows the poem's respect.",
+     "at": [
+      [
+       10,
+       0,
+       7
+      ],
+      [
+       11,
+       7,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "The weakest member of the group makes the strongest gesture. The word 'numb' gives both his frozen body and a calm mind, and the phrase turns weakness into courage.",
+     "at": [
+      [
+       11,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The refrain is cut open, and the next line gives its real meaning. 'Some time' turns out to be forever. The pause at the line break lets the shock land.",
+     "at": [
+      [
+       12,
+       6,
+       9
+      ],
+      [
+       13,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "An enzyme is a tiny natural substance that makes change happen without being used up. He is alone and very small, but he may still bring about something larger. This is a surprising, scientific image, and the exact meaning is open to interpretation.",
+     "at": [
+      [
+       13,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The gl sounds link the faint light and its glow. Even when it is pitch dark, a small hope of light shines out, and the repeated sound makes it feel gentle.",
+     "at": [
+      [
+       14,
+       5,
+       5
+      ],
+      [
+       14,
+       8,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Life on earth is called a pantomime, a silly show. He leaves it quietly, like someone walking out of a theatre. The word links back to 'the ridiculous' and makes his exit both light and dignified.",
+     "at": [
+      [
+       16,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Wordplay",
+     "group": "structure",
+     "note": "The word 'time' echoes 'some time' from the refrain. Now it means that his time has come. The quiet ending shows he has chosen to leave and is calm.",
+     "at": [
+      [
+       17,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "One ending sound runs through the whole poem, like a bell tolling. The villanelle's rhymes make escape impossible, just as he cannot turn back.",
+     "at": [
+      [
+       4,
+       7,
+       7
+      ],
+      [
+       7,
+       7,
+       7
+      ],
+      [
+       10,
+       7,
+       7
+      ],
+      [
+       16,
+       6,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "As It Should Be": {
+   "whole": [
+    {
+     "technique": "Irony and satire",
+     "note": "The speaker is pleased with himself and sure he did right, but the poem makes us see how cold and cruel he is. Mahon lets the voice condemn itself, which is how the satire works. The title, a flat approval, is the bitterest irony of all."
+    },
+    {
+     "technique": "Form",
+     "note": "Four short stanzas of unrhymed free verse in plain, clipped sentences. The tidy, official-sounding style fits a speaker who thinks of killing as something neat and reasonable."
+    },
+    {
+     "technique": "Voice",
+     "note": "The poem is spoken by a group ('we') who see themselves as protectors of their children. Their calm language contrasts with the violence they describe and shows how ordinary people can excuse terrible acts."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "First person plural",
+     "group": "structure",
+     "note": "'We' makes the speaker a whole group, like a posse or a community acting together. It makes the killing feel shared and approved, so nobody has to take the blame.",
+     "at": [
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Dehumanising language",
+     "group": "imagery",
+     "note": "The victim is hunted like an animal and given a crude insult. This removes his humanity, so the men can feel justified in killing him. His madness is also never explained.",
+     "at": [
+      [
+       1,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Juxtaposition",
+     "group": "structure",
+     "note": "A romantic phrase, a starry sky over the west of Ireland, sits right beside a brutal act. The calm setting makes the shooting seem colder and more shocking.",
+     "at": [
+      [
+       2,
+       4,
+       8
+      ],
+      [
+       3,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Bathos",
+     "group": "structure",
+     "note": "The killing takes place among parked lorries and a power generator. These dull industrial details make the place of death sordid and meaningless. The word 'sleeping' also suggests nobody saw it or cared.",
+     "at": [
+      [
+       4,
+       1,
+       3
+      ],
+      [
+       5,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Direct address",
+     "group": "structure",
+     "note": "The speaker orders his fellow citizens to be quiet, in the voice of an official or a leader. Dissent and debate are dismissed as idle talk.",
+     "at": [
+      [
+       6,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A delicate, poetic picture of moonlight on a river. The speaker dismisses it as idle talk, as if poetry, beauty and imagination are of no use against practical violence.",
+     "at": [
+      [
+       7,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Pathetic fallacy",
+     "group": "figurative",
+     "note": "The speaker claims even the weather is better now that the man is dead. This is ironic, because it suggests nature approves of the killing, when it is only the killers who say so.",
+     "at": [
+      [
+       8,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Euphemism",
+     "group": "figurative",
+     "note": "A killing is called a departure, as if he had politely gone away. Soft, polite words hide the truth, which is how people explain away violence.",
+     "at": [
+      [
+       8,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The body is disposed of in the sea, at a time when the children are safely at school. The matter-of-fact timing shows how much they wanted the act hidden.",
+     "at": [
+      [
+       9,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "'Kiddies' is a cosy, patronising word. The speaker says the killing has protected the children, but the violence itself is exactly what ought to give them nightmares. The comfort is false.",
+     "at": [
+      [
+       10,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Ambiguity",
+     "group": "structure",
+     "note": "These cries could be the children's play or something more disturbing, such as an echo of the killing. The word 'lightly' makes it sound harmless, but the line leaves an uneasy, ghostly feeling.",
+     "at": [
+      [
+       11,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "This flat, short line repeats the title and sits alone like a verdict. It is a satisfied sigh and a slogan, and it shows how closed the speaker's mind is.",
+     "at": [
+      [
+       12,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Dramatic irony",
+     "group": "structure",
+     "note": "The speaker is sure the children will be grateful. We doubt it, and see how violence passed down to the next generation could continue the cycle.",
+     "at": [
+      [
+       13,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "'Method' recalls the saying about method in madness. The man is called mad, yet it is the killers who use a cold, orderly logic to defend a murder. The calm word 'method' ends the poem on chilling coldness.",
+     "at": [
+      [
+       14,
+       1,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "Ecclesiastes": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "Two stanzas of free verse, one of nine lines and one of fourteen, with no rhyme. The long lines and constant enjambment make the sentences feel unstoppable, like a preacher who will not draw breath."
+    },
+    {
+     "technique": "Voice and tone",
+     "note": "The speaker addresses a 'you' who could settle into the strict, religious life of the North, and the offer is full of bitter irony. The mock-persuasive tone hides the speaker's own contempt for the narrowness he describes."
+    },
+    {
+     "technique": "Title",
+     "note": "Ecclesiastes is the Bible book about the emptiness of life, which ends up promising nothing new. The title prepares us for a poem about a bleak religious outlook and a hollow, preaching voice."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Apostrophe",
+     "group": "figurative",
+     "note": "Three times the speaker tells 'you' he could do it. The coaxing, repeated phrase sounds like a temptation, and the speaker is half mocking and half persuading, so we are never sure how serious he is.",
+     "at": [
+      [
+       1,
+       1,
+       6
+      ],
+      [
+       8,
+       4,
+       6
+      ],
+      [
+       21,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "'God' appears at the start and at the end. It begins as an exasperated cry and a label for the pious and ends as a curse-like prayer. The repeated word shows how strongly religion dominates this world.",
+     "at": [
+      [
+       1,
+       7,
+       9
+      ],
+      [
+       21,
+       3,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The p sounds are spat out in contempt. Calling the puritan 'little' shrinks him, so he seems both narrow and petty.",
+     "at": [
+      [
+       2,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Internal rhyme",
+     "group": "sound",
+     "note": "The chiming rhyme is neat and sarcastic. It suggests that the charm is a trick and that the smile is a way to get what you want.",
+     "at": [
+      [
+       3,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The bracketed list shows a bleak, joyless Sunday in a Northern town. The damp churches, deserted streets, silent shipyard and swings tied up all show a place where fun and noise are forbidden.",
+     "at": [
+      [
+       4,
+       0,
+       4
+      ],
+      [
+       5,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "Cold and heat sit opposite one another. The puritan keeps his heart cold to protect it from the warmth of real life: passion, feeling and the world.",
+     "at": [
+      [
+       6,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The coined word joins women with the Inquisition, the harsh religious courts. It suggests that the puritan is afraid of being questioned and judged by women. The meaning is open to more than one reading.",
+     "at": [
+      [
+       7,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Children's eyes stand for innocence, joy and life. The puritan shelters from them, which shows the cost of his narrow world, as bright is set against the dark and dank images elsewhere.",
+     "at": [
+      [
+       8,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Asyndeton",
+     "group": "structure",
+     "note": "The short commands come one after another, like a list of rules. They show an austere life of self-denial and sound like a strict preacher.",
+     "at": [
+      [
+       9,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "This is the diet of John the Baptist in the Bible. The puritan would imitate his harsh, self-denying holiness, so the allusion makes him sound like a prophet in the desert, a joke at his self-importance.",
+     "at": [
+      [
+       10,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Oxymoron",
+     "group": "figurative",
+     "note": "Afflatus means divine inspiration, and it is joined with 'bleak'. The idea of a gloomy, joyless inspiration sums up his religion. Splitting the pair across two lines makes us wait for the grand word.",
+     "at": [
+      [
+       12,
+       5,
+       6
+      ],
+      [
+       13,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The heavy d sounds fall like the rain itself. The repeated word dark deepens the gloom, and the rain sinks into the landscape.",
+     "at": [
+      [
+       14,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Cold January rain and named places root the poem firmly in the North of Ireland. The wet, heavy landscape mirrors the grim state of mind.",
+     "at": [
+      [
+       13,
+       4,
+       5
+      ],
+      [
+       15,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The graves are piled up, a weight of ancestors and inherited beliefs. The puritan is expected to honour the dead and carry on their way of life.",
+     "at": [
+      [
+       15,
+       8,
+       8
+      ],
+      [
+       16,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "The red bandana, stick and banjo are the signs of a free, wandering life. The speaker tells 'you' to bury them, giving up the dream of freedom for the narrow life of home. The b sounds add a note of mockery.",
+     "at": [
+      [
+       16,
+       4,
+       6
+      ],
+      [
+       17,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "This echoes the proverb about the one-eyed man being king among the blind. The advice is to choose half-blindness, shut out what troubles you, and rule over a narrow community.",
+     "at": [
+      [
+       18,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Washing flaps on the lines of the housing estates like flags welcoming him home. The heavy, damp laundry shows ordinary, hard-working lives, which are fixed and waiting.",
+     "at": [
+      [
+       19,
+       4,
+       6
+      ],
+      [
+       20,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Tone",
+     "group": "structure",
+     "note": "This blunt phrase is contempt. 'Credulous' means too ready to believe, so the people are easily led. The sudden short judgement reveals what the speaker really thinks.",
+     "at": [
+      [
+       21,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The puritan becomes a street-corner preacher, rigid and full of empty talk. 'Stiff' makes him seem frozen and lifeless, and the picture of a speaker with nothing real to say is bleak.",
+     "at": [
+      [
+       22,
+       2,
+       6
+      ],
+      [
+       23,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "This recalls the Book of Ecclesiastes, which says there is nothing new under the sun. The preacher offers no comfort or hope, only the same emptiness. The poem ends on this sad, hollow promise.",
+     "at": [
+      [
+       23,
+       2,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "Grandfather": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "A fourteen-line sonnet: eight lines of the grandfather's busy days, then six lines of his nights. The end rhymes in the first part (the cold, rolled, old group and the childhood, wood, good group) hold the portrait together, and the rhymes loosen in the last six lines as the mood darkens."
+    },
+    {
+     "technique": "Tone",
+     "note": "Affectionate and funny at first, as the old man potters about like a naughty boy. The last lines turn quietly sad, because his restless energy is also a way of holding off death."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Life outside is treated like a battlefield that sends the casualty home on a stretcher. It makes his working life sound like a long fight, and it introduces the hint of age and injury straight away.",
+     "at": [
+      [
+       1,
+       4,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "He is hurt, but he jokes about it. The 'but' sets pain against good humour and shows his toughness and cheerfulness, which the poem admires.",
+     "at": [
+      [
+       2,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Heavy industry from the shipyard world: boiler-rooms and the tall cranes called gantries. These are the working life that has shaped him, and they fill his mind until they roll away.",
+     "at": [
+      [
+       3,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The repeated r sounds roll off the tongue, matching the gantries that 'roll' away. The long list-like phrase also makes the industrial scene feel endless.",
+     "at": [
+      [
+       3,
+       2,
+       4
+      ],
+      [
+       3,
+       7,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The sentence rolls over the line break just as the gantries roll away. The reader is carried across the gap to what is revealed: the memories underneath.",
+     "at": [
+      [
+       3,
+       6,
+       7
+      ],
+      [
+       4,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "His memories are described as scenery. When the working world falls away, the old man can see his boyhood laid out in front of him, a place nobody else can visit.",
+     "at": [
+      [
+       4,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "Childhood, wood and good share an ending, so a boy's world and his woodwork and mischief are linked by sound. The old man is a child again.",
+     "at": [
+      [
+       4,
+       7,
+       7
+      ],
+      [
+       6,
+       10,
+       10
+      ],
+      [
+       7,
+       9,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Plain tools and materials show a man who is always busy with his hands. He fills his mornings with small jobs, and the ordinary objects make him feel real and likeable.",
+     "at": [
+      [
+       6,
+       7,
+       10
+      ],
+      [
+       7,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Colloquial language",
+     "group": "structure",
+     "note": "This everyday phrase is how you would talk about a mischievous child. Its gentle humour shows the speaker's warmth, and it fits the way the grandfather sneaks about the house.",
+     "at": [
+      [
+       7,
+       5,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The old man bangs about with the noise and energy of a small child. Age and youth meet in him, and the comparison is comic but also touching, since it hints at a second childhood.",
+     "at": [
+      [
+       8,
+       5,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The sestet starts here, and the mood shifts from busy daytime to dark evening. The words also suggest he is mentally elsewhere, far from the people who love him.",
+     "at": [
+      [
+       9,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "The word sounds like heavy boots on a floor. You hear him before you see him, which makes him feel big and solid, even though he is old.",
+     "at": [
+      [
+       10,
+       5,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Colloquial language",
+     "group": "structure",
+     "note": "'Cute' here means sly and clever, not sweet. The saying shows the family's admiring respect for how sharp he still is.",
+     "at": [
+      [
+       11,
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "Locking up and keeping the clock going are nightly routines, but 'against the future' shows what they are really for. He is trying to keep time and death out, which cannot work.",
+     "at": [
+      [
+       12,
+       3,
+       5
+      ],
+      [
+       13,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Literally he switches off the light and goes to bed. It also reads as a quiet image of his life ending, and the soft wording makes death feel gentle and natural.",
+     "at": [
+      [
+       13,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "The repeated word changes meaning. First he notices everything; then he slips away from us, which means he will die and cannot be held. The neat, balanced line ends the poem with a quiet sting.",
+     "at": [
+      [
+       14,
+       0,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "Kinsale": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "A single seven-line stanza of free verse that runs as one long sentence. Say, today and bay share a rhyme, while sun and no-one only half-rhyme, so the sound is relaxed and unforced."
+    },
+    {
+     "technique": "Structure and tone",
+     "note": "The poem turns on one word. The first lines recall a gloomy past in the rain, and from the turn onward it celebrates sunshine, sparkle and openness. The tone moves from heavy to light and hopeful."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "The rain stands for a dark, gloomy period that the speaker and his community lived through. Putting it in the past tense tells us at once that something has changed.",
+     "at": [
+      [
+       1,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The heavy d sounds repeat like slow, steady drops of rain. The sound itself feels dull and relentless, as the rain was.",
+     "at": [
+      [
+       2,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The rain is described like an animal grazing slowly over church spires and wet ground. It seems to feed on the place, which suggests the gloom lasted a long time and covered the religious and the rural alike.",
+     "at": [
+      [
+       3,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The poem pivots on these words. Everything before them is memory, and everything after is the bright present.",
+     "at": [
+      [
+       3,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The wet roofs dry and give off vapour in the sun, a colourful image of recovery after the rain. The colour and the warmth bring new energy to the scene.",
+     "at": [
+      [
+       4,
+       1,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Sibilance",
+     "group": "sound",
+     "note": "The soft s sounds are like a gentle hiss of steam rising. They make the line feel calm and warm.",
+     "at": [
+      [
+       4,
+       3,
+       3
+      ],
+      [
+       4,
+       5,
+       5
+      ],
+      [
+       4,
+       8,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated 'our' stresses that this is a shared, local joy. The speaker speaks for the whole community and takes pride in it.",
+     "at": [
+      [
+       4,
+       0,
+       0
+      ],
+      [
+       5,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The boats move like dancers on the water. The light, lively image shows the happiness the sun has brought.",
+     "at": [
+      [
+       5,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "The word imitates the small ringing sound of rigging on the boats. It adds a cheerful sound to the picture.",
+     "at": [
+      [
+       5,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The yachts are compared to horses, full of speed and spirit. It shows how free and energetic the place now feels, in contrast to the slow, grazing rain earlier.",
+     "at": [
+      [
+       6,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Windows let in light and let people look out. Bright, clean windows are an image of openness and clear sight, the opposite of closed, dark doors.",
+     "at": [
+      [
+       7,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Double negative",
+     "group": "structure",
+     "note": "Two negatives make a positive: the future is open to everyone. The wording suggests a past in which people were shut out, and it ends the poem quietly but with hope.",
+     "at": [
+      [
+       7,
+       2,
+       7
+      ]
+     ]
+    }
+   ]
+  },
+  "Rathlin": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "Three stanzas of free verse with no regular rhyme or metre. The long, slow-moving sentences give a feeling of drifting, as a boat does on its way to and from the island."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem is a round trip. It begins in silence, lands on the island, describes its peace, recalls an old massacre, and leaves again. The same opening words begin the first and last stanza, and the visitors depart no wiser."
+    },
+    {
+     "technique": "Tone",
+     "note": "Calm and observant at first, with a growing unease. The peace of the island is real, but the poem will not let us forget the violence beneath it."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Aural imagery",
+     "group": "imagery",
+     "note": "The poem starts with a sound, a scream that stops suddenly. It is the memory of violence, and the broken-off phrase leaves us unsettled before we know where we are.",
+     "at": [
+      [
+       1,
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same opening phrase begins the first and third stanzas. The first time it is vague; the second time the violence is named and explained. The repeat shows how the past keeps coming back.",
+     "at": [
+      [
+       1,
+       0,
+       3
+      ],
+      [
+       21,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The silence after the scream feels wrong at first. Then it turns into the ordinary quiet of nature. Setting the two side by side shows time slowly healing the island, though it does not erase what happened.",
+     "at": [
+      [
+       2,
+       1,
+       3
+      ],
+      [
+       3,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The soft s sounds hush the line. They mimic the quiet that slowly spreads as the sound of the scream fades.",
+     "at": [
+      [
+       3,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The chirping of insects is called a conversation. It is a light, gentle picture that shows how much life returns to the island after the violence.",
+     "at": [
+      [
+       5,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The wind seems to carry something beyond the physical, a reminder of the past. 'Bleak' and 'metaphysical' make it feel eerie, as if the air itself remembers.",
+     "at": [
+      [
+       6,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The boat's engine breaks the stillness like glass. The island's calm is called a dream, and the noise of modern arrival shatters it.",
+     "at": [
+      [
+       9,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "The visitors feel like pioneers in an untouched place. But the island has a long and violent history, so the claim is naive. The poem sets their innocence against what they cannot see.",
+     "at": [
+      [
+       10,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "A sanctuary is a safe place for wildlife, but it also means a place of refuge. The island that once saw slaughter is now a refuge for birds, and the word carries a bitter irony.",
+     "at": [
+      [
+       11,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "The words imitate bird calls. The busy sounds bring the island to life, and 'oneiric', meaning dreamlike, links back to the dream-time of the first stanza.",
+     "at": [
+      [
+       12,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "'Evacuating' is a word for people being moved out of danger. Here it describes birds leaving as the visitors arrive. It may also hint at the islanders who were driven out and killed.",
+     "at": [
+      [
+       13,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Pale blue distance and mist over the water make a huge, empty view. The picture is beautiful but remote, and the words make the island feel cut off from the world.",
+     "at": [
+      [
+       14,
+       0,
+       1
+      ],
+      [
+       15,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The cargo ship is called sleepy, as if it has dozed off on the horizon. The picture adds to the calm, drowsy mood of the scene.",
+     "at": [
+      [
+       16,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Juxtaposition",
+     "group": "structure",
+     "note": "The sudden shift from peaceful island to bombs on the mainland reminds us of the Troubles. The bombs 'doze', as if they are only waiting to go off, which makes the danger feel near.",
+     "at": [
+      [
+       17,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "The speaker says the island has finished with history, unlike the troubled mainland. The next stanza proves this wrong, so the claim comes across as wishful thinking.",
+     "at": [
+      [
+       18,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The lighthouse keepers look after a light that flashes the same message again and again, like a simple spoken sentence. This calm, repeated signal suggests safety, a plain message to the rough sea and to a troubled history.",
+     "at": [
+      [
+       19,
+       0,
+       4
+      ],
+      [
+       20,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "The violence is called unspeakable, yet the poem speaks of it. The word shows that it is too terrible for words, and the poem approaches it carefully.",
+     "at": [
+      [
+       21,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "This is the Irish form of Sorley Boy MacDonnell, a historical Gaelic leader. The poem refers to a real massacre of Rathlin islanders, which he is said to have heard from the mainland. The history gives the poem its weight.",
+     "at": [
+      [
+       22,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The sentence breaks and leaves 'mainland' alone on the next line. The single word hangs apart, just as the chief stood apart from the island and could do nothing.",
+     "at": [
+      [
+       22,
+       3,
+       5
+      ],
+      [
+       23,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The scream from the opening is now traced to the island's women, and the words scream and screams link the two stanzas. Later a seabird's call is described with the similar word cry, so the birds seem to echo the dead.",
+     "at": [
+      [
+       1,
+       6,
+       6
+      ],
+      [
+       24,
+       2,
+       2
+      ],
+      [
+       26,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The wind in the first stanza was a vague reminder. Now it carries the screams across the water, so the earlier mystery has an answer.",
+     "at": [
+      [
+       6,
+       4,
+       4
+      ],
+      [
+       25,
+       7,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The sound of an engine frames the poem. The first motor brings the visitors in and the last takes them away, so the island's quiet is broken at both ends.",
+     "at": [
+      [
+       8,
+       3,
+       3
+      ],
+      [
+       27,
+       6,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "They are literally blinded by sea spray. They have also seen only the peaceful surface of the island and learned little from it.",
+     "at": [
+      [
+       28,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The island seems to belong to the human race's childhood, an early, violent time. Leaving it is like growing up, though the poem doubts that we really do.",
+     "at": [
+      [
+       29,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Ambiguity",
+     "group": "structure",
+     "note": "The poem ends on a question about whether we are moving forward or back. With the boat pitching and the past still alive, it is unclear whether history is behind us or still ahead. The long, uncertain line stays unresolved.",
+     "at": [
+      [
+       31,
+       0,
+       7
+      ]
+     ]
+    }
+   ]
+  },
+  "The Chinese Restaurant in Portrush": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "Two stanzas of free verse, with no regular rhyme or metre. Each is a single long, easy sentence, so the poem drifts along at the pace of a quiet morning."
+    },
+    {
+     "technique": "Structure",
+     "note": "The camera narrows as the poem goes on. It starts with the whole seaside town, moves to one street, and ends on a single man at the door of a restaurant. The speaker only appears in the second stanza, as an observer."
+    },
+    {
+     "technique": "Tone",
+     "note": "Gentle, relaxed and a little amused, with a thread of loneliness at the end. The warmth of the spring morning is set against the owner's homesickness."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Setting",
+     "group": "imagery",
+     "note": "The poem is set in the quiet gap before the tourist season starts. Beginning with 'before' creates a mood of waiting and a town that is still calm and its own.",
+     "at": [
+      [
+       1,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Sibilance",
+     "group": "sound",
+     "note": "The soft s and sh sounds act out the easing of the harsh coastal air. You can hear the softening happen.",
+     "at": [
+      [
+       2,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Tourists arriving are called an invasion, a playful exaggeration with ironic quotation marks. In Ireland, with a long history of real invasions, the word may also carry a faint echo of that past.",
+     "at": [
+      [
+       3,
+       5,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Tone",
+     "group": "structure",
+     "note": "The word 'almost' keeps the praise cautious. The town is welcoming, but only just, which is typical of the speaker's dry, careful honesty.",
+     "at": [
+      [
+       5,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A young girl walking past a named hotel makes the scene real and specific. Her light, confident step stands for spring and fresh energy.",
+     "at": [
+      [
+       5,
+       4,
+       5
+      ],
+      [
+       6,
+       0,
+       5
+      ],
+      [
+       7,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "Doors that were closed against the cold are now open. The change from shut to open carries the whole poem's mood, the turn from winter to spring and from guarded to welcoming.",
+     "at": [
+      [
+       8,
+       5,
+       7
+      ],
+      [
+       10,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The common phrase is split across the line break, so the reader's eye passes through the gap one step at a time. It is a small playful touch that matches the slow movement of the gulls.",
+     "at": [
+      [
+       10,
+       5,
+       6
+      ],
+      [
+       11,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The gulls browse the shop windows like tourists. The joke shows the speaker's humour and makes the town feel relaxed and almost human.",
+     "at": [
+      [
+       11,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A sleepy old dog ends the stanza on a picture of peace. The wolfhound is a well-known Irish breed, and it suggests an old Ireland at rest, with nothing to disturb it.",
+     "at": [
+      [
+       12,
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The p sounds mimic the speaker's everyday routine. The ordinary, slightly comic detail brings us from the town down to one table in a restaurant.",
+     "at": [
+      [
+       13,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Perspective",
+     "group": "structure",
+     "note": "The speaker enters the poem for the first time, as an onlooker sitting quietly. He watches the owner, so we see everything through his eyes and he says little about himself.",
+     "at": [
+      [
+       13,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The photograph on the wall is a small piece of the owner's faraway home. It places him far from where he began and hints at his feeling of being a stranger.",
+     "at": [
+      [
+       14,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The owner stands there looking as though the world has just begun. It captures his feeling of fresh hope in the spring, and the 'as if' keeps it a little doubtful.",
+     "at": [
+      [
+       16,
+       4,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "'First' keeps coming back: the first visitor, the first invasion, the first yacht. It marks the beginning of the season and the sense of new starts that the spring brings.",
+     "at": [
+      [
+       1,
+       2,
+       2
+      ],
+      [
+       3,
+       4,
+       4
+      ],
+      [
+       17,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The white sail against the sky looks like a Chinese written character. The speaker sees the scene through the owner's eyes, and the image links Portrush and the owner's far-off culture.",
+     "at": [
+      [
+       18,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The mountains across the water are lit up as if blessed from above. The glow lifts the poem to something close to spiritual and gives the quiet morning a sense of peace.",
+     "at": [
+      [
+       18,
+       6,
+       7
+      ],
+      [
+       19,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Tone shift",
+     "group": "structure",
+     "note": "The poem ends on the owner's quiet longing. After a day full of hope and ease, a note of homesickness comes in. The simple whistle makes it gentle and sad, and it shows how far from home he is.",
+     "at": [
+      [
+       20,
+       5,
+       7
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "meehan": {
+  "Buying Winkles": {
+   "whole": [
+    {
+     "technique": "Form and structure",
+     "note": "Four stanzas of uneven length in free verse, with no regular rhyme. The poem follows the child's errand in order: out of the house, to the pub, the lesson in how to eat a winkle, and the proud walk home. The short last stanza ends on a bright, triumphant picture."
+    },
+    {
+     "technique": "Tone and voice",
+     "note": "An adult looks back on a childhood errand with warmth. The verbs are mostly habitual, so it reads as something she did again and again rather than once. The mood is happy and nostalgic, but small details quietly show how poor the family was."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "The first three lines echo each other: 'say' and 'way' chime like a nursery rhyme. It gives the opening a childlike, sing-song feel before the rhyme drops away.",
+     "at": [
+      [
+       1,
+       7,
+       7
+      ],
+      [
+       3,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Direct speech",
+     "group": "structure",
+     "note": "The poem opens on the mother's own words, in plain speech. The tiny sum of money and the anxious warning about strangers tell us the family is poor and the streets are not entirely safe.",
+     "at": [
+      [
+       1,
+       3,
+       5
+      ],
+      [
+       2,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The dark stairwell, with its dead light bulb, is a place of fear for a child. It hints at the neglected state of tenement buildings and how much the child wants to get out.",
+     "at": [
+      [
+       3,
+       8,
+       8
+      ],
+      [
+       4,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The sentence tumbles down three lines without stopping, just as the child rushes downstairs. The word 'out' starts the line she bursts through, which makes it feel like a release.",
+     "at": [
+      [
+       3,
+       5,
+       8
+      ],
+      [
+       4,
+       0,
+       7
+      ],
+      [
+       5,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "After the gloom of the stairs, the street brings relief. The poem keeps setting dark against light in this way, so the child's happiness stands out.",
+     "at": [
+      [
+       5,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The sky is only a narrow strip between tall buildings, yet the child counts it as a bonus. We see a crowded city street and a child who finds delight in small things.",
+     "at": [
+      [
+       6,
+       8,
+       10
+      ],
+      [
+       7,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The repeated w sound is soft and wet, which suits the shine on the shells. Even in bad weather the child is happy.",
+     "at": [
+      [
+       8,
+       8,
+       8
+      ],
+      [
+       9,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The wet winkles are compared to tiny pieces of night sky. It links back to the moon and stars she hoped for, and shows the child's imagination turning cheap street food into something beautiful.",
+     "at": [
+      [
+       9,
+       4,
+       7
+      ],
+      [
+       10,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Colloquial language",
+     "group": "structure",
+     "note": "Dublin slang for the coin and the winkle seller's spoken words make the setting real. The voices belong to a working-class community that knows one another.",
+     "at": [
+      [
+       10,
+       6,
+       6
+      ],
+      [
+       28,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The hard t sounds tighten the line, as if you can hear the child gripping the coin.",
+     "at": [
+      [
+       10,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Jumping over cracks is a childhood game. It shows the child's energy and playfulness on the way.",
+     "at": [
+      [
+       11,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The repeated w sounds are light and friendly, like the waving itself. The child feels welcome and safe in her neighbourhood.",
+     "at": [
+      [
+       12,
+       1,
+       4
+      ],
+      [
+       13,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Moving through the crowd of men is compared to weaving thread. It makes her path graceful and happy, and she slips through the crowd without fear.",
+     "at": [
+      [
+       13,
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The winkle seller sits on a crate with her pram full of pails. It is a hard, outdoor way to earn a living, and it shows the poverty of the area without comment.",
+     "at": [
+      [
+       15,
+       3,
+       6
+      ],
+      [
+       16,
+       0,
+       3
+      ],
+      [
+       17,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The pub doors 'leak' smell and light as if they were pouring liquid out into the street. The warm adult world spills into the cold street and tempts the child.",
+     "at": [
+      [
+       18,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Smell and sight combine to make the pub glamorous: the glowing golden mirrors look like treasure to a child on the outside. Light is shown as precious in this poem.",
+     "at": [
+      [
+       19,
+       0,
+       3
+      ],
+      [
+       20,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "This is the one moment of longing in a happy poem. The child stays out in the cold and wishes for warmth and comfort. The word 'hot' sets that against the damp, dark places she knows.",
+     "at": [
+      [
+       21,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The winkle is spoken of as if it were a creature with an eyelid, and it is called 'him'. The seller treats it with a gentle, almost tender care that matches 'Gently, mind'.",
+     "at": [
+      [
+       24,
+       0,
+       2
+      ],
+      [
+       25,
+       6,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "The sound of the word matches the movement of the winkle sliding out of its shell.",
+     "at": [
+      [
+       25,
+       6,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The extra winkle is a small gift of kindness from the seller. It carries the taste of the sea to a child who lives far from it, so a tiny treat opens up a wider world.",
+     "at": [
+      [
+       26,
+       2,
+       5
+      ],
+      [
+       27,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The paper twists of winkles are carried like torches in a procession. The child feels proud and important, as if carrying something precious. The poem ends on this bright image, and the light imagery returns.",
+     "at": [
+      [
+       31,
+       2,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  "Death of a Field": {
+   "whole": [
+    {
+     "technique": "Form and structure",
+     "note": "Free verse in stanzas of different lengths, with almost no punctuation and several one-line stanzas. The first half mourns the field's loss as the council plan goes up. In the last stanzas the speaker turns from lament to a personal wish to experience it before it goes."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is elegiac, with flashes of dry humour and anger. The poem lists the plants and creatures by name with real affection, while the official and commercial language is cold. The final vow to experience the field is hopeful, with a touch of desperation."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "Almost every stanza opens by announcing a loss of the field in nearly the same words. The repetition has the rhythm of a lament, and each new version shows another part of the field going: first the place, then its memory, then its plants, then its hiding places.",
+     "at": [
+      [
+       1,
+       0,
+       4
+      ],
+      [
+       3,
+       0,
+       6
+      ],
+      [
+       9,
+       1,
+       6
+      ],
+      [
+       13,
+       1,
+       8
+      ],
+      [
+       16,
+       0,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Juxtaposition",
+     "group": "structure",
+     "note": "A dry official notice announces that the field is finished. The flat, bureaucratic wording sounds nothing like the natural language around it, and the loss is made to seem routine.",
+     "at": [
+      [
+       2,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The soft w and h sounds make the birds' habitat gentle and sheltered. The words 'what’s left of' in line 5 show how little of it remains.",
+     "at": [
+      [
+       4,
+       2,
+       5
+      ],
+      [
+       5,
+       8,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The birds sing on as though nothing has happened, yet the song is hungry. It suggests that they are losing their food, or that they are driven by need.",
+     "at": [
+      [
+       7,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The magpies' harsh rattle is compared to castanets. The comparison is lively and a little comic, and the line stands alone in its own stanza as a moment of life before the next loss.",
+     "at": [
+      [
+       8,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The plants are given feelings and troubles as if they were people. This makes us care about what the builders will destroy. The y and p sounds in the line also give it a bit of play.",
+     "at": [
+      [
+       10,
+       4,
+       6
+      ],
+      [
+       11,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "The questions ask how much anyone really knows of these plants. Even the 'scarlet' flower is said to be orange, so what we think we know about nature may already be wrong.",
+     "at": [
+      [
+       10,
+       0,
+       2
+      ],
+      [
+       12,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Colloquial language",
+     "group": "structure",
+     "note": "Child-like and slang words recall the field as a teenage hide-out. The three 'first' experiences, with the rhyme of smokes and tokes, are playful and honest, and the poem shows that the field was a place of growing up as well as plants.",
+     "at": [
+      [
+       13,
+       11,
+       12
+      ],
+      [
+       14,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Houses are said to be planted as if they were a crop. The farming word shows what has replaced the field's real growth.",
+     "at": [
+      [
+       17,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "The new houses are nests, a word that suggests home and safety, but also sorrow and cleaning chemicals. They also carry joy, so the poem does not simply condemn the new families who will live there.",
+     "at": [
+      [
+       18,
+       0,
+       4
+      ],
+      [
+       18,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same sentence pattern runs for eight lines, like a chant or a list of the dead. The rigid repetition mimics the way one thing is stamped out and replaced by another.",
+     "at": [
+      [
+       19,
+       1,
+       3
+      ],
+      [
+       20,
+       1,
+       3
+      ],
+      [
+       21,
+       1,
+       3
+      ],
+      [
+       22,
+       1,
+       3
+      ],
+      [
+       23,
+       1,
+       3
+      ],
+      [
+       24,
+       1,
+       3
+      ],
+      [
+       25,
+       1,
+       4
+      ],
+      [
+       26,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "Each wild plant is replaced by a brand name for a cleaning product. Old, beautiful plant names give way to shiny names from adverts, and the swap suggests that nature and its language are being replaced by consumer life.",
+     "at": [
+      [
+       19,
+       6,
+       8
+      ],
+      [
+       26,
+       6,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "Nobody can count what has been lost, and the repeated word 'number' shows how hopeless counting is. The loss is too great and too tiny to measure.",
+     "at": [
+      [
+       27,
+       0,
+       2
+      ],
+      [
+       28,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The poem shifts from general lament to a personal vow. The speaker now talks about herself, and the future tense sounds like a promise.",
+     "at": [
+      [
+       29,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Walking barefoot at night brings her body into direct contact with the earth. It has the feeling of a ritual, as if she were making a private pilgrimage.",
+     "at": [
+      [
+       30,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Synaesthesia",
+     "group": "imagery",
+     "note": "She wants to hear the field through her feet, so one sense does the work of another. It shows how completely she hopes to understand it, with her whole body.",
+     "at": [
+      [
+       31,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "Leaves are given lives of their own that sing. The colour and the sound mix together, which gives the living field a rich, musical feeling.",
+     "at": [
+      [
+       32,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "Words for huge numbers stress how much life one field holds. The repeated m sounds make the lines sound like a hum of insects and birds.",
+     "at": [
+      [
+       32,
+       1,
+       1
+      ],
+      [
+       33,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The hard, cold sounds suit the world of maps and computers that will replace the real field. The field will exist only in files kept by planners.",
+     "at": [
+      [
+       34,
+       6,
+       7
+      ],
+      [
+       35,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Reversal",
+     "group": "structure",
+     "note": "The speaker wants to own the field, then swaps it round so the field owns her. It sets her longing to belong to a place against the idea of land as a site to sell.",
+     "at": [
+      [
+       36,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "A caul is the thin membrane that sometimes covers a newborn baby. The field is pictured as newly born and covered in moonlit dew, which shows its freshness and its need for protection.",
+     "at": [
+      [
+       37,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated 'every' and 'beat' move from one small flap of a wing to the whole of time. The poem ends on a rhythm, with no full stop, as if the cycle of life carries on.",
+     "at": [
+      [
+       39,
+       1,
+       7
+      ]
+     ]
+    }
+   ]
+  },
+  "My Father Perceived as a Vision of St. Francis": {
+   "whole": [
+    {
+     "technique": "Form and structure",
+     "note": "Three stanzas of uneven length in free verse, with no regular rhyme. The poem starts quietly in a sleeping house, builds through a list of arriving birds, and ends in a sudden burst of light. The slow build makes the final image feel like a small miracle."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is gentle, observant and full of wonder. The daughter sees her father with fresh eyes, notices that he is ageing, and then sees him transformed. The language stays plain throughout, and that keeps the poem warm and unshowy."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A black and white horse in a suburban garden is a surprising sight, and the sound of her whinny wakes the speaker at dawn. It sets an everyday, working-class setting that still has something of the countryside and the unexpected in it.",
+     "at": [
+      [
+       1,
+       3,
+       4
+      ],
+      [
+       3,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Setting",
+     "group": "imagery",
+     "note": "The speaker has grown up and moved on, and her old room has been taken by her brother. A single detail shows that time has passed, which prepares us for the discovery that her father has aged.",
+     "at": [
+      [
+       5,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The soft s sounds make the line hushed. The list begins with clothes and ends on 'secrets', which turns an ordinary room into a private place.",
+     "at": [
+      [
+       6,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "The word imitates the small clink of bottles on the step. Sounds in the quiet dawn make the stillness of the house feel real.",
+     "at": [
+      [
+       7,
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The sentence carries over the stanza break. The pause leaves the house asleep for a moment and then lands on the father, who is the only one awake and so the centre of the poem.",
+     "at": [
+      [
+       9,
+       0,
+       5
+      ],
+      [
+       10,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A quick list of small, quiet jobs shows his early-morning routine. The humming shows a private, contented man who does not know he is being watched.",
+     "at": [
+      [
+       11,
+       1,
+       6
+      ],
+      [
+       12,
+       4,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "Autumn is almost over and frost whitens the rooftops. This matches his silver hair in the next lines and suggests he is in the autumn of his own life.",
+     "at": [
+      [
+       15,
+       4,
+       6
+      ],
+      [
+       16,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated 'saw' shows the daughter noticing his age one detail at a time. She sees what she had missed, his bent shoulder and his stiff leg, and the discovery is tender and a little sad.",
+     "at": [
+      [
+       19,
+       5,
+       8
+      ],
+      [
+       20,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "Her thoughts slip into the present tense and into everyday Dublin speech. The questions build curiosity and also show her bewilderment, which makes the moment feel like a real memory.",
+     "at": [
+      [
+       21,
+       4,
+       6
+      ],
+      [
+       22,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The refrain makes the birds arrive in waves. It builds a sense of a growing crowd, like a rising chant.",
+     "at": [
+      [
+       23,
+       0,
+       1
+      ],
+      [
+       24,
+       5,
+       6
+      ],
+      [
+       28,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Catalogue",
+     "group": "structure",
+     "note": "Each line starts with 'from' and travels further out, from hedges and sheds to the industrial estate and beyond. It shows the whole neighbourhood responding to him, as if every corner has heard his call.",
+     "at": [
+      [
+       25,
+       0,
+       4
+      ],
+      [
+       26,
+       0,
+       4
+      ],
+      [
+       27,
+       0,
+       3
+      ],
+      [
+       29,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Setting",
+     "group": "imagery",
+     "note": "Real Dublin place names tie the miracle to a particular suburb. Meehan places a vision of a saint in an ordinary working-class estate, not in a holy place.",
+     "at": [
+      [
+       28,
+       1,
+       2
+      ],
+      [
+       37,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Aural imagery",
+     "group": "sound",
+     "note": "The word means wild noise and uproar. After the quiet start, the garden is suddenly loud, and the sound contrasts with the peaceful figure at the centre.",
+     "at": [
+      [
+       30,
+       4,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "His open-armed gesture looks like a blessing as he scatters the crumbs. It is an ordinary act of feeding birds that begins to feel like a ritual.",
+     "at": [
+      [
+       31,
+       3,
+       6
+      ],
+      [
+       32,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The rising sun lights him up in a moment. Radiance is a word for the glow around a saint in paintings, so the light turns him into a holy figure.",
+     "at": [
+      [
+       33,
+       0,
+       2
+      ],
+      [
+       34,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "St Francis of Assisi is the saint of animals, and is said to have preached to the birds. Linking him to her father honours an ordinary man by showing the goodness in his simple kindness.",
+     "at": [
+      [
+       35,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated 'made' shows a change that happens to him. He is no longer bent, stiff or silver-haired in her eyes, so the stoop and stiffness from earlier are cancelled.",
+     "at": [
+      [
+       36,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Juxtaposition",
+     "group": "structure",
+     "note": "After the grand word 'vision', the poem ends on a plain, local setting. The contrast is gentle, and it suggests that holiness and wonder can be found in everyday life.",
+     "at": [
+      [
+       37,
+       0,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  "Prayer for the Children of Longing": {
+   "whole": [
+    {
+     "technique": "Form and structure",
+     "note": "Free verse in the shape of a prayer, with no rhyme and with short stanzas built from repeated openings. The poem starts and ends on the same two lines, so it feels like a circle. In between it moves from the quiet of the forest to the harshness of the streets, and then to a blessing of the lost children."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is reverent and tender, but there is anger and grief just under the surface. The speaker asks for calm and stillness, then lists the damage done to young people on the streets, and ends in hope. A reader can feel the move from plea to accusation to blessing."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Apostrophe",
+     "group": "figurative",
+     "note": "The poem begins by addressing a tree directly, as one would address a god in a prayer. It gives the tree a solemn, almost holy status in the middle of a city winter.",
+     "at": [
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The tree is still full of life from the forest it came from. A living piece of nature is brought into the middle of the city, which sets up the contrast between forest calm and street danger.",
+     "at": [
+      [
+       2,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Refrain",
+     "group": "structure",
+     "note": "The opening lines come back as the closing lines. The poem is framed like a prayer that begins and ends in the same place, and the repeated winter and city pair together suggest both the cold season and a cold place.",
+     "at": [
+      [
+       3,
+       0,
+       5
+      ],
+      [
+       4,
+       0,
+       6
+      ],
+      [
+       35,
+       3,
+       5
+      ],
+      [
+       36,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated request is the usual form of a prayer. The speaker asks, on behalf of everyone, for gifts that are gentle and still.",
+     "at": [
+      [
+       5,
+       0,
+       1
+      ],
+      [
+       8,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "Ice and snow are usually cold and harsh, yet here they are asked for as clear and comforting. The speaker wants the numbing silence of winter as a kind of peace from the noise and pain of the city.",
+     "at": [
+      [
+       5,
+       2,
+       5
+      ],
+      [
+       6,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "Trees are given a memory, as if the forest remembered calmer times. The cool, steady feeling of that memory is what she asks for.",
+     "at": [
+      [
+       7,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Sibilance",
+     "group": "sound",
+     "note": "The repeated s sounds hush the lines, so the reader hears the silence being asked for. Breathless snow suggests stillness in which nothing moves.",
+     "at": [
+      [
+       8,
+       4,
+       4
+      ],
+      [
+       9,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Pun",
+     "group": "figurative",
+     "note": "To freeze means to stop and to turn cold. She asks for the noise of the city to stop and for time to stand still while the children can be heard.",
+     "at": [
+      [
+       10,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Aural imagery",
+     "group": "imagery",
+     "note": "A list of sharp sounds stands for fear, emergency and trouble, from violence to the police. The urban noise is the opposite of the forest silence.",
+     "at": [
+      [
+       11,
+       0,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "The two short lines are tied by rhyme and a matching pattern, which makes them sound like a sharp strike. The needle suggests drug use, and the knife suggests violence and betrayal.",
+     "at": [
+      [
+       12,
+       2,
+       4
+      ],
+      [
+       13,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The second stanza mirrors the first and moves from hearing a song to catching a breath. A song is something we can hear from far away, and a breath is small and close, so the children seem more fragile and real. The phrase 'children of longing' is left open, so it can stand for any young person who wants love, home or escape.",
+     "at": [
+      [
+       14,
+       0,
+       5
+      ],
+      [
+       16,
+       0,
+       5
+      ],
+      [
+       15,
+       4,
+       6
+      ],
+      [
+       17,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Anaphora",
+     "group": "structure",
+     "note": "The repeated opening builds a long list of what the streets did to the children, like a litany of charges. The pace is relentless, and the last line changes from 'that' to 'we', which turns the blame on the adults who sent them there.",
+     "at": [
+      [
+       19,
+       0,
+       2
+      ],
+      [
+       21,
+       0,
+       2
+      ],
+      [
+       23,
+       0,
+       2
+      ],
+      [
+       25,
+       0,
+       2
+      ],
+      [
+       28,
+       0,
+       2
+      ],
+      [
+       29,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The streets are described as acting like enemies or bad hosts who defeat, fail to shelter and wear people out. This makes the streets responsible, and the language of hard labour suggests young lives worn down.",
+     "at": [
+      [
+       19,
+       3,
+       4
+      ],
+      [
+       21,
+       4,
+       5
+      ],
+      [
+       28,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Pun",
+     "group": "figurative",
+     "note": "The everyday idiom means to defeat someone, but kneeling is also the posture of prayer. In a poem that is itself a prayer, the line holds both meanings together.",
+     "at": [
+      [
+       20,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The streets work like a magician who casts a spell. It suggests that the children were drawn in and trapped, as if enchanted.",
+     "at": [
+      [
+       22,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Idiom",
+     "group": "figurative",
+     "note": "The slang phrase links to drugs and to overwhelming experience. The casual wording, used for something so damaging, adds to the sadness.",
+     "at": [
+      [
+       23,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Diction",
+     "group": "structure",
+     "note": "'Saving' is a religious word as well as a rescuing one. The adults wanted to save the children, but the streets had taken them beyond reach, which carries a hint of guilt.",
+     "at": [
+      [
+       24,
+       4,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The opposite words 'everything' and 'nothing' sit on two short lines. Because the second line is so blunt, the broken promise of the streets hits hard.",
+     "at": [
+      [
+       26,
+       1,
+       3
+      ],
+      [
+       27,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated blessing turns from accusing to hopeful. The names of the lost children become part of the natural world, in wind, river and song, and the last line calls them the holiest prayers, so the poem builds to a climax.",
+     "at": [
+      [
+       30,
+       0,
+       3
+      ],
+      [
+       31,
+       0,
+       3
+      ],
+      [
+       32,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Light words gather at the end, from stars and moon to the lights of the tree. After so much noise and darkness the poem ends in a soft glow, suggesting comfort and hope for the children.",
+     "at": [
+      [
+       33,
+       0,
+       2
+      ],
+      [
+       34,
+       0,
+       5
+      ]
+     ]
+    }
+   ]
+  },
+  "The Exact Moment I Became a Poet": {
+   "whole": [
+    {
+     "technique": "Form and structure",
+     "note": "Nine three-line stanzas in free verse with no rhyme. The sentence begins in the title and runs straight into the poem, and several sentences spill across stanza breaks. The shape is plain and tidy, like a short story told in neat steps: the memory, the poet's thinking about it, then the picture that changes her."
+    },
+    {
+     "technique": "Tone",
+     "note": "The voice is chatty and wry, like someone telling a story. Underneath is anger at a careless remark that made the work of working-class women sound like a failure. The poet is also fair, and admits that the teacher may have been right."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The title finishes its sentence in the first line, so the poem seems to start in the middle of a thought. The exact year makes the memory feel precise, as the title promises.",
+     "at": [
+      [
+       1,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Aural imagery",
+     "group": "imagery",
+     "note": "We hear the sharp tap of the duster. It brings the classroom back and gives the teacher a harsh, commanding presence.",
+     "at": [
+      [
+       2,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The chalk dust is described as a cloud that half hides the teacher. She looms over the girls like a figure of authority, a voice that cannot be argued with.",
+     "at": [
+      [
+       3,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Direct speech",
+     "group": "structure",
+     "note": "The teacher's words are given without speech marks, so they merge into the poet's own telling. Her words stay lodged in memory as if she can still hear them. The ordinary warning phrase also puts the word 'words' at the centre of the poem.",
+     "at": [
+      [
+       4,
+       1,
+       4
+      ],
+      [
+       5,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same place is named twice in a few lines. It shows how close the factory was to the girls' real lives, and how the threat in the teacher's voice felt like a verdict on their families.",
+     "at": [
+      [
+       6,
+       2,
+       3
+      ],
+      [
+       8,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The women who work in the factory are named one by one, and then named again together in the vision. The list shows that it is her own family and street the teacher is talking about.",
+     "at": [
+      [
+       8,
+       0,
+       1
+      ],
+      [
+       9,
+       3,
+       5
+      ],
+      [
+       10,
+       1,
+       2
+      ],
+      [
+       19,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Two small words are said to steal something. 'End up' treats the women's work as a place where you land after failing, so the phrase takes away its respect.",
+     "at": [
+      [
+       11,
+       5,
+       5
+      ],
+      [
+       12,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Tone shift",
+     "group": "structure",
+     "note": "The adult poet corrects herself: the child could not have used these grand words. This honest, self-aware admission makes the poem more trustworthy.",
+     "at": [
+      [
+       13,
+       0,
+       5
+      ],
+      [
+       14,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Making a meaning later is compared to building. She admits that she has worked out the meaning of that day over the years, and it was not obvious to her at the time.",
+     "at": [
+      [
+       15,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "The poet concedes that the teacher may have had a point, since many girls did end up in the factory. This fairness complicates her anger, and the real problem is the way the words were said.",
+     "at": [
+      [
+       17,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The colon and the abrupt 'But' bring the poem to its turning point. The thinking stops and a vivid picture arrives, which is the moment of becoming a poet.",
+     "at": [
+      [
+       19,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The women are pictured as chickens tied up for roasting and carried along a factory line. The picture is comic and horrible at once, showing how a hard job can treat people like objects.",
+     "at": [
+      [
+       20,
+       0,
+       2
+      ],
+      [
+       21,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Extended metaphor",
+     "group": "figurative",
+     "note": "Sewing links the factory and the grandmother's kitchen. The women are sewn up like the birds, so their fate seems fixed. The comparison also rests on a family memory, which keeps the image warm as well as harsh.",
+     "at": [
+      [
+       22,
+       0,
+       2
+      ],
+      [
+       23,
+       0,
+       5
+      ],
+      [
+       24,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The bird image is finished: words can strip a person of their pride the way feathers are plucked. The final lines say that language has real power, which is why the poet decides to take control of it. The poem stops without further comment.",
+     "at": [
+      [
+       25,
+       0,
+       3
+      ],
+      [
+       26,
+       0,
+       2
+      ],
+      [
+       27,
+       1,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  "The Statue of the Virgin at Granard Speaks": {
+   "whole": [
+    {
+     "technique": "Dramatic monologue",
+     "note": "The statue of Mary speaks in the first person, so we hear the voice of the Virgin herself. The poem is based on the death in 1984 of a fifteen-year-old girl who gave birth at the grotto in Granard. Meehan uses the statue to accuse a town and a Church that looked away."
+    },
+    {
+     "technique": "Form and structure",
+     "note": "Nine stanzas of uneven length in free verse, with no regular rhyme. The poem moves through the year from a bitter November, to spring and summer, to autumn, and back to winter. It builds to the story of the dead child in stanza 8 and ends as a prayer."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone starts cold and bitter, softens into longing when she describes the lovely seasons, then turns to guilt and sorrow. It ends as a plea, so the voice changes from scorn to pity."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Double meaning",
+     "group": "figurative",
+     "note": "The word means both bitterly cold weather and a bitter, resentful mood. The first line sets the mood for the whole poem.",
+     "at": [
+      [
+       1,
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same opening pattern comes back with the word changed from bitter to lovely. The statue sees both the cruelty and the beauty of the place, and this swings the poem between the two moods.",
+     "at": [
+      [
+       1,
+       0,
+       4
+      ],
+      [
+       30,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The wind is imagined sowing ice the way a farmer sows seed. It brings farming into the poem and makes the cold feel deliberate and sharp, cutting like a blade.",
+     "at": [
+      [
+       3,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "Early on, the town is tucked up like sleeping children, safe and unaware. When the phrase returns near the end, it is ironic: the same comfortable town hides its secrets and shame.",
+     "at": [
+      [
+       4,
+       3,
+       5
+      ],
+      [
+       61,
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Tone",
+     "group": "structure",
+     "note": "Everyone, even wild animals, has shelter, while the statue is left outside with no company. 'Stuck' is a blunt, everyday word that makes her sound trapped and resentful rather than holy.",
+     "at": [
+      [
+       5,
+       1,
+       5
+      ],
+      [
+       6,
+       0,
+       5
+      ],
+      [
+       7,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The trees thrash in the wind like people in pain who long to be free. The statue, who is fixed in stone, is describing her own wish to escape.",
+     "at": [
+      [
+       9,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The wind carries the trees' sound away like travelling spirits. This ghostly picture opens up the wider world of violence in the next lines.",
+     "at": [
+      [
+       10,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Men in conflict are described as hunting animals. It turns war into something savage and predatory.",
+     "at": [
+      [
+       13,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "Soldiers call on God to bless their killing. The poem points out that religion is used to excuse violence, and the military words sound cold beside the holy ones.",
+     "at": [
+      [
+       14,
+       0,
+       6
+      ],
+      [
+       15,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The poem moves from faraway violence to Ireland itself. The same cruelty and decay are happening at home.",
+     "at": [
+      [
+       16,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "Fish cannot drown, yet the lakes are so polluted that they do. The impossible image shows how badly the land has been damaged.",
+     "at": [
+      [
+       17,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Taste and smell are added to the hearing of the earlier lines. The stale water and the smoke from farm fires make the cold night feel close and unpleasant.",
+     "at": [
+      [
+       18,
+       0,
+       4
+      ],
+      [
+       19,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "Each sentence begins with 'They' and a verb of doing something to her. She is called, fitted, named and knelt before, but she never gets to speak for herself, so she seems to have been shaped by other people's expectations.",
+     "at": [
+      [
+       20,
+       0,
+       2
+      ],
+      [
+       21,
+       0,
+       2
+      ],
+      [
+       25,
+       0,
+       2
+      ],
+      [
+       27,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "The crucifixion of Jesus is called a myth, and she is 'fitted' to it like a costume. The statue is questioning the story that the Church built around her.",
+     "at": [
+      [
+       21,
+       4,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The statue lists the violent details of the Passion: the repeated falling, the nails and the Sacred Heart. Hearing so much suffering in a list makes the religion seem brutal rather than comforting.",
+     "at": [
+      [
+       22,
+       3,
+       8
+      ],
+      [
+       23,
+       4,
+       7
+      ],
+      [
+       24,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "She is called a mother and a virgin at once. 'Mated' is an animal word that pulls a holy idea down to earth, and it adds a note of bitter humour.",
+     "at": [
+      [
+       25,
+       3,
+       7
+      ],
+      [
+       26,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The prayers burn bright for a second and then vanish. The comparison suggests that the town's prayers are hasty and have no lasting effect.",
+     "at": [
+      [
+       28,
+       0,
+       6
+      ],
+      [
+       29,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The girls in white dresses look dull beside the hedgerows, which burst into colour like a happy riot. Nature is livelier and more alive than the religious ceremony.",
+     "at": [
+      [
+       32,
+       0,
+       1
+      ],
+      [
+       32,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The sun is imagined pushing the light northwards with effort. It makes the changing seasons feel like a physical force.",
+     "at": [
+      [
+       35,
+       8,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The earth is given desire and a voice. Everything in nature is fertile and loving, while the statue is held back by her stone body and her purity.",
+     "at": [
+      [
+       37,
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "She longs to break out of the stone that holds her. It echoes the trees that wish to be free in stanza 2.",
+     "at": [
+      [
+       38,
+       3,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "Blue and white are the traditional colours of the Virgin Mary. The repeated word 'pure' stresses the idea of purity, and the colours are described as stolen from a child's sky, as if the purity is something borrowed from nature.",
+     "at": [
+      [
+       39,
+       0,
+       3
+      ],
+      [
+       40,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated word shows her urgent wish to become flesh and blood. 'Incarnate' is a religious word for God taking human form, but here it means that she wants to feel like a living woman.",
+     "at": [
+      [
+       41,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Wordplay",
+     "group": "figurative",
+     "note": "'Immaculate' is the word used in Church teaching about Mary. Dropping the first letters gives the opposite, so she wants to be marked and human instead of spotless. The honeyed bed that follows makes the wish sensual.",
+     "at": [
+      [
+       42,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The list of hedge fruits is rich and full, like the harvest. Heavy fruit stands for the abundance of autumn.",
+     "at": [
+      [
+       44,
+       5,
+       7
+      ],
+      [
+       45,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Death in nature is part of the cycle, like a crop gathered in, and a burial becomes a scene in a play that was written in advance. This calm acceptance prepares for the next stanzas, where one death is not natural at all.",
+     "at": [
+      [
+       48,
+       3,
+       7
+      ],
+      [
+       49,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The word 'But' breaks the gentle mood of the seasons. The scene moves to All Souls' Night, when the dead are remembered, and the wind returns.",
+     "at": [
+      [
+       50,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "Keening is the traditional Irish wailing for the dead. The wind becomes a mourner, so the whole night seems to grieve.",
+     "at": [
+      [
+       51,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The dead seem ready to rise from their graves and join the storm. It is a frightening picture that echoes the idea of judgement day.",
+     "at": [
+      [
+       52,
+       6,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The rattling bones of the dead are imagined as loud, jarring noise. The harsh sound of 'cacophony' itself adds to the effect.",
+     "at": [
+      [
+       54,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The statue sees herself as the town's conscience, carrying the guilt that people prefer not to face. She wants to be released from that burden.",
+     "at": [
+      [
+       55,
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same words introduce the two most important moments: the memory of the dying girl, and the final prayer. They make the night feel like a repeated ritual.",
+     "at": [
+      [
+       56,
+       0,
+       4
+      ],
+      [
+       68,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The girl's age is counted in summers, which are warm and bright. This makes her youth and innocence seem all the more painful against the cold night.",
+     "at": [
+      [
+       57,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "List",
+     "group": "structure",
+     "note": "Three things she lacked are listed one after another, and each is a kind of help. The list stresses how completely alone she was.",
+     "at": [
+      [
+       59,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The baby is called a secret, which shows how shame forced the birth to be hidden. 'Pushed' is the physical effort of labour, and the dark outdoors leaves the child exposed to the cold.",
+     "at": [
+      [
+       60,
+       2,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "The list of the town's petty deals and broken promises is set against the girl's real suffering. It shows the hypocrisy of people who care about reputation and not about people.",
+     "at": [
+      [
+       62,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Diction",
+     "group": "structure",
+     "note": "The Latin phrase means at the point of death. It sounds formal and religious, so it shows that the girl's cry was very serious, yet the statue stayed silent.",
+     "at": [
+      [
+       63,
+       7,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "Three short statements each begin with 'I' and a refusal. The flat, plain lines sound like a confession, and the statue admits her failure.",
+     "at": [
+      [
+       64,
+       0,
+       3
+      ],
+      [
+       65,
+       2,
+       4
+      ],
+      [
+       66,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Pun",
+     "group": "figurative",
+     "note": "The everyday phrase for doing nothing is also literally true of a stone statue that cannot move. The pun is bitterly funny, but it also questions the real Virgin's lack of help.",
+     "at": [
+      [
+       65,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "The winter solstice is the turning point after which days grow longer. It is a sign of hope that the darkness will pass, and it points to a natural cycle older than the Church.",
+     "at": [
+      [
+       68,
+       6,
+       11
+      ],
+      [
+       69,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Apostrophe",
+     "group": "figurative",
+     "note": "The statue turns to speak directly to the sun instead of to God. The prayer becomes nature-centred, as if she trusts the earth and the sun more than the religion she represents.",
+     "at": [
+      [
+       70,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The sun is a burning heart and a mother, which echoes the Sacred Heart and Mary as Mother earlier in the poem. The repeated m sound in 'molten mother' makes the phrase soft and warm. It offers an image of comfort made of fire, not stone.",
+     "at": [
+      [
+       72,
+       0,
+       3
+      ],
+      [
+       73,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Reversal",
+     "group": "structure",
+     "note": "The statue, whom people pray to, ends by praying herself. The final line puts her on the same level as the human beings, who all need pity.",
+     "at": [
+      [
+       74,
+       0,
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  "Them Ducks Died for Ireland": {
+   "whole": [
+    {
+     "technique": "Form and structure",
+     "note": "Fourteen lines in stanzas of 4, 4, 3 and 3, so the poem has the shape of a sonnet. The first eight lines look out over the park and recall 1916, and the last six turn to the ordinary people and creatures that history forgets. Rhyme is loose, but some lines clearly match: 'stride' and 'pride', then 'white' and 'light', and 'known' almost rhymes with 'stone' at the end."
+    },
+    {
+     "technique": "Tone and title",
+     "note": "The title is colloquial and almost comic, while the poem is serious and elegiac. The epigraph above the poem, from an official report on damage in the park in 1916, lists waterfowl among the casualties. Meehan uses the mismatch to praise the unnoticed victims and to question grand heroic stories."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Time is pictured as a liquid running down the glass. It makes the room feel still and slow, and prepares the poem's picture of memory fading like a mark on a pane.",
+     "at": [
+      [
+       1,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Sibilance",
+     "group": "sound",
+     "note": "The soft s sounds slow the line down. The sound itself slides, in step with time.",
+     "at": [
+      [
+       1,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The sunlight collects on the floorboards like water. The image continues the liquid picture of time and gives the quiet room a warm, soft glow.",
+     "at": [
+      [
+       2,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The park is the lung of the city, breathing out the changing seasons. Breath on a window fades quickly, and the poem comes back to this image at the end.",
+     "at": [
+      [
+       3,
+       0,
+       3
+      ],
+      [
+       3,
+       4,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The phrase flows across the stanza break, just as the cycle it describes goes on without stopping. The sea words 'ebb and flow' are used for the movement of stars, which gives it a vast, slow scale.",
+     "at": [
+      [
+       4,
+       6,
+       9
+      ],
+      [
+       5,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "The park once reflected the smoke and fire of the 1916 Rising. The Countess is Constance Markievicz, who took part in the fighting in St Stephen's Green, and a whole 'Republic's' future is imagined in her stride.",
+     "at": [
+      [
+       5,
+       4,
+       9
+      ],
+      [
+       6,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "The price paid in blood both calls up national pride and cures it, since it reminds us of the cost. The compound word 'bloodprice' is blunt and heavy.",
+     "at": [
+      [
+       7,
+       1,
+       1
+      ],
+      [
+       7,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "The two lines end on a rhyme, which gives the grand statement about heroes a neat, chiming finish. This clean rhyme is contrasted with the quieter, looser rhymes that follow.",
+     "at": [
+      [
+       6,
+       6,
+       6
+      ],
+      [
+       7,
+       7,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Licking wounds is what an injured animal does, so a nation recovering from its history is compared to a hurt creature. The repeated word 'wounds' keeps the pain in view.",
+     "at": [
+      [
+       8,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The poem turns here from famous leaders to the helpers who are rarely praised. The speaker looks forward to a fairer kind of honour, using a promise in the future tense.",
+     "at": [
+      [
+       9,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated 'who' builds a short list of people who carry on quietly. It puts ordinary workers, nurses and, by extension, the waterfowl of the epigraph at the centre of the poem.",
+     "at": [
+      [
+       10,
+       7,
+       8
+      ],
+      [
+       11,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "The only record of these creatures is a footnote in a report. A footnote sits at the bottom of the page, so the image shows how little notice such victims receive, and it gives the title a sad, ironic force.",
+     "at": [
+      [
+       12,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The light here is dim and evening-like. It echoes the glow in the room in the opening lines and suggests that memory of these ordinary victims is fading.",
+     "at": [
+      [
+       12,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The comparison returns to the breath on the glass from line 3. It says that remembering is delicate and can vanish at any moment.",
+     "at": [
+      [
+       13,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "Statues of heroes are hard, permanent materials, set against the fragile breath-mark. The final line asks whether lasting monuments honour the right people, and the poem ends on that weight.",
+     "at": [
+      [
+       14,
+       2,
+       6
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "morrissey": {
+  "Genetics": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "The poem is built like a villanelle: five stanzas of three lines and a final stanza of four, with the line endings palms and hands coming back again and again. This repetition suits a poem about inheritance, because the same sounds are passed down through the poem just as traits are passed down through a family."
+    },
+    {
+     "technique": "Structure",
+     "note": "The first three stanzas describe the parents' separation and what survives of them in the speaker. The later stanzas turn to marriage and then to the future and children. The poem moves from looking back to looking forward."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is tender and gently proud, with a sadness underneath. The speaker finds comfort in her body as the only place where her parents are still together."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The opening line splits her hand between her two parents. Hands are a physical, visible sign of inheritance, so the idea of family is made concrete from the first line.",
+     "at": [
+      [
+       1,
+       0,
+       4
+      ],
+      [
+       1,
+       6,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Refrain",
+     "group": "structure",
+     "note": "The line endings keep returning to hands, changing slightly each time. By the last line the \"I\" has become \"we\" and \"made\" has become \"make\", so the claim grows from her own story into a general truth.",
+     "at": [
+      [
+       3,
+       4,
+       8
+      ],
+      [
+       9,
+       5,
+       8
+      ],
+      [
+       15,
+       4,
+       7
+      ],
+      [
+       19,
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Tone",
+     "group": "structure",
+     "note": "She looks at her own hands with pleasure. This shows a happy, loving attitude to her parents, even though they have split up.",
+     "at": [
+      [
+       2,
+       5,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Repelled is a word used for magnets pushing apart. It suggests the parents were forced away from each other by something they could not control.",
+     "at": [
+      [
+       4,
+       4,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "The parents live in different countries and different halves of the world. The distance makes their separation feel total, which makes the contact in her hands more surprising.",
+     "at": [
+      [
+       4,
+       6,
+       7
+      ],
+      [
+       5,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "Though the parents are far apart, they still touch in her hand. She is the one place where they remain together.",
+     "at": [
+      [
+       6,
+       3,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Friends dig for traces of the couple, as miners cut stone from the ground. It shows how little remains of the marriage, and how hard it is to find.",
+     "at": [
+      [
+       8,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Extended metaphor",
+     "group": "figurative",
+     "note": "She joins her hands into the shape of a church, like the children's rhyme with the steeple. It brings in the idea of a wedding and marks a shift from separation to ceremony.",
+     "at": [
+      [
+       10,
+       2,
+       3
+      ],
+      [
+       10,
+       5,
+       6
+      ],
+      [
+       11,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The sentence runs from the end of one stanza into the next, joining her hands to the image of a wedding. The flow mirrors the way her parents, who are apart, are joined again in her.",
+     "at": [
+      [
+       12,
+       0,
+       4
+      ],
+      [
+       13,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "Her hands are shown as shy and well behaved at a church service, like a bride and groom. They stand in for her parents on their wedding day.",
+     "at": [
+      [
+       13,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "The word rhymes with palms, so the religious word in this line echoes back to the body. The ceremony and the hands become linked through sound.",
+     "at": [
+      [
+       13,
+       5,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Her body is compared to the book where marriages are officially recorded. It means she is living proof that the marriage happened, even if it has ended.",
+     "at": [
+      [
+       14,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Direct statement",
+     "group": "structure",
+     "note": "She sees her own hands as performing the wedding again and again. The marriage survives in what she is and does, not in anything her parents did.",
+     "at": [
+      [
+       15,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Direct address",
+     "group": "structure",
+     "note": "In the final stanza she speaks to someone else, probably a future partner. The poem turns from the past to the future.",
+     "at": [
+      [
+       16,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Children will be copies of their parents, as in a mirror. Inheritance is seen as an ongoing chain that carries the parents' marriage forward.",
+     "at": [
+      [
+       17,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Legal diction",
+     "group": "figurative",
+     "note": "Bequeath is the language of wills. The speaker treats her body parts as gifts passed down, which fits the poem's idea of inheritance as something precious.",
+     "at": [
+      [
+       18,
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The closing line repeats the claim from the end of stanza 1 but now includes everyone. It ends on certainty and acceptance.",
+     "at": [
+      [
+       19,
+       0,
+       5
+      ]
+     ]
+    }
+   ]
   }
  },
  "muldoon": {
@@ -8299,7 +18710,416 @@ window.ENGLISH_TECHNIQUES = {
    ]
   }
  },
+ "nowlan": {
+  "In Praise of the Great Bull Walrus": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "The poem is one block of free verse with no rhyme and short, uneven lines. It reads like someone chatting, and the relaxed rhythm matches the lazy afternoon he imagines."
+    },
+    {
+     "technique": "Structure",
+     "note": "The first part is a funny daydream about spending time with the walruses. At the line about sharing the earth, the poem turns serious and becomes a reflection on being alive. The humour leads in to a larger thought."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is warm, humorous and plain-spoken, then thoughtful at the end. The speaker never lectures; he lets a joke open up a deeper point about gratitude for life."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The walruses are called people, as if they were a community with their own habits and a voice. This puts them on an equal footing with humans and sets up the friendly conversation later.",
+     "at": [
+      [
+       2,
+       1,
+       3
+      ],
+      [
+       15,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Tone",
+     "group": "structure",
+     "note": "The poem begins with a limit on the speaker's wish. He is not a dreamer who wants to swap lives, just someone who wants a pleasant visit, which keeps the tone realistic and light.",
+     "at": [
+      [
+       1,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A simple, relaxed picture of lying in the sun on the rocks. It makes the walrus life look easy and appealing, free of the rush of human life.",
+     "at": [
+      [
+       5,
+       0,
+       2
+      ],
+      [
+       6,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "He compares the walrus colony to a bar. This makes the animals sound like a group of easy-going friends and brings in humour.",
+     "at": [
+      [
+       7,
+       2,
+       5
+      ],
+      [
+       8,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Humour",
+     "group": "structure",
+     "note": "The bar is one for dockworkers where women are not allowed. The speaker pokes fun at male company in a gentle, self-aware way, and the joke fits the picture of big, hairy males lying together.",
+     "at": [
+      [
+       9,
+       3,
+       3
+      ],
+      [
+       10,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Understatement",
+     "group": "structure",
+     "note": "He says they would not share any deep secrets, only small talk. The poem is saying that friendship does not need grand ideas, and simple company is enough.",
+     "at": [
+      [
+       11,
+       0,
+       2
+      ],
+      [
+       12,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Colloquial language",
+     "group": "structure",
+     "note": "The spelling copies casual speech. The informal greeting makes the scene feel real and friendly, as if two old pals met at the bar.",
+     "at": [
+      [
+       13,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Humour",
+     "group": "structure",
+     "note": "The walrus answers in the same easy voice and hands the greeting straight back, calling the speaker an old human in the same way he called the walrus an old walrus. We see ourselves through the animal's eyes, as just another creature, and the joke works because the walrus is equally relaxed.",
+     "at": [
+      [
+       17,
+       1,
+       3
+      ],
+      [
+       18,
+       0,
+       3
+      ],
+      [
+       19,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Tone shift",
+     "group": "structure",
+     "note": "The poem becomes serious here. The humour fades and the speaker admits his real feeling: gratitude for sharing the world with other animals.",
+     "at": [
+      [
+       20,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Direct statement",
+     "group": "structure",
+     "note": "The speaker names the animals as creatures, which puts humans and walruses in the same group of living things. It is a quiet statement of respect for nature.",
+     "at": [
+      [
+       21,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "One sentence runs down three lines, building towards the idea of never having existed. The slow unfolding makes us pause and imagine what it would mean to miss everything.",
+     "at": [
+      [
+       22,
+       1,
+       6
+      ],
+      [
+       23,
+       0,
+       4
+      ],
+      [
+       24,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Punctuation",
+     "group": "structure",
+     "note": "The colon at the end of this line pauses the poem before the main idea. It signals that the next lines will explain or sum up.",
+     "at": [
+      [
+       24,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Caesura",
+     "group": "structure",
+     "note": "The commas break the line into short pieces, like a person stopping to think. The wry comment adds a gentle, ironic touch, as if the speaker is amused by his own idea.",
+     "at": [
+      [
+       25,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "Never having existed is called a tragedy, but one nobody could ever feel, because nobody would exist to suffer it. This odd logic is why it is a \"happy thought\", and it makes the reader value being alive.",
+     "at": [
+      [
+       26,
+       0,
+       4
+      ],
+      [
+       27,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Closing statement",
+     "group": "structure",
+     "note": "The poem ends on reassurance. Because we are here, we never need to fear that tragedy, so the final feeling is peaceful and thankful.",
+     "at": [
+      [
+       28,
+       0,
+       3
+      ],
+      [
+       29,
+       0,
+       3
+      ]
+     ]
+    }
+   ]
+  }
+ },
  "rich": {
+  "Aunt Jennifer’s Tigers": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Three four-line stanzas, each made of two rhyming couplets (screen/green, tree/certainty, and so on). The neat, regular rhyme and steady ten-syllable lines feel tidy and controlled, which suits a poem about a life that is tightly controlled."
+    },
+    {
+     "technique": "Structure",
+     "note": "Each stanza has its own job: the tigers in stanza 1, the aunt's struggling hands in stanza 2, and the future after her death in stanza 3. The poem moves from bold, free tigers to a frightened woman, then ends by giving the last word back to the tigers."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "The tigers stand for the boldness and freedom the aunt does not have in her life. \"Prance\" makes them show-offs, full of energy and pride.",
+     "at": [
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Topaz is a glowing gemstone, so the tigers are rich in colour. They are also called inhabitants of their own green world, a place where they belong, unlike the aunt in her own home.",
+     "at": [
+      [
+       2,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The tigers fear nothing, while the aunt's hands are terrified. This contrast shows how much braver her imagination is than her real life.",
+     "at": [
+      [
+       3,
+       1,
+       5
+      ],
+      [
+       9,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "\"Chivalric\" brings to mind noble, confident knights. The tigers walk calmly and with total confidence, the opposite of the aunt's nervous hands.",
+     "at": [
+      [
+       4,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The repeated f sound is soft and shaky, like trembling fingers. It makes her movement feel weak and uncertain.",
+     "at": [
+      [
+       5,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The sentence does not finish until the next line, so we wait for the verb just as she struggles to get the thread through. The slow, one-syllable ending words make the effort feel heavy.",
+     "at": [
+      [
+       5,
+       4,
+       6
+      ],
+      [
+       6,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "A small ring is made to feel enormous and heavy, as if it were pressing down on her hand. It stands for her marriage as a burden that stops her from creating freely.",
+     "at": [
+      [
+       7,
+       5,
+       6
+      ],
+      [
+       8,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Pun",
+     "group": "figurative",
+     "note": "\"Ringed\" works two ways: she wears a wedding ring, and she is circled by hardships. Marriage and suffering become one idea. \"Mastered\" in the same line suggests she is dominated like a servant.",
+     "at": [
+      [
+       10,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The poem ends where it began, with tigers prancing. After her death they will still be moving proudly, so her art and her spirit outlast the life that held her back.",
+     "at": [
+      [
+       1,
+       3,
+       3
+      ],
+      [
+       12,
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Tone shift",
+     "group": "structure",
+     "note": "The final stanza looks ahead to her death in blunt, plain words. It turns the poem from her present struggle to what her work will leave behind.",
+     "at": [
+      [
+       9,
+       0,
+       3
+      ]
+     ]
+    }
+   ]
+  },
   "Diving into the Wreck": {
    "whole": [
     {
@@ -8995,6 +19815,1802 @@ window.ENGLISH_TECHNIQUES = {
      ]
     }
    ]
+  },
+  "From a Survivor": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "Free verse in ten short stanzas of one to four lines, with no rhyme, almost no punctuation and a plain, spoken voice. Several sentences flow across stanza breaks, as though she is thinking aloud."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem moves from the shared past (\"we\") to the loved person's body (\"you\"), then to his death, and finally to her own life now (\"I\"). The pronouns trace how she goes from being part of a couple to living on her own."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is calm, honest and clear-eyed, without self-pity or anger. She accepts loss while refusing to make her husband into someone perfect."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Marriage is described as a pact, like a bargain between two parties. \"Ordinary\" shows it was what every couple of the time agreed to, without much thought.",
+     "at": [
+      [
+       1,
+       6,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Tone",
+     "group": "structure",
+     "note": "The phrase looks back from a changed present. The general phrase \"men & women\" widens the poem from one couple to a whole generation's roles.",
+     "at": [
+      [
+       2,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Direct statement",
+     "group": "structure",
+     "note": "This plain, honest question has no poetic decoration. She is a little amused and a little ashamed at how sure they were, as if talking to a friend.",
+     "at": [
+      [
+       3,
+       0,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same idea comes back twice, first as something they thought they could resist and then as something they shared. The repetition shows how their confidence turned into understanding.",
+     "at": [
+      [
+       5,
+       3,
+       6
+      ],
+      [
+       7,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "The plain, flat sentence undercuts their pride. They believed they were different, but they were as ordinary as everyone else.",
+     "at": [
+      [
+       9,
+       3,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Direct address",
+     "group": "structure",
+     "note": "The poem turns to speak straight to the dead husband, and the verb shifts to present tense. The memory feels close and physical, not distant.",
+     "at": [
+      [
+       10,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Sight imagery shows how grief has changed her view. She sees him more truthfully now, without love blinding her.",
+     "at": [
+      [
+       12,
+       6,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The balanced words show an honest view of his strengths and limits. She is not idealising him; she sees him fully.",
+     "at": [
+      [
+       13,
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "She once treated him as almost divine, a body with great power over her. The line says he is just a man now, which gives her freedom. The short, broken lines make the point slowly and carefully.",
+     "at": [
+      [
+       15,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Direct statement",
+     "group": "structure",
+     "note": "She states the number of years plainly, as if counting. It marks the length of the marriage and the loss without any sentimental language.",
+     "at": [
+      [
+       17,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Diction",
+     "group": "structure",
+     "note": "\"Wastefully\" is an unusual word to use about death. It means a life cut short with its possibilities unspent, and it is both sad and blunt, with no softening word for \"dead\".",
+     "at": [
+      [
+       18,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "One sentence runs across several short lines with no full stop, like a thought still unfolding. It carries us from what he could have done to what she does now.",
+     "at": [
+      [
+       19,
+       0,
+       5
+      ],
+      [
+       20,
+       0,
+       5
+      ],
+      [
+       21,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "A leap is one big, dramatic jump, but she lives change as many small steps. It suggests that survival and growth come bit by bit.",
+     "at": [
+      [
+       22,
+       0,
+       3
+      ],
+      [
+       23,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The m sounds run through the last two lines and link them. It gives the ending a smooth, flowing movement, like steps that lead on from each other.",
+     "at": [
+      [
+       23,
+       6,
+       6
+      ],
+      [
+       24,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Closing line",
+     "group": "structure",
+     "note": "The poem ends on a quiet, hopeful line that stands alone after the stanza break. It suggests a life moving forward one step at a time, without a grand conclusion.",
+     "at": [
+      [
+       24,
+       2,
+       5
+      ]
+     ]
+    }
+   ]
+  },
+  "Living in Sin": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "One unbroken stanza of 26 lines with no regular rhyme and a loose, conversational rhythm. The shape is like the day itself: it runs on without a break, with no space to rest, just as the woman has none."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem moves from her romantic expectations, to the grubby reality, to his careless behaviour and her chores, and ends with her slipping back into love before the next morning arrives. The ending goes back to where it began, a cycle with no escape."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is wry, sharp and sympathetic. Rich is gently mocking about the romantic dream while taking the woman's disappointment seriously."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "The opening verb looks back at an earlier belief, which tells us it was wrong. The poem begins with a dream already collapsing.",
+     "at": [
+      [
+       1,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Love is pictured as a furnished room that should stay clean. The dust that is missing stands for ordinary wear and tear, so the dream is of a love untouched by daily life.",
+     "at": [
+      [
+       2,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Religious language",
+     "group": "figurative",
+     "note": "Heresy means going against religious belief. Wishing for clean windows feels like betraying love's religion, and it echoes the idea of sin in the title.",
+     "at": [
+      [
+       3,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The dripping taps seem to speak or complain. The house itself nags her, adding to the sense that the place is not as lovely as she thought.",
+     "at": [
+      [
+       3,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The list reads like a picture of artistic, bohemian life. These pretty details are what she imagined, and the cat chasing a mouse completes the cosy scene.",
+     "at": [
+      [
+       4,
+       5,
+       8
+      ],
+      [
+       5,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The repeated p sound is light and neat, giving the picture a polished, pretty feel. It makes the dream sound like something out of a catalogue.",
+     "at": [
+      [
+       4,
+       6,
+       8
+      ],
+      [
+       5,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The imagined mouse is charming; the real animal is a staring insect among the dishes. The gap between the fantasy and the real mess is the heart of the poem.",
+     "at": [
+      [
+       6,
+       2,
+       4
+      ],
+      [
+       13,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "A run of clauses begins the same way, piling up the little disappointments one after another. The tone is rueful, as if she is listing what nobody warned her about.",
+     "at": [
+      [
+       8,
+       0,
+       1
+      ],
+      [
+       9,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The stairs seem to twist in pain under the milkman's feet. Ordinary noises feel harsh and alive, and she is woken by them.",
+     "at": [
+      [
+       8,
+       6,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The morning light behaves like a harsh judge, outlining every scrap of mess. The word \"coldly\" shows how unforgiving the real world feels after the romance.",
+     "at": [
+      [
+       10,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "\"Sepulchral\" means like a tomb, so the empty bottles look gloomy and dead. The exact number adds to the plain, honest detail of the morning after.",
+     "at": [
+      [
+       11,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The insect is treated as a tiny ambassador from its own village in the walls. The grand, formal word adds dry humour, and shows how the bugs have taken over.",
+     "at": [
+      [
+       14,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Tone shift",
+     "group": "structure",
+     "note": "The poem turns from her view to his. \"Meanwhile\" and the commas around \"he\" make him feel distant and casual, carrying on as if nothing is wrong.",
+     "at": [
+      [
+       15,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "List",
+     "group": "structure",
+     "note": "His actions are a quick string of verbs: plays, complains, shrugs, leaves. He does nothing useful and ends up going out, which shows his carelessness while she works.",
+     "at": [
+      [
+       16,
+       0,
+       3
+      ],
+      [
+       17,
+       5,
+       8
+      ],
+      [
+       18,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The small chores and mess are made into little devils mocking her. It keeps up the religious language of \"sin\" and \"heresy\", but here the demons are only dirt.",
+     "at": [
+      [
+       19,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The run of \"and\" makes her chores feel endless, one after another, with no pause. The coffee pot boiling over can be read as a small sign of her frustration.",
+     "at": [
+      [
+       20,
+       4,
+       9
+      ],
+      [
+       22,
+       5,
+       9
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "After the mess, she falls back into love, almost as a habit. The line seems like a happy ending but turns out to be doubtful.",
+     "at": [
+      [
+       23,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Hedging",
+     "group": "structure",
+     "note": "The love comes back only in part. This careful qualification shows her doubts are still there, and she lies awake that night.",
+     "at": [
+      [
+       24,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "Daylight is compared to the milkman who woke her earlier, so the poem returns to its starting point. \"Relentless\" means it never stops, and she knows tomorrow will bring the same chores.",
+     "at": [
+      [
+       26,
+       2,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "Our Whole Life": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "A short free-verse poem with no rhyme, very little punctuation and short lines. The plain, stripped-back style fits a poem about how language fails."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem moves in three steps: language as a web of small lies, language as something burned away, and finally a human body in agony. It ends by moving from words to a person's suffering."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is angry and bleak, with no comfort at the end. Rich lets the last image speak for itself."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Life is described as a translation, never quite saying what is meant. The line has no verb, which makes it blunt and compressed, like a statement we have no way to argue with.",
+     "at": [
+      [
+       1,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "A fib is a small lie, and \"permissible\" means society allows it. The gentle words make something troubling sound harmless, so we see how lies have become normal.",
+     "at": [
+      [
+       2,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The lies are tied in a knot, then the knot eats itself to loosen. The picture is of something destroying itself in its struggle to get free.",
+     "at": [
+      [
+       3,
+       2,
+       5
+      ],
+      [
+       4,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Words are chewed through by other words, like animals gnawing. The sharp, violent verb shows language damaging itself, and the casual spelling feels rough and rushed.",
+     "at": [
+      [
+       5,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "Meaning is stripped away like paint, by fire and force. It shows how the original sense of words can be burned off, leaving only a damaged surface.",
+     "at": [
+      [
+       6,
+       3,
+       4
+      ],
+      [
+       7,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Fire appears in two forms: a tool that strips paint and a man who is on fire. The link between the two moves the poem from a problem with words to a real human body in pain.",
+     "at": [
+      [
+       7,
+       2,
+       2
+      ],
+      [
+       12,
+       6,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Dead words, like undelivered mail, never reach anyone. The language has lost its life and cannot carry real meaning.",
+     "at": [
+      [
+       8,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Political imagery",
+     "group": "imagery",
+     "note": "The words belong to the people in power, so those who speak them must express themselves in the tongue of their rulers. It links translation to who holds power.",
+     "at": [
+      [
+       9,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The poem moves from abstract ideas to a simple human scene that anyone can imagine. Describing pain to a doctor is a plain example of the struggle to be understood.",
+     "at": [
+      [
+       10,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The attempts to speak are compared to a man in terrible pain trying to explain it. The unnamed figure stands for people whose suffering cannot be put into words. It may point to colonial history.",
+     "at": [
+      [
+       11,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "\"Whole\" appears first for life, then for one body. The poem narrows from everyone to one person, so a general idea becomes a single image of suffering.",
+     "at": [
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       13,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Pain is pictured as a cloud wrapped around his body, with no edges and nothing to point at. It shows how hard pain is to describe.",
+     "at": [
+      [
+       13,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "The poem says language has nothing to offer for the pain, then says the man is the only language there is. His body becomes the message, a final, wordless answer.",
+     "at": [
+      [
+       14,
+       3,
+       6
+      ],
+      [
+       15,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "Power": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "Free verse with no rhyme and almost no punctuation, in three short sections. The plain, report-like voice makes the facts about Curie feel true and unforced."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem puts two scenes side by side: a bottle dug out of the ground, then a story about Marie Curie. The final lines join them with a single idea, that the thing which gave her power also hurt her."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is calm and matter-of-fact, with quiet sorrow and sharp irony underneath. The title carries two meanings, strength and the physical power of radiation."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "History is pictured as layers of earth that can be dug up. The poem will dig into the past to find what was buried, in both the ground and a life.",
+     "at": [
+      [
+       1,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "Both scenes begin with \"Today\", like diary entries. The everyday tone makes the shocking story of Curie feel like something quietly noticed on an ordinary day.",
+     "at": [
+      [
+       2,
+       0,
+       0
+      ],
+      [
+       6,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The earth has a flank, like an animal's side, and \"divulged\" means to reveal a secret. The ground seems to give up something it has been hiding, just as the poem will reveal a hidden truth.",
+     "at": [
+      [
+       2,
+       3,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The bottle is shown as a list of qualities with no commas: one, amber, perfect. It survives whole and glowing, a small gift from the past.",
+     "at": [
+      [
+       3,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The old bottle once held a medicine for body and mind. Illness and cures set up the story of Curie, whose work helped medicine but harmed her.",
+     "at": [
+      [
+       4,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Winter stands for hard, cold times. It suggests that life is difficult to bear and needs a remedy, hinting at a harsh world for women.",
+     "at": [
+      [
+       5,
+       7,
+       10
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The poem shifts from the bottle to a real person. The colon points forward to the main story, and the speaker steps in as a reader.",
+     "at": [
+      [
+       6,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Tone",
+     "group": "structure",
+     "note": "The speaker guesses rather than claims to know. This careful, honest voice makes the later accusation of denial more convincing.",
+     "at": [
+      [
+       7,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The hard b sounds hit like blows, matching the picture of radiation battering her body.",
+     "at": [
+      [
+       8,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "\"Bombarded\" is a war word. Her body is under attack from the radium she worked with, as if she were fighting a battle she did not know she was in.",
+     "at": [
+      [
+       8,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "This short line stands alone and brings out the irony: she made the element pure, and it poisoned her. The line break lets the fact sink in.",
+     "at": [
+      [
+       9,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The word for denial keeps returning, and each time the sentence is cut off. It shows she kept refusing to see the truth, and it puts the weight of the poem on that refusal.",
+     "at": [
+      [
+       10,
+       3,
+       3
+      ],
+      [
+       14,
+       5,
+       5
+      ],
+      [
+       16,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Cataracts cloud the eyes, so she was nearly blind. It also works as a picture of denial: she could not see what was harming her.",
+     "at": [
+      [
+       11,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "\"Suppurating\" is a clinical word for skin that oozes pus. The plain, medical detail is hard to read and makes her pain real.",
+     "at": [
+      [
+       12,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "Her hands lose the strength to hold the tools of her work. The pencil can be read as the poet's own tool, quietly linking the scientist to the writer.",
+     "at": [
+      [
+       13,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "She is called famous, but fame did not protect her or admit the truth of her pain. The honour and the suffering sit side by side.",
+     "at": [
+      [
+       14,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The phrase appears twice, with the broken lines stopping and starting as if she is stumbling over the truth. The first time it is what she denied; the second time it is what caused them.",
+     "at": [
+      [
+       15,
+       0,
+       1
+      ],
+      [
+       17,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "The final line says the cause of her wounds is also the source of her strength. Her success and her injury come from one thing, which is the poem's central idea.",
+     "at": [
+      [
+       17,
+       5,
+       9
+      ]
+     ]
+    }
+   ]
+  },
+  "Storm Warnings": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "Four seven-line stanzas with no rhyme, written in long flowing sentences that run across lines and even from one stanza to the next. The steady, unrhymed lines keep the voice calm and controlled, holding the worry in check."
+    },
+    {
+     "technique": "Extended metaphor",
+     "note": "The storm is both real weather and a sign of trouble in the speaker's heart and wider world. The poem states the link openly in the middle, when it puts the weather outside beside the weather inside, and keeps it going to the end."
+    },
+    {
+     "technique": "Structure and tone",
+     "note": "The poem moves from watching the weather, to thinking about time and change, to taking small steps against the storm. The tone is thoughtful, calm and resigned, a person who accepts what cannot be changed."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "\"Glass\" begins as the barometer that warns of a storm and also suggests something fragile. Later the instrument is broken, and finally glass protects the candles. It is both a weak thing and a shield.",
+     "at": [
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       19,
+       1,
+       2
+      ],
+      [
+       23,
+       5,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The winds walk like people, which makes the storm feel like a presence moving in on the house. The soft w sounds add a creeping, quiet feeling.",
+     "at": [
+      [
+       3,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Grey is the colour of heavy clouds, and \"unrest\" suggests more than weather: worry, trouble and disturbance in the world. The storm is not only outside.",
+     "at": [
+      [
+       4,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "She walks from window to window, restless and shut in. The word \"closed\" suggests isolation, as if she can only watch and cannot act.",
+     "at": [
+      [
+       6,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The trees are bending under the wind as if making an effort. Their tension matches the speaker's own tension as she watches.",
+     "at": [
+      [
+       7,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The air gathers around a still centre, like the quiet before a storm breaks. The word \"waiting\" makes the tension nearly unbearable.",
+     "at": [
+      [
+       9,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Time is pictured as a hidden current moving beneath the surface, unseen until its effects arrive. It suggests that change builds up in secret before it shows.",
+     "at": [
+      [
+       11,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The speaker feels she lives in a cold, remote, icy place. It suggests emotional chill and isolation, a hard world where life is difficult.",
+     "at": [
+      [
+       12,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Extended metaphor",
+     "group": "figurative",
+     "note": "The poem states its central idea openly: outer storms and inner storms arrive together and cannot be forecast. The balanced phrases set the world outside against the world inside.",
+     "at": [
+      [
+       12,
+       4,
+       5
+      ],
+      [
+       13,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Short closing lines",
+     "group": "structure",
+     "note": "Each stanza ends on a short line after longer ones, which lands like a full stop. These endings feel firm and a little final, as if the poem is closing a door on hope.",
+     "at": [
+      [
+       7,
+       2,
+       4
+      ],
+      [
+       14,
+       0,
+       2
+      ],
+      [
+       28,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "Knowing that change is coming is very different from stopping it. The pairing sets knowledge against power, which is the poem's main worry.",
+     "at": [
+      [
+       15,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "Wearing a watch means holding time in your hand, yet that gives no control over it. The line plays on the double meaning to show how little we can really control.",
+     "at": [
+      [
+       18,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The instrument that knew less than she did in stanza 1 is now broken in stanza 3. Human tools cannot protect us, and the repeated word links early confidence to later doubt.",
+     "at": [
+      [
+       2,
+       5,
+       5
+      ],
+      [
+       19,
+       5,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Caesura",
+     "group": "structure",
+     "note": "After the semicolon the sentence turns to a flat, plain prediction. The short words sound sure and unavoidable, like a fact.",
+     "at": [
+      [
+       20,
+       5,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Tone shift",
+     "group": "structure",
+     "note": "The tone moves from thought to action, and \"We\" replaces \"I\". It is a small, practical response, showing that people can only prepare and endure.",
+     "at": [
+      [
+       21,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "She shuts out the dark by drawing the curtains, a small, private action against the large storm. The darkening sky signals the storm's arrival.",
+     "at": [
+      [
+       22,
+       6,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Aural imagery",
+     "group": "sound",
+     "note": "We hear the wind through the gaps as a thin, nagging noise. \"Insistent\" shows it will not stop, so the storm gets inside the house.",
+     "at": [
+      [
+       24,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Tone",
+     "group": "structure",
+     "note": "The plain ending suggests that survival is a skill learned through experience, not a grand victory. \"We\" widens the poem to everyone who lives with trouble, and the last line's \"troubled regions\" can mean stormy places or troubled lives.",
+     "at": [
+      [
+       27,
+       3,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "Trying to Talk with a Man": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "Free verse in seven stanzas of uneven length, with no rhyme and very little punctuation, apart from dashes. The easy, conversational voice makes the tension in the poem feel more real."
+    },
+    {
+     "technique": "Extended metaphor",
+     "note": "The desert bomb-testing site stands for a relationship where both people are in danger. The last lines make the link clear: the thing they are testing and fearing is themselves."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is controlled, tense and bitter. The speaker stays calm on the surface while showing how far apart the two people are."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Extended metaphor",
+     "group": "figurative",
+     "note": "The poem opens in a desert where bombs are tested, a startling setting that is both real and symbolic. It is the first sign of danger, and it hints at the explosive feelings between the two people.",
+     "at": [
+      [
+       1,
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Tone",
+     "group": "structure",
+     "note": "This is a short, flat comment about something terrible. The casual voice is chilling, because bomb testing is treated as a normal reason to come.",
+     "at": [
+      [
+       2,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "A hidden river in a barren land stands for a current of feeling or understanding trying to get through. The damaged cliffs show how hard it is for anything alive to survive here.",
+     "at": [
+      [
+       3,
+       4,
+       5
+      ],
+      [
+       4,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Understanding is shown as a sharp, narrow angle, a small, piercing gap of insight. \"Acute\" also means sharp and keen, so it suggests an insight that cuts.",
+     "at": [
+      [
+       5,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The understanding moves like the sun's path across the sky, steady and exact. The mathematical word makes the feeling cold and precise.",
+     "at": [
+      [
+       6,
+       2,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A condemned building is judged unfit to live in. The landscape and the relationship are both declared unsafe, left to ruin.",
+     "at": [
+      [
+       7,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "List",
+     "group": "structure",
+     "note": "A long list of everyday pleasures they gave up. The warm, specific details of music, films, food and childhood show what has been lost by coming to this barren place.",
+     "at": [
+      [
+       9,
+       0,
+       2
+      ],
+      [
+       10,
+       4,
+       5
+      ],
+      [
+       11,
+       3,
+       6
+      ],
+      [
+       13,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Juxtaposition",
+     "group": "structure",
+     "note": "Love letters and suicide notes are set side by side, two kinds of writing at the extremes of feeling. It shows how close love and despair are in this relationship.",
+     "at": [
+      [
+       12,
+       5,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The plants are dull and tough, the town is empty and abandoned. These details paint a lifeless, hostile place, mirroring a relationship that has lost its warmth.",
+     "at": [
+      [
+       17,
+       2,
+       4
+      ],
+      [
+       18,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The sentence breaks off and the thought never finishes, as if their plan had no clear aim. It may suggest that they never knew what they hoped to change.",
+     "at": [
+      [
+       16,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "\"Silence\" appears twice and is then said to have come with them. The quiet between the two people is the same as the quiet of the desert, which shows they have brought the emptiness with them.",
+     "at": [
+      [
+       19,
+       2,
+       3
+      ],
+      [
+       20,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The silence is treated like a person who travelled with them. It becomes a third presence, a sign that the problem is theirs and not the place's.",
+     "at": [
+      [
+       21,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Talking was a way to cover the silence, like ink blotting out writing. It admits that their conversation has been avoidance, not communication.",
+     "at": [
+      [
+       24,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated \"out\" keeps returning to the place of danger and isolation. Each time the speaker admits a little more about how stuck and helpless she feels.",
+     "at": [
+      [
+       15,
+       0,
+       4
+      ],
+      [
+       25,
+       0,
+       2
+      ],
+      [
+       26,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "She feels more helpless in his company than alone. It captures the loneliness of being with someone who does not hear you.",
+     "at": [
+      [
+       27,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "He answers with facts and equipment, while she wants feeling and care. The cool, practical list shows how differently they handle the same danger.",
+     "at": [
+      [
+       29,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "He looks at her as a problem to manage, not as a partner. The word repeats the earlier talk of caring in an emergency, and he fails to give her that care.",
+     "at": [
+      [
+       32,
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Dry heat is harsh and drains moisture. His presence is hot and forceful but without softness or warmth, and she feels it as a kind of power over her.",
+     "at": [
+      [
+       33,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "His eyes are stars, bright but far away. \"Magnitude\" is an astronomy word for how bright a star is, which makes him remote and on a different scale from her.",
+     "at": [
+      [
+       34,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The only sign in his eyes is a capitalised EXIT. It shows his wish to get out of the conversation and shouts louder than anything he says.",
+     "at": [
+      [
+       35,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The danger comes back at the end, along with two repeated \"as if\" lines. They reveal what the poem has been saying all along: the thing being tested, and the thing to be feared, is the two of them.",
+     "at": [
+      [
+       28,
+       2,
+       3
+      ],
+      [
+       37,
+       2,
+       3
+      ],
+      [
+       38,
+       0,
+       5
+      ],
+      [
+       39,
+       0,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "Uncle Speaks in the Drawing Room": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Four six-line stanzas, each rhyming in the pattern abbacc, with a rhyming couplet to close every stanza. The short lines and tidy rhymes give the uncle a smooth, controlled voice, as if he is trying hard to sound calm."
+    },
+    {
+     "technique": "Dramatic monologue",
+     "note": "The poem is a speech by a wealthy man, spoken from inside his house, and the title sets the scene. Rich never judges him directly; his own words show how self-important and nervous he is."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is polite, pompous and dismissive on the surface, but fear leaks through. The poem moves from brushing the crowd aside to admitting that everything he values could break."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Loaded language",
+     "group": "structure",
+     "note": "He calls the crowd a mob, not people or citizens. The word shows he looks down on them and sees them as a threat, not as humans with complaints.",
+     "at": [
+      [
+       1,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "\"Sullen\" appears twice in two lines, hammering home the crowd's silent, brooding anger. It also shows how little he understands about why they are there.",
+     "at": [
+      [
+       2,
+       1,
+       1
+      ],
+      [
+       3,
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Sibilance",
+     "group": "sound",
+     "note": "The repeated s sound hisses, like whispering or a warning. It adds a sense of danger quietly building outside.",
+     "at": [
+      [
+       2,
+       1,
+       4
+      ],
+      [
+       3,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "He lists the parts of his own house: window, balcony, gate. He cares about the boundaries of his property and sees the crowd only in terms of how close they are to it.",
+     "at": [
+      [
+       4,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated opening builds a small climb, from talking to holding stones. The threat grows from words to possible violence, and he mentions it as if it were nothing.",
+     "at": [
+      [
+       5,
+       0,
+       2
+      ],
+      [
+       6,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Dismissive tone",
+     "group": "structure",
+     "note": "\"Follies\" means silly mistakes. He treats the protest as a passing fad that will fade, which shows how little he takes the people's anger seriously. The short, flat sentence sounds like he is reassuring himself.",
+     "at": [
+      [
+       7,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "Glass is fragile and breaks easily. On the surface he is talking about ornaments, but it also stands for his own class's wealth and power, which may be just as easy to shatter.",
+     "at": [
+      [
+       9,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The things he fears for are luxury objects. His worry is for his possessions, not for the people outside, which shows what he cares about most.",
+     "at": [
+      [
+       12,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "Stones in a crowd's hands are called missiles, as if they were weapons of war. He exaggerates the danger, and the word returns in the last line, so it stays in his mind.",
+     "at": [
+      [
+       13,
+       3,
+       3
+      ],
+      [
+       24,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "He says nobody dares lift an arm, then adds \"as yet\". These two words let slip that he expects violence, so his calm is not as real as he pretends.",
+     "at": [
+      [
+       14,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The crowd's anger is compared to a storm, something natural and out of anyone's control. His grandfather's broken bowl becomes a warning of what could happen again.",
+     "at": [
+      [
+       15,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Diction",
+     "group": "structure",
+     "note": "\"Grandsire\" is an old-fashioned word for grandfather, and the bowl is an antique. Both show a family that has been wealthy for generations. The grandfather's horror at a broken bowl shows how small his worries are.",
+     "at": [
+      [
+       16,
+       2,
+       2
+      ],
+      [
+       17,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "\"Shivered\" means shattered into pieces, and the thunder shakes the glass. It hints at what could happen to his whole way of life.",
+     "at": [
+      [
+       18,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Direct address",
+     "group": "structure",
+     "note": "He keeps saying us, we and our kind. He speaks for a whole privileged class and tries to pull the listener over to his side, as if everyone in the room agrees with him.",
+     "at": [
+      [
+       8,
+       0,
+       1
+      ],
+      [
+       19,
+       0,
+       1
+      ],
+      [
+       22,
+       5,
+       6
+      ],
+      [
+       23,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Double meaning",
+     "group": "figurative",
+     "note": "The treasures are glass objects, but they also stand for wealth, status and an old social order. He talks as if protecting them were a duty, not a privilege.",
+     "at": [
+      [
+       20,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Closing couplet",
+     "group": "structure",
+     "note": "The poem ends on a rhyming couplet that sets the craftsmen of the past against the crowd of the present, with the uncle in the middle. \"Murmurings\" is a soft word for a threat, and it shows he still hears the crowd as a low, rising noise.",
+     "at": [
+      [
+       24,
+       1,
+       1
+      ]
+     ]
+    }
+   ]
   }
  },
  "robinson": {
@@ -9600,6 +22216,253 @@ window.ENGLISH_TECHNIQUES = {
   }
  },
  "yeats": {
+  "An Acre of Grass": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Four stanzas of six short lines, and each one finishes on a rhyming pair of lines. The strong closing rhymes sound firm and sure, like statements, and the short lines feel plain and direct."
+    },
+    {
+     "technique": "Structure",
+     "note": "The first two stanzas describe a quiet old age and the danger of giving in to it. The third stanza begins a prayer for wild creative energy, and the last stanza says what kind of mind he wants."
+    },
+    {
+     "technique": "Tone",
+     "note": "The mood shifts from resigned and gloomy to defiant and urgent. He starts by listing what is left to him, and ends by demanding that his mind stay fierce."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Setting",
+     "group": "imagery",
+     "note": "An acre is a small patch of land. It shows how much his world has shrunk in old age, and it sets up the contrast with the huge ambitions at the end.",
+     "at": [
+      [
+       2,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Direct statement",
+     "group": "structure",
+     "note": "He says plainly that his body is weakening. The word \"Now\" makes it a fact of the present and not a fear.",
+     "at": [
+      [
+       4,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Setting",
+     "group": "imagery",
+     "note": "The darkness and age of the house suit his state of life. Midnight also suggests that it is late in his life.",
+     "at": [
+      [
+       5,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "A simple, almost nursery-rhyme pair closes the stanza. The tiny mouse, the only thing moving, makes the silence seem even deeper and a bit comic.",
+     "at": [
+      [
+       5,
+       3,
+       3
+      ],
+      [
+       6,
+       5,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "People are usually tempted by pleasure or excitement, but his temptation is peace. For an artist, quiet means giving up on creating, so it is dangerous.",
+     "at": [
+      [
+       7,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Direct statement",
+     "group": "structure",
+     "note": "He openly says he is near the end of his life. The bluntness gives weight to what follows.",
+     "at": [
+      [
+       8,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The mind is a mill that grinds, but all it grinds is scraps and leftovers. He is saying that his thoughts just chew over old material and cannot reach the truth.",
+     "at": [
+      [
+       10,
+       1,
+       5
+      ],
+      [
+       11,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The m sounds repeat, giving the line a heavy, grinding, circling feeling like the mill it describes.",
+     "at": [
+      [
+       10,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The poem turns from describing his state to asking for something. It sounds like a prayer, and from here the energy rises.",
+     "at": [
+      [
+       13,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "Frenzy belongs to young, wild people, not the old. Asking for it shows he refuses to accept calm old age.",
+     "at": [
+      [
+       13,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Inversion",
+     "group": "structure",
+     "note": "The unusual word order puts \"Myself\" first. He stresses that he alone must create himself again.",
+     "at": [
+      [
+       14,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "Timon and Lear are Shakespeare's characters, an embittered man and an old king, both pushed to a kind of wild rage. Blake was a visionary poet and artist. Yeats wants to join these figures who are driven by passion.",
+     "at": [
+      [
+       15,
+       3,
+       5
+      ],
+      [
+       16,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "Truth is like a person kept behind a wall who finally answers when Blake knocks hard enough. It makes finding the truth feel like a struggle that needs force.",
+     "at": [
+      [
+       17,
+       1,
+       4
+      ],
+      [
+       18,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "Michelangelo was a great Renaissance artist. The mention joins Yeats's wish to the long tradition of creative geniuses who worked with powerful energy.",
+     "at": [
+      [
+       19,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "A mind in frenzy could wake the dead. It is a grand exaggeration showing how strongly he wants his art to have real power.",
+     "at": [
+      [
+       22,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The eagle stands for sharp sight, height and fierceness. The final image gives him the picture of the mind he wants: fierce and soaring, not quiet.",
+     "at": [
+      [
+       24,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The phrase begins the third stanza and returns in the last line. It frames the second half of the poem and shows that age is the very thing he wants to defy.",
+     "at": [
+      [
+       13,
+       3,
+       4
+      ],
+      [
+       24,
+       1,
+       2
+      ]
+     ]
+    }
+   ]
+  },
   "An Irish Airman Foresees his Death": {
    "whole": [
     {
@@ -11760,6 +24623,123 @@ window.ENGLISH_TECHNIQUES = {
        32,
        0,
        5
+      ]
+     ]
+    }
+   ]
+  },
+  "Swift’s Epitaph": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Six lines rhyming ABABCC: the first four rhyme in alternate lines, and the last two form a rhyming pair. The short, tight shape is that of an inscription cut in stone, and the final pair gives it a firm ending."
+    },
+    {
+     "technique": "Epitaph",
+     "note": "An epitaph is words written for a gravestone. Yeats wrote this version of the Latin one Jonathan Swift composed for his own tomb, so it speaks like a monument: brief, serious and addressed to anyone who passes."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is grave, admiring and challenging. It begins as a calm statement about peace in death and then turns into a direct challenge to the reader."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Death is described as a ship arriving in a quiet harbour. It suggests that after a stormy life Swift has at last reached peace.",
+     "at": [
+      [
+       1,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Sibilance",
+     "group": "sound",
+     "note": "The repeated s sounds are soft and hushed, like the sea or a sigh. They give the opening a quiet, restful feeling that suits the idea of rest.",
+     "at": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       2,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Swift's anger is pictured as a wild animal tearing at his chest. It shows how painful his fierce feelings were to him, and the words are violent.",
+     "at": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       3,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The poem sets the peace of death against the torment of his life. The word \"Cannot\" says that his anger has lost its power over him now.",
+     "at": [
+      [
+       3,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Direct address",
+     "group": "structure",
+     "note": "The poem turns suddenly to speak to the reader. It is a challenge: to follow Swift takes courage, and the reader may not have it.",
+     "at": [
+      [
+       4,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Life is a journey, and the reader is a traveller who is too fond of the world's comforts. \"Besotted\" means foolishly in love, so the phrase is a mild insult that contrasts with Swift's stern purpose.",
+     "at": [
+      [
+       5,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Closing couplet",
+     "group": "structure",
+     "note": "The last two lines rhyme and run together, so the main claim about Swift arrives at the end and settles the poem. The plain words suit an epitaph, in which the most important fact comes last.",
+     "at": [
+      [
+       5,
+       3,
+       3
+      ],
+      [
+       6,
+       0,
+       2
       ]
      ]
     }

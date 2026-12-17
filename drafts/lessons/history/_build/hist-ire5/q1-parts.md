@@ -1,0 +1,80 @@
+# hist-ire5 documents-question parts (Section 1, Q1), one line each, from hist-ire5-evidence.md
+
+Topics: 2010 HL+OL and 2023 HL+OL = the Ulster Workers' Council strike and Sunningdale's fall (s5); 2011 HL+OL = the Apprentice Boys (s10); 2022 HL+OL = the Coleraine University controversy (s3). Bank tags on these parts list every subsection and mean nothing. Part 4 (40 marks) is a contextualisation essay: never a lesson ending.
+
+- history-pp-2010-higher-q1#1(a) (5 marks): According to document A, why did Brian Faulkner travel to Stormont by helicopter?
+- history-pp-2010-higher-q1#1(b) (5 marks): According to document A, what sort of activity did Faulkner see on the ground?
+- history-pp-2010-higher-q1#1(c) (5 marks): According to document A, what demand did Faulkner make in the Secretary of State's office?
+- history-pp-2010-higher-q1#1(d) (5 marks): In document B, what complaint did Merlyn Rees have against the British government?
+- history-pp-2010-higher-q1#2(a) (10 marks): Do the documents support the claim, made by Rees in document A, that the authorities were in control of security? Explain your answer, referring to both documents.
+- history-pp-2010-higher-q1#2(b) (10 marks): From the evidence of the documents, who showed better leadership, Faulkner or Rees? Give reasons for your answer.
+- history-pp-2010-higher-q1#3(a) (10 marks): Should a historian accept document A as a reliable historical source? Give reasons for your answer.
+- history-pp-2010-higher-q1#3(b) (10 marks): What are the strengths and weaknesses of document B as a historical source?
+- history-pp-2010-higher-q1#4 (40 marks): What were the difficulties associated with implementing the Sunningdale Agreement?
+- history-pp-2010-ordinary-q1#1(a) (8 marks): What have the men in document A done to avoid being identified? (Document A: Ulster Workers' Council strike, Northern Ireland, 1974.)
+- history-pp-2010-ordinary-q1#1(b) (8 marks): In document A, why did the men set up road blocks?
+- history-pp-2010-ordinary-q1#1(c) (8 marks): In document A, what were the workers in Harland and Wolff ordered to do?
+- history-pp-2010-ordinary-q1#1(d) (8 marks): According to document B, what error did the government make?
+- history-pp-2010-ordinary-q1#1(e) (8 marks): According to document B, what was the attitude of the BBC towards the strike?
+- history-pp-2010-ordinary-q1#2(a) (10 marks): Which document, A or B, attempts to give reasons for the success of the strike? Explain your answer, referring to both documents.
+- history-pp-2010-ordinary-q1#2(b) (10 marks): Which document, A or B, would be more valuable to a historian? Give a reason for your answer.
+- history-pp-2010-ordinary-q1#3(a) (10 marks): Is document A objective or biased? Give a reason for your answer.
+- history-pp-2010-ordinary-q1#3(b) (10 marks): Why does document B criticise the BBC?
+- history-pp-2010-ordinary-q1#4 (20 marks): What was the Sunningdale Agreement and why did most Unionists oppose it?
+- history-pp-2011-higher-q1#1(a) (5 marks): According to document A, what was the traditional uniform of the marchers?
+- history-pp-2011-higher-q1#1(b) (5 marks): What forms of music accompanied the marchers in document B?
+- history-pp-2011-higher-q1#1(c) (5 marks): According to document B, why did the Bogsiders complain that they felt like animals in a zoo?
+- history-pp-2011-higher-q1#1(d) (5 marks): According to document A, what tune was out of place?
+- history-pp-2011-higher-q1#2(a) (10 marks): Document B describes the Apprentice Boys' march as 'a solemn procession'. Does document A support or contradict that description? Give reasons for your answer.
+- history-pp-2011-higher-q1#2(b) (10 marks): From the evidence of the documents, would you agree that religion was important both to Apprentice Boys and to Bogsiders? Give reasons for your answer.
+- history-pp-2011-higher-q1#3(a) (10 marks): How does document B show the tensions that had arisen in Northern Ireland between the dates of the two marches, 1967 and 1969? Refer to both documents in your answer.
+- history-pp-2011-higher-q1#3(b) (10 marks): How do the given documents illustrate strengths and weaknesses of the work of journalists as historical source material?
+- history-pp-2011-higher-q1#4 (40 marks): What was the significance of the activities of the Apprentice Boys of Derry for both Unionists and Nationalists in Northern Ireland?
+- history-pp-2011-ordinary-q1#1(a) (8 marks): According to documents A and B, from where do the Apprentice Boys come?
+- history-pp-2011-ordinary-q1#1(b) (8 marks): According to document A, what was the weather like?
+- history-pp-2011-ordinary-q1#1(c) (8 marks): From document A, what event took place on the morning of the march?
+- history-pp-2011-ordinary-q1#1(d) (8 marks): According to the documents A and B, how are some of the marchers armed?
+- history-pp-2011-ordinary-q1#1(e) (8 marks): According to documents A and B, what sort of instruments were played by the Apprentice Boys' bands?
+- history-pp-2011-ordinary-q1#2(a) (10 marks): Do documents A and B agree on the type of headwear worn by the Apprentice Boys? Explain your answer.
+- history-pp-2011-ordinary-q1#2(b) (10 marks): Which document, A or B, provides a greater understanding of the nature of the Apprentice Boys? Explain your answer.
+- history-pp-2011-ordinary-q1#3(a) (10 marks): Did the sermon, mentioned in document A, give reasonable advice? Explain your answer.
+- history-pp-2011-ordinary-q1#3(b) (10 marks): What advantage has a visual source, such as document B, compared with a written source, such as document A?
+- history-pp-2011-ordinary-q1#4 (20 marks): Why were the activities of the Apprentice Boys a source of tension in Derry?
+- history-pp-2022-higher-q1#1(a) (5 marks): In document A, why was the public meeting held? (Document A: Edward Daly's autobiographical extract on reaction in Derry to rumours that the second NI university would not be located in the city.)
+- history-pp-2022-higher-q1#1(b) (5 marks): In document A, what form of protest was decided upon by the University for Derry Committee? 
+- history-pp-2022-higher-q1#1(c) (5 marks): In document B, why was rage felt against the "Faceless Men"? (Document B: Inez McCormack's recollection of her student days in Derry.)
+- history-pp-2022-higher-q1#1(d) (5 marks): What lesson did the people of Derry learn, according to document B?
+- history-pp-2022-higher-q1#2(a) (10 marks): Do both documents agree on what was recommended by the Lockwood Committee and on the government's response to its recommendations? Refer to both documents in your answer.
+- history-pp-2022-higher-q1#2(b) (10 marks): Do both documents suggest that Nationalists and Unionists alike opposed Lockwood's recommendations? Refer to both documents in your answer.
+- history-pp-2022-higher-q1#3(a) (10 marks): In what ways does document A illustrate the value of an autobiography as historical source material? Make detailed reference to the document in your answer.
+- history-pp-2022-higher-q1#3(b) (10 marks): Would you consider that document B is an objective source? Give reasons for your answer, referring to the document.
+- history-pp-2022-higher-q1#4 (40 marks): How did the Coleraine controversy and other issues contribute to tension in Derry in the mid-to-late 1960s? (Note two parts.)
+- history-pp-2022-ordinary-q1#1(a) (8 marks): Why was the Lockwood Committee set up, according to document A?
+- history-pp-2022-ordinary-q1#1(b) (8 marks): Where did the public meeting take place, according to document A?
+- history-pp-2022-ordinary-q1#1(c) (8 marks): Into what room were the leaders of the demonstration brought, according to document B?
+- history-pp-2022-ordinary-q1#1(d) (8 marks): Who was the Prime Minister of Northern Ireland at this time?
+- history-pp-2022-ordinary-q1#1(e) (8 marks): What did the leaders of the demonstration hand over, according to document B?
+- history-pp-2022-ordinary-q1#2(a) (10 marks): Do both documents give reasons for the protest? Explain your answer, referring to both documents.
+- history-pp-2022-ordinary-q1#2(b) (10 marks): Do both documents agree on the destination of the motorcade and do they show that the motorcade was impressive? Explain your answer, referring to both documents.
+- history-pp-2022-ordinary-q1#3(a) (10 marks): How is it shown in document A that the writer took part in the protest? Refer to the document in your answer.
+- history-pp-2022-ordinary-q1#3(b) (10 marks): What is the value of the newspaper report in document B for a historian? Refer to the document in your answer.
+- history-pp-2022-ordinary-q1#4 (20 marks): Why was Coleraine, rather than Derry, chosen as the site of Northern Ireland's second university?
+- history-pp-2023-higher-q1#1(a) (5 marks): In document A, what signs of disruption did the writer see as he entered Belfast?
+- history-pp-2023-higher-q1#1(b) (5 marks): In document A, how were the UDA men dressed and armed?
+- history-pp-2023-higher-q1#1(c) (5 marks): In document B, what was the effect of power cuts on the Europa Hotel?
+- history-pp-2023-higher-q1#1(d) (5 marks): According to document B, why was the writer's mouth as dry as sawdust?
+- history-pp-2023-higher-q1#2(a) (10 marks): Do both documents give similar descriptions of the activities of the strike supporters? Explain your answer, referring to both documents.
+- history-pp-2023-higher-q1#2(b) (10 marks): Do both documents give similar descriptions of the response of the security forces to the presence of journalists? Explain your answer, referring to both documents.
+- history-pp-2023-higher-q1#3(a) (10 marks): What would you consider to be the value of document A as a historical source? Explain your answer, making reference to the document.
+- history-pp-2023-higher-q1#3(b) (10 marks): Would you consider document B to be an objective source? Give reasons for your answer, making reference to the document.
+- history-pp-2023-higher-q1#4 (40 marks): Why did the Sunningdale Agreement and the power-sharing executive, 1973-1974, prove so divisive?
+- history-pp-2023-ordinary-q1#1(a) (8 marks): According to document A, what was only six hours from total shutdown?
+- history-pp-2023-ordinary-q1#1(b) (8 marks): In document A, what was the state of the Belfast gas plant?
+- history-pp-2023-ordinary-q1#1(c) (8 marks): In document B, what was the state of factories and offices?
+- history-pp-2023-ordinary-q1#1(d) (8 marks): According to document B, what difficulties did motorists face?
+- history-pp-2023-ordinary-q1#1(e) (8 marks): According to document B, how was public health threatened?
+- history-pp-2023-ordinary-q1#2(a) (10 marks): Which document, A or B, describes the impact of the strike on agriculture in more detail? Refer to both documents in your answer.
+- history-pp-2023-ordinary-q1#2(b) (10 marks): Which document, A or B, indicates Faulkner's attitude to the London government? Refer to the relevant document in your answer.
+- history-pp-2023-ordinary-q1#3(a) (10 marks): Why are the memoirs of Brian Faulkner a useful historical source in relation to events in Northern Ireland in 1974? Refer to document A in your answer.
+- history-pp-2023-ordinary-q1#3(b) (10 marks): Is document B a primary or a secondary source? Give a reason for your answer.
+- history-pp-2023-ordinary-q1#4 (20 marks): What arguments were made for and/or against the Sunningdale Agreement?

@@ -69,6 +69,13 @@ function taggedParts(subject, chapter) {
   return { parts: out, offSpec };
 }
 
+// Keep only parts whose question is in one paper section (bank sectionId, e.g. hist-section1); no section keeps all.
+function inSection(parts, bank, section) {
+  if (!section) return parts;
+  const sec = new Map(bank.map((q) => [q.id, q.sectionId]));
+  return parts.filter((r) => sec.get(r.qid) === section);
+}
+
 function loadSeries(subject) {
   const f = p("drafts/lessons", subject, "series.json");
   return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : null;
@@ -92,4 +99,4 @@ function evidencePath(subject, chapter) { return p("drafts/lessons", subject, `$
 function buildDir(subject, id) { return p("drafts/lessons", subject, "_build", id); }
 function rel(f) { return path.relative(root, f); }
 
-module.exports = { root, p, fail, parseTarget, slug, loadBank, loadSkills, loadSkillTags, loadSubsections, taggedParts, loadSeries, lessonId, testId, lessonsSection, evidencePath, buildDir, rel };
+module.exports = { root, p, fail, parseTarget, slug, loadBank, loadSkills, loadSkillTags, loadSubsections, taggedParts, inSection, loadSeries, lessonId, testId, lessonsSection, evidencePath, buildDir, rel };

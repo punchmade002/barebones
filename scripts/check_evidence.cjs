@@ -1,5 +1,6 @@
 // Check a chapter's evidence file against the exam bank (COST_PLAYBOOK.md stage C1). Read-only unless --merge.
-//   node scripts/check_evidence.cjs <subject>/<chapter> [--merge] [--file <path>]
+//   node scripts/check_evidence.cjs <subject>/<chapter> [--merge] [--file <path>] [--section <sectionId>]
+// --section: only that paper section's parts are expected (same flag as evidence_bundle.cjs), so skipped parts are not missing.
 //   node scripts/check_evidence.cjs --self-test
 // Checks: every tagged part is present once (no extras); each part's marks line equals the bank's; scale and every other
 // field is filled (no <fill>, no UNREADABLE); each image is listed once, and every image of the chapter is listed.
@@ -71,11 +72,11 @@ function merge(subject, chapter, expected) {
 function main() {
   const args = process.argv.slice(2);
   if (args.includes("--self-test")) return selfTest();
-  const fi = args.indexOf("--file");
-  const { subject, chapter } = L.parseTarget(args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--file"));
+  const fi = args.indexOf("--file"), si = args.indexOf("--section"), section = si >= 0 ? args[si + 1] : null;
+  const { subject, chapter } = L.parseTarget(args.find((a, i) => !a.startsWith("--") && !["--file", "--section"].includes(args[i - 1])));
   if (!subject || !chapter) L.fail("usage: node scripts/check_evidence.cjs <subject>/<chapter> [--merge] [--file <path>]");
-  const expected = L.taggedParts(subject, chapter).parts;
-  if (!expected.length) L.fail(`no on-spec parts are tagged to ${subject}/${chapter}`);
+  const expected = L.inSection(L.taggedParts(subject, chapter).parts, L.loadBank(subject), section);
+  if (!expected.length) L.fail(`no on-spec parts are tagged to ${subject}/${chapter}${section ? ` in section ${section}` : ""}`);
   const file = fi >= 0 ? path.resolve(args[fi + 1]) : L.evidencePath(subject, chapter);
   if (args.includes("--merge")) { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, merge(subject, chapter, expected)); console.log(`merged into ${L.rel(file)}`); }
   if (!fs.existsSync(file)) L.fail(`${L.rel(file)} does not exist. Run the Haiku readers, then add --merge.`);
@@ -106,6 +107,12 @@ function selfTest() {
   assert.ok(r.errors.some((e) => /never listed: m\.webp/.test(e)) && r.errors.some((e) => /not from this chapter/.test(e)));
   r = checkAgainst(exp, parseEvidence(good.replace("10C (0, 4, 6, 10)", "10C (0, 4, 6, 8)")));
   assert.ok(r.warnings.some((w) => /tops out at 8/.test(w)) && !r.errors.length);
+  const essay = { key: "q6#(a)", qid: "q6", marks: 100, questionImages: ["e.webp"], schemeImages: [] };
+  const bank = [{ id: "q1", sectionId: "s1" }, { id: "q6", sectionId: "s2" }];
+  r = checkAgainst(L.inSection([...exp.map((x) => ({ ...x, qid: "q1" })), essay], bank, "s1"), parseEvidence(good));
+  assert.deepStrictEqual(r.errors, [], "--section: a skipped section's parts and images are not counted as missing");
+  r = checkAgainst([...exp, essay], parseEvidence(good));
+  assert.ok(r.errors.includes("missing part: q6#(a)"), "without --section they are");
   console.log("self-test ok");
 }
 main();

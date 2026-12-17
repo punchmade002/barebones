@@ -1,5 +1,5 @@
 // Build the chapter-evidence bundles for the Haiku image reader (COST_PLAYBOOK.md stage C1). Dry run by default.
-//   node scripts/evidence_bundle.cjs <subject>/<chapter> [--batch 8] [--write]
+//   node scripts/evidence_bundle.cjs <subject>/<chapter> [--batch 8] [--section <sectionId>] [--write]
 //   node scripts/evidence_bundle.cjs --self-test
 // Gathers every on-spec part tagged to the chapter: paper, year, level, marks, question and scheme image paths.
 // Parts of one question stay in one batch (so each image is listed once). Writes, with --write, to
@@ -61,8 +61,9 @@ function renderBatch(subject, chapter, k, qgroups) {
   return s;
 }
 
-function plan(subject, chapter, size) {
-  const { parts, offSpec } = L.taggedParts(subject, chapter);
+function plan(subject, chapter, size, section) {
+  const t = L.taggedParts(subject, chapter), offSpec = t.offSpec, parts = L.inSection(t.parts, L.loadBank(subject), section);
+  if (section && !parts.length) L.fail(`no parts of ${subject}/${chapter} are in section ${section} (the bank's sectionId, e.g. hist-section1).`);
   if (!parts.length) L.fail(`no on-spec parts are tagged to ${subject}/${chapter}. Check the chapter id (maths: a chapter in pipeline/requirements/maths/skills.json; others: the notesRefs prefix, e.g. bio25).`);
   return { parts, offSpec, groups: batches(parts, size) };
 }
@@ -72,15 +73,16 @@ function main() {
   if (args.includes("--self-test")) return selfTest();
   const write = args.includes("--write");
   const bi = args.indexOf("--batch"), size = bi >= 0 ? parseInt(args[bi + 1]) : 8;
-  const { subject, chapter } = L.parseTarget(args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--batch"));
+  const si = args.indexOf("--section"), section = si >= 0 ? args[si + 1] : null;
+  const { subject, chapter } = L.parseTarget(args.find((a, i) => !a.startsWith("--") && !["--batch", "--section"].includes(args[i - 1])));
   if (!subject || !chapter) L.fail("usage: node scripts/evidence_bundle.cjs <subject>/<chapter> [--batch 8] [--write]");
-  const { parts, offSpec, groups } = plan(subject, chapter, size);
+  const { parts, offSpec, groups } = plan(subject, chapter, size, section);
   const dir = L.buildDir(subject, chapter), imgs = new Set();
   const missing = [];
   parts.forEach((r) => [...r.questionImages, ...r.schemeImages].forEach((i) => { imgs.add(i); if (!fs.existsSync(L.p(i)) && !missing.includes(i)) missing.push(i); }));
   const byLevel = parts.reduce((a, r) => (a[r.level] = (a[r.level] || 0) + 1, a), {});
   const noScheme = [...new Set(parts.filter((r) => !r.schemeImages.length).map((r) => r.qid))];
-  console.log(`${subject}/${chapter}: ${parts.length} tagged parts (${Object.entries(byLevel).map(([k, v]) => `${k} ${v}`).join(", ")}), ${parts.reduce((t, r) => t + (r.marks || 0), 0)} marks, ${imgs.size} images, ${groups.length} batch(es) of about ${size} parts; ${offSpec.length} off-spec part(s) left out`);
+  console.log(`${subject}/${chapter}${section ? ` (section ${section})` : ""}: ${parts.length} tagged parts (${Object.entries(byLevel).map(([k, v]) => `${k} ${v}`).join(", ")}), ${parts.reduce((t, r) => t + (r.marks || 0), 0)} marks, ${imgs.size} images, ${groups.length} batch(es) of about ${size} parts; ${offSpec.length} off-spec part(s) left out`);
   if (missing.length) console.log(`WARNING: ${missing.length} image file(s) not on disk, e.g. ${missing[0]}`);
   if (noScheme.length) console.log(`WARNING: ${noScheme.length} question(s) with no scheme image: ${noScheme.slice(0, 3).join(", ")}`);
   groups.forEach((g, i) => {
@@ -90,7 +92,7 @@ function main() {
     if (write) { fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(file, text); }
   });
   if (write) {
-    fs.writeFileSync(path.join(dir, "evidence-parts.json"), JSON.stringify({ subject, chapter, parts, offSpecCount: offSpec.length }, null, 1));
+    fs.writeFileSync(path.join(dir, "evidence-parts.json"), JSON.stringify({ subject, chapter, section, parts, offSpecCount: offSpec.length }, null, 1));
     console.log(`wrote ${groups.length} bundle(s) and ${L.rel(path.join(dir, "evidence-parts.json"))}`);
   } else console.log("dry run: nothing written (add --write)");
 }
@@ -104,6 +106,9 @@ function selfTest() {
   assert.ok(text.includes("### q2#(a)") && text.includes("### q3#(a)") && text.includes("evidence-out-1.md"));
   assert.strictEqual((text.match(/question images: a\.webp/g) || []).length, 2, "images are listed once per question, not per part");
   assert.strictEqual(batches([], 8).length, 0);
+  const bank = [{ id: "q1", sectionId: "s1" }, { id: "q2", sectionId: "s2" }, { id: "q3", sectionId: "s1" }];
+  assert.deepStrictEqual(L.inSection(parts, bank, "s1").map((r) => r.key), ["q1#(a)", "q1#(b)", "q3#(a)"], "--section keeps that section's parts only");
+  assert.strictEqual(L.inSection(parts, bank, null).length, 5, "no --section keeps every part");
   console.log("self-test ok");
 }
 main();

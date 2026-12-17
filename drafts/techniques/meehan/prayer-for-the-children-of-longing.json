@@ -1,0 +1,362 @@
+{
+  "poet": "meehan",
+  "poem": "Prayer for the Children of Longing",
+  "positions": "words",
+  "whole": [
+    {
+      "technique": "Form and structure",
+      "note": "Free verse in the shape of a prayer, with no rhyme and with short stanzas built from repeated openings. The poem starts and ends on the same two lines, so it feels like a circle. In between it moves from the quiet of the forest to the harshness of the streets, and then to a blessing of the lost children."
+    },
+    {
+      "technique": "Tone",
+      "note": "The tone is reverent and tender, but there is anger and grief just under the surface. The speaker asks for calm and stillness, then lists the damage done to young people on the streets, and ends in hope. A reader can feel the move from plea to accusation to blessing."
+    }
+  ],
+  "notes": [
+    {
+      "technique": "Apostrophe",
+      "group": "figurative",
+      "note": "The poem begins by addressing a tree directly, as one would address a god in a prayer. It gives the tree a solemn, almost holy status in the middle of a city winter.",
+      "at": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "The tree is still full of life from the forest it came from. A living piece of nature is brought into the middle of the city, which sets up the contrast between forest calm and street danger.",
+      "at": [
+        [
+          2,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Refrain",
+      "group": "structure",
+      "note": "The opening lines come back as the closing lines. The poem is framed like a prayer that begins and ends in the same place, and the repeated winter and city pair together suggest both the cold season and a cold place.",
+      "at": [
+        [
+          3,
+          0,
+          5
+        ],
+        [
+          4,
+          0,
+          6
+        ],
+        [
+          35,
+          3,
+          5
+        ],
+        [
+          36,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The repeated request is the usual form of a prayer. The speaker asks, on behalf of everyone, for gifts that are gentle and still.",
+      "at": [
+        [
+          5,
+          0,
+          1
+        ],
+        [
+          8,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "technique": "Paradox",
+      "group": "figurative",
+      "note": "Ice and snow are usually cold and harsh, yet here they are asked for as clear and comforting. The speaker wants the numbing silence of winter as a kind of peace from the noise and pain of the city.",
+      "at": [
+        [
+          5,
+          2,
+          5
+        ],
+        [
+          6,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Personification",
+      "group": "figurative",
+      "note": "Trees are given a memory, as if the forest remembered calmer times. The cool, steady feeling of that memory is what she asks for.",
+      "at": [
+        [
+          7,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Sibilance",
+      "group": "sound",
+      "note": "The repeated s sounds hush the lines, so the reader hears the silence being asked for. Breathless snow suggests stillness in which nothing moves.",
+      "at": [
+        [
+          8,
+          4,
+          4
+        ],
+        [
+          9,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Pun",
+      "group": "figurative",
+      "note": "To freeze means to stop and to turn cold. She asks for the noise of the city to stop and for time to stand still while the children can be heard.",
+      "at": [
+        [
+          10,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Aural imagery",
+      "group": "imagery",
+      "note": "A list of sharp sounds stands for fear, emergency and trouble, from violence to the police. The urban noise is the opposite of the forest silence.",
+      "at": [
+        [
+          11,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "technique": "Rhyme",
+      "group": "sound",
+      "note": "The two short lines are tied by rhyme and a matching pattern, which makes them sound like a sharp strike. The needle suggests drug use, and the knife suggests violence and betrayal.",
+      "at": [
+        [
+          12,
+          2,
+          4
+        ],
+        [
+          13,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The second stanza mirrors the first and moves from hearing a song to catching a breath. A song is something we can hear from far away, and a breath is small and close, so the children seem more fragile and real. The phrase 'children of longing' is left open, so it can stand for any young person who wants love, home or escape.",
+      "at": [
+        [
+          14,
+          0,
+          5
+        ],
+        [
+          16,
+          0,
+          5
+        ],
+        [
+          15,
+          4,
+          6
+        ],
+        [
+          17,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "technique": "Anaphora",
+      "group": "structure",
+      "note": "The repeated opening builds a long list of what the streets did to the children, like a litany of charges. The pace is relentless, and the last line changes from 'that' to 'we', which turns the blame on the adults who sent them there.",
+      "at": [
+        [
+          19,
+          0,
+          2
+        ],
+        [
+          21,
+          0,
+          2
+        ],
+        [
+          23,
+          0,
+          2
+        ],
+        [
+          25,
+          0,
+          2
+        ],
+        [
+          28,
+          0,
+          2
+        ],
+        [
+          29,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Personification",
+      "group": "figurative",
+      "note": "The streets are described as acting like enemies or bad hosts who defeat, fail to shelter and wear people out. This makes the streets responsible, and the language of hard labour suggests young lives worn down.",
+      "at": [
+        [
+          19,
+          3,
+          4
+        ],
+        [
+          21,
+          4,
+          5
+        ],
+        [
+          28,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Pun",
+      "group": "figurative",
+      "note": "The everyday idiom means to defeat someone, but kneeling is also the posture of prayer. In a poem that is itself a prayer, the line holds both meanings together.",
+      "at": [
+        [
+          20,
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "The streets work like a magician who casts a spell. It suggests that the children were drawn in and trapped, as if enchanted.",
+      "at": [
+        [
+          22,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Idiom",
+      "group": "figurative",
+      "note": "The slang phrase links to drugs and to overwhelming experience. The casual wording, used for something so damaging, adds to the sadness.",
+      "at": [
+        [
+          23,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Diction",
+      "group": "structure",
+      "note": "'Saving' is a religious word as well as a rescuing one. The adults wanted to save the children, but the streets had taken them beyond reach, which carries a hint of guilt.",
+      "at": [
+        [
+          24,
+          4,
+          9
+        ]
+      ]
+    },
+    {
+      "technique": "Contrast",
+      "group": "structure",
+      "note": "The opposite words 'everything' and 'nothing' sit on two short lines. Because the second line is so blunt, the broken promise of the streets hits hard.",
+      "at": [
+        [
+          26,
+          1,
+          3
+        ],
+        [
+          27,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The repeated blessing turns from accusing to hopeful. The names of the lost children become part of the natural world, in wind, river and song, and the last line calls them the holiest prayers, so the poem builds to a climax.",
+      "at": [
+        [
+          30,
+          0,
+          3
+        ],
+        [
+          31,
+          0,
+          3
+        ],
+        [
+          32,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "Light words gather at the end, from stars and moon to the lights of the tree. After so much noise and darkness the poem ends in a soft glow, suggesting comfort and hope for the children.",
+      "at": [
+        [
+          33,
+          0,
+          2
+        ],
+        [
+          34,
+          0,
+          5
+        ]
+      ]
+    }
+  ]
+}
