@@ -149,7 +149,11 @@ function fingerprints(file) {
     Object.assign(LINES, all);
   } finally { fs.rmdirSync(lock); }
   fs.unlinkSync(file);
-  return lines.length;
+  // Typos travel between sites (two copied "amoong"), so name words no dictionary knows for a second look
+  let dict = null;
+  try { dict = new Set(fs.readFileSync("/usr/share/dict/words", "utf8").toLowerCase().split("\n")); } catch {}
+  const odd = dict ? [...new Set(pair.lines.flatMap(fpWords))].filter((x) => !/\d/.test(x) && !dict.has(x) && !dict.has(x.replace(/'s$|s$|es$|ed$|d$|ing$|'d$|ly$|er$|est$/, ""))) : [];
+  return { count: lines.length, odd };
 }
 
 function resolve(file) {
@@ -219,7 +223,9 @@ if (require.main === module) {
       const { out, shown } = convert(file);
       console.log(`Converted ${path.relative(ROOT, out)} to word counts and deleted the working file. Highlights now cover:\n${shown.join("\n")}`);
     } else if (flag === "--fingerprint") {
-      console.log(`Recorded ${fingerprints(file)} line fingerprints in english-lines.js and deleted the working file`);
+      const { count, odd } = fingerprints(file);
+      console.log(`Recorded ${count} line fingerprints in english-lines.js and deleted the working file`);
+      if (odd.length) console.log(`Not in the dictionary (fine if they're names, dialect or coinages; a typo shared by both copies needs a third copy and a rerun): ${odd.join(", ")}`);
     } else if (flag === "--resolve") {
       console.log(`Wrote ${path.relative(ROOT, resolve(file))} (positions only) and deleted the working file`);
     } else {
