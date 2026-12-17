@@ -14304,6 +14304,392 @@ window.ENGLISH_TECHNIQUES = {
     }
    ]
   },
+  "Day Trip to Donegal": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "Five six-line stanzas, and each one ends on a rhyming pair. Some of those are full rhymes and one, the pair ending the second stanza, is only a half rhyme. The neat, tidy rhymes sit oddly against the fear in the last two stanzas, as if the speaker is trying to keep control."
+    },
+    {
+     "technique": "Structure",
+     "note": "The first three stanzas are an ordinary day out, told with \"we\". The fourth turns at \"That night\" and moves inside the speaker's head, and the fifth leaves him alone at sea. It reads like a dream or nightmare, but the poem never says so."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone starts casual and a little wry, like someone reporting a day trip. It grows darker with each stanza and ends in helplessness and self-blame."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The same pattern repeats like a checklist of chores and visits. It makes the day sound routine and flat, which sets up how sharply the night will break it.",
+     "at": [
+      [
+       2,
+       6,
+       8
+      ],
+      [
+       3,
+       1,
+       4
+      ],
+      [
+       3,
+       6,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "The speaker claims the hills are greener than anywhere on earth. The exaggeration sounds warm and a little teasing, like local pride, but the next lines turn the mood grey.",
+     "at": [
+      [
+       4,
+       7,
+       8
+      ],
+      [
+       5,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The hard g sounds pile up and make the sea sound heavy and unwelcoming. \"Grave\" means serious here, but it also hints at death.",
+     "at": [
+      [
+       5,
+       7,
+       7
+      ],
+      [
+       6,
+       0,
+       0
+      ],
+      [
+       6,
+       5,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Pathetic fallacy",
+     "group": "figurative",
+     "note": "The sea is described as grim, as if it had a mood. The landscape reflects the unease that is coming, even though the day is still calm.",
+     "at": [
+      [
+       6,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Word choice",
+     "group": "imagery",
+     "note": "An enclave is a small area cut off inside a larger one. The word suggests a place set apart and closed in, which fits the poem's feelings of isolation.",
+     "at": [
+      [
+       6,
+       8,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "You can see the silver flash of the fish and feel their wriggling. The image is lively but also uncomfortable, because the movement is the fish dying.",
+     "at": [
+      [
+       8,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The catch is worth far more in the city than at the pier. This suggests the people who do the hard work in this remote place get little for it.",
+     "at": [
+      [
+       9,
+       0,
+       3
+      ],
+      [
+       9,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The phrase makes the catching and dying feel endless and unchanging. It gives the sense of a cycle nobody can stop.",
+     "at": [
+      [
+       10,
+       6,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "The word sounds like fish slapping against wood. It helps you hear the deck as well as see it.",
+     "at": [
+      [
+       11,
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The dying fish are given human feelings. This makes the scene sad and slightly absurd, and it prepares us for the speaker's own suffering in the last stanza.",
+     "at": [
+      [
+       12,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The suburbs are described as sunk, as if under water. It is a quiet hint of the sea, which will flood into the speaker's mind in the next stanza.",
+     "at": [
+      [
+       16,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The wind is shrugged off by the sleeping suburbs, but it comes back at the end as an enemy. The speaker is awake and exposed to the same weather that the sleepers ignore.",
+     "at": [
+      [
+       16,
+       5,
+       7
+      ],
+      [
+       30,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "A casual goodnight is the last normal moment of the day. The poem then turns inward, and the sea moves from outside the speaker to inside his head.",
+     "at": [
+      [
+       19,
+       4,
+       4
+      ],
+      [
+       20,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "His head is treated like a shore that the sea beats against. It shows a worry or fear that keeps coming back, slowly and without rest.",
+     "at": [
+      [
+       20,
+       5,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The soft repeated s gives the sound of waves lapping. It makes the pressure feel gentle and unstoppable at once.",
+     "at": [
+      [
+       20,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Erosion is the slow wearing away of rock by water. Here it stands for something wearing down the speaker's mind and confidence, too gradual to measure or stop.",
+     "at": [
+      [
+       21,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The sea pours into a skull, and the harbour wall is called a spine. Body parts and landscape merge, so the speaker's mind and the coast become one threatened place.",
+     "at": [
+      [
+       22,
+       0,
+       3
+      ],
+      [
+       23,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The sea mutters like a menacing person who will not say outright what it intends. The threat is low and constant rather than loud.",
+     "at": [
+      [
+       24,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Pun",
+     "group": "figurative",
+     "note": "He is literally at sea, but \"at sea\" also means lost and confused. The setting and his state of mind are the same thing.",
+     "at": [
+      [
+       25,
+       5,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "Negatives stack up one after another: no skill, no one to help, no rescue. The list makes his helplessness feel total.",
+     "at": [
+      [
+       26,
+       0,
+       3
+      ],
+      [
+       26,
+       4,
+       4
+      ],
+      [
+       27,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The hard c sounds are harsh and spat out. They fit a man angrily blaming himself.",
+     "at": [
+      [
+       28,
+       0,
+       0
+      ],
+      [
+       28,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The weather is spiteful, as if it held a grudge, and he tries to make peace with it. The weather has become a hostile person he cannot win over.",
+     "at": [
+      [
+       30,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Closing couplet",
+     "group": "structure",
+     "note": "The poem ends on a full rhyme, which gives a final closed feeling. Nothing is solved, but his struggle ends with the word for something useless.",
+     "at": [
+      [
+       29,
+       4,
+       4
+      ],
+      [
+       30,
+       6,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Pronoun shift",
+     "group": "structure",
+     "note": "The day is told with \"we\", so the speaker has company. In the last stanza it is only \"I\", and he is utterly alone.",
+     "at": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       13,
+       0,
+       0
+      ],
+      [
+       15,
+       2,
+       2
+      ],
+      [
+       25,
+       2,
+       2
+      ]
+     ]
+    }
+   ]
+  },
   "Ecclesiastes": {
    "whole": [
     {
@@ -15984,6 +16370,532 @@ window.ENGLISH_TECHNIQUES = {
     }
    ]
   },
+  "Cora, Auntie": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "Free verse with no regular rhyme or line length, and dashes that cut in and break the thought mid-line. It sounds like someone talking about a loved one and catching themselves, laughing and grieving at once."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem starts near the end of Cora's life, jumps back to a night in 1961 when she is young, then follows the speaker as a child hunting for fallen sequins. It ends in the present with the speaker opening a box of them, so the poem moves between her death, her youth and the speaker's memory."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone is a tribute that is funny, fierce and loving, never self-pitying. Cora meets death with humour, and the speaker honours her in the same spirit."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "Death is an opponent that Cora outstares, like someone in a face-off. The poem opens in the middle of the action and shows her courage straight away.",
+     "at": [
+      [
+       1,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Parallel",
+     "group": "structure",
+     "note": "One bottle is medicine for pain and the other is whiskey for pleasure. The matching phrases show a woman fighting death with both comfort and fun, in a way that is darkly funny.",
+     "at": [
+      [
+       2,
+       1,
+       4
+      ],
+      [
+       3,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "Death is named again and again, with a capital letter, as if he were a character. Each time Cora is in a different pose: laughing, teasing, grinning back.",
+     "at": [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       2,
+       2
+      ],
+      [
+       12,
+       1,
+       1
+      ],
+      [
+       13,
+       3,
+       3
+      ],
+      [
+       21,
+       6,
+       6
+      ],
+      [
+       27,
+       4,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Death is pictured as a doorway, and Cora's love holds her on the near side. The line break leaves her hanging at the edge, which shows how close she was.",
+     "at": [
+      [
+       5,
+       4,
+       6
+      ],
+      [
+       6,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "Her body is wasting like a dying plant, yet her hair grows back thick and curly like a girl's. Illness and youth sit side by side, which suggests how she stayed full of life.",
+     "at": [
+      [
+       7,
+       1,
+       3
+      ],
+      [
+       9,
+       2,
+       4
+      ],
+      [
+       10,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The idea of being a girl returns like a refrain. Even when she is old and ill, Cora keeps the spirit of youth, and her name means maiden.",
+     "at": [
+      [
+       10,
+       5,
+       8
+      ],
+      [
+       11,
+       0,
+       2
+      ],
+      [
+       22,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Her humour is a lance and she is a knight jousting against Death. It turns a sick woman into a brave, slightly comic hero.",
+     "at": [
+      [
+       12,
+       2,
+       4
+      ],
+      [
+       13,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "A scourge is a terror, and here it is attached to an invalid scooter. The mock-heroic exaggeration is funny and shows that illness never slowed her spirit.",
+     "at": [
+      [
+       14,
+       0,
+       2
+      ],
+      [
+       15,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "The Christian image of suffering is brought in and then turned down. Cora's pain is real but she is not presented as a victim; the glory is in her voice and spirit.",
+     "at": [
+      [
+       18,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The blunt, ugly phrase refuses to soften what illness did to her body. The poem is honest about the decay while still celebrating her.",
+     "at": [
+      [
+       20,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "A rictus is a fixed grin, like a skull's. Cora grins back, so she meets Death as an equal and with the same defiant smile.",
+     "at": [
+      [
+       21,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "Her name is traced back to Greek, meaning maiden. A death who desires a maiden recalls the old story of Persephone, also called Kore, who was taken by the god of the dead.",
+     "at": [
+      [
+       23,
+       2,
+       4
+      ],
+      [
+       27,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Spring and summer images are packed into a single line. They link her name to growth and life, which makes her death seem even more of a loss.",
+     "at": [
+      [
+       24,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The stars are compared to sequins scattered on velvet. The comparison joins the sky to Cora's glittering dress and sets up the sequins that run through the rest of the poem.",
+     "at": [
+      [
+       29,
+       0,
+       2
+      ],
+      [
+       30,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Tense shift",
+     "group": "structure",
+     "note": "A single word sets off a leap back to 1961, now in the present tense. Cora is suddenly young and alive in front of us, as if the memory were happening again.",
+     "at": [
+      [
+       31,
+       0,
+       0
+      ],
+      [
+       32,
+       0,
+       3
+      ],
+      [
+       33,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The doubled phrase gives the sense of a slow turning dance. Its circles are echoed later when the speaker orbits the table.",
+     "at": [
+      [
+       36,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "A chain of red comparisons moves from sweet things such as berries and lips to blood. Red here covers youth and desire but also violence, pain and loss, so the happy scene has a darker side.",
+     "at": [
+      [
+       37,
+       1,
+       4
+      ],
+      [
+       38,
+       0,
+       5
+      ],
+      [
+       40,
+       0,
+       5
+      ],
+      [
+       41,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Parallel",
+     "group": "structure",
+     "note": "Red sequins sewn on a white dress are matched by a red pen on white paper. Writing the poem is another act of sewing, and it keeps Cora's glitter alive.",
+     "at": [
+      [
+       35,
+       5,
+       7
+      ],
+      [
+       42,
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The poem is caught from a stream of constant change, like grabbing something that is slipping past. It shows the speaker working to hold on to the past before it disappears.",
+     "at": [
+      [
+       43,
+       1,
+       4
+      ],
+      [
+       44,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Listing",
+     "group": "structure",
+     "note": "Naming the women one by one honours them and gives each a place in the family. The poem becomes a tribute to a line of women, not only to Cora.",
+     "at": [
+      [
+       46,
+       0,
+       2
+      ],
+      [
+       47,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Extended metaphor",
+     "group": "figurative",
+     "note": "Starlight takes years to arrive, so the women's light is only now reaching the speaker. Understanding what they meant to her has come late, and the stars are also the sequins.",
+     "at": [
+      [
+       48,
+       0,
+       4
+      ],
+      [
+       49,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The speaker is now a small child circling and then sitting under the table where Cora stood. The present tense puts her back inside the memory, with a child's joy and wonder.",
+     "at": [
+      [
+       50,
+       0,
+       3
+      ],
+      [
+       51,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated word gives a sense of things left untouched while time passes. The room waits as though Cora might still return.",
+     "at": [
+      [
+       53,
+       0,
+       0
+      ],
+      [
+       54,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "These are good-luck charms, and the poem calls them emblems of luck and access. They stand for the hope that Cora would find a better life in England, and they are all that remains of her.",
+     "at": [
+      [
+       55,
+       0,
+       2
+      ],
+      [
+       56,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The hard c sounds fit the small, scratchy places the child searches. The common phrase also gives the hunt a playful, childlike feel.",
+     "at": [
+      [
+       60,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated opening word builds a list of hiding places as the child searches everywhere. The torn sofa and armchair also show a poor, worn household, in which every sequin was a small treasure.",
+     "at": [
+      [
+       61,
+       0,
+       2
+      ],
+      [
+       63,
+       0,
+       5
+      ],
+      [
+       64,
+       0,
+       5
+      ],
+      [
+       65,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The mouse is given shyness, as if it were a timid neighbour. The gentle humour ends the list with a warm, playful touch.",
+     "at": [
+      [
+       66,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "Everything she gathers is odd, single or broken: leftover pieces without their partners. They suggest a life that is incomplete but still sparkles.",
+     "at": [
+      [
+       67,
+       1,
+       5
+      ],
+      [
+       68,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The little glittering bits are treated as money, the only wealth Cora left behind. The poem ends by naming her as an emigrant soul, which sums up what the box holds.",
+     "at": [
+      [
+       71,
+       0,
+       1
+      ],
+      [
+       72,
+       0,
+       3
+      ]
+     ]
+    }
+   ]
+  },
   "Death of a Field": {
    "whole": [
     {
@@ -16357,6 +17269,345 @@ window.ENGLISH_TECHNIQUES = {
        39,
        1,
        7
+      ]
+     ]
+    }
+   ]
+  },
+  "Hearth Lesson": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "Free verse with no regular rhyme, apart from the couplet when the flames appear. The long, rolling sentence of the parents' row contrasts with the short, plain lines that end the poem."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem moves from two everyday sayings about money, to a child watching her parents' rows, to the single evening when her mother burns the wages. The row builds and builds, and then one silent act ends it."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone starts wry and comic, with parents as warring gods, and darkens as the money problem is understood. It ends in a mix of awe, sadness and quiet pride at the mother's act."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Pun",
+     "group": "figurative",
+     "note": "The two sayings about money are only ordinary figures of speech until the end, when the mother literally burns the wages. The opening phrases quietly set up what is coming.",
+     "at": [
+      [
+       2,
+       0,
+       2
+      ],
+      [
+       2,
+       3,
+       5
+      ],
+      [
+       28,
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Setting",
+     "group": "imagery",
+     "note": "A real Dublin street and a small flat root the poem in a particular working-class home. The child is crouched by the fire, small and watching.",
+     "at": [
+      [
+       4,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Allusion",
+     "group": "figurative",
+     "note": "The parents are compared to the king and queen of the Greek gods. It makes their rows seem huge and dramatic, and also funny, and it is how a child might make sense of frightening adults.",
+     "at": [
+      [
+       5,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Zeus threw thunderbolts, so the father's angry outbursts are thunder and lightning. The image shows noise, fear and the whole house shaking.",
+     "at": [
+      [
+       6,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "Her look is said to kill. It is an exaggeration, but it shows that the mother could match her husband without a single word.",
+     "at": [
+      [
+       7,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Extended metaphor",
+     "group": "figurative",
+     "note": "See and raise are card-game words. Each parent tops the other's accusation, like players raising the stakes in a bluff.",
+     "at": [
+      [
+       9,
+       1,
+       2
+      ],
+      [
+       10,
+       0,
+       2
+      ],
+      [
+       12,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Direct speech",
+     "group": "structure",
+     "note": "The mother's retort brings in her own voice, and the animal noise turns the insult into a joke. It shows how sharp and witty the couple's fights could be.",
+     "at": [
+      [
+       11,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The child is every part of the tennis game: the net in the middle, the umpire who has to judge, and the court itself. The parents' accusations fly over her head, so she is caught in the middle and also powerless.",
+     "at": [
+      [
+       15,
+       1,
+       4
+      ],
+      [
+       16,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated phrase shows an adult looking back at what she understood even as a child. It sounds both wise and a little sad.",
+     "at": [
+      [
+       17,
+       0,
+       1
+      ],
+      [
+       21,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "The speaker says even the shouting was better than silence. Unspoken resentment is the real hell.",
+     "at": [
+      [
+       18,
+       5,
+       7
+      ],
+      [
+       19,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Direct speech",
+     "group": "structure",
+     "note": "The parents speak to each other through their child. It shows her role as go-between and how far apart they had grown.",
+     "at": [
+      [
+       20,
+       1,
+       3
+      ],
+      [
+       20,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The word \"but\" breaks off the stories of the rows. An ordinary teatime is about to turn into the strangest moment of the child's life.",
+     "at": [
+      [
+       24,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "She carefully smooths each note before burning it. The care makes the destruction more shocking and shows the money mattered to her.",
+     "at": [
+      [
+       26,
+       1,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The line breaks on \"then\", so the reader waits a beat for what she does. The pause matches the quiet before she acts.",
+     "at": [
+      [
+       26,
+       7,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The burning notes produce bright, unnatural colours. Beauty comes out of something sad, and it holds the child's attention in a dull room.",
+     "at": [
+      [
+       29,
+       3,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "The matching rhyme in the middle of the poem makes the fire seem like a staged performance. It is the only place the rhyme is this clear.",
+     "at": [
+      [
+       29,
+       7,
+       7
+      ],
+      [
+       30,
+       5,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Alchemy was the old dream of turning ordinary metal into gold. Here the wages are turned into coloured flame, so it is magical but also useless, since the money is gone.",
+     "at": [
+      [
+       30,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Understatement",
+     "group": "structure",
+     "note": "After all the noisy rows, she speaks calmly. The plain words carry more weight than any shouting.",
+     "at": [
+      [
+       31,
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Double meaning",
+     "group": "figurative",
+     "note": "She means the wages are not enough to live on. The words could also mean that the marriage or the life they had was not enough.",
+     "at": [
+      [
+       31,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Direct statement",
+     "group": "structure",
+     "note": "The short line shows the whole family understood. There is no argument left, only shared recognition.",
+     "at": [
+      [
+       32,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The flames fly up the chimney like caged birds. They are wild and beautiful, and might suggest the mother's own trapped spirit.",
+     "at": [
+      [
+       34,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Personification",
+     "group": "figurative",
+     "note": "The shadows jump like dancers, so the room comes alive. The ordinary kitchen becomes a theatre for her act.",
+     "at": [
+      [
+       35,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Idiom",
+     "group": "figurative",
+     "note": "She has the last word without saying anything, because her act speaks for her. The silent ending is the opposite of the earlier shouting, and it makes her the winner of the row.",
+     "at": [
+      [
+       36,
+       1,
+       5
       ]
      ]
     }
@@ -17258,6 +18509,667 @@ window.ENGLISH_TECHNIQUES = {
        27,
        1,
        3
+      ]
+     ]
+    }
+   ]
+  },
+  "The Pattern": {
+   "whole": [
+    {
+     "technique": "Form and rhyme",
+     "note": "The opening lines rhyme in a neat pattern, but the poem soon loosens into free verse with uneven lines and only the odd rhyme. It sounds like someone remembering, not a planned speech."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem moves between the grown-up speaker's present, short scenes from childhood, and the mother's own story told in her words. Each memory is built around a household task such as scrubbing, sewing, knitting or winding wool."
+    },
+    {
+     "technique": "Tone",
+     "note": "The speaker is torn. There is resentment and distance, but also tenderness, regret and a late understanding of her mother. It is never a simple tribute and never simple anger."
+    },
+    {
+     "technique": "Title and theme",
+     "note": "A pattern is both a knitting pattern and the fixed path of a woman's life. The speaker wants to know whether she must repeat her mother's pattern, and the final line hands the choice back to the reader."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Listing",
+     "group": "structure",
+     "note": "Three small things are all the mother left: her work, her marriage and a few memories. The short list shows how little the speaker has to hold on to.",
+     "at": [
+      [
+       2,
+       0,
+       2
+      ],
+      [
+       2,
+       3,
+       5
+      ],
+      [
+       3,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The speaker remembers the pain of a slap instead of something loving. The physical sting suggests that this memory is as strong as any object she inherited.",
+     "at": [
+      [
+       3,
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Arguments between mother and daughter are called wars. It shows how fierce and ongoing the conflict was.",
+     "at": [
+      [
+       4,
+       4,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Rhyme",
+     "group": "sound",
+     "note": "The rhymes link the mother's belongings to the fights, and the wedding band to the hand that hit. All that remains of her ties together what she owned and how they clashed.",
+     "at": [
+      [
+       1,
+       7,
+       7
+      ],
+      [
+       4,
+       7,
+       7
+      ],
+      [
+       2,
+       5,
+       5
+      ],
+      [
+       3,
+       8,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Direct statement",
+     "group": "structure",
+     "note": "The line is offered as something people say, but it names the idea of fate that the poem will question. It suggests a daughter is expected to end up like her mother.",
+     "at": [
+      [
+       6,
+       3,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Direct statement",
+     "group": "structure",
+     "note": "The bitterness softens into plain regret. The speaker admits she wishes her mother had lived long enough for them to start again as equals.",
+     "at": [
+      [
+       7,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Roles are described as tags, like labels stuck onto a person. The speaker wishes they could have met as two women, free of those labels.",
+     "at": [
+      [
+       9,
+       3,
+       6
+      ],
+      [
+       10,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Euphemism",
+     "group": "figurative",
+     "note": "Death is described as a journey to an unknown place. The casual, blunt phrase hides pain and shows the speaker's distance and bewilderment, while the exact age gives a sense of how young she was.",
+     "at": [
+      [
+       11,
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Understatement",
+     "group": "structure",
+     "note": "She says this flatly, with no explanation. The plain tone hints at guilt and at a grief she has not dealt with.",
+     "at": [
+      [
+       12,
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The poem moves from adult reflection to a childhood memory. The \"she'd\" shows this was a regular routine, not a single event.",
+     "at": [
+      [
+       13,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "Knees appear three times: sore from scrubbing, brought down by history, and the place where the child is landed. They link the mother's hard work, her defeat as a woman of her time, and the child's closeness to her.",
+     "at": [
+      [
+       14,
+       7,
+       8
+      ],
+      [
+       24,
+       6,
+       7
+      ],
+      [
+       88,
+       5,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The smell is one pleasant detail in a hard job. It stays in the memory as a trace of the mother's care.",
+     "at": [
+      [
+       16,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Percolate is what coffee does, slowly seeping through. The word shows how small the flat is, with the smell reaching every room.",
+     "at": [
+      [
+       17,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Alliteration",
+     "group": "sound",
+     "note": "The repeated b sounds are heavy and blunt. A brood is a group of young animals, and the children are shut away like them.",
+     "at": [
+      [
+       18,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "Three questions in a row are never answered. The speaker wonders whether her mother ever saw herself as a person instead of just a worker and a mother, and the questions move from the mother to the speaker herself.",
+     "at": [
+      [
+       20,
+       0,
+       5
+      ],
+      [
+       21,
+       0,
+       4
+      ],
+      [
+       22,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Catching a glimpse of yourself is compared to catching something with a net. It makes a person's true self seem small, bright and hard to hold.",
+     "at": [
+      [
+       21,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Parallel",
+     "group": "structure",
+     "note": "The speaker sees that she has inherited her mother's gesture of resignation. It begins to link the two women, which is what the poem fears and explores.",
+     "at": [
+      [
+       23,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The children are like planets circling their mother, the centre of the family. It is an affectionate memory that also shows how much the household revolved around her.",
+     "at": [
+      [
+       26,
+       5,
+       7
+      ],
+      [
+       27,
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The deep red cloth is a rich colour in a plain flat. It contrasts with her usual sensible shades later and lights up the scene.",
+     "at": [
+      [
+       28,
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Dialect",
+     "group": "structure",
+     "note": "The mother's words are in everyday Dublin speech. Her voice comes alive and sounds real, and the story feels like something told across the table.",
+     "at": [
+      [
+       35,
+       10,
+       11
+      ],
+      [
+       37,
+       0,
+       1
+      ],
+      [
+       46,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The grandfather's treatment of his daughter is violent and humiliating. Hearing the story helps the speaker understand where the mother's own harshness might come from.",
+     "at": [
+      [
+       38,
+       1,
+       6
+      ],
+      [
+       42,
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Parallel",
+     "group": "structure",
+     "note": "In both memories a face is struck or scrubbed by a parent. The echo suggests violence being handed from one generation to the next, a pattern in its own right.",
+     "at": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       45,
+       6,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Irony",
+     "group": "structure",
+     "note": "The mother promises to protect her daughter, though the poem began with her hitting that daughter. Protective love and anger seem to exist side by side in her.",
+     "at": [
+      [
+       47,
+       7,
+       12
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "St Christopher is the patron saint of travellers. The mother sends her daughter to school with this protection, as though school were a dangerous voyage.",
+     "at": [
+      [
+       51,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The first day at school is compared to setting out on a great voyage. It shows how big the unknown felt to the child and how seriously her mother took it.",
+     "at": [
+      [
+       52,
+       0,
+       4
+      ],
+      [
+       53,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The child was ashamed of the dress, while the grown woman understands that it was made with love. Her hindsight is set against the child's feelings.",
+     "at": [
+      [
+       54,
+       5,
+       7
+      ],
+      [
+       55,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Extended metaphor",
+     "group": "figurative",
+     "note": "Sewing words are used for exploring the city. The child is working out the world as if fitting a garment, so her mother's craft shapes how she sees.",
+     "at": [
+      [
+       56,
+       9,
+       11
+      ],
+      [
+       57,
+       6,
+       8
+      ],
+      [
+       58,
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The river seems alive, like a pulse, and ships move in and out. Both suggest a way out of the poor flat and into the wider world.",
+     "at": [
+      [
+       60,
+       4,
+       7
+      ],
+      [
+       61,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Listing",
+     "group": "structure",
+     "note": "These faraway names sound exotic and magical to a child who has not left her own neighbourhood. They show how big her dreams were.",
+     "at": [
+      [
+       63,
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "In the photo the mother seems to belong somewhere calm and beautiful, far from the cramped flat. It is a moment that shows what her life might have been.",
+     "at": [
+      [
+       65,
+       4,
+       6
+      ],
+      [
+       66,
+       5,
+       8
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Her own shadow covers her like a cloak. It suggests she is lost in her inner self, closed off from everyone, which is the true self the speaker asked about.",
+     "at": [
+      [
+       68,
+       7,
+       7
+      ],
+      [
+       69,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The repeated word makes the line sound like a sigh. The world seems to have slipped away from her before her life has ended.",
+     "at": [
+      [
+       70,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Onomatopoeia",
+     "group": "sound",
+     "note": "The word sounds like hard needles knocking together. It brings the mother's busy, tense knitting into the room.",
+     "at": [
+      [
+       72,
+       5,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Aural imagery",
+     "group": "sound",
+     "note": "The only sounds are small ones, a coal settling and the mother muttering. The quiet makes her frustration with the work seem private and real.",
+     "at": [
+      [
+       73,
+       4,
+       6
+      ],
+      [
+       74,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Double meaning",
+     "group": "figurative",
+     "note": "Literally she has reached a difficult spot in the knitting. It also reflects the hard place she herself is in, bound to a fixed pattern of life.",
+     "at": [
+      [
+       75,
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The colours are dull and practical, and the capital letters make them sound like labels. They show a woman who made do and played safe, and they contrast with the crimson and with the speaker's dream.",
+     "at": [
+      [
+       76,
+       2,
+       3
+      ],
+      [
+       77,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The daughter dreams of a colour so pure that it turns into language. It suggests her way forward is through words, which is a different kind of making from her mother's.",
+     "at": [
+      [
+       79,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The child kneels with her hands held out while her mother winds the wool. It shows obedience and the mother's control, but also a rare quiet closeness.",
+     "at": [
+      [
+       80,
+       1,
+       4
+      ],
+      [
+       82,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Simile",
+     "group": "figurative",
+     "note": "The kite swims and the fish flies, so sky and water are swapped. It captures a child's wandering imagination, which floats off when she should be paying attention.",
+     "at": [
+      [
+       84,
+       2,
+       5
+      ],
+      [
+       86,
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The mother pulls the dreaming child back like a kite on a string or a fish on a line. It is loving and controlling at once.",
+     "at": [
+      [
+       87,
+       3,
+       6
+      ],
+      [
+       88,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The mother's eyes are said to have flames in them. It shows her fierce spirit and temper, which the child both feared and admired.",
+     "at": [
+      [
+       89,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "The poem ends with the title idea. The mother wants to teach her daughter the knitting pattern and, by extension, the pattern of a woman's life. The speaker leaves open whether she will follow it.",
+     "at": [
+      [
+       91,
+       3,
+       5
       ]
      ]
     }
@@ -21032,6 +22944,337 @@ window.ENGLISH_TECHNIQUES = {
        27,
        3,
        6
+      ]
+     ]
+    }
+   ]
+  },
+  "The Roofwalker": {
+   "whole": [
+    {
+     "technique": "Form",
+     "note": "Free verse with no rhyme and uneven stanzas: a long opening description, a short three-line stanza where the speaker steps in, and a long final stanza of questions and confession. Without a neat pattern, the poem sounds like a mind working something out."
+    },
+    {
+     "technique": "Structure",
+     "note": "The poem opens with a scene of builders on a roof at dusk, then turns at the first \"I\" and becomes about the speaker's own life. The building site becomes a picture of her situation."
+    },
+    {
+     "technique": "Tone",
+     "note": "The tone begins in tense watchfulness, becomes doubtful and questioning, and ends in uneasy self-exposure. She is honest about being in the wrong place with the wrong tools, but she does not give up."
+    }
+   ],
+   "notes": [
+    {
+     "technique": "Symbolism",
+     "group": "imagery",
+     "note": "The unfinished houses suggest a life or plan not yet complete. They also prepare for the roof she has built but cannot live under.",
+     "at": [
+      [
+       1,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "The noise has stopped and the ropes hang loose. The stillness feels like the pause before something happens, so it is tense and not peaceful.",
+     "at": [
+      [
+       4,
+       0,
+       3
+      ],
+      [
+       5,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Seen against the sky at dusk, the workers look huge. They seem heroic but also exposed up there, and the speaker is about to compare herself to them.",
+     "at": [
+      [
+       6,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "technique": "Extended metaphor",
+     "group": "figurative",
+     "note": "The roof becomes a ship's deck, with a tilting deck, a ripped sail and a burning deck. Together they build a picture of a vessel in trouble, and the people on it are in danger.",
+     "at": [
+      [
+       7,
+       1,
+       3
+      ],
+      [
+       10,
+       1,
+       3
+      ],
+      [
+       12,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "Night is a huge wave about to crash down on the builders. It makes the danger feel physical and close.",
+     "at": [
+      [
+       7,
+       4,
+       5
+      ],
+      [
+       8,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The word break is used for the wave and then for the speaker's own neck. What threatens the workers now threatens her, so the link between them is clear.",
+     "at": [
+      [
+       8,
+       3,
+       4
+      ],
+      [
+       15,
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Turning point",
+     "group": "structure",
+     "note": "The first \"I\" turns the poem from description to confession. She sees herself in the figures on the roof, exposed and in danger of falling.",
+     "at": [
+      [
+       13,
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Rhetorical question",
+     "group": "structure",
+     "note": "One long question runs across several lines and gets no answer. She doubts whether all her effort was worth it, and the doubt hangs there.",
+     "at": [
+      [
+       16,
+       0,
+       3
+      ],
+      [
+       21,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Enjambment",
+     "group": "structure",
+     "note": "The sentence breaks off at \"lay\", and we wait until two lines later to learn what was laid. The delay mirrors how drawn-out and hard the effort felt.",
+     "at": [
+      [
+       16,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Hyperbole",
+     "group": "figurative",
+     "note": "Infinite exaggerates her effort to show it felt endless. The tired phrase sits inside dashes, as though squeezed in.",
+     "at": [
+      [
+       17,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The roof stands for the life she has built for herself. She has worked hard to make it, but it does not fit her, so it is a shelter she cannot use.",
+     "at": [
+      [
+       18,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Listing",
+     "group": "structure",
+     "note": "Builders' words pile up one after another with hardly any punctuation. The list feels tiring, just like all the planning she regrets.",
+     "at": [
+      [
+       19,
+       0,
+       2
+      ],
+      [
+       20,
+       0,
+       2
+      ],
+      [
+       21,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Paradox",
+     "group": "figurative",
+     "note": "The words choose and chose swap places, so the life has taken charge of her. It shows how little control she feels she has over her path.",
+     "at": [
+      [
+       22,
+       0,
+       4
+      ],
+      [
+       23,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "technique": "Metaphor",
+     "group": "figurative",
+     "note": "The builder image continues, with her skills and training as tools that do not suit the job. She feels badly equipped for the life she has been given.",
+     "at": [
+      [
+       24,
+       0,
+       5
+      ],
+      [
+       25,
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "Exposed and then naked make a growing idea of having no cover or protection. The speaker feels seen and vulnerable, and this idea runs under the second half of the poem.",
+     "at": [
+      [
+       14,
+       0,
+       0
+      ],
+      [
+       26,
+       1,
+       1
+      ],
+      [
+       27,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Imagery",
+     "group": "imagery",
+     "note": "She pictures a figure running across the rooftops, which is dramatic and a little absurd. The roof she cannot live under becomes the only place to run.",
+     "at": [
+      [
+       27,
+       3,
+       3
+      ],
+      [
+       28,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "technique": "Contrast",
+     "group": "structure",
+     "note": "The same man could be safe indoors in a cosy room with a lamp, instead of running across roofs. The gap between the two is tiny, so a very small change in life would separate security from danger.",
+     "at": [
+      [
+       29,
+       3,
+       6
+      ],
+      [
+       30,
+       1,
+       4
+      ],
+      [
+       31,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Understatement",
+     "group": "figurative",
+     "note": "The negative phrase means she would read with real, anxious interest. It holds back, as though she is afraid to say how much she cares.",
+     "at": [
+      [
+       32,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "technique": "Repetition",
+     "group": "structure",
+     "note": "The poem finishes by repeating the image of the fleeing man, this time as someone in a book being read. It brings the poem full circle and shows the speaker as both the runner and the watcher.",
+     "at": [
+      [
+       28,
+       0,
+       2
+      ],
+      [
+       33,
+       1,
+       3
+      ],
+      [
+       34,
+       0,
+       3
       ]
      ]
     }
