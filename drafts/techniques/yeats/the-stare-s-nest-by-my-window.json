@@ -1,0 +1,36 @@
+{
+  "poet": "yeats",
+  "poem": "The Stare’s Nest by My Window",
+  "whole": [
+    { "technique": "Form and rhyme", "note": "Four five-line stanzas, each ending on the same refrain line. The rhyme is loose and the pattern slightly changes from stanza to stanza, which fits a time of uncertainty." },
+    { "technique": "Tone", "note": "The tone moves from quiet observation to grim reporting of civil war to a bleak self-criticism, and ends in a plea for peace. The poem was written during the Irish Civil War, and Yeats is writing from his own tower." }
+  ],
+  "notes": [
+    { "technique": "Imagery", "group": "imagery", "at": [[1, "The bees build in the crevices"], [2, "Of loosening masonry,"]],
+      "note": "Bees fill the gaps in a crumbling wall. The wall stands for a country that is breaking apart, while the bees show nature carrying on regardless." },
+    { "technique": "Imagery", "group": "imagery", "at": [[3, "mother birds bring grubs and flies."]],
+      "note": "Birds feeding their young is a peaceful, ordinary picture of life going on. It sets up a strong contrast with the violence in the next stanzas." },
+    { "technique": "Symbolism", "group": "imagery", "at": [[4, "My wall is loosening;"]],
+      "note": "The loosening wall is both his actual tower and the stability of the nation. The line links his home to the country as a whole." },
+    { "technique": "Refrain", "group": "structure", "at": [[5, "Come build in the empty house of the stare."], [10, "Come build in the empty house of the stare."], [15, "Come build in the empty house of the stare."], [20, "Come build in the empty house of the stare."]],
+      "note": "The same line ends every stanza like a prayer or chant. It begs for something sweet and life-giving to fill the emptiness left by violence. The empty nest suggests loss and a country with no one at home." },
+    { "technique": "Metaphor", "group": "figurative", "at": [[6, "We are closed in, and the key is turned"]],
+      "note": "The people feel trapped, as if locked in a room. It shows how fear and confusion are shutting them off from the outside world." },
+    { "technique": "Imagery", "group": "imagery", "at": [[8, "A man is killed, or a house burned,"]],
+      "note": "Violence is reported as plain, vague news. We hear of a killing and a burning, but nothing is certain, which adds to the sense of fear." },
+    { "technique": "Contrast", "group": "structure", "at": [[9, "Yet no clear fact to be discerned:"]],
+      "note": "Rumours spread but nobody can find out the truth. The line captures the uncertainty and helplessness of living through a civil war." },
+    { "technique": "Imagery", "group": "imagery", "at": [[11, "A barricade of stone or of wood;"], [12, "Some fourteen days of civil war;"]],
+      "note": "A blunt list of barricades and days makes the war feel like an everyday fact. Yeats keeps the details plain, as a witness might." },
+    { "technique": "Imagery", "group": "imagery", "at": [[13, "Last night they trundled down the road"], [14, "That dead young soldier in his blood:"]],
+      "note": "\"Trundled\" suggests a body being rolled along like cargo. The image of the dead young soldier is the most direct picture of the human cost, and it is shocking in its casual tone." },
+    { "technique": "Metaphor", "group": "figurative", "at": [[16, "We had fed the heart on fantasies,"]],
+      "note": "The heart is treated like a person who has been fed on a poor diet. It means people have been nourished on dreams and false ideals." },
+    { "technique": "Metaphor", "group": "figurative", "at": [[17, "The heart’s grown brutal from the fare,"]],
+      "note": "That bad diet has made the heart cruel. Yeats suggests that the violence grew out of unrealistic hopes, and that he and others share the blame." },
+    { "technique": "Contrast", "group": "structure", "at": [[18, "More substance in our enmities"], [19, "Than in our love;"]],
+      "note": "Hatred has become more solid and real than love. The line is a stark and honest judgement of the nation, and includes the speaker with the word \"our\"." },
+    { "technique": "Apostrophe", "group": "figurative", "at": [[19, "oh, honey-bees"]],
+      "note": "The speaker speaks directly to the bees as if they could answer him. The cry shows his desperation and his hope that something sweet and natural may return." }
+  ]
+}

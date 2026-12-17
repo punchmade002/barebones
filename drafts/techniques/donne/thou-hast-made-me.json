@@ -1,0 +1,37 @@
+{
+  "poet": "donne",
+  "poem": "Thou hast made me",
+  "whole": [
+    { "technique": "Form and rhyme", "note": "A sonnet rhyming ABBA ABBA CDCD EE. The tight rhymes make the speaker's fear sound crowded and hard to escape, then the couplet gives a small note of hope." },
+    { "technique": "Structure", "note": "The octave is about decay, death and despair. At line 9, \"Onely thou art above\" turns the poem toward God. The sestet admits temptation but ends by asking for grace." },
+    { "technique": "Tone", "note": "Fearful and urgent at first, then humble and hopeful. He begins by demanding help, and ends by trusting in God's pull." }
+  ],
+  "notes": [
+    { "technique": "Rhetorical question", "group": "structure", "at": [[1, "And shall thy worke decay"]],
+      "note": "He asks whether God will let his own creation fall apart. It is a bold challenge: if God made him, he should repair him." },
+    { "technique": "Repetition", "group": "structure", "at": [[2, "Repaire me now, for now"]],
+      "note": "\"Now\" is said twice in the line, so his plea cannot wait. He feels his time running out." },
+    { "technique": "Personification", "group": "figurative", "at": [[3, "death meets me as fast"]],
+      "note": "Death is a person walking toward him, as fast as he runs toward it. The repeated word \"death\" and the sense of speed make it feel unavoidable." },
+    { "technique": "Simile", "group": "figurative", "at": [[4, "like yesterday"]],
+      "note": "His pleasures are as gone as yesterday. They are over and cannot be brought back, which makes his past feel empty." },
+    { "technique": "Alliteration", "group": "sound", "at": [[5, "dare not"], [5, "dimme eyes"]],
+      "note": "The repeated d sounds are heavy and flat, like a dull thud. They suit the dread and the failing eyes." },
+    { "technique": "Contrast", "group": "structure", "at": [[6, "Despaire behind, and death before"]],
+      "note": "Despair is behind him and death in front, so he is trapped on both sides. The balance of the line sounds like a door closing." },
+    { "technique": "Metaphor", "group": "figurative", "at": [[8, "t'wards hell doth weigh"]],
+      "note": "Sin is a heavy weight that drags the body down toward hell. It makes the speaker's guilt feel physical." },
+    { "technique": "Turning point", "group": "structure", "at": [[9, "Onely thou art above"]],
+      "note": "After eight lines of looking down and back, he looks up. The shift to \"above\" gives the poem its direction and its hope." },
+    { "technique": "Contrast", "group": "structure", "at": [[10, "I rise againe"]],
+      "note": "He rises when he looks toward God, which is the opposite of the sinking in lines 7 and 8. Faith is shown as lifting him." },
+    { "technique": "Metaphor", "group": "figurative", "at": [[11, "our old subtle foe"]],
+      "note": "The devil is not named but called a cunning old enemy. The unnamed foe sounds more menacing and keeps the poem's fear alive." },
+    { "technique": "Hyperbole", "group": "figurative", "at": [[12, "not one houre my selfe I can sustaine"]],
+      "note": "He says he cannot hold himself together for even an hour. It exaggerates his weakness to show how much he needs God." },
+    { "technique": "Metaphor", "group": "figurative", "at": [[13, "Thy Grace may wing me"]],
+      "note": "Grace is described as giving him wings so he can fly out of reach of temptation. It is a hopeful image after so much weight and falling." },
+    { "technique": "Simile", "group": "figurative", "at": [[14, "like Adamant draw mine iron heart"]],
+      "note": "God is a magnet and the speaker's heart is iron, drawn toward him. The word \"adamant\" is used here for a magnetic stone. It makes salvation a pull he does not have to create himself, which is a comforting end." }
+  ]
+}
