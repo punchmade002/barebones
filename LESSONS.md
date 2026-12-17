@@ -797,6 +797,15 @@ lessons-per-chapter rate. Two ways to guess, which disagree by up to 3× (most f
 | Maths | 26 | 361 skills | 137 at the current plan's rate (58 skills, 22 lessons); 106 if strand 1 is merged to 17 | |
 | **Total** | **265** | | **about 620 + maths 106-137** | **about 640-1,120 + maths** |
 
+**Sample series plans, 2026-12-17** (drafts only, `drafts/lessons/{history,physics,home-economics}/scope-sample.*`,
+three chapters each, small to large; every notes section placed once, checked by script). Lessons per notes section
+(each `h` block in a subsection's notes) is the steadiest ruler:
+- Built lessons (measured): 43 teaching steps for 30 sections, about 1.4 steps a section, about 10 sections a lesson.
+- The samples (planned, minutes guessed): History 47 lessons, 0.87 steps a section; Home Economics 19, 1.5; Physics
+  25, 2.8 (it counted each section as needing worked examples and practice, so its lessons hold half as much).
+- At 10 sections a lesson, the ten notes subjects come to about 1,140 lessons (about 880 at 13, 1,510 at 7.6). With
+  maths, about 1,250-1,280. This replaces the subsection and word guesses above, which were 1.5-3× too low.
+
 Plus two chapter tests per chapter: 530. Not counted: English, Irish, French, Spanish, Art, Construction Studies
 (languages get separate Higher and Ordinary series, §22). These are lessons to build: a student takes fewer where the
 course has choices (History topics, Geography electives and options, Home Economics electives). What would firm it
