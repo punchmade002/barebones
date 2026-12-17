@@ -75,6 +75,8 @@ Their text must never be written inside `~/barebones`. Work in the scratch folde
      different sites have the same words on every line, records the fingerprints and deletes the file. If it reports
      differing lines, re-copy those from both pages; if the copies really differ (an edition difference), find a
      third copy and include all three. Never guess or fix a line from memory.
+   - Only when your task says a poem has a single copy online: give one copy and `"single": true`. Read the
+     dictionary list (below) with extra care, since nothing else checks the copy.
    - It then lists words not in the dictionary. Names and dialect are fine; a real typo means both copies share
      it: find a copy without it and report it (the fingerprint must be fixed).
 1. Read the poem from the copy you fingerprinted (or the licensed page your task gives).

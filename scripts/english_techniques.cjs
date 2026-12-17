@@ -121,6 +121,9 @@ function fingerprints(file) {
   for (let i = 0; i < copies.length && !pair; i++) for (let j = i + 1; j < copies.length && !pair; j++) {
     if (host(copies[i].url) !== host(copies[j].url) && same(copies[i], copies[j])) pair = copies[i];
   }
+  // "single": true is for poems with only one full copy online (agreed with the user 2026-12-17); the dictionary
+  // check below is then the only guard against a copying slip
+  if (!pair && w.single && copies.length === 1) pair = copies[0];
   if (!pair) {
     const [a, b] = copies;
     if (!a || !b) throw new Error("Give at least two copies from different sites");
