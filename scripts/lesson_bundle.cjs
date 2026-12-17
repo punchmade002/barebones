@@ -53,6 +53,15 @@ const mdBlock = (title, body) => `### ${title}\n${body.replace(/\s+$/, "")}\n`;
 const jsonBlock = (title, obj) => mdBlock(title, "```json\n" + JSON.stringify(obj) + "\n```");
 
 // Step blocks of a lesson file: each starts at `    { id: "x"` (4 spaces) and runs to the next one or to `  ];`.
+// When the series entry names its ending parts (a list of "<qid>#<part>" keys), keep the evidence's head and summary
+// table and only those questions' "## Q" blocks: a chapter whose parts all carry every tag (History) is too big otherwise.
+function evidenceFor(text, ending) {
+  if (!Array.isArray(ending) || !ending.length) return text;
+  const qids = new Set(ending.map((k) => k.split("#")[0]));
+  const blocks = text.split(/\n(?=## )/);
+  return blocks.filter((b) => !b.startsWith("## Q ") || qids.has(b.slice(5).split(/\s/)[0])).join("\n");
+}
+
 function stepBlocks(src) {
   const lines = src.split("\n"), starts = [];
   lines.forEach((t, i) => { const m = /^ {4}\{ id: "([^"]+)"/.exec(t); if (m) starts.push([i, m[1]]); });
@@ -149,7 +158,7 @@ function build(id, mode, opts) {
   const ef = `drafts/lessons/${subject}/${chapter}-evidence.md`;
   parts.push(`# PART 2: CHAPTER EVIDENCE (\`${ef}\`)\n`);
   if (mode === "outline") {
-    if (exists(ef)) parts.push(read(ef) + "\n");
+    if (exists(ef)) parts.push(evidenceFor(read(ef), info.lesson && info.lesson.ending) + "\n");
     else { warn(`${ef} does not exist yet (stage C1 writes it)`); parts.push("(missing: the chapter's evidence file has not been written; do not invent exam parts or scheme marks)\n"); }
   } else parts.push("(not repeated: the agreed outline names the exam part, its marks and its scheme wording)\n");
 
@@ -247,6 +256,11 @@ function selfTest() {
   assert.ok(text.includes("stat-grouped-mean"), "the lesson's skill material is in part 4");
   assert.ok(text.includes("## 23. The refresher") && /Teaches: 1:/.test(text), "the refresher rules and the Teaches line are in the outline bundle");
   assert.ok(!/\boptional\b/.test(OUTLINE_FORMAT), "no optional steps in the outline format");
+  // evidence cut to the ending's questions
+  const ev = "# E\n\n## Summary\n| t |\n\n## Parts\n\n## Q q1  (x)\n### q1#1(a)\n\n## Q q2  (y)\n### q2#1(a)\n";
+  const cut = evidenceFor(ev, ["q2#1(a)"]);
+  assert.ok(cut.includes("## Summary") && cut.includes("## Q q2") && !cut.includes("## Q q1"), "only the ending's questions are kept");
+  assert.strictEqual(evidenceFor(ev, "open: none"), ev, "no part list keeps the whole file");
   console.log("self-test ok");
 }
 
