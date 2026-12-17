@@ -134,7 +134,11 @@ function chunksToWords(text, [line, a, b]) {
   const start = (k) => sizes.slice(0, k).reduce((x, y) => x + y, 0);
   if (b >= sizes.length) throw new Error(`line ${line}: chunk ${b} is past the end of the line`);
   const span = [line, start(a), start(b) + sizes[b] - 1];
-  if (span[2] < span[1]) throw new Error(`line ${line}: chunks ${a}-${b} hold no words`);
+  // A highlight on punctuation alone (a caesura on "...") moves to the word just before the pause
+  if (span[2] < span[1]) {
+    if (span[1] === 0) throw new Error(`line ${line}: chunks ${a}-${b} hold no words and nothing comes before them`);
+    return [line, span[1] - 1, span[1] - 1];
+  }
   return span;
 }
 

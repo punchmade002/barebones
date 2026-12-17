@@ -16,7 +16,8 @@ test("old chunk-counted positions convert to word counts", () => {
   assert.deepStrictEqual(chunksToWords("I felt a Funeral, in my Brain – and", [1, 4, 6]), [1, 4, 6]);
   assert.deepStrictEqual(chunksToWords("Brain – and Mourners", [1, 2, 3]), [1, 1, 2], "words after a lone dash move back one");
   assert.deepStrictEqual(chunksToWords("The bell-beat of their wings", [1, 1, 2]), [1, 1, 3], "a hyphenated chunk is two words");
-  assert.throws(() => chunksToWords("Brain – and", [1, 1, 1]), /no words/);
+  assert.deepStrictEqual(chunksToWords("Brain – and", [1, 1, 1]), [1, 0, 0], "a highlight on a lone dash moves to the word before it");
+  assert.throws(() => chunksToWords("– and", [1, 0, 0]), /no words/);
 });
 
 test("english-techniques.js matches its sources and stores no poem text", () => {
