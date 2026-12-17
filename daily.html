@@ -685,9 +685,9 @@
     // ---------------------------------------------------------------- answer judge (supabase/functions/treehouse-judge)
     // Every typed answer goes to the judge: answers not on the list are checked by a model (and the verdict kept for
     // everyone), and a right answer's tier comes from how many players gave it today. If the judge can't be reached,
-    // or can't judge, the list decides as before. Off on the live site until the function is deployed; on locally,
-    // where ?judge=off turns it off and ?judge=live uses the deployed one.
-    var JUDGE_LIVE = false;   // true once treehouse-judge is deployed and supabase/treehouse-judge.sql is applied
+    // or can't judge, the list decides as before. On the live site it uses the deployed function; locally it uses
+    // 127.0.0.1:8789, ?judge=off turns it off and ?judge=live uses the deployed one.
+    var JUDGE_LIVE = true;    // treehouse-judge deployed and supabase/treehouse-judge.sql applied 2026-12-17
     var JUDGE_LOCAL = 'http://127.0.0.1:8789';
     var AUTH_CFG = window.BAREBONES_AUTH_CONFIG || {};
     var judgeParam = new URLSearchParams(location.search).get('judge');
