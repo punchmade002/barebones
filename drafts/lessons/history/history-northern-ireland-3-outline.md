@@ -27,19 +27,19 @@ All minutes are **guesses** by §6's rates (0.5 next/choice, 1 typed, 2 a box, 0
 | Hook | `A0`, typed | 1 | teaching |
 | **Teach A: the decision** | `A1`, `A2`, `A4`, `A6`, `A7` choices (2.5); `A3`, `A5` typed (2) | 4.5 | teaching |
 | `round-1` | 1 box, 5 questions | 2 | practice (marked) |
-| Fix reserve, Part 1 | one fix | 2 | teaching |
+| Fix reserve | one fix, used in either half | 2 | teaching |
 | `half` | 1 next | 0.5 | neither |
-| **Teach B: why it mattered** | `B1`, `B3`, `B5` choices (1.5); `B2`, `B4`, `B6` typed (3) | 4.5 | teaching |
+| **Teach B: why it mattered** | `B1`, `B3`, `B5` choices (1.5); `B2`, `B4`, `B6`, `B7`, `B8` typed (5) | 6.5 | teaching |
 | **Teach C: reading a document** | `C1` worked, `C2` half-done, typed | 2 | teaching |
 | `round-2` | 1 box, 5 questions | 2 | practice (marked) |
-| Fix reserve, Part 2 | one fix | 2 | teaching |
 | `before` | 1 next | 0.5 | teaching |
-| `exam` | 2022 HL Q1 1(a)-(d), 20 marks, at 0.5 a mark | 10 | exam |
+| `exam` | 2022 HL Q1 1(a)-(b), 10 marks, at 0.5 a mark | 5 | exam |
+| `exam-2` | 2022 HL Q1 1(c)-(d), 10 marks, at 0.5 a mark | 5 | exam |
 | `close` | typed | 1 | neither |
-| **Total** | | **33.5** | **teaching 17 (51%), testing 15 (check 1, practice 4, exam 10), half and close 1.5** |
+| **Total** | | **33.5** | **teaching 17 (50.7%), testing 15 (check 1, practice 4, exam 10), half and close 1.5** |
 
-- Part 1 (to `half`): 11.5 minutes. Part 2: 22. Split at the natural break (the decision, then its meaning and the documents), about 1:2 as osmosis.
-- The share is only just over half because the exam is 10 minutes. See open decision 2.
+- Part 1 (to `half`, with the fix reserve): 11.5 minutes. Part 2: 22. Split at the natural break (the decision, then its meaning and the documents), about 1:2 as osmosis.
+- The share is only just over half because the two exam steps take 10 minutes. See open decision 2.
 
 ## Visuals
 
@@ -60,7 +60,7 @@ All minutes are **guesses** by §6's rates (0.5 next/choice, 1 typed, 2 a box, 0
 - Tap 2: "It is a case study for the documents question, Section 1 of the paper. You'll practise its short document questions, worth 5 marks each."
 - Tap 3: "First, two quick checks. Nothing's marked, and a guess is fine."
 - Task: next, label "Go".
-- Source: notes hist-ire5-s3 block 0 (b); 2022 HL Q1 scale (evidence).
+- Source: notes hist-ire5-s3 block 0 (b); Section 1 short-question scale, 5 marks each (chapter evidence).
 
 - **`check-1`** (prerequisite from lessons 1-2: who governed from Stormont). Question: "Which party's government ran Northern Ireland from Stormont in the 1960s? Pick one." A Unionist government **(right)**; a Nationalist government; a coalition government. Right: "Yes. A Unionist, mainly Protestant, government sat at Stormont. That background matters for the whole lesson." Wrong (both): "No. A Unionist, mainly Protestant, government sat at Stormont. Catholics and nationalists were a large minority. That background matters for the whole lesson." Source: block 0 point 0; MCQ hist-ire5-s3.0.0 (coalition distractor).
 - **`check-2`** (prerequisite from lesson 2: the west of the Bann grievance). Question: "Nationalists said new industry and investment went to one side of the River Bann. Which side? Pick one." East **(right)**; west; neither. Right: "Yes. The grievance was that the east got the industry and investment, leaving Derry and the west with fewer jobs. That background matters for the whole lesson." Wrong (both): "No. The grievance was that new industry, investment and public bodies went east of the Bann, leaving Derry and the west with fewer jobs. That background matters for the whole lesson." Source: block 5 point 3.
@@ -178,7 +178,6 @@ All minutes are **guesses** by §6's rates (0.5 next/choice, 1 typed, 2 a box, 0
 - Tap 1: "The map now adds two more decisions of the mid-1960s."
 - Tap 2: "The **Benson Report** of 1963 recommended closing unprofitable railway lines. The Derry Road line, from Portadown through Omagh to Derry, closed in 1965. That weakened Derry's links with the south-west and the Dublin direction."
 - Tap 3: "The **Matthew Report** of 1963 planned growth around Belfast. It proposed a new city between Lurgan and Portadown: **Craigavon**, designated in 1965. Derry saw it as drawing investment east."
-- Tap 4: "Add Derry's overcrowded housing and the unionist-controlled Londonderry Corporation. Examiners expect at least two grievances besides the university."
 - Prompt: "Explain why nationalists in Derry saw the closure of the Derry Road railway line as a grievance, in one line."
 - Model: It weakened Derry's links with the south-west and the Dublin direction, which they argued reinforced the city's isolation.
 - Note: "Model: the closure weakened Derry's links with the south-west and the Dublin direction, so it reinforced Derry's isolation. Accept 'cut Derry off' if it names the lost links. Trap: Matthew Report for the rail closure (it was Benson). If the answer only says 'it closed', ask what the closure did to Derry."
@@ -226,6 +225,23 @@ All minutes are **guesses** by §6's rates (0.5 next/choice, 1 typed, 2 a box, 0
 - Note: "Two limits, one per side. Nationalist: no proof behind the 'faceless men' allegation, so no proof of sectarian motive. Government: Coleraine a small town; pattern of investment in the east. A strength from the table is not a limit: say so. Trap: 'proof of a sectarian plot'."
 - Source: block 8 points 0-6 and tip; MCQ hist-ire5-s3.8.5.
 
+**`B7` Derry's other grievances** (1 min, teaching, typed)
+- Tap 1: "The university was not Derry's only grievance. Its housing was overcrowded, and the city was run by the unionist-controlled Londonderry Corporation."
+- Tap 2: "Add the rail closure and Craigavon, and Coleraine looked like one decision in a pattern. Examiners expect at least two grievances besides the university."
+- Prompt: "Besides the university, name two grievances Derry nationalists had in the mid-1960s, in one line."
+- Model: Overcrowded housing and the unionist-controlled Londonderry Corporation.
+- Note: "Accept any two: overcrowded housing; the unionist-controlled Londonderry Corporation; the Derry Road rail closure; Craigavon drawing investment east. The university itself doesn't count. If only one is given, name another and ask for the line again."
+- Source: block 6 points 0-6 and tip (the facts `B2` tap 4 carried before this fix); block 7 (housing and voting grievances, as in `B5`).
+
+**`B8` Both views in one answer** (1 min, teaching, typed)
+- Tap 1: "When you write what the decision meant, name who held each view."
+- Tap 2: "Derry nationalists saw discrimination: one more decision for the east, a symbol of the west of the Bann grievance. Unionists saw a rational choice of site, part of the modernising programme."
+- Tap 3: "Historians tend to see it as a symbol of wider inequality, not proof of a single plot."
+- Prompt: "In one line, give how Derry nationalists saw the Coleraine decision and how unionists saw it."
+- Model: Derry nationalists saw it as discrimination against the west; unionists saw it as a rational choice of site, part of the modernising programme.
+- Note: "Both views, each with who held it. Trap: one side only. If a side is missing, name it and ask for the line again."
+- Source: block 5 (b), point 0; block 7 points 0, 3; block 8 point 5 (as in `B1`, `B5`, `B6`).
+
 **`C1` Reading a document: worked** (1 min, teaching, typed)
 - Tap 1: "Section 1 opens with short questions on two documents, 5 marks each. The answer is in the document. Marks go to one clear answer to the exact question asked."
 - Tap 2: "Three habits. Read the question first and name what it wants. Find the sentence in the document that gives it. Write it in one line, in the document's words or your own."
@@ -235,7 +251,7 @@ All minutes are **guesses** by §6's rates (0.5 next/choice, 1 typed, 2 a box, 0
 - Prompt: "In the passage, who opposed the decision? Answer in one line."
 - Model: Nationalist members and some Derry unionists.
 - Note: "Model: Nationalist members and some Derry unionists. Both groups needed. Trap: 'nationalists' alone misses the unionists the passage names. Point to the last sentence of the passage if a group is missing."
-- Source: block 2 points 0, 3, 4 (passage built from these only); 2022 HL Q1 1(a)-(d) scale, 5M one answer (evidence).
+- Source: block 2 points 0, 3, 4 (passage built from these only); Section 1 short-question scale, 5 marks for one answer (chapter evidence).
 
 **`C2` Reading a document: half-done** (1 min, teaching, typed)
 - Tap 1: "Same passage, one more question, half-done."
@@ -263,28 +279,37 @@ All minutes are **guesses** by §6's rates (0.5 next/choice, 1 typed, 2 a box, 0
 
 **`before` Habits for the paper** (0.5 min, teaching, next, redo: true, `coleraine-V2` f2)
 - Tap 1: "The timeline is complete now: Lockwood appointed 1963, campaign 1964-65, report and motorcade February 1965, Stormont vote 1965, New University of Ulster opens 1968."
-- Tap 2: "Habits for the documents questions:
-  - Read the question first and name what it wants.
-  - Find the sentence in the document the question names.
-  - Write one clear answer in one line."
+- Tap 2: "Habits for the documents questions: read the question first and name what it wants; find the sentence in the document the question names; write one clear answer in one line."
 - Tap 3: "Write the 'faceless men' as an allegation. Keep Coleraine, the town, apart from County Londonderry."
 - Task: next, label "I'm ready".
 
-**`exam` A real exam question** (10 min at 0.5 a mark, exam, questions)
-- 2022 HL Q1 1(a)-(d), 20 marks (four parts, 5 marks each). Section 1, Documents-based question on the Coleraine controversy.
+**`exam` A real exam question, part 1** (5 min at 0.5 a mark, exam, questions)
+- 2022 HL Q1 1(a)-(b), 10 marks (two parts, 5 marks each), on document A. Section 1, Documents-based question on the Coleraine controversy. Parts 1(c)-(d) follow in `exam-2`; together they are the series ending, 1(a)-(d), 20 marks.
 - Tap 1: "This is from the 2022 Higher Level paper, Section 1, Question 1. Document A is from Edward Daly's autobiography. Document B is Inez McCormack's recollection of her student days in Derry."
 - Tap 2: "Answer as you would in the exam: no notes, no hints."
 - img: crop of `exam-images/history/2022/higher-q1-1.webp` and `exam-images/history/2022/higher-q1-2.webp` to documents A and B and parts 1(a)-(d) only, cutting out parts 2, 3 and 4 (open decision 1).
 - Scheme image: `exam-images/history/2022/higher-q1-ms-1.webp` (first of six scheme pages for Q1; which page holds part 1 to be confirmed at build).
-- Box title: "2022 Higher Level, Q1 1(a)-(d): 20 marks".
+- Box title: "2022 Higher Level, Q1 1(a)-(b): 10 marks".
 - Prompt: 1(a) "In document A, why was the public meeting held? (5 marks)"
 - Prompt: 1(b) "In document A, what form of protest was decided upon by the University for Derry Committee? (5 marks)"
+- Model: 1(a) In reaction to the Lockwood recommendation that the second NI university would not be located in Derry. 1(b) A motorcade to the parliament buildings in Belfast/Stormont.
+- Note: "2022 HL Q1 1(a)-(b), 5 marks each, one answer each; out of 10. (a) reaction to Lockwood's recommendation that the second university would not be in Derry. (b) a motorcade to Stormont / parliament buildings in Belfast. Full 5 for the point, 0 without it; no half credit stated in the scheme. Give one labelled line per part, e.g. '(a) 5/5', then the total out of 10."
+- Source: history-pp-2022-higher-q1#1(a), #1(b); scales and scheme from chapter evidence.
+- Teaches: 1: A2, A4, C1; 2: A4, C1
+
+**`exam-2` A real exam question, part 2** (5 min at 0.5 a mark, exam, questions)
+- 2022 HL Q1 1(c)-(d), 10 marks (two parts, 5 marks each), on document B. Same documents and crop as `exam`.
+- Tap 1: "Same paper and documents. Now parts (c) and (d), on document B."
+- Tap 2: "Answer from the document, as in the exam: no notes, no hints."
+- img: the same crop as `exam` (documents A and B, parts 1(a)-(d) only).
+- Scheme image: `exam-images/history/2022/higher-q1-ms-1.webp`, as in `exam`.
+- Box title: "2022 Higher Level, Q1 1(c)-(d): 10 marks".
 - Prompt: 1(c) "In document B, why was rage felt against the 'Faceless Men'? (5 marks)" (printed with double quotes)
 - Prompt: 1(d) "What lesson did the people of Derry learn, according to document B? (5 marks)"
-- Model: 1(a) In reaction to the Lockwood recommendation that the second NI university would not be located in Derry. 1(b) A motorcade to the parliament buildings in Belfast/Stormont. 1(c) They were seen as traitors to Derry: they supported Coleraine rather than their own city. 1(d) A lesson in organisation / how to protest against injustice.
-- Note: "2022 HL Q1 1(a)-(d), 5 marks each, one answer each; out of 20. (a) reaction to Lockwood's recommendation that the second university would not be in Derry. (b) a motorcade to Stormont / parliament buildings in Belfast. (c) seen as traitors to Derry, backing Coleraine rather than their own city. (d) a lesson in organisation / how to protest against injustice. Full 5 for the point, 0 without it; no half credit stated in the scheme. Give one labelled line per part, e.g. '(a) 5/5', then the total out of 20. Traps: answering (c) from the notes ('no proof') instead of document B; answering (d) about Hume instead of the people of Derry."
-- Source: history-pp-2022-higher-q1#1(a), #1(b), #1(c), #1(d); scales and scheme from chapter evidence.
-- Teaches: 1: A2, A4, C1; 2: A4, C1; 3: A6, C1; 4: B4, C2
+- Model: 1(c) They were seen as traitors to Derry: they supported Coleraine rather than their own city. 1(d) A lesson in organisation / how to protest against injustice.
+- Note: "2022 HL Q1 1(c)-(d), 5 marks each, one answer each; out of 10. (c) seen as traitors to Derry, backing Coleraine rather than their own city. (d) a lesson in organisation / how to protest against injustice. Full 5 for the point, 0 without it; no half credit stated in the scheme. Give one labelled line per part, e.g. '(c) 5/5', then the total out of 10 and the total for all four parts out of 20. Traps: answering (c) from the notes ('no proof') instead of document B; answering (d) about Hume instead of the people of Derry."
+- Source: history-pp-2022-higher-q1#1(c), #1(d); scales and scheme from chapter evidence.
+- Teaches: 1: A6, C1; 2: B4, C2
 
 **`close` Back to Derry** (1 min, feedback, typed, unscored)
 - Tap 1: "At the start you predicted who in Derry protested against Coleraine. It was nationalists, some unionists and business people together: a cross-community campaign chaired by John Hume."
@@ -358,7 +383,7 @@ Not built. **Teaching 4 (including one fix, 2), testing 1: 5 minutes (guesses).*
 ## Open decisions
 
 1. **Exam picture.** Documents A and B and parts 1(a)-(d) span two question pages. Needs one clean crop of both documents and part 1 only. If none is possible, §12 says quote the question in full in `say`; this stage doesn't have the documents' text. 
-2. **Teaching share is 51% (guess).** The 20-mark exam takes 10 minutes. Option: end on two or three parts (e.g. 1(a) and 1(c), 5 minutes) for about 58%, though the series entry lists all four.
+2. **Teaching share is 50.7% (guess), after adding `B7`, `B8` and keeping one fix reserve.** The 20-mark exam takes 10 minutes. Option: end on two or three parts (e.g. 1(a) and 1(c), 5 minutes) for about 58%, though the series entry lists all four.
 3. **Bear-written practice passages.** No other bank part covers Coleraine, so guided practice uses passages built from the notes and labelled as Bear's. Alternative: practise on Section 1 parts from 2010, 2011 or 2023 (other case studies, off this lesson's topic).
 4. **Overlap with exam answers.** The notes teach the motorcade (`A4`) and that Hume learnt protest needs organisation (`B4`), close to the answers to 1(b) and 1(d). Both are core notes facts; the marks still need the documents read. Keep, or soften?
 5. **West of the Bann** is also lesson 2's. Kept to a check plus `B1`/`B2`'s link to Coleraine.
