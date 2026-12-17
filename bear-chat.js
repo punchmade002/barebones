@@ -913,8 +913,12 @@
     if (x.visual) extras.push({ type: "visual", id: x.visual.id, frame: x.visual.frame || 1 });
     if (x.img) extras.push({ type: "img", ...x.img });
     if (t.type === "choice") extras.push({ type: "choices", title: t.prompt || "", options: t.options.map((o) => o.text), step: x.id, answer: x.unscored ? -1 : t.options.findIndex((o) => o.right) }); // the opening check is never marked
-    if (t.type === "questions") extras.push({ type: "questions", title: t.title, questions: t.questions, lesson: x.id });
-    items.push({ role: "assistant", content: redo ? "One you missed earlier. Second go:" : x.say, extras, step: true });
+    // A refresher skips the teaching, so a round's own lines ("use the rule you just learned", "Round 2") don't fit.
+    const round = lesson.mode === "refresh" && /^round/.test(x.id)
+      ? lesson.queue.slice(0, lesson.qi + 1).filter((i) => /^round/.test(lessonData().steps[i].id)).length : 0;
+    if (t.type === "questions") extras.push({ type: "questions", title: round ? `Round ${round}` : t.title, questions: t.questions, lesson: x.id });
+    const say = round ? `Marked round ${round}. Notes closed: answer what you can. I'll mark it, then teach only the parts you miss.` : x.say;
+    items.push({ role: "assistant", content: redo ? "One you missed earlier. Second go:" : say, extras, step: true });
     if (t.type === "type") items.push({ role: "assistant", content: t.prompt }); // the question after the picture
     lesson.wait = { next: "next", choice: "choice", type: "type", questions: "boxes" }[t.type];
     save();
@@ -1242,7 +1246,7 @@
     (els.log.querySelector(".ls-task.ls-in") || [...els.log.querySelectorAll(".ls-beat")].at(-1))?.scrollIntoView({ block: "nearest", behavior: smooth });
   }
 
-  const REFRESH_ASK = " Refresher: begin with [missed: 1, 3] (boxes not fully right, counted from 1, not part labels) or [missed: none].";
+  const REFRESH_ASK = " Refresher: start with [missed: 1, 3] (boxes not fully right, from 1) or [missed: none].";
   // Which questions (0-based) a refresher round missed: Bear's [missed: …] tag; else his "2. Wrong" lines; else, for one
   // question, its score. null when it can't be told, and then the round's steps are all taught.
   function missedOf(tag, reply, n, score) {

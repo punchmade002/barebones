@@ -386,7 +386,8 @@ test("refresher: which questions were missed, from Bear's tag, his numbered line
   const missedOf = new Function(`${body[0]}; return missedOf;`)();
   assert.deepEqual(missedOf(" 2, 4", "", 5, null), [1, 3]);
   assert.deepEqual(missedOf("none", "", 5, null), []);
-  assert.deepEqual(missedOf(" 2, 9, 2", "", 5, null), [1], "out of range and repeats dropped");
+  assert.deepEqual(missedOf(" 2, 2", "", 5, null), [1], "repeats dropped");
+  assert.equal(missedOf(" 2, 9", "", 5, null), null, "a box past the last: the tag isn't trusted");
   const lines = "3/5\n\n1. Right. Numerical continuous.\n2. Wrong. 25 ÷ 5 is 5.\n**3.** Right.\n4. Partly: the value, not how often.\n5. Right.\n\nTotal: 3/5";
   assert.deepEqual(missedOf(null, lines, 5, { got: 3, of: 5 }), [1, 3]);
   assert.deepEqual(missedOf(null, "1. Right.\n2. Right.", 3, null), [2], "a question with no line is taught");
