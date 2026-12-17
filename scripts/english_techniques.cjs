@@ -6,6 +6,8 @@
 //                                                            positions-only source, then delete the working file
 //     node scripts/english_techniques.cjs --convert <file>   one-off: move an old source counted in whitespace
 //                                                            chunks to word counts, from a working file of its lines
+//     node scripts/english_techniques.cjs --fingerprint <file>  record line fingerprints for a poem in copyright
+//                                                            from two independent copies that agree word for word
 //
 // Sources are drafts/techniques/<poet>/<poem-slug>.json. A note marks its words with "at": a list of
 //   [line, "phrase"]     public-domain poems: the phrase is found in the line of english-poems.js, or
@@ -102,6 +104,56 @@ function readWorking(file) {
   return w;
 }
 
+// { poet, poem, copies: [{ url, lines: ["line", ...] }, ...] }: any two copies from different sites whose every
+// line has the same words become the official text. Lines under 3 words get no fingerprint (as in english-lines.js).
+// The app links students only to a lawful copy: give "link": { url, site } when one of the copies is the poet's
+// estate or publisher; otherwise the poem stays unlinked, so students are never sent to an unlicensed page.
+function fingerprints(file) {
+  if (path.resolve(file).startsWith(ROOT + path.sep)) throw new Error("Keep the working file outside the repo: it holds a poem in copyright");
+  const w = JSON.parse(fs.readFileSync(file, "utf8"));
+  global.window = {};
+  require(path.join(ROOT, "english-course.js"));
+  const poet = window.ENGLISH_COURSE.poets.find((p) => p.id === w.poet);
+  if (!poet || ![...(poet.higher || []), ...(poet.ordinary || [])].includes(w.poem)) throw new Error(`${w.poet} / ${w.poem} isn't a poem on the course (check the exact title)`);
+  if (POEMS[w.poet]?.[w.poem]) throw new Error(`${w.poem} is public domain and stored in english-poems.js already`);
+  const copies = (w.copies || []).map((c) => ({ ...c, lines: c.lines.filter((l) => l.trim()) }));
+  const host = (u) => new URL(u).hostname.replace(/^www\./, "");
+  const same = (a, b) => a.lines.length === b.lines.length && a.lines.every((l, i) => fpWords(l).join(" ") === fpWords(b.lines[i]).join(" "));
+  let pair = null;
+  for (let i = 0; i < copies.length && !pair; i++) for (let j = i + 1; j < copies.length && !pair; j++) {
+    if (host(copies[i].url) !== host(copies[j].url) && same(copies[i], copies[j])) pair = copies[i];
+  }
+  if (!pair) {
+    const [a, b] = copies;
+    if (!a || !b) throw new Error("Give at least two copies from different sites");
+    const diff = a.lines.length !== b.lines.length ? [`line counts differ: ${a.lines.length} vs ${b.lines.length}`]
+      : a.lines.map((l, i) => fpWords(l).join(" ") !== fpWords(b.lines[i]).join(" ") ? `line ${i + 1}` : null).filter(Boolean);
+    throw new Error(`No two copies from different sites agree word for word (${diff.slice(0, 8).join(", ")}). Fix copying slips, or add a third copy.`);
+  }
+  const lines = pair.lines.map((l) => fpWords(l).length < 3 ? null : fingerprint(w.poet, w.poem, l));
+  // Several writers may run at once: take a lock, and read the file afresh inside it
+  const target = path.join(ROOT, "english-lines.js"), lock = `${target}.lock`;
+  for (let tries = 0; ; tries++) {
+    try { fs.mkdirSync(lock); break; } catch (e) {
+      if (e.code !== "EEXIST" || tries > 300) throw new Error(`english-lines.js is locked (${lock}); try again`);
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 100);
+    }
+  }
+  try {
+    const src = fs.readFileSync(target, "utf8"), win = {};
+    new Function("window", src)(win);
+    const all = win.ENGLISH_LINES;
+    all[w.poet] ||= {};
+    const old = all[w.poet][w.poem] || {};
+    if (old.lines && old.lines.join() !== lines.join()) throw new Error(`${w.poem} already has different fingerprints: not overwriting them`);
+    all[w.poet][w.poem] = { ...old, ...(w.link?.url && w.link?.site ? { url: w.link.url, site: w.link.site } : {}), lines };
+    fs.writeFileSync(target, `${src.split("window.ENGLISH_LINES")[0]}window.ENGLISH_LINES = ${JSON.stringify(all)};\n`);
+    Object.assign(LINES, all);
+  } finally { fs.rmdirSync(lock); }
+  fs.unlinkSync(file);
+  return lines.length;
+}
+
 function resolve(file) {
   const w = readWorking(file);
   // Notes are our own words: a run of four or more of the poem's words would be quoting it
@@ -168,6 +220,8 @@ if (require.main === module) {
     } else if (flag === "--convert") {
       const { out, shown } = convert(file);
       console.log(`Converted ${path.relative(ROOT, out)} to word counts and deleted the working file. Highlights now cover:\n${shown.join("\n")}`);
+    } else if (flag === "--fingerprint") {
+      console.log(`Recorded ${fingerprints(file)} line fingerprints in english-lines.js and deleted the working file`);
     } else if (flag === "--resolve") {
       console.log(`Wrote ${path.relative(ROOT, resolve(file))} (positions only) and deleted the working file`);
     } else {
@@ -182,4 +236,4 @@ if (require.main === module) {
   } catch (e) { console.error(e.message); process.exit(1); }
 }
 
-module.exports = { build, locate, resolve, convert, chunksToWords, fingerprint, LINES };
+module.exports = { build, locate, resolve, convert, fingerprints, chunksToWords, fingerprint, LINES };

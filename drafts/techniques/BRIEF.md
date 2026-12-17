@@ -64,7 +64,19 @@ Fix until it prints OK. Run it only with `--check`: without it, the script rewri
 
 Their text must never be written inside `~/barebones`. Work in the scratch folder your task names:
 
-1. Read the poem from the licensed page your task gives.
+0. If the poem has no line fingerprints yet (`node -e 'global.window={};require("./english-lines.js");console.log(!!window.ENGLISH_LINES["<poet>"]?.["<poem>"]?.lines)'` prints false), make them first:
+   - Find two copies of the poem on **different sites** (search, e.g. `https://html.duckduckgo.com/html/?q=<poet>+<poem>+poem`).
+     Prefer the poet's estate or publisher, Poetry Foundation, Poets.org, Poetry Archive, Irish Times; then poem sites
+     (allpoetry, poemhunter, etc.) and school notes. Skip analysis pages that only quote parts.
+   - Write `{ "poet", "poem", "copies": [{ "url", "lines": ["every line, in order", ...] }, { ... }] }` in your
+     scratch folder: every non-blank line of the whole poem, copied exactly, no title, author or credits. Add a third
+     copy if two disagree. If one copy is on the poet's estate or publisher site, also add
+     `"link": { "url": "...", "site": "the X Trust" }` so students are pointed to it; never for other sites.
+   - Run `node scripts/english_techniques.cjs --fingerprint <file>`. It accepts the poem only when two copies from
+     different sites have the same words on every line, records the fingerprints and deletes the file. If it reports
+     differing lines, re-copy those from both pages; if the copies really differ (an edition difference), find a
+     third copy and include all three. Never guess or fix a line from memory.
+1. Read the poem from the copy you fingerprinted (or the licensed page your task gives).
 2. Write a working file there: `{ "poet", "poem", "lines": { "1": "line text", ... }, "whole": [...], "notes": [...] }`,
    with every line you anchor to, exactly as the licensed copy has it, and phrases in `at` as above.
 3. Run `node scripts/english_techniques.cjs --resolve <working file>`. It checks each line against the official
