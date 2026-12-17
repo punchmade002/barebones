@@ -6,11 +6,13 @@
   const COURSE = window.ENGLISH_COURSE;
   const BANK = window.ENGLISH_BANK;
   const esc = (s) => escapeHtml(String(s ?? ""));
-  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "", reading: "", sel: null, p1type: "", draft: null, editingCopy: false, matches: {}, picking: false, editing: false, courseView: "", mText: "", mMode: "" };
+  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "", reading: "", sel: null, p1type: "", draft: null, editingCopy: false, matches: {}, tech: false, techAt: null, techGroup: "", picking: false, editing: false, courseView: "", mText: "", mMode: "" };
   // How many quotes to learn: 4 a poem (5 is ideal), 12 for the single text, 10 for each comparative text
   const TARGET = { poem: 4, poemIdeal: 5, "Single text": 12, Comparative: 10 };
   // Full poem text, where the poem is public domain (english-poems.js)
   const poemText = (srcId, title) => window.ENGLISH_POEMS?.[srcId]?.[title];
+  // Technique map for a poem (english-techniques.js): positions and notes only, so it works on a pasted copy too
+  const techFor = (srcId, title) => window.ENGLISH_TECHNIQUES?.[srcId]?.[title];
 
   // ── Quote checking ──────────────────────────
   // Words are compared without case or punctuation ("/" line breaks and dashes too); a one-letter slip in a
@@ -270,6 +272,7 @@
   function poemHtml(src) {
     const poem = poemText(src.id, ui.reading), set = lineSet(src.id, ui.reading);
     const own = !poem && mine().texts?.[copyKey()];
+    const tech = techFor(src.id, ui.reading);
     const note = poem ? esc(poem.source) : set?.url
       ? `Still in copyright, so it isn't stored here. ${esc(set.site)} has it free to read.`
       : "Still in copyright, and there's no free legal copy online. Use your anthology.";
@@ -278,6 +281,7 @@
         <div><h2>${esc(ui.reading)}</h2><p class="field-hint">${note}</p></div>
         <div class="eng-actions">
           ${!poem && set?.url ? `<button type="button" class="button-secondary" onclick="English.openPoem()">Read it on ${esc(set.site)}</button>` : ""}
+          ${tech && (poem || own) ? `<button type="button" class="${ui.tech ? "button-secondary" : "button-primary"}" onclick="English.techMode(${!ui.tech})">${ui.tech ? "Pick quotes" : "Techniques"}</button>` : ""}
           <button type="button" class="button-secondary" onclick="English.read(-1)">Back</button>
         </div>
       </header>`;
@@ -297,6 +301,8 @@
     const mark = (i) => (poem || m[i] == null ? "" : m[i]
       ? `<span class="eng-line-mark is-exact" title="Word for word: line ${m[i]}">✓</span>`
       : `<span class="eng-line-mark is-off">Not exact</span>`);
+    const checkNote = own && checked.length ? `<p class="eng-copy-check ${exact === checked.length ? "is-right" : ""}">${exact} of ${checked.length} lines match the official text word for word${exact < checked.length ? ". Fix the ones marked Not exact." : "."}</p>` : "";
+    if (ui.tech && tech) return head + checkNote + techHtml(lines, m, Boolean(poem), tech, mark);
     return `${head}
       ${own && checked.length ? `<p class="eng-copy-check ${exact === checked.length ? "is-right" : ""}">${exact} of ${checked.length} lines match the official text word for word${exact < checked.length ? ". Fix the ones marked Not exact." : "."}</p>` : ""}
       <div class="eng-poem">${(() => {
@@ -312,6 +318,54 @@
         ${own ? `<button type="button" class="button-secondary" onclick="English.editCopy(true)">Edit my copy</button>` : ""}
         <button type="button" class="button-primary" ${ui.sel?.done ? "" : "disabled"} onclick="English.quoteLines()">${!ui.sel ? "Tap the first word of a quote" : !ui.sel.done ? "Now tap its last word" : `Save ${ui.sel.b - ui.sel.a + 1} words as a quote`}</button>
       </div>`;
+  }
+
+  // ── Technique map ──────────────────────────
+  // Every technique in the poem highlighted by group; tapping a phrase opens what it does under its line.
+  // Notes are placed by official line number: counted on the stored text, or taken from the fingerprint
+  // match on a pasted copy, so a line that doesn't match the official text gets no highlight.
+  const GROUPS = { imagery: "Imagery and symbol", sound: "Sound", figurative: "Figurative language", structure: "Structure and form" };
+  const lineRef = (x) => { const ls = [...new Set(x.at.map(([l]) => l))];
+    return ls.length === 1 ? `line ${ls[0]}` : ls.every((l, k) => !k || l === ls[k - 1] + 1) ? `lines ${ls[0]}–${ls[ls.length - 1]}` : `lines ${ls.join(", ")}`; };
+  const techCard = (x) => `
+    <article class="eng-tech-card tech-${esc(x.group || "whole")}">
+      <p class="eng-tech-label"><strong>${esc(x.technique)}</strong>${x.at ? `<span>${esc(GROUPS[x.group] || "")} · ${lineRef(x)}</span>` : ""}</p>
+      <p>${esc(x.note)}</p>
+    </article>`;
+  function techHtml(lines, m, isPd, data, mark) {
+    let n = 0;
+    const official = lines.map((l, i) => (!l.trim() ? 0 : isPd ? ++n : m[i] || 0));
+    const placed = new Set(official.filter(Boolean));
+    const notes = data.notes.filter((x) => !ui.techGroup || x.group === ui.techGroup);
+    const covers = (x, L, w) => x.at.some(([l, a, b]) => l === L && w >= a && w <= b);
+    const at = ui.techAt, open = at ? notes.filter((x) => covers(x, official[at.i], at.w)) : [];
+    const count = (g) => data.notes.filter((x) => x.group === g).length;
+    const chips = `<div class="exam-type-chips eng-tech-groups">${chip(!ui.techGroup, "English.techGroup('')", "All", String(data.notes.length))}${Object.entries(GROUPS)
+      .filter(([g]) => count(g)).map(([g, label]) => chip(ui.techGroup === g, `English.techGroup('${g}')`, label, String(count(g))).replace("exam-type-chip", `exam-type-chip tech-${g}`)).join("")}</div>`;
+    const body = lines.map((l, i) => {
+      if (!l.trim()) return `<span class="eng-stanza-break"></span>`;
+      const L = official[i], ws = l.trim().split(/\s+/);
+      const words = ws.map((w, k) => {
+        const on = L ? notes.filter((x) => covers(x, L, k)) : [];
+        const last = k === ws.length - 1;
+        if (!on.length) return esc(w) + (last ? "" : " ");
+        // The space goes inside the highlight when the next word is part of the same phrase, so it reads as one stroke
+        const joined = !last && on.some((x) => covers(x, L, k + 1));
+        return `<button type="button" class="eng-word eng-tech tech-${esc(on[0].group)}${on.length > 1 ? " is-multi" : ""}" title="${esc(on.map((x) => x.technique).join(" + "))}" aria-pressed="${on.some((x) => open.includes(x))}" onclick="English.techAt(${i},${k})">${esc(w)}${joined ? " " : ""}</button>${joined || last ? "" : " "}`;
+      }).join("");
+      const cards = at?.i === i && open.length
+        ? `<div class="eng-tech-cards" aria-live="polite">${open.map(techCard).join("")}<button type="button" class="own-card-action is-quiet" onclick="English.techAt(-1)">Close</button></div>` : "";
+      return `<div class="eng-line"><span class="eng-indent">${l.match(/^\s*/)[0]}</span>${words}${mark(i)}</div>${cards}`;
+    }).join("");
+    const unplaced = isPd ? [] : notes.filter((x) => !x.at.some(([l]) => placed.has(l)));
+    return `
+      <p class="field-hint">Tap a highlighted phrase to see what it does in the poem. Hover to see the technique.</p>
+      ${chips}
+      <div class="eng-poem is-tech">${body}</div>
+      ${unplaced.length ? `<h3 class="eng-work">Not placed on your copy</h3>
+        <p class="field-hint">These lines of your copy don't match the official text word for word, so their notes are listed here instead.</p>
+        <div class="eng-tech-cards">${unplaced.map(techCard).join("")}</div>` : ""}
+      ${data.whole.length ? `<h3 class="eng-work">The whole poem</h3><div class="eng-tech-cards">${data.whole.map(techCard).join("")}</div>` : ""}`;
   }
 
   function addFormHtml(src) {
@@ -497,7 +551,7 @@
     source(id) { ui.source = id; ui.adding = false; ui.practice = null; ui.reading = ""; redraw(); },
     adding(on) { ui.adding = on; if (!on) ui.draft = null; redraw(); },
     read(i) {
-      ui.reading = sources().find((x) => x.id === ui.source)?.poems?.[i] || ""; ui.sel = null; ui.editingCopy = false;
+      ui.reading = sources().find((x) => x.id === ui.source)?.poems?.[i] || ""; ui.sel = null; ui.editingCopy = false; ui.techAt = null;
       redraw(); window.scrollTo?.(0, 0);
       if (ui.reading && !poemText(ui.source, ui.reading)) English.recheck();
     },
@@ -507,6 +561,10 @@
       if (url) window.open(url, "barebones-poem", window.innerWidth > 900 ? `popup,noopener,width=${w},height=${screen.availHeight},left=${screen.availWidth - w},top=0` : "noopener");
     },
     editCopy(on) { ui.editingCopy = on; redraw(); },
+    techMode(on) { ui.tech = on; ui.techAt = null; ui.sel = null; redraw(); },
+    techGroup(g) { ui.techGroup = g; ui.techAt = null; redraw(); },
+    // Tapping the open phrase again closes it
+    techAt(i, w) { ui.techAt = i < 0 || (ui.techAt?.i === i && ui.techAt?.w === w) ? null : { i, w }; redraw(); },
     saveCopy(event) {
       event.preventDefault();
       const text = String(new FormData(event.target).get("text") || "").replace(/\r/g, "").replace(/^\n+|\s+$/g, "");
