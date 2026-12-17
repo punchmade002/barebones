@@ -404,8 +404,7 @@ textarea.
 | Diagram label | an `aria-label` on the svg | the visuals file fails to load |
 
 The 12-mark figure comes from a Biology estimate of about 3 marks a sentence; it hasn't been measured on real
-answers. Essay subjects, where a 30-mark answer needs about 1,000 characters, can't run their long answers until
-the box limit is changed. That is an open decision (§18).
+answers. The box stays at 500: no lesson asks for an essay or a 30-mark answer (user, 2026-12-17, §12).
 
 ## 12. The exam ending
 
@@ -422,8 +421,16 @@ Use Higher Level parts, as osmosis does, until the level question in §18 is set
 - formats gone from 2027;
 - parts touching coursework that is still being written.
 
-**If no on-skill part of 12 marks or less exists** (essay subjects: Geography Part B/C, History, Business long
-questions), don't split a one-part answer or make up a question. Stop at the outline and ask (§18).
+**No essays or long answers in lessons** (user, 2026-12-17: "lessons are supposed to be short and sweet"). A student
+never writes an essay, a composition or a 30-mark answer in a lesson. A lesson may teach the content those questions
+need, and may show a model essay or long answer (Bear's, annotated with where each mark comes from), but the student
+only reads it. What they write stays within one answer box (§11).
+- **Essay subjects** (History, Geography Part B/C, Business long questions, English, language compositions): end on
+  a short real part on the lesson's topics where the bank has one (History's documents comprehension, Geography's
+  short questions, Business Section 1). If it has none, end on a short question written to the scheme's style, and
+  the outline says so (§6). Never split a long question into pieces to make it fit.
+- Writing whole essays against the clock belongs outside lessons (the chapter tests, §19, or a separate essay tool),
+  not decided yet.
 
 Guided practice on the same question type comes earlier in the lesson (art. 13). Osmosis does it on 2026 HL Q16(c),
 before the exam, 2021 HL Q17(d).
@@ -600,8 +607,6 @@ and 5-minute versions (§2 part 5), which are not built and no longer feed a cho
   - Should the parts be near even, or should each fit one sitting (osmosis's outline option (b) runs them on
     separate days)?
 - **Gates and branches** (§14): build them, or keep lessons linear?
-- **Essay subjects.** Raise the 500-character answer box for lesson exam questions, or keep long answers out of
-  lessons (§11, §12)?
 - **Level.** Osmosis teaches to Higher Level. Do Ordinary Level students get the same lesson, an OL version, or
   none? May OL parts serve as checks, guided practice or an easier exam?
 - **Analogies not in the notes** (§4): allow comparisons that make no fact claim, or put every analogy into the
@@ -853,8 +858,8 @@ first French lesson outline (stage 2) is the example that tests it. The language
   levels can be shared between them.
 - **The exam ending (changes §12).**
   - Aural and reading: real bank parts, played or shown by question.
-  - Writing: check the real task lengths against §11's 500-character box first. Irish compositions fall under the
-    open essay question (§18).
+  - Writing: short tasks only, within §11's 500-character box. No compositions or long letters in lessons (§12); a
+    lesson may show a model one.
   - Oral: there is no past paper, but the topics are predictable. Build an oral bank of the standard examiner
     questions per topic from public guidance (the SEC oral marking scheme, Chief Examiner's Reports, published
     teacher guidance), used for which questions come up and what scores, never copied. The ending draws a question
