@@ -772,26 +772,37 @@ never override §2's gates, §17's checks, teaching first (§6) or plain languag
 
 ## 21. Scope: how many lessons
 
-Counted 2026-12-15 from `content/<subject>/` (subsections) and maths `skills.json`. Lessons per chapter = about one
-per two subsections (bio10: 3 subsections, 2 lessons), or one per 2.6 maths skills (strand 1: 58 skills, 22
-lessons). All counts are guesses until each series plan is made. Not included: languages, English and Accounting,
-which have no `content/` notes.
+Recounted 2026-12-17 from `content/<subject>/` (subsections, notes words; Accounting from master) and maths
+`skills.json`. **Measured:** chapters, subsections, skills, notes words, and four built lessons. **Guessed:** every
+lessons-per-chapter rate. Two ways to guess, which disagree by up to 3× (most for History, Geography, Physics):
+- by subsections: about one lesson per two (bio10: 3 subsections, 2 lessons);
+- by notes words, practical subsections left out: one lesson per 1,700-3,000 words (bio10: 3,418 words for 2
+  lessons; Osmosis: 2,983 words for 1). Notes length varies by subject (PE about 1,270 words a subsection, History
+  about 3,200), so this measures how the notes were written as much as what must be taught.
+- The built lessons run short of §3's 25-30 minutes (Statistics 1: 17 measured; bio10: about 20 each), so fuller
+  lessons would mean fewer of them.
 
-| Subject | Chapters | Subsections or skills | Lessons (guess) |
-|---|---|---|---|
-| Biology | 36 | 163 | 82 |
-| Business | 20 | 66 | 33 |
-| Chemistry | 26 | 67 | 34 |
-| Economics | 18 | 59 | 30 |
-| Geography | 25 | 98 | 49 |
-| History | 12 | 128 | 64 |
-| Home Economics | 36 | 199 | 100 |
-| PE | 13 | 61 | 31 |
-| Physics | 26 | 66 | 33 |
-| Maths | 26 | 361 skills | 139 |
-| **Total** | **238** | | **about 595, plus 476 chapter tests (two per chapter)** |
+| Subject | Chapters | Subsections or skills | Lessons by subsections | Lessons by words |
+|---|---|---|---|---|
+| Biology | 35 | 161 | 82 | 85-149 |
+| Business | 20 | 66 | 33 | 35-61 |
+| Chemistry | 26 | 67 | 34 | 47-82 |
+| Economics | 18 | 59 | 30 | 35-60 |
+| Geography | 25 | 98 | 49 | 100-175 |
+| History | 12 | 128 | 64 | 137-240 |
+| Home Economics | 36 | 199 | 100 | 86-151 |
+| PE | 13 | 61 | 31 | 26-45 |
+| Physics | 26 | 66 | 33 | 56-98 |
+| Accounting | 28 | 46 | 23 | 36-63 |
+| Maths | 26 | 361 skills | 137 at the current plan's rate (58 skills, 22 lessons); 106 if strand 1 is merged to 17 | |
+| **Total** | **265** | | **about 620 + maths 106-137** | **about 640-1,120 + maths** |
 
-**Building it:** to be measured. The figure is the plan % per lesson from the first builds under §20, × 595 lessons,
+Plus two chapter tests per chapter: 530. Not counted: English, Irish, French, Spanish, Art, Construction Studies
+(languages get separate Higher and Ordinary series, §22). These are lessons to build: a student takes fewer where the
+course has choices (History topics, Geography electives and options, Home Economics electives). What would firm it
+up: series plans for two or three chapters of a few unlike subjects (History, Physics, Home Economics).
+
+**Building it:** to be measured. The figure is the plan % per lesson from the first builds under §20, × the lesson count above,
 plus the chapter tests and series plans. Log each build's plan % before and after in `drafts/lessons/cost-log.csv`
 (`drafts/lessons/COST_PLAYBOOK.md` §3), and fill this in after the first three lessons.
 
