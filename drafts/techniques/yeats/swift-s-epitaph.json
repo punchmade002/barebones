@@ -1,0 +1,120 @@
+{
+  "poet": "yeats",
+  "poem": "Swift’s Epitaph",
+  "positions": "words",
+  "whole": [
+    {
+      "technique": "Form and rhyme",
+      "note": "Six lines rhyming ABABCC: the first four rhyme in alternate lines, and the last two form a rhyming pair. The short, tight shape is that of an inscription cut in stone, and the final pair gives it a firm ending."
+    },
+    {
+      "technique": "Epitaph",
+      "note": "An epitaph is words written for a gravestone. Yeats wrote this version of the Latin one Jonathan Swift composed for his own tomb, so it speaks like a monument: brief, serious and addressed to anyone who passes."
+    },
+    {
+      "technique": "Tone",
+      "note": "The tone is grave, admiring and challenging. It begins as a calm statement about peace in death and then turns into a direct challenge to the reader."
+    }
+  ],
+  "notes": [
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "Death is described as a ship arriving in a quiet harbour. It suggests that after a stormy life Swift has at last reached peace.",
+      "at": [
+        [
+          1,
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Sibilance",
+      "group": "sound",
+      "note": "The repeated s sounds are soft and hushed, like the sea or a sigh. They give the opening a quiet, restful feeling that suits the idea of rest.",
+      "at": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "Swift's anger is pictured as a wild animal tearing at his chest. It shows how painful his fierce feelings were to him, and the words are violent.",
+      "at": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Contrast",
+      "group": "structure",
+      "note": "The poem sets the peace of death against the torment of his life. The word \"Cannot\" says that his anger has lost its power over him now.",
+      "at": [
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "technique": "Direct address",
+      "group": "structure",
+      "note": "The poem turns suddenly to speak to the reader. It is a challenge: to follow Swift takes courage, and the reader may not have it.",
+      "at": [
+        [
+          4,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "Life is a journey, and the reader is a traveller who is too fond of the world's comforts. \"Besotted\" means foolishly in love, so the phrase is a mild insult that contrasts with Swift's stern purpose.",
+      "at": [
+        [
+          5,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Closing couplet",
+      "group": "structure",
+      "note": "The last two lines rhyme and run together, so the main claim about Swift arrives at the end and settles the poem. The plain words suit an epitaph, in which the most important fact comes last.",
+      "at": [
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          6,
+          0,
+          2
+        ]
+      ]
+    }
+  ]
+}

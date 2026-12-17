@@ -1,0 +1,39 @@
+{
+  "poet": "donne",
+  "poem": "At the round earth’s imagined corners",
+  "whole": [
+    { "technique": "Form and rhyme", "note": "A sonnet rhyming ABBA ABBA CDCD EE. The octave pictures the Last Judgement, and the sestet turns to the speaker's own sins." },
+    { "technique": "Structure", "note": "The first eight lines are a huge, dramatic scene of the dead rising. At line 9, \"But\" brings the poem down to earth: he would rather have time to repent than be raised up now." },
+    { "technique": "Tone", "note": "It starts with loud, dramatic energy and ends quietly and humbly. The change shows he is more worried about his sins than he is thrilled by the end of the world." }
+  ],
+  "notes": [
+    { "technique": "Paradox", "group": "figurative", "at": [[1, "round earths imagin'd corners"]],
+      "note": "A round earth has no corners, so he is playing with the idea. It also echoes the Bible's picture of angels at the corners of the earth, so he is being both scientific and traditional." },
+    { "technique": "Apostrophe", "group": "figurative", "at": [[2, "Your trumpets, Angells"]],
+      "note": "He speaks straight to the angels, ordering them to sound the trumpets. It brings the Last Judgement alive as a scene happening now." },
+    { "technique": "Repetition", "group": "structure", "at": [[2, "arise, arise"]],
+      "note": "The doubled command is loud and urgent, like a trumpet call. It makes the dead seem to rise in crowds." },
+    { "technique": "Hyperbole", "group": "figurative", "at": [[3, "numberlesse infinities"]],
+      "note": "The dead are so many that they cannot be counted. The big, grand words create a sense of the whole of humanity being called up." },
+    { "technique": "Enjambment", "group": "structure", "at": [[3, "infinities"], [4, "Of soules, and to your scattred bodies goe"]],
+      "note": "The sentence flows over the line break, which feels like the crowd spilling forward. Souls rush back to their \"scattered\" bodies from every corner." },
+    { "technique": "Allusion", "group": "figurative", "at": [[5, "the flood did, and fire shall o'erthrow"]],
+      "note": "The flood refers to Noah's story in the Bible and the fire to the end of the world. Together they stand for all those who have died and will die." },
+    { "technique": "List", "group": "structure", "at": [[6, "warre, dearth, age, agues, tyrannies"], [7, "Despaire, law, chance"]],
+      "note": "A long list of ways to die, with commas and no \"and\", rushes along and shows how many roads lead to death. Every kind of life is included." },
+    { "technique": "Personification", "group": "figurative", "at": [[7, "Despaire, law, chance, hath slaine"]],
+      "note": "Abstract things such as despair, law and chance are treated as killers. It makes death seem to come from all directions." },
+    { "technique": "Metaphor", "group": "figurative", "at": [[8, "never tast deaths woe"]],
+      "note": "Death is something that can be tasted, as if it were bitter. Those still alive at the end will skip it entirely." },
+    { "technique": "Turning point", "group": "structure", "at": [[9, "But let them sleepe, Lord"]],
+      "note": "\"But\" cuts the grand scene short. Death is called \"sleep\", which is softer, and the speaker steps back to ask for time to grieve for his own sins." },
+    { "technique": "Alliteration", "group": "sound", "at": [[9, "mee mourne"]],
+      "note": "The matching m sounds are low and heavy, like a sigh. They slow the poem down for the mood of mourning." },
+    { "technique": "Contrast", "group": "structure", "at": [[11, "'Tis late to aske"], [12, "here on this lowly ground"]],
+      "note": "\"There\" at the judgement is set against \"here\" on the low ground. He means that repentance has to be done now, while he is alive, because afterwards it will be too late." },
+    { "technique": "Direct address", "group": "structure", "at": [[13, "Teach mee how to repent"]],
+      "note": "The plain request is the heart of the poem. He asks God for help in the simplest words, a humble contrast with the dramatic opening." },
+    { "technique": "Allusion", "group": "figurative", "at": [[14, "seal'd my pardon, with thy blood"]],
+      "note": "This refers to Christ's blood on the cross, which in Christian belief pays for sin. He says that real repentance is as good as that pardon, so he ends on hope." }
+  ]
+}

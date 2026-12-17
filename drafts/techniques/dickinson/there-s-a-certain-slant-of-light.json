@@ -1,0 +1,147 @@
+{
+  "poet": "dickinson",
+  "poem": "There’s a certain Slant of light",
+  "positions": "words",
+  "whole": [
+    {
+      "technique": "Form and rhyme",
+      "note": "Four quatrains in a hymn-like rhythm, with longer and shorter lines alternating. Some endings rhyme fully (Despair and Air) and others only nearly, so the poem is orderly but never quite settled."
+    },
+    {
+      "technique": "Structure",
+      "note": "The poem starts with the light, moves inside to the hurt it causes, then shows nature reacting, and ends as the light leaves. There is no comfort or answer at the end, which suits a feeling of despair."
+    },
+    {
+      "technique": "Tone",
+      "note": "The tone is heavy, solemn and hushed. Church words such as \"Cathedral\" and \"Heavenly\" are used for something that feels cruel, not holy."
+    }
+  ],
+  "notes": [
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "The slanting winter light is the setting for everything that follows. A low, cold light on a dull afternoon sets up a mood of heaviness and dread.",
+      "at": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "technique": "Simile",
+      "group": "figurative",
+      "note": "Light, which has no weight, is said to press down like heavy music. Mixing sight, weight and sound shows how overwhelming and hard to describe the feeling is.",
+      "at": [
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Oxymoron",
+      "group": "figurative",
+      "note": "\"Heavenly\" and \"Hurt\" pull in opposite directions, so the pain seems to come from somewhere holy. The shared H sound ties the two words together.",
+      "at": [
+        [
+          5,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "technique": "Paradox",
+      "group": "figurative",
+      "note": "The hurt leaves no mark on the body, yet it changes her completely. It shows that the worst pain is inside, where nobody can see or heal it.",
+      "at": [
+        [
+          6,
+          3,
+          4
+        ],
+        [
+          7,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Dash",
+      "group": "structure",
+      "note": "The dashes make the line stop and start, so the statement sounds like a flat, final judgement. Nobody can teach this feeling, and no one can explain it.",
+      "at": [
+        [
+          9,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "Despair is a royal seal, an official mark stamped on us from above. It suggests an unavoidable power that we cannot argue with or escape.",
+      "at": [
+        [
+          10,
+          2,
+          3
+        ],
+        [
+          11,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Personification",
+      "group": "figurative",
+      "note": "The landscape listens and the shadows seem to stop breathing, as if nature is frightened too. The stillness makes the moment feel tense, like the moment before something terrible.",
+      "at": [
+        [
+          13,
+          4,
+          5
+        ],
+        [
+          14,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Simile",
+      "group": "figurative",
+      "note": "When the light leaves it is compared to a faraway look on a dead face. The poem ends on death and distance, with nothing hopeful left.",
+      "at": [
+        [
+          15,
+          4,
+          6
+        ],
+        [
+          16,
+          2,
+          4
+        ]
+      ]
+    }
+  ]
+}

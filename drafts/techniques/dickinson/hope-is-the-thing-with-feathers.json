@@ -1,0 +1,154 @@
+{
+  "poet": "dickinson",
+  "poem": "“Hope” is the thing with feathers",
+  "positions": "words",
+  "whole": [
+    {
+      "technique": "Form and rhyme",
+      "note": "Three short quatrains in a hymn-like rhythm. Rhymes are partly full (Sea and me) and partly near-rhymes (storm and warm), so the poem feels simple and song-like without being too neat."
+    },
+    {
+      "technique": "Structure",
+      "note": "The first stanza says what hope is, the second shows it standing up to storms, and the third turns personal. The speaker says she has met this hope in the harshest places, which makes the praise believable."
+    },
+    {
+      "technique": "Tone",
+      "note": "The tone is calm, grateful and quietly confident. Small, plain words keep the comfort gentle rather than boastful."
+    }
+  ],
+  "notes": [
+    {
+      "technique": "Extended metaphor",
+      "group": "figurative",
+      "note": "Hope is turned into a small bird living inside the person. This makes an abstract feeling feel alive, light and close, and the image is carried through the whole poem.",
+      "at": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Paradox",
+      "group": "figurative",
+      "note": "A song without words is something you feel rather than hear. It shows that hope needs no explanation or language to work.",
+      "at": [
+        [
+          3,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "technique": "Dash",
+      "group": "structure",
+      "note": "The dashes split the line, so the word \"never\" is followed by a pause. The pauses feel like the bird catching its breath, yet the point is that it keeps going.",
+      "at": [
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Contrast",
+      "group": "structure",
+      "note": "The sweetest sound is heard in the Gale, so hope is strongest when things are worst. Putting a gentle word beside a violent one sets comfort against danger.",
+      "at": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Alliteration",
+      "group": "sound",
+      "note": "Repeated s sounds run through the line and make it sound like wind in a storm. The storm is shown as harsh, so the little bird looks all the braver.",
+      "at": [
+        [
+          6,
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Understatement",
+      "group": "figurative",
+      "note": "The bird is called \"little\", yet the storm cannot defeat it. The small size makes its strength more surprising, and \"warm\" shows its job is comfort.",
+      "at": [
+        [
+          7,
+          2,
+          5
+        ],
+        [
+          8,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "Cold land and strange sea stand for the loneliest and most frightening times. The extreme words show that hope was there even when she felt furthest from home.",
+      "at": [
+        [
+          9,
+          5,
+          6
+        ],
+        [
+          10,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Turning point",
+      "group": "structure",
+      "note": "The word \"Yet\" turns the poem, and the dashes isolate \"never\" so it stands out. After all the praise, here is the one thing that matters most.",
+      "at": [
+        [
+          11,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "technique": "Irony",
+      "group": "structure",
+      "note": "The final image is a crumb, the smallest thing a bird could ask for, and hope still asks for nothing. This ends the poem on generosity: hope gives freely even when things are at their worst.",
+      "at": [
+        [
+          12,
+          1,
+          3
+        ]
+      ]
+    }
+  ]
+}

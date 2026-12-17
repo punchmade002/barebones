@@ -1,0 +1,183 @@
+{
+  "poet": "dickinson",
+  "poem": "I could bring You Jewels – had I a mind to",
+  "positions": "words",
+  "whole": [
+    {
+      "technique": "Form and rhyme",
+      "note": "Three four-line stanzas of very short lines, with Dickinson's dashes and capital letters. The rhyme is mostly slant or missing, but the last stanza has a clear rhyme between swing and bring, which gives the ending a neat, final click."
+    },
+    {
+      "technique": "Structure",
+      "note": "The first stanza lists the expensive gifts she could bring, the second rejects them for a small blaze, and the third praises that blaze. The turn comes with the word \"But\" in the sixth line, and the whole poem is built around that choice."
+    },
+    {
+      "technique": "Tone",
+      "note": "The tone is playful, confident and teasing. The speaker acts as if she could easily buy luxury but has chosen something better, so she sounds both generous and a little cheeky."
+    }
+  ],
+  "notes": [
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The same opening starts two lines and returns in a changed form at the end. The repeated offer sounds like a speech, and the last question brings the poem back to where it began.",
+      "at": [
+        [
+          1,
+          0,
+          4
+        ],
+        [
+          3,
+          0,
+          4
+        ],
+        [
+          12,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Dashes",
+      "group": "structure",
+      "note": "The dashes break the line into small pieces, so her voice seems to pause and smile. She says politely that the person already has plenty of jewels.",
+      "at": [
+        [
+          2,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "These are far-off, exotic places and goods in the West Indies and Mexico. They are lush and expensive, so they set up the big contrast with the plain little thing in the meadow.",
+      "at": [
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Turning point",
+      "group": "structure",
+      "note": "\"But\" turns the poem from the long list of possible gifts to the one real thing she values. The change from rich foreign names to a plain, homely word makes it stand out.",
+      "at": [
+        [
+          6,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "She never says what the blaze is. It could be a bright flower or a small creature, and calling it a blaze makes it seem to burn with colour.",
+      "at": [
+        [
+          6,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Personification",
+      "group": "figurative",
+      "note": "The blaze is given a private life, as if it shines for itself and not for an audience. This makes it humble and sincere, unlike showy jewels.",
+      "at": [
+        [
+          7,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "\"Those\" refers to the jewels and imports, and the second use says plainly that she prefers the blaze. The repeated word sounds slightly dismissive.",
+      "at": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          8,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Personification",
+      "group": "figurative",
+      "note": "The blaze is called a fellow, so it becomes a character that she admires. Calling it \"his\" in the next line gives it more life.",
+      "at": [
+        [
+          9,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "The blaze is named with jewel words, so she gives it the same value as the gems she turned down. The hint is that the ordinary world already holds precious things.",
+      "at": [
+        [
+          9,
+          4,
+          5
+        ],
+        [
+          10,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Allusion",
+      "group": "figurative",
+      "note": "The name seems to be of a Spanish governor in the West Indies, which links back to the Caribbean places in the first stanza. Dower means a gift of wealth, so even a fortune like that would not match the blaze. The exact meaning of this line is debated.",
+      "at": [
+        [
+          11,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Rhetorical question",
+      "group": "structure",
+      "note": "The poem ends with a question that expects the answer no. It makes the speaker's confidence sound playful, because she is sure nothing could improve on the blaze.",
+      "at": [
+        [
+          12,
+          0,
+          3
+        ]
+      ]
+    }
+  ]
+}

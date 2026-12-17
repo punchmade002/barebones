@@ -1,0 +1,159 @@
+{
+  "poet": "yeats",
+  "poem": "Politics",
+  "positions": "words",
+  "whole": [
+    {
+      "technique": "Form and rhyme",
+      "note": "Twelve short lines with a light, simple beat and plain words, so it sounds like a spoken complaint. Only some lines rhyme, which makes the final rhyme stand out."
+    },
+    {
+      "technique": "Structure",
+      "note": "The first eight lines lay out the claims of politics, as set up by the epigraph from Thomas Mann (not counted as a line), which says politics gives modern life its meaning. The last four lines answer with a wish for love and youth."
+    },
+    {
+      "technique": "Tone",
+      "note": "The tone is light and teasing but sincere underneath. An older speaker admits that a young woman matters more to him than world affairs."
+    }
+  ],
+  "notes": [
+    {
+      "technique": "Rhetorical question",
+      "group": "structure",
+      "note": "The poem begins with a question that is really a complaint. The speaker cannot see how he is meant to care about world affairs when a girl is standing in front of him.",
+      "at": [
+        [
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The repeated 'on' and 'or' make a list of causes he is supposed to follow. The piled-up list sounds tiring, which is how politics feels to him compared with the girl.",
+      "at": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          4
+        ],
+        [
+          4,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Alliteration",
+      "group": "sound",
+      "note": "The r sounds link the two nations, making them blur into one general noise. He treats political causes as interchangeable.",
+      "at": [
+        [
+          3,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Enjambment",
+      "group": "structure",
+      "note": "The sentence breaks off after the girl and the object of his attention is delayed to the next line. The delay mirrors how his mind is pulled towards her.",
+      "at": [
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Contrast",
+      "group": "structure",
+      "note": "The experts are given real credit: they are well travelled, informed and thoughtful. Yeats grants this so that the final lines can overturn it.",
+      "at": [
+        [
+          5,
+          3,
+          6
+        ],
+        [
+          7,
+          1,
+          3
+        ],
+        [
+          8,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Tone",
+      "group": "structure",
+      "note": "A polite, grudging concession. The word 'maybe' shows he does not really care whether they are right.",
+      "at": [
+        [
+          9,
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "technique": "Alliteration",
+      "group": "sound",
+      "note": "The repeated word and w sounds make war sound loud and droning. It is the sound of the serious world he is turning away from.",
+      "at": [
+        [
+          10,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Volta",
+      "group": "structure",
+      "note": "The turning point of the poem: 'But' cancels all the political talk. The cry 'O' makes the wish sound heartfelt, an outburst of longing for youth.",
+      "at": [
+        [
+          11,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "technique": "Rhyme",
+      "group": "sound",
+      "note": "The last two lines rhyme war's alarms with arms. The same sound links war and love, but love gets the last word, and the poem closes on a tender, human picture.",
+      "at": [
+        [
+          10,
+          4,
+          4
+        ],
+        [
+          12,
+          3,
+          5
+        ]
+      ]
+    }
+  ]
+}

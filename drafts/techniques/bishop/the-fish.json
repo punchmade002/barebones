@@ -1,0 +1,544 @@
+{
+  "poet": "bishop",
+  "poem": "The Fish",
+  "positions": "words",
+  "whole": [
+    {
+      "technique": "Form and rhyme",
+      "note": "One long stanza of uneven lines with no set rhyme scheme. A few rhymes and echoes appear by chance, so the poem sounds like someone talking and thinking aloud."
+    },
+    {
+      "technique": "Structure",
+      "note": "The poem moves from catching the fish, to looking closely at him, to noticing the old hooks, to letting him go. The speaker's feelings shift from triumph to respect, so the ending feels earned."
+    },
+    {
+      "technique": "Tone",
+      "note": "The tone starts calm and factual, then grows more admiring and finally joyful. Plain language and close detail keep it honest rather than sentimental."
+    }
+  ],
+  "notes": [
+    {
+      "technique": "Simile",
+      "group": "figurative",
+      "note": "The fish's peeling skin is compared to old wallpaper. It makes a wild creature feel like part of a shabby, lived-in house, and shows how worn and aged it is.",
+      "at": [
+        [
+          11,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The word comes back two lines later, as if the speaker is looking again and getting closer. The slow, careful looking is how she comes to respect the fish.",
+      "at": [
+        [
+          11,
+          2,
+          2
+        ],
+        [
+          13,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Simile",
+      "group": "figurative",
+      "note": "The pattern on the skin is likened to roses on wallpaper, stained and faded. Something delicate and pretty is placed on a battered body.",
+      "at": [
+        [
+          14,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "Small, exact details of the fish's surface build a picture you can almost touch. The precise looking is typical of Bishop and makes the fish feel real.",
+      "at": [
+        [
+          16,
+          2,
+          4
+        ],
+        [
+          17,
+          0,
+          3
+        ],
+        [
+          19,
+          1,
+          4
+        ],
+        [
+          21,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Enjambment",
+      "group": "structure",
+      "note": "The sentence spills across the line break just as the fish's breath comes and goes. It also holds the reader in the moment, watching it struggle.",
+      "at": [
+        [
+          22,
+          4,
+          5
+        ],
+        [
+          23,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Paradox",
+      "group": "figurative",
+      "note": "Oxygen keeps us alive, yet here it is \"terrible\" because the fish is out of water and the air hurts it. It shows the scene from the fish's side.",
+      "at": [
+        [
+          23,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "The gills are shown as sharp and dangerous, with a sense of the fish's raw life. The speaker feels a mix of fear and respect.",
+      "at": [
+        [
+          24,
+          1,
+          2
+        ],
+        [
+          25,
+          0,
+          4
+        ],
+        [
+          26,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Simile",
+      "group": "figurative",
+      "note": "The flesh is pictured packed tight like feathers in a pillow. The speaker imagines the inside of the fish, showing how closely she studies it.",
+      "at": [
+        [
+          28,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The simple pairing of \"big\" and \"little\" has an almost childlike rhythm. It shows the speaker running through the fish's insides in plain, matter-of-fact words.",
+      "at": [
+        [
+          29,
+          1,
+          2
+        ],
+        [
+          29,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "technique": "Colour imagery",
+      "group": "imagery",
+      "note": "Bright reds and blacks make the insides vivid. \"Dramatic\" suggests the inside of the fish is like a stage, full of life.",
+      "at": [
+        [
+          30,
+          2,
+          4
+        ],
+        [
+          31,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Simile",
+      "group": "figurative",
+      "note": "The swim-bladder becomes a flower, tying back to the roses on the skin. Even the inside of the fish is beautiful to her.",
+      "at": [
+        [
+          33,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Contrast",
+      "group": "structure",
+      "note": "The eyes are bigger than hers but shallower. The fish seems old and dull, so the speaker cannot read it and is humbled.",
+      "at": [
+        [
+          35,
+          2,
+          5
+        ],
+        [
+          36,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Internal rhyme",
+      "group": "sound",
+      "note": "Two rhyming words sit side by side inside the line, giving a tight, clipped feel. It matches the way the eyes are layered and crowded.",
+      "at": [
+        [
+          37,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "The eyes are compared to old foil and scratched mica, both dull and worn. The speaker uses everyday objects to describe something alive.",
+      "at": [
+        [
+          38,
+          1,
+          2
+        ],
+        [
+          40,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Caesura",
+      "group": "structure",
+      "note": "The line breaks with a pause in the middle. The eyes move, yet the pause shows they do not meet hers, so there is no connection yet.",
+      "at": [
+        [
+          41,
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Dash",
+      "group": "structure",
+      "note": "The line begins with a dash, like an afterthought or correction. She is working out what the eye movement really means, and the thought is hesitant.",
+      "at": [
+        [
+          43,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "She describes the fish as a sulky person and as a machine. Both show her trying to make sense of it in human terms.",
+      "at": [
+        [
+          45,
+          3,
+          4
+        ],
+        [
+          46,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Turning point",
+      "group": "structure",
+      "note": "These words mark the moment the poem changes direction. Until now she was studying a trophy; now she notices the old hooks and sees a survivor.",
+      "at": [
+        [
+          47,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Parenthesis",
+      "group": "structure",
+      "note": "The speaker stops to correct herself in a quiet aside. It shows how closely she is looking and how unsure she is of the right words.",
+      "at": [
+        [
+          49,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "technique": "Alliteration",
+      "group": "sound",
+      "note": "The repeated \"w\" sound joins a list of three hard descriptions, and the rhythm is heavy. The lip is shown as a rough, battle-worn thing.",
+      "at": [
+        [
+          50,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "The old lines and hooks tell the story of the fish's past escapes. The detail makes us see him as a fighter who has survived many times.",
+      "at": [
+        [
+          51,
+          1,
+          6
+        ],
+        [
+          52,
+          4,
+          5
+        ],
+        [
+          53,
+          2,
+          4
+        ],
+        [
+          54,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Colour imagery",
+      "group": "imagery",
+      "note": "The different colours of line show that each came from a separate fight. They are concrete proof of the fish's long life.",
+      "at": [
+        [
+          56,
+          1,
+          2
+        ],
+        [
+          58,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Simile",
+      "group": "figurative",
+      "note": "The hooks and lines become war medals. The fish is turned into a decorated old soldier, which makes the speaker respect him.",
+      "at": [
+        [
+          61,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "The trailing lines are a wise old man's beard. The fish gains dignity and age, and the speaker sees him as a figure worth respect.",
+      "at": [
+        [
+          63,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Assonance",
+      "group": "sound",
+      "note": "A long \"a\" sound repeats, drawing the line out so the old fishing lines seem to drift in the water. They echo the weakness and age of the fish.",
+      "at": [
+        [
+          62,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The doubled word shows long, absorbed looking. The change in her feelings is built up slowly, almost like a spell.",
+      "at": [
+        [
+          65,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Personification",
+      "group": "figurative",
+      "note": "Victory is described like water filling the boat. It spreads through everything she can see, which suggests a feeling bigger than her.",
+      "at": [
+        [
+          66,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "Run-down details of the boat are listed, so the boat is as shabby as the fish. The oily rainbow is a small, unexpected beauty.",
+      "at": [
+        [
+          67,
+          1,
+          3
+        ],
+        [
+          69,
+          1,
+          5
+        ],
+        [
+          70,
+          2,
+          3
+        ],
+        [
+          71,
+          3,
+          4
+        ],
+        [
+          72,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The word is shouted three times with an exclamation mark. The speaker's joy and wonder burst out, and the repeated sound and pace carry us into the ending.",
+      "at": [
+        [
+          75,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Symbolism",
+      "group": "imagery",
+      "note": "The rainbow suggests a gift or promise, and a change in how she sees things. It is a sign of the beauty found in a shabby place.",
+      "at": [
+        [
+          75,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "technique": "Rhythm",
+      "group": "sound",
+      "note": "The last line is short, flat and plain, with no decoration. After the excited rush it feels calm and decided, and mercy is the poem's quiet answer.",
+      "at": [
+        [
+          76,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Enjambment",
+      "group": "structure",
+      "note": "The sentence runs on through several lines, much like the line held tight on the fish. The calm, flowing voice reports the catch without boasting.",
+      "at": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          4,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Understatement",
+      "group": "structure",
+      "note": "Two short, flat lines state the fact without comment. The quiet delivery makes the fish seem tired, which hints at his age and endurance.",
+      "at": [
+        [
+          5,
+          0,
+          2
+        ],
+        [
+          6,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Assonance",
+      "group": "sound",
+      "note": "The same heavy \"ung\" sound comes twice, slow and dull like a dead weight. The line sounds like effort, and reminds us the fish is a real, living body.",
+      "at": [
+        [
+          7,
+          1,
+          3
+        ]
+      ]
+    }
+  ]
+}

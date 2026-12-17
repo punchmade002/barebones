@@ -1,0 +1,315 @@
+{
+  "poet": "muldoon",
+  "poem": "The Loaf",
+  "positions": "words",
+  "whole": [
+    {
+      "technique": "Form and rhyme",
+      "note": "Five stanzas of four lines. The first three lines of each stanza rhyme, and the fourth line is a playful, sing-song pattern of sounds. The rhymes make the poem sound like a children's rhyme, even though the subject is serious."
+    },
+    {
+      "technique": "Structure",
+      "note": "Each stanza uses a different sense, going from touch to hearing, smell, sight and finally taste. Each sense takes the speaker further into the past, until the loaf of bread is real in his mouth."
+    },
+    {
+      "technique": "Tone",
+      "note": "The tone is playful and light, but it hides a sad story about hardship and loss. The comic sounds make the grim history stand out even more."
+    }
+  ],
+  "notes": [
+    {
+      "technique": "Structure",
+      "group": "structure",
+      "note": "One sense is used in each stanza: touch, hearing, smell, sight and taste. Together they bring the past to life, not just describe it.",
+      "at": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          9,
+          3,
+          4
+        ],
+        [
+          13,
+          3,
+          4
+        ],
+        [
+          18,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The same opening starts each of the first four stanzas. The pattern makes us expect the next one, which makes the change in the last stanza stand out.",
+      "at": [
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          5,
+          0,
+          3
+        ],
+        [
+          9,
+          0,
+          3
+        ],
+        [
+          13,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "Old plaster mixed with horsehair is a real, old-fashioned material. It links the wall to the horses and the past that the speaker is about to find.",
+      "at": [
+        [
+          2,
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "His curiosity about the past is pictured as an itch that is finally scratched. It shows how deeply he wants to know what happened.",
+      "at": [
+        [
+          3,
+          3,
+          9
+        ]
+      ]
+    },
+    {
+      "technique": "Refrain",
+      "group": "structure",
+      "note": "Each stanza ends with the same sing-song pattern, changing one word. It sounds like a nursery rhyme and makes the serious subject feel odd and playful.",
+      "at": [
+        [
+          4,
+          0,
+          5
+        ],
+        [
+          8,
+          0,
+          5
+        ],
+        [
+          12,
+          0,
+          5
+        ],
+        [
+          16,
+          0,
+          5
+        ],
+        [
+          20,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Onomatopoeia",
+      "group": "sound",
+      "note": "The sounds imitate metal tools hitting stone. We hear the workers digging in the past.",
+      "at": [
+        [
+          8,
+          2,
+          5
+        ],
+        [
+          8,
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "technique": "Metaphor",
+      "group": "figurative",
+      "note": "The speaker hears the digging as if someone has turned up the volume. The past gets louder the more he listens.",
+      "at": [
+        [
+          6,
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "technique": "Setting",
+      "group": "imagery",
+      "note": "The names of two American waterways place the story far from Ireland. They point to a canal that links them, and to the Irish workers linked with it.",
+      "at": [
+        [
+          7,
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "The smell of mud and storm brings in the harsh, wet working conditions. We get a sense of the dirt and danger that workers faced.",
+      "at": [
+        [
+          9,
+          9,
+          11
+        ],
+        [
+          10,
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "technique": "Symbolism",
+      "group": "imagery",
+      "note": "Green is the colour linked with Ireland, and the grass suggests graves. The poem hints that many Irish workers lie buried here, and that this has been forgotten.",
+      "at": [
+        [
+          11,
+          2,
+          5
+        ],
+        [
+          11,
+          7,
+          11
+        ]
+      ]
+    },
+    {
+      "technique": "Rhyme",
+      "group": "sound",
+      "note": "All three lines end on the same sound, so they chime together like a chant. It ties the smell, the storm and the graves into one picture.",
+      "at": [
+        [
+          9,
+          11,
+          11
+        ],
+        [
+          10,
+          5,
+          5
+        ],
+        [
+          11,
+          11,
+          11
+        ]
+      ]
+    },
+    {
+      "technique": "Imagery",
+      "group": "imagery",
+      "note": "A man is searching through dung for scraps of food. The harsh image shows how desperate and poor he is.",
+      "at": [
+        [
+          13,
+          11,
+          16
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "The doubled word sounds like someone speaking, and it has a bitter, sarcastic tone. It shows how unlikely and sad his hope was.",
+      "at": [
+        [
+          14,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "technique": "Repetition",
+      "group": "structure",
+      "note": "\"Whole\" appears twice, linking the grain he rescued to the bread he bakes. Even a tiny amount that survives can feed him.",
+      "at": [
+        [
+          15,
+          5,
+          6
+        ],
+        [
+          19,
+          12,
+          13
+        ]
+      ]
+    },
+    {
+      "technique": "Turning point",
+      "group": "structure",
+      "note": "The pattern breaks at the end, and the speaker finally gets his mouth to the hole. The effort and delay make the final taste feel earned.",
+      "at": [
+        [
+          17,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "technique": "Symbolism",
+      "group": "imagery",
+      "note": "The loaf stands for survival and the little that people had. After so much struggle, one small loaf is all the poem needs to show how hard life was.",
+      "at": [
+        [
+          19,
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "technique": "Wordplay",
+      "group": "sound",
+      "note": "\"Link\" can also suggest the connection between the speaker and the man in the past, and \"lick\" is the taste. The playful last line ends the poem on contact with history.",
+      "at": [
+        [
+          20,
+          1,
+          2
+        ],
+        [
+          20,
+          7,
+          9
+        ]
+      ]
+    }
+  ]
+}
