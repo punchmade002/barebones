@@ -2,7 +2,7 @@
   "poet": "yeats",
   "poem": "September 1913",
   "whole": [
-    { "technique": "Form and rhyme", "note": "Four stanzas with a repeated refrain. The first three have eight lines, and the last has a changed refrain. The rhyme is irregular, which gives the poem a fierce, speech-like feeling, like an angry speaker lecturing a crowd." },
+    { "technique": "Form and rhyme", "note": "Four eight-line stanzas, each ending on a refrain that changes slightly in the last stanza. The rhyme is irregular, which gives the poem a fierce, speech-like feeling, like an angry speaker lecturing a crowd." },
     { "technique": "Tone", "note": "The tone is bitter, scornful and sad. Yeats attacks the Irish middle class for being greedy, and mourns the brave patriots of the past. The last stanza softens a little, as he accepts the past is gone." }
   ],
   "notes": [
@@ -10,7 +10,7 @@
       "note": "The poem opens with a sharp question aimed at the middle class. It has an insulting tone and tells us that they care only about money." },
     { "technique": "Imagery", "group": "imagery", "at": [[2, "greasy till"], [3, "halfpence to the pence"]],
       "note": "A dirty cash drawer and tiny coins show how petty and mean the money-chasing is. \"Greasy\" suggests the greed makes everything it touches grubby." },
-    { "technique": "Simile", "group": "figurative", "at": [[4, "prayer to shivering prayer,"]],
+    { "technique": "Imagery", "group": "imagery", "at": [[4, "prayer to shivering prayer,"]],
       "note": "Prayers are added up like coins, as if faith were just another thing to count. \"Shivering\" suggests they are frightened and cold, not truly devout." },
     { "technique": "Metaphor", "group": "figurative", "at": [[5, "dried the marrow from the bone;"]],
       "note": "Their endless saving has drained all life and energy from them. Marrow is the living centre of a bone, so they have lost what makes them truly alive." },
@@ -32,7 +32,7 @@
       "note": "The spread grey wings of the geese make a picture of flight and sad departure. The colour grey carries a feeling of loss." },
     { "technique": "Turning point", "group": "structure", "at": [[25, "Yet could we turn the years again,"]],
       "note": "The last stanza changes direction. Yeats imagines the heroes returning, and suggests the crowd would mock their loneliness and pain. The tone shifts from anger to a more bitter, resigned sadness." },
-    { "technique": "Irony", "group": "structure", "at": [[28, "some woman's yellow hair"], [29, "Has maddened every mother's son"]],
+    { "technique": "Irony", "group": "structure", "at": [[28, "woman's yellow hair"], [29, "Has maddened"]],
       "note": "The crowd would dismiss the patriots' passion as just love-sickness. The line shows how little they understand sacrifice, and it may be a dig at the idea that patriotism has a simple explanation." },
     { "technique": "Contrast", "group": "structure", "at": [[30, "They weighed so lightly what they gave,"]],
       "note": "The patriots gave their lives without counting the cost, which is the opposite of the people adding up pennies. The line praises their generosity." },

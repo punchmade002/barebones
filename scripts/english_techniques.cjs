@@ -28,7 +28,8 @@ require(path.join(ROOT, "english-lines.js"));
 // Kept here, not read off window later, so a caller that replaces window (the tests do) can't empty them
 const POEMS = window.ENGLISH_POEMS, LINES = window.ENGLISH_LINES;
 
-const norm = (w) => w.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9']/g, "");
+// Quote marks around a word ("‘My") aren't part of it, as in english.js's word split
+const norm = (w) => w.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9']/g, "").replace(/^'+|'+$/g, "");
 // The same word split and hash as english.js's line fingerprints
 const fpWords = (s) => String(s).replace(/[’‘]/g, "'").split(/[^A-Za-z0-9']+/).map((w) => w.replace(/^'+|'+$/g, "")).filter(Boolean).map((w) => w.toLowerCase());
 const fingerprint = (poet, poem, line) => crypto.createHash("sha256").update(`${poet}|${poem}|${fpWords(line).join(" ")}`).digest("hex").slice(0, 16);
