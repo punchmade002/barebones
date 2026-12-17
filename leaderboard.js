@@ -219,19 +219,44 @@
     { anim: "surprise", frames: 6, hold: 500 },
   ];
 
+  // Text drawn tiny on a canvas with every pixel snapped fully on or off, then scaled up crisp by CSS,
+  // so it's as blocky as the sprites. Wraps at about 12 characters a line.
+  function pixelText(text) {
+    const lines = text.split(" ").reduce((ls, w) => {
+      const last = ls[ls.length - 1];
+      if (last && (last + " " + w).length <= 12) ls[ls.length - 1] = `${last} ${w}`; else ls.push(w);
+      return ls;
+    }, []);
+    const c = document.createElement("canvas"), ctx = c.getContext("2d"), font = "bold 10px sans-serif", lh = 10;
+    ctx.font = font;
+    c.width = Math.ceil(Math.max(...lines.map((l) => ctx.measureText(l).width))) + 2;
+    c.height = lines.length * lh + 2;
+    ctx.font = font; ctx.fillStyle = "#fff"; ctx.textBaseline = "top"; ctx.textAlign = "center";
+    lines.forEach((l, i) => ctx.fillText(l, c.width / 2, 1 + i * lh));
+    const img = ctx.getImageData(0, 0, c.width, c.height);
+    for (let i = 3; i < img.data.length; i += 4) img.data[i] = img.data[i] > 100 ? 255 : 0;
+    ctx.putImageData(img, 0, 0);
+    c.setAttribute("aria-hidden", "true");
+    return c;
+  }
+
   let house = null; // the open treehouse: { el, bear, own, close }
 
   // own: your bear, with the accessory picker; otherwise name + detail say whose it is
-  async function openHouse({ own = false, name = "", items = [], detail = "" }) {
+  // party: the Poetry easter egg (five fast taps on the section title): rave lights, Bear dancing, a banner
+  async function openHouse({ own = false, name = "", items = [], detail = "", party = "" }) {
     house?.close();
     const back = document.activeElement;
     const title = own ? "Your treehouse" : `${esc(name)}’s treehouse`;
     const el = document.createElement("div");
-    el.className = "bear-house";
+    el.className = party ? "bear-house is-party" : "bear-house";
     el.setAttribute("role", "dialog");
     el.setAttribute("aria-modal", "true");
-    el.setAttribute("aria-label", own ? "Your treehouse" : `${name}’s treehouse`);
-    el.innerHTML = `${houseSvg(own ? 136 : 112)}
+    el.setAttribute("aria-label", party || (own ? "Your treehouse" : `${name}’s treehouse`));
+    el.innerHTML = party ? `${houseSvg(112)}
+      <div class="bh-rave" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <h1 class="bh-party-title"><span class="sr-only">${esc(party)}</span></h1>
+      <button class="bear-house-close" type="button" aria-label="Close">×</button>` : `${houseSvg(own ? 136 : 112)}
       <div class="bear-house-panel">
         <strong>${title}</strong><span data-bh-detail>${esc(detail)}</span>
         ${own ? `<div class="bh-items" data-bh-items aria-label="Accessories"></div>
@@ -239,6 +264,7 @@
         <p class="bh-status" data-bh-status role="status" aria-live="polite"></p>` : ""}
       </div>
       <button class="bear-house-close" type="button" aria-label="Close the treehouse">×</button>`;
+    if (party) el.querySelector(".bh-party-title").prepend(pixelText(party.toUpperCase()));
     document.body.appendChild(el);
     const me = { el, bear: null, own, close };
     house = me;
@@ -246,6 +272,18 @@
     let turn = 0;
     let busy = false;
 
+    // Party: every reaction back to back, forever, a little faster than a tap reaction
+    function dance(k = 0) {
+      const r = REACTIONS[k % REACTIONS.length], n = me.bear.groups[r.anim].length;
+      let i = 0;
+      const step = () => {
+        if (i >= r.frames) return dance(k + 1);
+        showFrame(me.bear, r.anim, i % n);
+        i++;
+        timer = setTimeout(step, 95);
+      };
+      step();
+    }
     // He's chilling: idle frame 6 is frame 0 with his eyes shut, so the outfit stays put while he blinks
     function blink() {
       showFrame(me.bear, "idle", 6);
@@ -295,7 +333,7 @@
     el.addEventListener("click", (event) => {
       event.stopPropagation();
       if (event.target.closest(".bear-house-close")) return close();
-      if (event.target.closest(".bh-bear")) return react();
+      if (event.target.closest(".bh-bear") && !party) return react();
       const item = event.target.closest("[data-item]");
       if (item && !item.disabled) wear(item.dataset.item);
     });
@@ -311,6 +349,7 @@
     bear.svg.setAttribute("x", HOUSE_BEAR.x);
     bear.svg.setAttribute("y", HOUSE_BEAR.y);
     if (own) dress(bear, mine.accessories); // in case the board's answer came in while the sprite loaded
+    if (party) return dance();
     timer = setTimeout(blink, 1800);
   }
 
@@ -507,5 +546,6 @@
     });
   }
 
-  window.BarebonesLeaderboard = { init, sendPoints, showBoard: () => showBoard(), showBear, dress, ACCESSORIES };
+  window.BarebonesLeaderboard = { init, sendPoints, showBoard: () => showBoard(), showBear, dress, ACCESSORIES,
+    party: (banner) => openHouse({ party: banner }).catch(console.error) };
 })();

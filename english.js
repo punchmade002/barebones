@@ -584,6 +584,19 @@
 
   // ── Actions (called from inline handlers) ───
   const SECTIONS = new Set(["course", "quotes", "poetry", "questions"]);
+  // Easter egg: five fast taps on the "Poetry" title throw Bear a party in his treehouse
+  let taps = [];
+  globalThis.document?.addEventListener("click", (event) => { // tests load this with no page
+    const title = event.target.closest?.("#subjectSectionTitle");
+    if (location.hash !== "#poetry" || !title?.firstChild) return;
+    // The title row is full width: count only taps on the word itself
+    const range = document.createRange(); range.selectNodeContents(title);
+    const box = range.getBoundingClientRect();
+    if (event.clientX < box.left - 4 || event.clientX > box.right + 4) return;
+    const now = Date.now();
+    taps = [...taps.filter((t) => now - t < 1500), now];
+    if (taps.length >= 5) { taps = []; window.BarebonesLeaderboard?.party?.("Maebh Deavy the Goat"); }
+  });
   function html(section) {
     return section === "course" ? courseSection() : section === "quotes" || section === "poetry" ? quotesHtml(section) : questionsHtml();
   }

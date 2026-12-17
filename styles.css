@@ -1072,6 +1072,31 @@ details[open] > .usage-user-head::after { transform: rotate(90deg); }
   box-shadow: 0 3px 0 #3e2016;
 }
 .bear-house-close:hover { background: #fa4c06; }
+/* Poetry easter egg: the treehouse as a rave */
+.bear-house.is-party { overflow: hidden; }
+.bear-house.is-party .bh-scene { animation: bh-settle 0.9s var(--ease) both, bh-thump 0.38s steps(2) infinite; }
+.bh-rave { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; }
+.bh-rave i { position: absolute; left: 50%; top: -20%; width: 140vmax; height: 140vmax; margin-left: -70vmax; transform-origin: 50% 0;
+  background: conic-gradient(from 150deg at 50% 0, transparent 0deg, var(--c) 6deg, var(--c) 14deg, transparent 22deg, transparent 38deg, var(--c) 44deg, var(--c) 50deg, transparent 58deg);
+  opacity: 0.8; filter: blur(1px); animation: bh-sweep var(--d) ease-in-out infinite alternate, bh-strobe 0.76s steps(2) infinite; }
+.bh-rave i:nth-child(1) { --c: #39ff14; --d: 1.9s; left: 15%; }
+.bh-rave i:nth-child(2) { --c: #ff2bd6; --d: 2.4s; left: 85%; animation-delay: -1s, -0.2s; }
+.bh-rave i:nth-child(3) { --c: #00f0ff; --d: 1.6s; animation-delay: -0.5s, -0.4s; }
+.bh-rave i:nth-child(4) { --c: #fff200; --d: 2.8s; left: 35%; opacity: 0.6; animation-delay: -1.7s, -0.1s; }
+.bh-rave::after { content: ""; position: absolute; inset: 0; background: #ff2bd6; opacity: 0.22; animation: bh-wash 3s steps(6) infinite; }
+@keyframes bh-wash { 0% { background: #ff2bd6; } 33% { background: #00f0ff; } 66% { background: #39ff14; } 100% { background: #ff2bd6; } }
+.bh-party-title { position: absolute; top: max(1.2rem, env(safe-area-inset-top)); left: 0; right: 0; margin: 0; padding: 0 1rem;
+  text-align: center; font-size: clamp(2.2rem, 8.5vw, 6.5rem); font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; text-transform: uppercase;
+  color: #fff; text-shadow: 0 0 6px #fff, 0 0 18px #ff2bd6, 0 0 36px #ff2bd6, 0 0 64px #00f0ff;
+  animation: bh-bounce 0.38s steps(2) infinite alternate; }
+.bh-party-title canvas { display: block; width: min(92vw, 78vh * var(--ratio, 2)); max-width: 980px; height: auto; margin: 0 auto; image-rendering: pixelated;
+  filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 10px #ff2bd6) drop-shadow(0 0 22px #00f0ff); animation: bh-neon 1.52s steps(4) infinite; }
+@keyframes bh-sweep { from { transform: rotate(-38deg); } to { transform: rotate(38deg); } }
+@keyframes bh-strobe { 50% { opacity: 0.15; } }
+@keyframes bh-thump { 50% { filter: saturate(1.6) brightness(1.15); } }
+@keyframes bh-neon { 0%, 100% { filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 10px #ff2bd6) drop-shadow(0 0 22px #00f0ff); }
+  50% { filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 10px #39ff14) drop-shadow(0 0 22px #fff200); } }
+@keyframes bh-bounce { to { transform: translateY(6px) scale(1.03); } }
 .bh-cloud { animation: bh-drift linear infinite; }
 .bh-twinkle { animation: bh-twinkle ease-in-out infinite; }
 .bh-glow { animation: bh-glow 4s ease-in-out infinite; }
