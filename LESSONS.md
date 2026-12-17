@@ -857,18 +857,21 @@ removed (§8, §14).
 - Bear marks each round. For every question not fully right, the player then plays the teaching steps linked to
   that question, then moves on to the next round.
 - After the exam, if it isn't full marks, the player plays the linked steps of the exam questions.
+- A linked step the refresher already taught comes back once more (user, 2026-12-17): Bear opens it with "That one
+  slipped again, so here it is once more." A step still to come isn't added twice. Played in lesson order.
 - Not played: unscored steps, the hook, the checks, the halfway milestone, the habits step (`before`) and the close.
 
 **How the player knows what was missed.**
 - In a refresher, the player adds a line to the marking note telling Bear to start his reply with `[missed: 1, 3]`
-  (the numbers of the questions not fully right) or `[missed: none]`. The player strips the tag before the student
+  (the boxes not fully right, counted from 1, never the paper's part labels) or `[missed: none]`. The player strips the tag before the student
   sees the reply.
 - Authors never write that line or the tag in a note: the player adds it (`REFRESH_ASK` in `bear-chat.js`, about 90
   characters). It counts against §11's 1,200 characters, and the player leaves it out when it won't fit. So a box
   of two or more questions leaves that much room in its note; `tests/lessons.test.cjs` checks it.
-- If the tag is missing, the player reads Bear's "1. Right / 2. Wrong" lines, in his reply or in the marking of a
-  follow-up question box he sends (for a one-question box, its score).
-  If it can't read those either, it re-teaches all the round's linked steps.
+- The player trusts Bear's own marking lines over the tag, which he sometimes miscounts. In order: for a one-question
+  box, its score; his "1. Right / 2. Wrong" lines, in his reply or in the marking of a follow-up question box he
+  sends; labelled exam lines, "(iv) 0/9", one per box in order; then the tag, unless it names a box past the last
+  (he counted (iv) as 4). If it can read none of these, it re-teaches all the round's linked steps.
 
 **Writing `teaches`** (every lesson from now on).
 - Every `questions` step (each marked round and the exam) has `task.teaches`: one list of step ids per question, in

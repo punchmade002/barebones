@@ -378,3 +378,20 @@ select public.t_ok(exists (select 1 from (select public.admin_lesson_stats('math
     where not (r->>'refresh')::boolean and (r->>'replay')::boolean),
   'X24 run list: a refresher is never marked replay; a full run after a refresher is');
 reset role;
+
+-- X25. A refresher that teaches A1 twice (after round 1, then again after the exam, as the player's second pass does)
+-- is timed: every visit is stored even though A1 repeats, and its minutes are the sum of all four visits.
+set role authenticated;
+select public.t_as(:G);
+select public.record_lesson_events(jsonb_build_object('run', public.t_run('80000000-0000-4000-8000-000000000025', 'done', 'maths-refresh-twice', '1') || '{"refresh":true}'::jsonb,
+  'steps', jsonb_build_array(
+    public.t_step(0, 'round-1', 'questions', 60000, 30000, 'partly', null, 0, 3, 5),
+    public.t_step(1, 'A1', 'type', 30000, 10000, 'right'),
+    public.t_step(2, 'exam', 'questions', 60000, 30000, 'partly', null, 0, 6, 10),
+    public.t_step(3, 'A1', 'type', 20000, 10000, 'right', null, 0, null, null, 2))));
+select public.t_as(:D);
+select public.t_ok((l->>'refresh_runs')::int = 1 and (l->>'refresh_finished')::int = 1 and (l->>'refresh_n_timed')::int = 1
+  and (l->>'refresh_median_min')::numeric = 4.17 and coalesce((l->>'n_timed')::int, 0) = 0,
+  'X25 refresher with A1 taught twice is timed: 4.17 min from all four visits, no full minutes: ' || l::text)
+from (select public.admin_lesson_stats('maths-refresh-twice') as j) x, jsonb_array_elements(j->'lessons') l where l->>'lesson_v' = '1';
+reset role;

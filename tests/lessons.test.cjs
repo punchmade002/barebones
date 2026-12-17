@@ -400,5 +400,7 @@ test("refresher: which questions were missed, from Bear's tag, his numbered line
   assert.deepEqual(missedOf(null, "(c) Ribosome: 3/3.\n(d) 0/3. tRNA.\n(e) Codons: 3/3.\n(f) 0/3.\n(g) 2/2.", 5, { got: 8, of: 14 }), [1, 3]);
   assert.deepEqual(missedOf(null, "(a) Right.\n(b) Not yet: wrong level.", 2, null), [1]);
   assert.equal(missedOf(null, "(a) 3/3.", 2, null), null, "a part with no line: can't tell");
+  assert.deepEqual(missedOf(" 1, 3, 4", "(c) Ribosome: 3/3.\n(d) mRNA earns nothing. B is the tRNA, the molecule that carries the amino acid and has the anticodon. 0/3.\n(e) Codons: 3/3.\n(f) You copied the mRNA. The gene is the DNA that the mRNA was made from, so pair each base: C to G, U to A, A to T. CUA GUA ACA becomes GAT CAT TGT. No part marks, so 0/3.\n(g) It folds into its shape: 2/2.\n\nTotal: 8/14.", 5, { got: 8, of: 14 }), [1, 3], "his lines beat a miscounted tag");
+  assert.deepEqual(missedOf(" 1", "Question 1 is partly right. Question 2 is right.", 2, null), [0], "prose only: the tag");
   assert.equal(missedOf(null, "Some right, some not.", 5, { got: 3, of: 5 }), null, "can't tell: the player teaches the whole round");
 });

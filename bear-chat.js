@@ -908,7 +908,8 @@
     lesson.from = items.length; // the stage shows this step's items only
     lesson.beat = 0; // its paragraphs come one at a time
     lesson.answerAt = null;
-    track("showStep", trackStep(x, redo ? 2 : 1));
+    const again = lesson.mode === "refresh" && lesson.queue.slice(0, lesson.qi).includes(lesson.at); // its second go
+    track("showStep", trackStep(x, redo || again ? 2 : 1));
     if (x.milestone && !redo) items.push({ role: "mile", kind: x.milestone, ...lessonStats() });
     if (x.visual) extras.push({ type: "visual", id: x.visual.id, frame: x.visual.frame || 1 });
     if (x.img) extras.push({ type: "img", ...x.img });
@@ -918,7 +919,8 @@
       ? lesson.queue.slice(0, lesson.qi + 1).filter((i) => /^round/.test(lessonData().steps[i].id)).length : 0;
     if (t.type === "questions") extras.push({ type: "questions", title: round ? `Round ${round}` : t.title, questions: t.questions, lesson: x.id });
     const say = round ? `Marked round ${round}. Notes closed: answer what you can. I'll mark it, then teach only the parts you miss.` : x.say;
-    items.push({ role: "assistant", content: redo ? "One you missed earlier. Second go:" : say, extras, step: true });
+    items.push({ role: "assistant", content: redo ? "One you missed earlier. Second go:"
+      : again ? `That one slipped again, so here it is once more.\n\n${say}` : say, extras, step: true });
     if (t.type === "type") items.push({ role: "assistant", content: t.prompt }); // the question after the picture
     lesson.wait = { next: "next", choice: "choice", type: "type", questions: "boxes" }[t.type];
     save();
@@ -967,7 +969,9 @@
       if (x.task.type === "questions") { // teach what this round missed (all of its steps when the marking can't be read)
         const miss = lesson.marked?.at === lesson.at && lesson.marked.missed ? lesson.marked.missed : x.task.questions.map((_, i) => i);
         const ids = new Set(miss.flatMap((i) => x.task.teaches?.[i] || []));
-        lesson.queue.splice(lesson.qi + 1, 0, ...steps.flatMap((s, n) => (ids.has(s.id) && !lesson.queue.includes(n) ? [n] : [])));
+        // A step taught earlier in this refresher comes back for a second go; one still to come isn't added twice.
+        const ahead = lesson.queue.slice(lesson.qi + 1);
+        lesson.queue.splice(lesson.qi + 1, 0, ...steps.flatMap((s, n) => (ids.has(s.id) && !ahead.includes(n) ? [n] : [])));
         lesson.marked = null;
       }
       lesson.qi++;
@@ -1177,7 +1181,7 @@
 
     const part = x.part || 1, partName = d.parts?.[part];
     const head = `<header class="ls-head${inCls(fresh.step)}"><div class="ls-bear" aria-hidden="true"></div><div class="ls-titles">
-      <p class="ls-kicker">${redo ? "Review" : lesson.mode === "refresh" ? (x.task.type === "questions" ? "Refresher" : "Refresher · what you missed") : `Part ${part}${partName ? ` · ${esc(partName)}` : ""}`}</p>
+      <p class="ls-kicker">${redo ? "Review" : lesson.mode === "refresh" ? (x.task.type === "questions" ? "Refresher" : lesson.queue.slice(0, lesson.qi).includes(lesson.at) ? "Refresher · second go" : "Refresher · what you missed") : `Part ${part}${partName ? ` · ${esc(partName)}` : ""}`}</p>
       <h2 class="ls-title">${esc(x.title || d.title)}</h2></div></header>`;
     const pics = extrasHtml({ extras: (step.extras || []).filter((e) => e.type === "visual" || e.type === "img") }, stepAt);
     const body = (beats.length ? "" : pics ? `<div class="ls-pic${inCls(fresh.step)}">${pics}</div>` : "") + beats.slice(0, shown + 1).map((b, i) => `<div class="ls-beat${i < shown ? " is-read" : ""}${inCls(fresh.step ? i === 0 : fresh.beat && i === shown)}">${paragraphs(b)}</div>${i === 0 && pics ? `<div class="ls-pic${inCls(fresh.step)}">${pics}</div>` : ""}`).join("");
@@ -1250,27 +1254,27 @@
   // Which questions (0-based) a refresher round missed: Bear's [missed: …] tag; else his "2. Wrong" lines; else, for one
   // question, its score. null when it can't be told, and then the round's steps are all taught.
   function missedOf(tag, reply, n, score) {
-    if (tag != null) {
-      if (/\bnone\b/i.test(tag)) return [];
-      const qs = (tag.match(/\d+/g) || []).map(Number);
-      // A number past the last box means he counted part labels, e.g. (iv) as 4: read his lines instead.
-      if (qs.length && qs.every((q) => q >= 1 && q <= n)) return [...new Set(qs)].map((q) => q - 1);
-    }
+    // His marking lines first: the tag is a summary he sometimes miscounts (said 1, 3, 4 for (d) and (f) wrong).
+    if (n === 1 && score) return score.got === score.of ? [] : [0]; // one box: its lines are mark points
     const said = new Map();
     for (const [, q, v] of reply.matchAll(/^[\s*_]*(\d{1,2})[.):][\s*_]*(right|correct|partly|partially|wrong|not yet|incorrect)\b/gim)) {
       if (!said.has(Number(q))) said.set(Number(q), /^(right|correct)$/i.test(v));
     }
-    // One question: his numbered lines are its mark points, so the score (or any point not right) decides.
-    if (n === 1 && score) return score.got === score.of ? [] : [0];
     if (n === 1 && said.size) return [...said.values()].every(Boolean) ? [] : [0];
     if (said.size) return [...Array(n).keys()].filter((i) => said.get(i + 1) !== true);
     // Exam parts he labels (iii), (iv) or (c), (d): one per box, in order, each with a mark or a verdict.
     const parts = new Map();
-    for (const [, label, rest] of reply.matchAll(/^[\s*_]*\(([a-h]|[ivx]{1,4})\)[\s*_]*(.{0,80})/gim)) {
+    for (const [, label, rest] of reply.matchAll(/^[\s*_]*\(([a-h]|[ivx]{1,4})\)[\s*_]*([^\n]*)/gim)) {
       const m = rest.match(/(\d+)\s*\/\s*(\d+)/), v = rest.match(/\b(right|correct|partly|partially|wrong|not yet|incorrect)\b/i);
       if (!parts.has(label.toLowerCase()) && (m || v)) parts.set(label.toLowerCase(), m ? Number(m[1]) === Number(m[2]) : /^(right|correct)$/i.test(v[1]));
     }
     if (parts.size === n) return [...parts.values()].flatMap((ok, i) => (ok ? [] : [i]));
+    if (tag != null) {
+      if (/\bnone\b/i.test(tag)) return [];
+      const qs = (tag.match(/\d+/g) || []).map(Number);
+      // A number past the last box means he counted part labels, e.g. (iv) as 4: can't trust it.
+      if (qs.length && qs.every((q) => q >= 1 && q <= n)) return [...new Set(qs)].map((q) => q - 1);
+    }
     return null;
   }
 
